@@ -59,7 +59,7 @@ func (repo *PostgresRepository) Import(ctx context.Context, filename string, row
 		}
 		var speciesID string
 		if len(result.Errors) == 0 {
-			err = tx.QueryRow(ctx, `INSERT INTO species(slug,latin_name,chinese_name,strain_number,source_environment,safety_level,is_model_organism,summary,status,published_at) VALUES($1,$2,NULLIF($3,''),NULLIF($4,''),NULLIF($5,''),NULLIF($6,''),$7,NULLIF($8,''),'pending_review',NULL) RETURNING id::text`, row.Slug, row.LatinName, row.ChineseName, row.StrainNumber, row.SourceEnvironment, row.SafetyLevel, row.IsModelOrganism, row.Summary).Scan(&speciesID)
+			err = tx.QueryRow(ctx, `INSERT INTO species(slug,latin_name,chinese_name,strain_number,organism_type,source_environment,safety_level,is_model_organism,summary,status,published_at) VALUES($1,$2,NULLIF($3,''),NULLIF($4,''),$5,NULLIF($6,''),NULLIF($7,''),$8,NULLIF($9,''),'pending_review',NULL) RETURNING id::text`, row.Slug, row.LatinName, row.ChineseName, row.StrainNumber, row.OrganismType, row.SourceEnvironment, row.SafetyLevel, row.IsModelOrganism, row.Summary).Scan(&speciesID)
 			if err != nil {
 				return Batch{}, err
 			}

@@ -8,6 +8,7 @@ type SpeciesRow struct {
 	LatinName         string   `json:"latinName"`
 	ChineseName       string   `json:"chineseName"`
 	StrainNumber      string   `json:"strainNumber"`
+	OrganismType      string   `json:"organismType"`
 	SourceEnvironment string   `json:"sourceEnvironment"`
 	SafetyLevel       string   `json:"safetyLevel"`
 	IsModelOrganism   bool     `json:"isModelOrganism"`

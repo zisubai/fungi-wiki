@@ -6,6 +6,7 @@ export type Species = {
   latinName: string;
   chineseName: string;
   strainNumber: string;
+  organismType?: 'bacteria'|'fungi'|'archaea'|'virus'|'other';
   sourceEnvironment: string;
   safetyLevel: string;
   isModelOrganism: boolean;
@@ -19,7 +20,7 @@ export type Species = {
 
 export type ListResponse = { items: Species[]; total: number; limit: number; offset: number };
 export type SpeciesFunction = { functionTagId: string; functionTagName: string };
-export type CultureCondition = { id: string; mediumName: string; temperatureMin: number | null; temperatureMax: number | null; phMin: number | null; phMax: number | null; oxygenRequirement: string; cultureTime: string; notes: string };
+export type CultureCondition = { id: string; mediumName: string; temperatureMin: number | null; temperatureMax: number | null; phMin: number | null; phMax: number | null; salinityMin?: number | null; salinityMax?: number | null; oxygenRequirement: string; cultureTime: string; notes: string };
 export type Evidence = { id: string; title: string; authors: string; journal: string; publicationYear: number | null; doi: string; pmid: string; sourceUrl: string; conclusion: string; evidenceLevel: string; evidenceScore: number };
 export type SpeciesAlias = { id: string; name: string; type: string; source: string };
 export type FunctionTag = { id: string; name: string; code: string; description?: string; publishedSpeciesCount?: number };

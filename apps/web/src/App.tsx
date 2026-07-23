@@ -1,4 +1,4 @@
-import { FormEvent, useEffect, useMemo, useState } from 'react';
+import { FormEvent, useEffect, useMemo, useRef, useState } from 'react';
 import { request } from './api';
 import { RecommendationPanel } from './features/recommend/RecommendationPanel';
 import { CombinationPanel } from './features/recommend/CombinationPanel';
@@ -50,6 +50,7 @@ export function App() {
   const [recommendRequirement, setRecommendRequirement] = useState(''); const [recommendFunction, setRecommendFunction] = useState(''); const [recommending, setRecommending] = useState(false); const [recommendation, setRecommendation] = useState<RecommendationResponse | null>(null);
   const [recommendFeedback, setRecommendFeedback] = useState('');
   const [compareIds, setCompareIds] = useState<string[]>([]); const [comparison, setComparison] = useState<SpeciesComparison[]>([]); const [comparisonLoading, setComparisonLoading] = useState(false);
+  const detailRequest = useRef(0);
 
   const stats = useMemo(() => {
     const modelCount = items.filter((item) => item.isModelOrganism).length;
@@ -71,11 +72,6 @@ export function App() {
       setSubmittedQuery(search.trim());
       setAppliedFilters(nextFilters);
       setSemanticEnabled(Boolean(data.semanticEnabled)); setExpandedTerms(data.expandedTerms ?? []);
-      if (!routeSlug && data.items.length > 0) {
-        await loadDetail(data.items[0].slug || data.items[0].id, false);
-      } else if (!routeSlug) {
-        setSelected(null);
-      }
     } catch (err) {
       setError(err instanceof Error ? err.message : '加载菌种失败');
     } finally {
@@ -84,11 +80,11 @@ export function App() {
   }
 
   async function loadDetail(idOrSlug: string, shouldNavigate = true) {
+    const requestId = ++detailRequest.current;
     setDetailLoading(true);
     setError('');
     try {
       const data = await request<Species>(`/api/species/${idOrSlug}`);
-      setSelected(data);
       const [functionData, conditionData, evidenceData, aliasData, caseData] = await Promise.all([
         request<{ items: SpeciesFunction[] }>(`/api/species/${data.slug || data.id}/functions`),
         request<{ items: CultureCondition[] }>(`/api/species/${data.slug || data.id}/culture-conditions`),
@@ -96,6 +92,8 @@ export function App() {
         request<{ items: SpeciesAlias[] }>(`/api/species/${data.slug || data.id}/aliases`),
         request<{ items: ApplicationCase[] }>(`/api/species/${data.slug || data.id}/application-cases`),
       ]);
+      if (requestId !== detailRequest.current) return;
+      setSelected(data);
       setSpeciesFunctions(functionData.items); setCultureConditions(conditionData.items); setEvidences(evidenceData.items);
       setAliases(aliasData.items);
       setApplicationCases(caseData.items);
@@ -105,17 +103,30 @@ export function App() {
     } catch (err) {
       setError(err instanceof Error ? err.message : '加载详情失败');
     } finally {
-      setDetailLoading(false);
+      if (requestId === detailRequest.current) setDetailLoading(false);
     }
   }
 
   function submitSearch(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
+    closeDetail();
     void loadSpecies(query, filters, 1);
   }
 
   function resetSearch() {
-    setQuery(''); setFilters(emptyFilters); setSort('relevance'); void loadSpecies('', emptyFilters, 1, 'relevance');
+    closeDetail(); setQuery(''); setFilters(emptyFilters); setSort('relevance'); void loadSpecies('', emptyFilters, 1, 'relevance');
+  }
+
+  function closeDetail() {
+    detailRequest.current += 1;
+    setSelected(null); setSpeciesFunctions([]); setCultureConditions([]); setEvidences([]); setAliases([]); setApplicationCases([]);
+    if (window.location.pathname !== '/') navigateTo('/');
+  }
+
+  function navigatePage(path: string) {
+    detailRequest.current += 1; setDetailLoading(false);
+    if (path !== '/account') { setSelected(null); setSpeciesFunctions([]); setCultureConditions([]); setEvidences([]); setAliases([]); setApplicationCases([]); }
+    navigateTo(path);
   }
 
   async function submitRecommendation(event: FormEvent) { event.preventDefault(); setRecommending(true); setError(''); setRecommendFeedback(''); try { const payload = { requirement: recommendRequirement, functionTag: recommendFunction || undefined, temperature: filters.temperature ? Number(filters.temperature) : undefined, ph: filters.ph ? Number(filters.ph) : undefined, safetyLevel: filters.safetyLevel || undefined, sourceEnvironment: filters.sourceEnvironment || undefined, limit: 5 }; setRecommendation(await request<RecommendationResponse>('/api/recommendations', { method: 'POST', body: JSON.stringify(payload) })); } catch (err) { setError(err instanceof Error ? err.message : '推荐失败'); } finally { setRecommending(false); } }
@@ -153,10 +164,10 @@ export function App() {
 
   return (
     <main className="page">
-      <header className="siteHeader"><button className="brand" onClick={() => navigateTo('/')}><span>菌</span><strong>Fungi Wiki</strong></button><nav aria-label="主导航"><button className={routePage === 'search' ? 'active' : ''} onClick={() => navigateTo('/')}>菌种检索</button><button className={routePage === 'recommend' ? 'active' : ''} onClick={() => navigateTo('/recommend')}>智能推荐</button><button className={routePage === 'topics' ? 'active' : ''} onClick={() => navigateTo('/topics')}>专题库</button><button className={routePage === 'account' ? 'active' : ''} onClick={() => navigateTo('/account')}>我的资料库</button></nav></header>
+      <header className="siteHeader"><button className="brand" onClick={() => navigatePage('/')}><span>菌</span><strong>Fungi Wiki</strong></button><nav aria-label="主导航"><button className={routePage === 'search' ? 'active' : ''} onClick={() => navigatePage('/')}>菌种检索</button><button className={routePage === 'recommend' ? 'active' : ''} onClick={() => navigatePage('/recommend')}>智能推荐</button><button className={routePage === 'topics' ? 'active' : ''} onClick={() => navigatePage('/topics')}>专题库</button><button className={routePage === 'account' ? 'active' : ''} onClick={() => navigatePage('/account')}>我的资料库</button></nav></header>
 
       {routePage === 'search' && <>
-        <SearchHero routeSlug={routeSlug} query={query} loading={loading} filters={filters} functionTags={functionTags} onBack={() => navigateTo('/')} onQueryChange={setQuery} onFiltersChange={setFilters} onSubmit={submitSearch} />
+        <SearchHero routeSlug={routeSlug} query={query} loading={loading} filters={filters} functionTags={functionTags} onBack={closeDetail} onQueryChange={setQuery} onFiltersChange={setFilters} onSubmit={submitSearch} />
         <section className="searchMode"><strong>{semanticEnabled ? '混合检索已启用' : '关键词与规则检索'}</strong>{expandedTerms.length>1&&<span>同义词扩展：{expandedTerms.slice(1).join('、')}</span>}</section>
         <section className="stats">
         <article>
@@ -175,9 +186,9 @@ export function App() {
 
         {error && <div className="message error">{error}</div>}
 
-        <section className={`contentGrid ${routeSlug ? 'detailRoute' : ''}`}>
+        <section className={`contentGrid ${selected || detailLoading || routeSlug ? 'hasDetail' : 'listOnly'} ${routeSlug ? 'detailRoute' : ''}`}>
           <SpeciesListPanel items={items} selectedId={selected?.id} loading={loading} submittedQuery={submittedQuery} activeFilterCount={activeFilterCount} page={page} pageSize={pageSize} total={total} sort={sort} appliedFilters={appliedFilters} compareIds={compareIds} onReset={resetSearch} onSort={(value) => void loadSpecies(submittedQuery, appliedFilters, 1, value)} onPage={(target) => void loadSpecies(submittedQuery, appliedFilters, target)} onSelect={(slug) => void loadDetail(slug)} onToggleCompare={toggleCompare} onCompare={() => void loadComparison()} />
-          <SpeciesDetailPanel selected={selected} detailLoading={detailLoading} routeSlug={routeSlug} aliases={aliases} functions={speciesFunctions} conditions={cultureConditions} evidences={evidences} applicationCases={applicationCases} />
+          {(selected || detailLoading || routeSlug) && <SpeciesDetailPanel selected={selected} detailLoading={detailLoading} routeSlug={routeSlug} aliases={aliases} functions={speciesFunctions} conditions={cultureConditions} evidences={evidences} applicationCases={applicationCases} onClose={closeDetail} />}
         </section>
         <SpeciesComparisonPanel items={comparison} loading={comparisonLoading} onClose={() => { setComparison([]); setCompareIds([]); }} />
       </>}

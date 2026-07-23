@@ -188,6 +188,12 @@ h1 {
   gap: 20px;
   grid-template-columns: minmax(320px, 0.85fr) minmax(360px, 1.15fr);
 }
+.contentGrid.listOnly { display: block; }
+.contentGrid.listOnly .listPanel { margin: 0 auto; max-width: 1180px; }
+.detailPanel { max-height: calc(100vh - 32px); overflow-y: auto; position: sticky; top: 16px; }
+.detailClose { align-items: center; background: #edf5f2; border: 0; border-radius: 11px; color: #16735f; display: flex; font-weight: 700; gap: 5px; padding: 9px 12px; }
+.detailClose:first-letter { font-size: 19px; }
+.detailClose span { font-size: 13px; }
 
 .panel {
   padding: 24px;
@@ -341,6 +347,8 @@ dd {
   .filterGrid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .recommendForm { grid-template-columns: 1fr; }.recommendForm button { min-height: 48px; }
   .combinationPanel form,.combinationMembers { grid-template-columns: 1fr; }
+  .detailPanel { max-height: none; position: static; }
+  .contentGrid.hasDetail .listPanel { display: none; }
   .siteHeader { align-items: flex-start; gap: 18px; margin-bottom: 36px; }
   .siteHeader nav { overflow-x: auto; width: 100%; }
   .siteHeader nav button { flex: 0 0 auto; }

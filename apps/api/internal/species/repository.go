@@ -71,7 +71,7 @@ func buildQualityReport(score float64, completed []bool) QualityReport {
 
 func (repo *PostgresRepository) Compare(ctx context.Context, ids []string) ([]Comparison, error) {
 	rows, err := repo.pool.Query(ctx, `
-		SELECT s.id::text, s.slug, s.latin_name, COALESCE(s.chinese_name, ''), COALESCE(s.strain_number, ''),
+		SELECT s.id::text, s.slug, s.latin_name, COALESCE(s.chinese_name, ''), COALESCE(s.strain_number, ''), COALESCE(s.organism_type, 'bacteria'),
 		       COALESCE(s.source_environment, ''), COALESCE(s.safety_level, ''), s.is_model_organism,
 		       COALESCE(s.summary, ''), s.status, s.data_quality_score, s.created_at, s.updated_at, s.published_at,
 		       COALESCE(array_agg(DISTINCT ft.name) FILTER (WHERE ft.name IS NOT NULL), '{}'),
@@ -94,7 +94,7 @@ func (repo *PostgresRepository) Compare(ctx context.Context, ids []string) ([]Co
 	for rows.Next() {
 		var item Comparison
 		err = rows.Scan(
-			&item.ID, &item.Slug, &item.LatinName, &item.ChineseName, &item.StrainNumber,
+			&item.ID, &item.Slug, &item.LatinName, &item.ChineseName, &item.StrainNumber, &item.OrganismType,
 			&item.SourceEnvironment, &item.SafetyLevel, &item.IsModelOrganism, &item.Summary,
 			&item.Status, &item.DataQualityScore, &item.CreatedAt, &item.UpdatedAt, &item.PublishedAt,
 			&item.FunctionTags, &item.TemperatureMin, &item.TemperatureMax, &item.PHMin, &item.PHMax,
@@ -212,7 +212,7 @@ func (repo *PostgresRepository) List(ctx context.Context, params ListParams) (Li
 	}
 	args = append(args, limit, offset)
 	query := fmt.Sprintf(`
-		SELECT id::text, slug, latin_name, COALESCE(chinese_name, ''), COALESCE(strain_number, ''),
+		SELECT id::text, slug, latin_name, COALESCE(chinese_name, ''), COALESCE(strain_number, ''), COALESCE(organism_type, 'bacteria'),
 		       COALESCE(source_environment, ''), COALESCE(safety_level, ''), is_model_organism,
 		       COALESCE(summary, ''), status, data_quality_score, created_at, updated_at, published_at
 		FROM species
@@ -250,7 +250,7 @@ func (repo *PostgresRepository) LogSearch(ctx context.Context, params ListParams
 
 func (repo *PostgresRepository) Get(ctx context.Context, idOrSlug string) (Species, error) {
 	query := `
-		SELECT id::text, slug, latin_name, COALESCE(chinese_name, ''), COALESCE(strain_number, ''),
+		SELECT id::text, slug, latin_name, COALESCE(chinese_name, ''), COALESCE(strain_number, ''), COALESCE(organism_type, 'bacteria'),
 		       COALESCE(source_environment, ''), COALESCE(safety_level, ''), is_model_organism,
 		       COALESCE(summary, ''), status, data_quality_score, created_at, updated_at, published_at
 		FROM species
@@ -267,9 +267,9 @@ func (repo *PostgresRepository) Get(ctx context.Context, idOrSlug string) (Speci
 
 func (repo *PostgresRepository) Create(ctx context.Context, input CreateInput) (Species, error) {
 	query := `
-		INSERT INTO species (slug, latin_name, chinese_name, strain_number, source_environment, safety_level, is_model_organism, summary, status, published_at)
-		VALUES ($1, $2, NULLIF($3, ''), NULLIF($4, ''), NULLIF($5, ''), NULLIF($6, ''), $7, NULLIF($8, ''), 'draft', NULL)
-		RETURNING id::text, slug, latin_name, COALESCE(chinese_name, ''), COALESCE(strain_number, ''),
+		INSERT INTO species (slug, latin_name, chinese_name, strain_number, organism_type, source_environment, safety_level, is_model_organism, summary, status, published_at)
+		VALUES ($1, $2, NULLIF($3, ''), NULLIF($4, ''), $5, NULLIF($6, ''), NULLIF($7, ''), $8, NULLIF($9, ''), 'draft', NULL)
+		RETURNING id::text, slug, latin_name, COALESCE(chinese_name, ''), COALESCE(strain_number, ''), COALESCE(organism_type, 'bacteria'),
 		          COALESCE(source_environment, ''), COALESCE(safety_level, ''), is_model_organism,
 		          COALESCE(summary, ''), status, data_quality_score, created_at, updated_at, published_at
 	`
@@ -279,6 +279,7 @@ func (repo *PostgresRepository) Create(ctx context.Context, input CreateInput) (
 		input.LatinName,
 		input.ChineseName,
 		input.StrainNumber,
+		normalizeOrganismType(input.OrganismType),
 		input.SourceEnvironment,
 		input.SafetyLevel,
 		input.IsModelOrganism,
@@ -297,14 +298,15 @@ func (repo *PostgresRepository) Update(ctx context.Context, idOrSlug string, inp
 		    latin_name = $3,
 		    chinese_name = NULLIF($4, ''),
 		    strain_number = NULLIF($5, ''),
-		    source_environment = NULLIF($6, ''),
-		    safety_level = NULLIF($7, ''),
-		    is_model_organism = $8,
-		    summary = NULLIF($9, ''),
+		    organism_type = $6,
+		    source_environment = NULLIF($7, ''),
+		    safety_level = NULLIF($8, ''),
+		    is_model_organism = $9,
+		    summary = NULLIF($10, ''),
 		    status = CASE WHEN status = 'pending_review' THEN status ELSE 'draft' END,
 		    published_at = NULL
 		WHERE id::text = $1 OR slug = $1
-		RETURNING id::text, slug, latin_name, COALESCE(chinese_name, ''), COALESCE(strain_number, ''),
+		RETURNING id::text, slug, latin_name, COALESCE(chinese_name, ''), COALESCE(strain_number, ''), COALESCE(organism_type, 'bacteria'),
 		          COALESCE(source_environment, ''), COALESCE(safety_level, ''), is_model_organism,
 		          COALESCE(summary, ''), status, data_quality_score, created_at, updated_at, published_at
 	`
@@ -315,6 +317,7 @@ func (repo *PostgresRepository) Update(ctx context.Context, idOrSlug string, inp
 		input.LatinName,
 		input.ChineseName,
 		input.StrainNumber,
+		normalizeOrganismType(input.OrganismType),
 		input.SourceEnvironment,
 		input.SafetyLevel,
 		input.IsModelOrganism,
@@ -363,6 +366,7 @@ func scanSpecies(row scanner) (Species, error) {
 		&item.LatinName,
 		&item.ChineseName,
 		&item.StrainNumber,
+		&item.OrganismType,
 		&item.SourceEnvironment,
 		&item.SafetyLevel,
 		&item.IsModelOrganism,
@@ -374,6 +378,15 @@ func scanSpecies(row scanner) (Species, error) {
 		&item.PublishedAt,
 	)
 	return item, err
+}
+
+func normalizeOrganismType(value string) string {
+	switch value {
+	case "fungi", "archaea", "virus", "other":
+		return value
+	default:
+		return "bacteria"
+	}
 }
 
 func normalizeStatus(status Status) Status {

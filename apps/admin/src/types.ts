@@ -1,13 +1,14 @@
 export type SpeciesStatus = 'draft' | 'pending_review' | 'published' | 'archived';
 export type ActiveMenu = '菌种管理' | '功能标签' | '应用与版本' | '批量导入' | '文献证据' | '数据审核' | '数据质量' | '搜索分析' | '搜索配置' | '账号管理' | '推荐质量';
-export type Species = { id:string;slug:string;latinName:string;chineseName:string;strainNumber:string;sourceEnvironment:string;safetyLevel:string;isModelOrganism:boolean;summary:string;status:SpeciesStatus;dataQualityScore:number;createdAt:string;updatedAt:string;publishedAt?:string };
+export type OrganismType = 'bacteria'|'fungi'|'archaea'|'virus'|'other';
+export type Species = { id:string;slug:string;latinName:string;chineseName:string;strainNumber:string;organismType:OrganismType;sourceEnvironment:string;safetyLevel:string;isModelOrganism:boolean;summary:string;status:SpeciesStatus;dataQualityScore:number;createdAt:string;updatedAt:string;publishedAt?:string };
 export type SpeciesPayload = Omit<Species, 'id'|'dataQualityScore'|'createdAt'|'updatedAt'|'publishedAt'>;
 export type SpeciesQualityReport = { score:number;components:{key:string;label:string;weight:number;completed:boolean}[] };
 export type FunctionTag = { id:string;parentId:string;name:string;code:string;description:string;sortOrder:number;createdAt:string;updatedAt:string };
 export type FunctionTagPayload = Pick<FunctionTag,'parentId'|'name'|'code'|'description'|'sortOrder'>;
 export type SpeciesFunction = { functionTagId:string;functionTagName:string };
 export type SpeciesAlias = { id:string;name:string;type:string;source:string };
-export type CultureCondition = { mediumName:string;temperatureMin:number|null;temperatureMax:number|null;phMin:number|null;phMax:number|null;oxygenRequirement:string;cultureTime:string;notes:string };
+export type CultureCondition = { mediumName:string;temperatureMin:number|null;temperatureMax:number|null;phMin:number|null;phMax:number|null;salinityMin?:number|null;salinityMax?:number|null;oxygenRequirement:string;cultureTime:string;notes:string };
 export type Evidence = { id:string;title:string;authors:string;journal:string;publicationYear:number|null;doi:string;pmid:string;sourceUrl:string;conclusion:string;evidenceLevel:string;evidenceScore:number };
 export type AuditRecord = { id:string;entityId:string;entityName:string;action:string;status:string;comment:string;submittedAt:string;reviewedAt?:string };
 export type ImportRowResult = { rowNumber:number;slug:string;status:string;errors?:string[] };

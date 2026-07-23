@@ -37,8 +37,8 @@ export function ImportManagement() {
   }
 
   function downloadTemplate() {
-    const headers = ['slug','latin_name','chinese_name','aliases','strain_number','source_environment','safety_level','is_model_organism','summary','function_tags','medium_name','temperature_min','temperature_max','ph_min','ph_max','oxygen_requirement','culture_time'];
-    const example = ['bacillus-demo','Bacillus demo','示例芽孢杆菌','旧名称；常用名','CGMCC 1.1','土壤','BSL-1','否','示例数据','biocontrol;plant-growth-promotion','LB','25','37','6.0','8.0','好氧','24 h'];
+    const headers = ['slug','latin_name','chinese_name','aliases','strain_number','organism_type','source_environment','safety_level','is_model_organism','summary','function_tags','medium_name','temperature_min','temperature_max','ph_min','ph_max','oxygen_requirement','culture_time'];
+    const example = ['bacillus-demo','Bacillus demo','示例芽孢杆菌','旧名称；常用名','CGMCC 1.1','bacteria','土壤','BSL-1','否','示例数据','biocontrol;plant-growth-promotion','LB','25','37','6.0','8.0','好氧','24 h'];
     const url = URL.createObjectURL(new Blob([`\uFEFF${headers.join(',')}\n${example.join(',')}\n`], { type: 'text/csv;charset=utf-8' }));
     const link = document.createElement('a'); link.href = url; link.download = 'species-import-template.csv'; link.click(); URL.revokeObjectURL(url);
   }

@@ -17,6 +17,7 @@ var ErrUnsupportedFile = errors.New("only csv, xlsx and xlsm files are supported
 var headerAliases = map[string]string{
 	"slug": "slug", "标识": "slug", "latin_name": "latin_name", "拉丁名": "latin_name", "chinese_name": "chinese_name", "中文名": "chinese_name",
 	"strain_number": "strain_number", "菌株编号": "strain_number", "source_environment": "source_environment", "来源环境": "source_environment",
+	"organism_type": "organism_type", "菌种类型": "organism_type",
 	"safety_level": "safety_level", "安全等级": "safety_level", "is_model_organism": "is_model_organism", "模式菌": "is_model_organism",
 	"summary": "summary", "摘要": "summary", "function_tags": "function_tags", "功能标签": "function_tags", "medium_name": "medium_name", "培养基": "medium_name",
 	"aliases": "aliases", "别名": "aliases", "同义词": "aliases",
@@ -75,7 +76,7 @@ func Parse(filename string, reader io.Reader) ([]SpeciesRow, error) {
 		if allEmpty(values) {
 			continue
 		}
-		row := SpeciesRow{RowNumber: index + 2, Slug: values["slug"], LatinName: values["latin_name"], ChineseName: values["chinese_name"], StrainNumber: values["strain_number"], SourceEnvironment: values["source_environment"], SafetyLevel: values["safety_level"], Summary: values["summary"], MediumName: values["medium_name"], OxygenRequirement: values["oxygen_requirement"], CultureTime: values["culture_time"]}
+		row := SpeciesRow{RowNumber: index + 2, Slug: values["slug"], LatinName: values["latin_name"], ChineseName: values["chinese_name"], StrainNumber: values["strain_number"], OrganismType: normalizeOrganismType(values["organism_type"]), SourceEnvironment: values["source_environment"], SafetyLevel: values["safety_level"], Summary: values["summary"], MediumName: values["medium_name"], OxygenRequirement: values["oxygen_requirement"], CultureTime: values["culture_time"]}
 		row.IsModelOrganism = parseBool(values["is_model_organism"])
 		if value := values["function_tags"]; value != "" {
 			for _, tag := range strings.FieldsFunc(value, func(r rune) bool { return r == ',' || r == ';' || r == '，' || r == '；' }) {
@@ -111,6 +112,20 @@ func allEmpty(values map[string]string) bool {
 		}
 	}
 	return true
+}
+func normalizeOrganismType(value string) string {
+	switch strings.ToLower(strings.TrimSpace(value)) {
+	case "fungi", "真菌":
+		return "fungi"
+	case "archaea", "古菌":
+		return "archaea"
+	case "virus", "病毒":
+		return "virus"
+	case "other", "其他":
+		return "other"
+	default:
+		return "bacteria"
+	}
 }
 func parseBool(value string) bool {
 	value = strings.ToLower(strings.TrimSpace(value))

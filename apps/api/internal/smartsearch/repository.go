@@ -60,7 +60,7 @@ func (r *Repository) Search(ctx context.Context, p Params) (Result, error) {
 		}
 	}
 	const rankedSQL = `WITH ranked AS (
-SELECT s.id::text,s.slug,s.latin_name,COALESCE(s.chinese_name,''),COALESCE(s.strain_number,''),COALESCE(s.source_environment,''),COALESCE(s.safety_level,''),s.is_model_organism,COALESCE(s.summary,''),s.status,s.data_quality_score,s.created_at,s.updated_at,s.published_at,
+SELECT s.id::text,s.slug,s.latin_name,COALESCE(s.chinese_name,''),COALESCE(s.strain_number,''),COALESCE(s.organism_type,'bacteria'),COALESCE(s.source_environment,''),COALESCE(s.safety_level,''),s.is_model_organism,COALESCE(s.summary,''),s.status,s.data_quality_score,s.created_at,s.updated_at,s.published_at,
 GREATEST(CASE WHEN $1='' THEN 0 ELSE similarity(s.slug,$1) END,CASE WHEN $1='' THEN 0 ELSE similarity(s.latin_name,$1) END,CASE WHEN $1='' THEN 0 ELSE similarity(COALESCE(s.chinese_name,''),$1) END,COALESCE((SELECT MAX(similarity(sa.alias_name,$1)) FROM species_aliases sa WHERE sa.species_id=s.id),0)) AS keyword_score,
 COALESCE(cosine_similarity(se.embedding,$3::real[]),0) AS semantic_score,
 COALESCE((SELECT MAX(rr.boost) FROM search_recall_rules rr WHERE rr.enabled AND lower($1) LIKE '%'||lower(rr.query_pattern)||'%' AND (rr.safety_level IS NULL OR rr.safety_level=s.safety_level) AND (rr.function_tag_code IS NULL OR EXISTS(SELECT 1 FROM species_functions rsf JOIN function_tags rft ON rft.id=rsf.function_tag_id WHERE rsf.species_id=s.id AND rft.code=rr.function_tag_code))),0) AS rule_boost
@@ -97,7 +97,7 @@ AND ($1='' OR EXISTS(SELECT 1 FROM unnest($2::text[]) pattern WHERE s.slug ILIKE
 	for rows.Next() {
 		var item ResultItem
 		var keywordScore, semanticScore, ruleBoost float64
-		if err = rows.Scan(&item.ID, &item.Slug, &item.LatinName, &item.ChineseName, &item.StrainNumber, &item.SourceEnvironment, &item.SafetyLevel, &item.IsModelOrganism, &item.Summary, &item.Status, &item.DataQualityScore, &item.CreatedAt, &item.UpdatedAt, &item.PublishedAt, &keywordScore, &semanticScore, &ruleBoost, &item.HybridScore); err != nil {
+		if err = rows.Scan(&item.ID, &item.Slug, &item.LatinName, &item.ChineseName, &item.StrainNumber, &item.OrganismType, &item.SourceEnvironment, &item.SafetyLevel, &item.IsModelOrganism, &item.Summary, &item.Status, &item.DataQualityScore, &item.CreatedAt, &item.UpdatedAt, &item.PublishedAt, &keywordScore, &semanticScore, &ruleBoost, &item.HybridScore); err != nil {
 			return Result{}, err
 		}
 		if keywordScore > 0.15 {
@@ -191,7 +191,7 @@ func (r *Repository) Favorite(ctx context.Context, userID, speciesID string, add
 	return err
 }
 func (r *Repository) Favorites(ctx context.Context, userID string) ([]ResultItem, error) {
-	rows, err := r.pool.Query(ctx, `SELECT s.id::text,s.slug,s.latin_name,COALESCE(s.chinese_name,''),COALESCE(s.strain_number,''),COALESCE(s.source_environment,''),COALESCE(s.safety_level,''),s.is_model_organism,COALESCE(s.summary,''),s.status,s.data_quality_score,s.created_at,s.updated_at,s.published_at FROM user_species_favorites f JOIN species s ON s.id=f.species_id WHERE f.user_id=$1::uuid AND s.status='published' ORDER BY f.created_at DESC`, userID)
+	rows, err := r.pool.Query(ctx, `SELECT s.id::text,s.slug,s.latin_name,COALESCE(s.chinese_name,''),COALESCE(s.strain_number,''),COALESCE(s.organism_type,'bacteria'),COALESCE(s.source_environment,''),COALESCE(s.safety_level,''),s.is_model_organism,COALESCE(s.summary,''),s.status,s.data_quality_score,s.created_at,s.updated_at,s.published_at FROM user_species_favorites f JOIN species s ON s.id=f.species_id WHERE f.user_id=$1::uuid AND s.status='published' ORDER BY f.created_at DESC`, userID)
 	if err != nil {
 		return nil, err
 	}
@@ -199,7 +199,7 @@ func (r *Repository) Favorites(ctx context.Context, userID string) ([]ResultItem
 	items := []ResultItem{}
 	for rows.Next() {
 		var x ResultItem
-		if err = rows.Scan(&x.ID, &x.Slug, &x.LatinName, &x.ChineseName, &x.StrainNumber, &x.SourceEnvironment, &x.SafetyLevel, &x.IsModelOrganism, &x.Summary, &x.Status, &x.DataQualityScore, &x.CreatedAt, &x.UpdatedAt, &x.PublishedAt); err != nil {
+		if err = rows.Scan(&x.ID, &x.Slug, &x.LatinName, &x.ChineseName, &x.StrainNumber, &x.OrganismType, &x.SourceEnvironment, &x.SafetyLevel, &x.IsModelOrganism, &x.Summary, &x.Status, &x.DataQualityScore, &x.CreatedAt, &x.UpdatedAt, &x.PublishedAt); err != nil {
 			return nil, err
 		}
 		items = append(items, x)
