@@ -1,6 +1,6 @@
 import { FormEvent, useEffect, useState } from 'react';
 import { request } from '../../api';
-import { Messages, PageHeader } from '../../components/Common';
+import { Messages, PageHeader, Pagination, usePagination } from '../../components/Common';
 import type { Evidence, ListResponse, Species } from '../../types';
 
 const emptyForm = { title: '', authors: '', journal: '', publicationYear: '', doi: '', pmid: '', sourceUrl: '', conclusion: '', evidenceLevel: 'medium', evidenceScore: 50 };
@@ -12,6 +12,7 @@ export function EvidenceManagement() {
   const [error, setError] = useState('');
   const [notice, setNotice] = useState('');
   const [form, setForm] = useState(emptyForm);
+  const pages = usePagination(items, 10);
 
   useEffect(() => {
     void request<ListResponse<Species>>('/api/admin/species?limit=100')
@@ -41,9 +42,9 @@ export function EvidenceManagement() {
 
   return <section className="content">
     <PageHeader title="文献证据" description="维护文献来源、实验结论和证据等级。" />
-    <section className="toolbar compactToolbar"><select aria-label="关联菌种" value={selected} onChange={(e) => setSelected(e.target.value)}>{species.map((x) => <option key={x.id} value={x.slug}>{x.latinName}</option>)}</select><button onClick={() => load()}>刷新</button></section>
+    <section className="toolbar compactToolbar"><select aria-label="关联菌种" value={selected} onChange={(e) => { pages.resetPage(); setSelected(e.target.value); }}>{species.map((x) => <option key={x.id} value={x.slug}>{x.latinName}</option>)}</select><button onClick={() => load()}>刷新</button></section>
     <Messages error={error} notice={notice} />
-    <section className="mainGrid"><div className="panel tablePanel"><div className="panelTitle"><h3>证据列表</h3><span>{items.length} 条</span></div><div className="evidenceList">{items.map((x) => <article key={x.id}><strong>{x.title}</strong><p>{x.conclusion}</p><small>{x.journal} {x.publicationYear ?? ''} · {x.evidenceLevel} · {x.evidenceScore} 分</small><button className="danger" onClick={() => remove(x.id)}>删除</button></article>)}{!items.length && <div className="empty">暂无文献证据。</div>}</div></div>
+    <section className="mainGrid"><div className="panel tablePanel"><div className="panelTitle"><h3>证据列表</h3><span>{items.length} 条</span></div><div className="evidenceList">{pages.pageItems.map((x) => <article key={x.id}><strong>{x.title}</strong><p>{x.conclusion}</p><small>{x.journal} {x.publicationYear ?? ''} · {x.evidenceLevel} · {x.evidenceScore} 分</small><button className="danger" onClick={() => remove(x.id)}>删除</button></article>)}{!items.length && <div className="empty">暂无文献证据。</div>}</div><Pagination {...pages} /></div>
       <form className="panel formPanel" onSubmit={submit}><div className="panelTitle"><h3>新增文献证据</h3></div>
         <label><span>文献标题 *</span><input required value={form.title} onChange={(e) => setForm({ ...form, title: e.target.value })} /></label>
         <label><span>作者</span><input value={form.authors} onChange={(e) => setForm({ ...form, authors: e.target.value })} /></label>

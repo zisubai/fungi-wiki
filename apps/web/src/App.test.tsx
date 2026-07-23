@@ -9,6 +9,7 @@ const species = { id: 'species-1', slug: 'bacillus-test', latinName: 'Bacillus t
 
 describe('public App', () => {
   beforeEach(() => {
+    window.history.replaceState({}, '', '/');
     requestMock.mockReset();
     requestMock.mockImplementation((path: string, options?: RequestInit) => {
       if (path.startsWith('/api/search?')) return Promise.resolve({ items: [species], total: 1, limit: 10, offset: 0, semanticEnabled: true, expandedTerms: [] });
@@ -37,6 +38,7 @@ describe('public App', () => {
 
   it('推荐无结果时展示放宽建议', async () => {
     render(<App />);
+    fireEvent.click(screen.getByRole('button', { name: '智能推荐' }));
     fireEvent.change(screen.getByPlaceholderText(/寻找适合 30°C/), { target: { value: '寻找不存在环境的菌种' } });
     fireEvent.click(screen.getByRole('button', { name: '生成推荐' }));
     expect(await screen.findByText('暂无匹配来源环境的菌种，可取消来源限制。')).toBeInTheDocument();
@@ -45,6 +47,7 @@ describe('public App', () => {
   it('生成双功能组合菌建议', async () => {
     vi.spyOn(window, 'prompt').mockReturnValue('培养窗口清晰');
     render(<App />);
+    fireEvent.click(screen.getByRole('button', { name: '智能推荐' }));
     await screen.findAllByText('生防', { selector: 'option' });
     fireEvent.change(screen.getByLabelText('第一个目标功能'), { target: { value: 'biocontrol' } });
     fireEvent.change(screen.getByLabelText('第二个目标功能'), { target: { value: 'fermentation' } });
@@ -79,6 +82,7 @@ describe('public App', () => {
   it('提交可解释推荐并发送有用反馈', async () => {
     vi.spyOn(window, 'prompt').mockReturnValue('候选理由清晰');
     const { container } = render(<App />);
+    fireEvent.click(screen.getByRole('button', { name: '智能推荐' }));
     await screen.findAllByText('生防', { selector: 'option' });
     fireEvent.change(screen.getByPlaceholderText(/寻找适合 30°C/), { target: { value: '寻找土壤生防菌' } });
     fireEvent.change(container.querySelector('.recommendForm select')!, { target: { value: 'biocontrol' } });
@@ -96,11 +100,11 @@ describe('public App', () => {
   });
 
   it('登录后使用收藏和搜索历史', async () => {
-    render(<App />); await screen.findAllByText('Bacillus test'); fireEvent.change(screen.getByLabelText('用户邮箱'), { target: { value: 'user@example.com' } }); fireEvent.change(screen.getByLabelText('用户密码'), { target: { value: 'password1' } }); fireEvent.click(screen.getByRole('button', { name: '登录' }));
-    expect(await screen.findByText('测试用户 的资料库')).toBeInTheDocument(); fireEvent.click(screen.getByRole('button', { name: '收藏当前菌种' })); await waitFor(() => expect(requestMock).toHaveBeenCalledWith('/api/me/favorites/bacillus-test', expect.objectContaining({ method: 'PUT' }))); fireEvent.click(screen.getByRole('button', { name: /历史生防/ })); await waitFor(() => expect(requestMock.mock.calls.some(([path]) => String(path).includes('q=%E5%8E%86%E5%8F%B2%E7%94%9F%E9%98%B2'))).toBe(true)); fireEvent.click(screen.getByRole('button', { name: '清空' })); await waitFor(() => expect(requestMock).toHaveBeenCalledWith('/api/me/search-history', { method: 'DELETE' })); fireEvent.click(screen.getByRole('button', { name: '退出' })); expect(screen.getByText('登录后可跨设备保存候选菌种和检索记录。')).toBeInTheDocument();
+    render(<App />); await screen.findAllByText('Bacillus test'); fireEvent.click(screen.getByRole('button', { name: '我的资料库' })); fireEvent.change(screen.getByLabelText('用户邮箱'), { target: { value: 'user@example.com' } }); fireEvent.change(screen.getByLabelText('用户密码'), { target: { value: 'password1' } }); fireEvent.click(screen.getByRole('button', { name: '登录' }));
+    expect(await screen.findByText('测试用户 的资料库')).toBeInTheDocument(); fireEvent.click(screen.getByRole('button', { name: '收藏当前菌种' })); await waitFor(() => expect(requestMock).toHaveBeenCalledWith('/api/me/favorites/bacillus-test', expect.objectContaining({ method: 'PUT' }))); fireEvent.click(screen.getByRole('button', { name: /历史生防/ })); await waitFor(() => expect(requestMock.mock.calls.some(([path]) => String(path).includes('q=%E5%8E%86%E5%8F%B2%E7%94%9F%E9%98%B2'))).toBe(true)); fireEvent.click(screen.getByRole('button', { name: '我的资料库' })); fireEvent.click(screen.getByRole('button', { name: '清空' })); await waitFor(() => expect(requestMock).toHaveBeenCalledWith('/api/me/search-history', { method: 'DELETE' })); fireEvent.click(screen.getByRole('button', { name: '退出' })); expect(screen.getByText('登录后可跨设备保存候选菌种和检索记录。')).toBeInTheDocument();
   });
 
   it('注册普通用户', async () => {
-    render(<App />); fireEvent.click(screen.getByRole('button', { name: '创建账号' })); fireEvent.change(screen.getByLabelText('显示名称'), { target: { value: '新用户' } }); fireEvent.change(screen.getByLabelText('用户邮箱'), { target: { value: 'new@example.com' } }); fireEvent.change(screen.getByLabelText('用户密码'), { target: { value: 'password1' } }); fireEvent.click(screen.getByRole('button', { name: '注册' })); await waitFor(() => expect(requestMock).toHaveBeenCalledWith('/api/auth/register', expect.objectContaining({ method: 'POST' }))); expect(await screen.findByText('新用户 的资料库')).toBeInTheDocument();
+    render(<App />); fireEvent.click(screen.getByRole('button', { name: '我的资料库' })); fireEvent.click(screen.getByRole('button', { name: '创建账号' })); fireEvent.change(screen.getByLabelText('显示名称'), { target: { value: '新用户' } }); fireEvent.change(screen.getByLabelText('用户邮箱'), { target: { value: 'new@example.com' } }); fireEvent.change(screen.getByLabelText('用户密码'), { target: { value: 'password1' } }); fireEvent.click(screen.getByRole('button', { name: '注册' })); await waitFor(() => expect(requestMock).toHaveBeenCalledWith('/api/auth/register', expect.objectContaining({ method: 'POST' }))); expect(await screen.findByText('新用户 的资料库')).toBeInTheDocument();
   });
 });

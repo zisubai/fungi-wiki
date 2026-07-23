@@ -62,6 +62,18 @@ button {
   padding: 48px clamp(20px, 6vw, 88px);
 }
 
+.siteHeader { align-items: center; display: flex; justify-content: space-between; margin: -16px 0 54px; }
+.brand { align-items: center; background: transparent; border: 0; color: #17342f; display: flex; font-size: 18px; gap: 10px; padding: 0; }
+.brand span { align-items: center; background: #16735f; border-radius: 12px; color: white; display: flex; font-size: 18px; height: 38px; justify-content: center; width: 38px; }
+.siteHeader nav { align-items: center; background: rgba(255,255,255,.82); border: 1px solid #dcebe6; border-radius: 14px; display: flex; gap: 4px; padding: 5px; }
+.siteHeader nav button { background: transparent; border: 0; border-radius: 10px; color: #60746e; padding: 10px 15px; }
+.siteHeader nav button:hover,.siteHeader nav button.active { background: #e7f4ef; color: #126b57; }
+.subPage { margin: 0 auto; max-width: 1180px; }
+.pageIntro { margin-bottom: 30px; max-width: 760px; }
+.pageIntro h1 { font-size: clamp(38px, 6vw, 64px); }
+.pageIntro > p:last-child { color: #60746e; font-size: 18px; line-height: 1.7; }
+.subPage .recommendPanel,.subPage .accountPanel,.subPage .topicLibrary { margin-top: 0; }
+
 .hero {
   max-width: 980px;
 }
@@ -329,6 +341,16 @@ dd {
   .filterGrid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .recommendForm { grid-template-columns: 1fr; }.recommendForm button { min-height: 48px; }
   .combinationPanel form,.combinationMembers { grid-template-columns: 1fr; }
+  .siteHeader { align-items: flex-start; gap: 18px; margin-bottom: 36px; }
+  .siteHeader nav { overflow-x: auto; width: 100%; }
+  .siteHeader nav button { flex: 0 0 auto; }
+}
+
+@media (max-width: 680px) {
+  .page { padding-top: 28px; }
+  .siteHeader { flex-direction: column; }
+  .siteHeader nav { justify-content: flex-start; }
+  .accountPanel>form,.accountGrid { grid-template-columns: 1fr; }
 }
 
 .backLink {
@@ -350,3 +372,4 @@ dd {
 }
 .accountPanel { background: #153b34; border-radius: 24px; color: white; margin-top: 20px; padding: 24px; }.accountPanel>form { display: grid; gap: 10px; grid-template-columns: 1fr 1fr auto; }.accountPanel input,.accountPanel button { border: 0; border-radius: 10px; padding: 11px; }.accountHeader { align-items: center; display: flex; justify-content: space-between; }.accountHeader>div:last-child { display: flex; gap: 8px; }.accountGrid { display: grid; gap: 18px; grid-template-columns: 1fr 1fr; margin-top: 18px; }.accountGrid h3 { display:flex;justify-content:space-between }.savedItem { background: rgba(255,255,255,.1); color: white; display: flex; justify-content: space-between; margin-bottom: 6px; text-align:left; width:100%; }.savedItem span { color:#bed7cf;font-size:12px }.textButton { background:transparent!important;color:#bfe2d7;padding:0!important }
 .searchMode { color:#61766f;display:flex;font-size:13px;gap:14px;margin:12px 0 }.searchMode strong { color:#16735f }
+.miniPager { align-items:center;display:flex;gap:8px;justify-content:center;margin-top:10px }.miniPager button { padding:6px 9px }.miniPager span { color:#bed7cf;font-size:12px }

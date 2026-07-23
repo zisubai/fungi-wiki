@@ -398,3 +398,4 @@ code {
 @media (max-width: 1180px) { .experimentForm { grid-template-columns: 1fr 1fr; } }
 .assetCard { border-bottom: 1px solid #e5eeeb; padding: 16px 0; }.assetCard > div:first-child { display: flex; justify-content: space-between; gap: 12px; }.assetCard span,.assetCard small { color: #70817b; font-size: 12px; }.assetCard p { color: #536962; }.assetCard .actions { margin-top: 10px; }.versionPanel { margin-top: 20px; }
 .inlineConfigForm { border-top: 1px solid #e3ece9; display: grid; gap: 8px; grid-template-columns: 1fr 1fr auto; margin-top: 14px; padding-top: 14px; }.inlineConfigForm input,.inlineConfigForm button { border: 1px solid #cbded8; border-radius: 8px; padding: 9px; }
+.pagination { align-items:center;display:flex;gap:12px;justify-content:center;margin-top:16px }.pagination button { border:1px solid #cbded8;border-radius:8px;padding:8px 14px }.pagination span { color:#697b75;font-size:13px }
