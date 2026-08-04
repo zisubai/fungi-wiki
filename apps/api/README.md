@@ -46,6 +46,18 @@ ADMIN_PASSWORD=admin123456
 
 默认值仅供本地开发，部署时必须修改 `JWT_SECRET` 和 `ADMIN_PASSWORD`。
 
+生产部署必须设置 `APP_ENV=production`。服务会在连接数据库前校验配置，并拒绝短于 32 字符的 JWT 密钥、短于 12 字符或仍为默认值的管理员密码，以及空值或通配符 CORS 来源。
+
+`LOGIN_RATE_LIMIT_PER_MINUTE`、`SEARCH_RATE_LIMIT_PER_MINUTE` 和 `RECOMMENDATION_RATE_LIMIT_PER_MINUTE` 分别控制认证、搜索和推荐接口的单 IP 每分钟配额。
+
+`METRICS_ENABLED=true` 会启用 `/metrics` Prometheus 指标端点。该端点不包含菌种或用户内容，但生产部署仍应通过内网或网关访问控制加以保护。
+
+`SECURITY_AUDIT_RETENTION_DAYS` 控制安全事件保留天数，默认 180 天。API 会在启动时及每 24 小时删除超过保留期的事件，生产环境禁止设为 0。
+
+安全事件表为 append-only。数据库触发器拒绝直接更新和删除；自动保留期任务通过 `cleanup_expired_security_events` 受控函数清理到期记录。
+
+新增安全事件时，数据库会在事务锁内分配链序号并计算 SHA-256 前序哈希和事件哈希。`GET /api/admin/security-events/integrity` 可重新计算并校验哈希链，返回检查数量和首个异常事件 ID。
+
 ## 登录与角色权限
 
 ```text
@@ -53,11 +65,24 @@ POST /api/auth/login
 GET  /api/auth/me
 GET  /api/admin/users
 POST /api/admin/users
+GET  /api/me/design-projects
+POST /api/me/design-projects
+PUT  /api/me/design-projects/:projectId
+DELETE /api/me/design-projects/:projectId
+GET  /api/pathways
+GET  /api/pathways/:id
+GET  /api/me/design-projects/:projectId/pathways
+PUT  /api/me/design-projects/:projectId/pathways
+DELETE /api/me/design-projects/:projectId/pathways/:pathwayId
 ```
 
 - `operator`：维护菌种、标签、培养条件、文献证据和批量导入。
 - `expert`：查看待审核数据并执行通过或驳回。
 - `admin`：拥有全部权限，并可创建账号。
+
+设计项目接口要求普通登录态并按 `owner_id` 隔离。用户只能修改或删除自己的草稿；候选底盘必须是已发布模式菌，风险摘要由后端根据安全等级生成。
+
+公开通路接口只返回 `published` 数据。运营端通过 `/api/admin/pathways` 维护通路；项目关联接口校验项目所有者、草稿状态及通路发布状态。
 
 所有 `/api/admin/*` 请求必须携带 `Authorization: Bearer <token>`。
 

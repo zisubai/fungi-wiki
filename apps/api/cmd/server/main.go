@@ -12,12 +12,16 @@ import (
 	"fungi-wiki/apps/api/internal/auth"
 	"fungi-wiki/apps/api/internal/config"
 	"fungi-wiki/apps/api/internal/httpserver"
+	"fungi-wiki/apps/api/internal/securityaudit"
 	"fungi-wiki/apps/api/migrations"
 	"fungi-wiki/apps/api/pkg/database"
 )
 
 func main() {
 	cfg := config.Load()
+	if err := cfg.Validate(); err != nil {
+		log.Fatalf("validate configuration: %v", err)
+	}
 
 	connectCtx, cancelConnect := context.WithTimeout(context.Background(), 10*time.Second)
 	defer cancelConnect()
@@ -45,6 +49,9 @@ func main() {
 	server := newHTTPServer(cfg.HTTPAddr, router)
 	runCtx, stop := signal.NotifyContext(context.Background(), syscall.SIGINT, syscall.SIGTERM)
 	defer stop()
+	securityAuditRepo := securityaudit.NewPostgresRepository(pool)
+	go securityaudit.RunRetention(runCtx, securityAuditRepo, cfg.SecurityAuditRetentionDays, 24*time.Hour, log.Printf)
+	go securityaudit.RunIntegrityMonitor(runCtx, securityAuditRepo, 6*time.Hour, log.Printf)
 	log.Printf("fungi wiki api listening on %s", cfg.HTTPAddr)
 	if err := runHTTPServer(runCtx, server, 10*time.Second); err != nil {
 		log.Fatalf("api server stopped: %v", err)

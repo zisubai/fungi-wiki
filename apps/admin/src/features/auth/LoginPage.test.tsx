@@ -15,7 +15,7 @@ describe('LoginPage', () => {
     fireEvent.change(screen.getByLabelText('密码'), { target: { value: 'password-123' } });
     fireEvent.click(screen.getByRole('button', { name: '登录' }));
     await waitFor(() => expect(onLogin).toHaveBeenCalledWith(user));
-    expect(localStorage.getItem(authTokenKey)).toBe('token-1');
+    expect(window.localStorage.getItem(authTokenKey)).toBe('token-1');
     expect(fetchMock).toHaveBeenCalledWith(expect.stringContaining('/api/auth/login'), expect.objectContaining({ method: 'POST', body: JSON.stringify({ email: 'admin@fungi.local', password: 'password-123' }) }));
   });
 

@@ -313,6 +313,72 @@ td small {
   color: #a8071a;
 }
 
+.auditToolbar,
+.auditCardHeader {
+  align-items: center;
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.auditToolbar {
+  margin-bottom: 16px;
+}
+
+.auditToolbar div,
+.auditCardHeader > div:first-child {
+  align-items: center;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.auditToolbar span,
+.auditCardHeader small {
+  color: #7b8984;
+  font-size: 13px;
+}
+
+.auditCard {
+  border-bottom: 1px solid #e8eeec;
+  padding: 20px;
+}
+
+.auditCard:last-of-type {
+  border-bottom: 0;
+}
+
+.auditDetails {
+  background: #f7faf9;
+  border-radius: 10px;
+  display: grid;
+  gap: 12px;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  margin: 14px 0 0;
+  padding: 14px;
+}
+
+.auditDetails div { min-width: 0; }
+.auditDetails dt { color: #73817c; font-size: 12px; margin-bottom: 4px; }
+.auditDetails dd { color: #263d37; margin: 0; overflow-wrap: anywhere; }
+
+.reviewComposer {
+  background: #fffdf5;
+  border: 1px solid #f0dfaa;
+  border-radius: 10px;
+  margin-top: 14px;
+  padding: 14px;
+}
+
+.reviewComposer label span { display: block; font-weight: 700; margin-bottom: 8px; }
+.reviewComposer textarea { box-sizing: border-box; resize: vertical; width: 100%; }
+.reviewComposer .actions { margin-top: 10px; text-align: right; }
+
+@media (max-width: 720px) {
+  .auditCardHeader { align-items: flex-start; flex-direction: column; }
+  .auditDetails { grid-template-columns: 1fr; }
+}
+
 .empty {
   color: #87928e;
   padding: 32px;

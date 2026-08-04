@@ -19,10 +19,11 @@ export type Species = {
 };
 
 export type ListResponse = { items: Species[]; total: number; limit: number; offset: number };
-export type SpeciesFunction = { functionTagId: string; functionTagName: string };
+export type SpeciesFunction = { functionTagId:string;functionTagName:string;functionTagCode?:string;description?:string;functionStrength?:string;verificationMethod?:string;applicableEnvironment?:string;confidenceScore?:number };
 export type CultureCondition = { id: string; mediumName: string; temperatureMin: number | null; temperatureMax: number | null; phMin: number | null; phMax: number | null; salinityMin?: number | null; salinityMax?: number | null; oxygenRequirement: string; cultureTime: string; notes: string };
 export type Evidence = { id: string; title: string; authors: string; journal: string; publicationYear: number | null; doi: string; pmid: string; sourceUrl: string; conclusion: string; evidenceLevel: string; evidenceScore: number };
 export type SpeciesAlias = { id: string; name: string; type: string; source: string };
+export type SpeciesProfile = {speciesId:string;taxonomySummary:string;morphology:string;physiology:string;ecology:string;researchValue:string;safetyNotes:string;genomeUrl:string;curatedLevel:'standard'|'featured'|'expert_reviewed';reviewedAt?:string;updatedAt:string};
 export type FunctionTag = { id: string; name: string; code: string; description?: string; publishedSpeciesCount?: number };
 export type ApplicationCase = { id:string;industry:string;scenario:string;problem:string;solution:string;resultSummary:string;maturityLevel:string;source:string };
 export type User = {id:string;email:string;displayName:string;role:string};
@@ -34,3 +35,6 @@ export type SearchFilters = { functionTag: string; temperature: string; ph: stri
 export type SpeciesComparison = Species & { functionTags:string[];temperatureMin:number|null;temperatureMax:number|null;phMin:number|null;phMax:number|null;evidenceCount:number };
 export type CombinationItem = {members:{id:string;slug:string;latinName:string;chineseName:string;safetyLevel:string;functionTags:string[];evidenceCount:number}[];score:number;temperatureMin?:number;temperatureMax?:number;phMin?:number;phMax?:number;compatible:boolean;validationStatus:'confirmed'|'contradicted'|'inconclusive'|'unverified';compatibleExperiments:number;incompatibleExperiments:number;reasons:string[];warning?:string};
 export type CombinationResponse = { recordId:string;items:CombinationItem[];disclaimer:string };
+export type DesignProject = {id:string;name:string;targetType:'function'|'product';targetValue:string;objective:string;chassisSpeciesId?:string;chassisLatinName?:string;chassisChineseName?:string;status:'draft'|'in_review'|'approved'|'archived';riskLevel:'unassessed'|'low'|'medium'|'high'|'blocked';riskSummary:string;notes:string;createdAt:string;updatedAt:string};
+export type Pathway = {id:string;code:string;name:string;category:string;description:string;inputCompounds:string[];outputCompounds:string[];externalDatabase:string;externalId:string;sourceUrl:string;evidenceSummary:string;status:'published';createdAt:string;updatedAt:string};
+export type ProjectPathway = Pathway & {role:'primary'|'supporting'|'candidate';notes:string};

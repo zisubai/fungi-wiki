@@ -1,0 +1,62 @@
+groups:
+  - name: fungi-wiki-api
+    rules:
+      - alert: FungiWikiAPIDown
+        expr: up{job="fungi-api"} == 0
+        for: 2m
+        labels:
+          severity: critical
+        annotations:
+          summary: Fungi Wiki API 无法被 Prometheus 抓取
+          description: API 指标端点连续 2 分钟不可用，请检查服务、网络和 METRICS_ENABLED 配置。
+
+      - alert: FungiWikiHighServerErrorRate
+        expr: |
+          sum(rate(fungi_http_requests_total{status=~"5.."}[5m]))
+          /
+          clamp_min(sum(rate(fungi_http_requests_total[5m])), 0.001) > 0.05
+        for: 10m
+        labels:
+          severity: warning
+        annotations:
+          summary: Fungi Wiki API 5xx 错误率超过 5%
+          description: 最近 10 分钟服务端错误率持续偏高，请按路由和请求 ID 排查日志。
+
+      - alert: FungiWikiHighAverageLatency
+        expr: |
+          sum(rate(fungi_http_request_duration_seconds_sum[5m]))
+          /
+          clamp_min(sum(rate(fungi_http_requests_total[5m])), 0.001) > 1
+        for: 10m
+        labels:
+          severity: warning
+        annotations:
+          summary: Fungi Wiki API 平均响应时间超过 1 秒
+          description: 最近 10 分钟平均响应时间持续偏高，请检查数据库、嵌入服务和慢查询。
+
+      - alert: FungiWikiSustainedRateLimiting
+        expr: sum(rate(fungi_rate_limited_requests_total[5m])) > 0.5
+        for: 10m
+        labels:
+          severity: warning
+        annotations:
+          summary: Fungi Wiki API 持续出现限流
+          description: 每秒平均超过 0.5 个请求被限流，请确认是否存在滥用或需要调整容量。
+
+      - alert: FungiWikiSecurityAuditIntegrityBroken
+        expr: fungi_security_audit_integrity_valid == 0
+        for: 1m
+        labels:
+          severity: critical
+        annotations:
+          summary: 菌百科安全审计哈希链异常
+          description: 自动巡检发现安全事件历史可能被改写，请立即限制数据库写入并核对备份和访问日志。
+
+      - alert: FungiWikiSecurityAuditIntegrityCheckStale
+        expr: fungi_security_audit_integrity_last_check_unixtime > 0 and time() - fungi_security_audit_integrity_last_check_unixtime > 43200
+        for: 10m
+        labels:
+          severity: warning
+        annotations:
+          summary: 菌百科安全审计完整性校验超时
+          description: 超过 12 小时没有成功完成哈希链校验，请检查 API 日志和数据库状态。

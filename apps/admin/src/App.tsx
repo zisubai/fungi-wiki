@@ -10,14 +10,16 @@ import { SpeciesManagement } from './features/species/SpeciesManagement';
 import { FunctionTagManagement } from './features/tags/FunctionTagManagement';
 import { UserManagement } from './features/users/UserManagement';
 import { SearchConfigManagement } from './features/search/SearchConfigManagement';
+import { SecurityAuditManagement } from './features/security/SecurityAuditManagement';
+import { PathwayManagement } from './features/pathway/PathwayManagement';
 import type { ActiveMenu, AuthUser } from './types';
 
-const menus: ActiveMenu[] = ['菌种管理', '功能标签', '应用与版本', '批量导入', '文献证据', '数据审核', '数据质量', '搜索分析', '搜索配置', '账号管理', '推荐质量'];
+const menus: ActiveMenu[] = ['菌种管理', '功能标签', '代谢通路', '应用与版本', '批量导入', '文献证据', '数据审核', '数据质量', '搜索分析', '搜索配置', '账号管理', '推荐质量', '安全审计'];
 
 function menusFor(user: AuthUser): ActiveMenu[] {
   if (user.role === 'admin') return menus;
   if (user.role === 'expert') return ['数据审核'];
-  return menus.filter((menu) => !['数据审核', '账号管理'].includes(menu));
+  return menus.filter((menu) => !['数据审核', '账号管理', '安全审计'].includes(menu));
 }
 
 export function App() {
@@ -26,7 +28,7 @@ export function App() {
   const [checkingAuth, setCheckingAuth] = useState(true);
 
   useEffect(() => {
-    if (!localStorage.getItem(authTokenKey)) { setCheckingAuth(false); return; }
+    if (!window.localStorage.getItem(authTokenKey)) { setCheckingAuth(false); return; }
     void request<AuthUser>('/api/auth/me').then(setUser).catch(() => setUser(null)).finally(() => setCheckingAuth(false));
   }, []);
   useEffect(() => {
@@ -40,7 +42,7 @@ export function App() {
 
   const visibleMenus = menusFor(user);
   const currentMenu = visibleMenus.includes(activeMenu) ? activeMenu : visibleMenus[0];
-  function logout() { localStorage.removeItem(authTokenKey); setUser(null); }
+  function logout() { window.localStorage.removeItem(authTokenKey); setUser(null); }
 
   return <main className="layout">
     <aside className="sidebar">
@@ -51,6 +53,7 @@ export function App() {
     </aside>
     {currentMenu === '菌种管理' && <SpeciesManagement />}
     {currentMenu === '功能标签' && <FunctionTagManagement />}
+    {currentMenu === '代谢通路' && <PathwayManagement />}
     {currentMenu === '应用与版本' && <DataAssetsManagement />}
     {currentMenu === '批量导入' && <ImportManagement />}
     {currentMenu === '文献证据' && <EvidenceManagement />}
@@ -60,5 +63,6 @@ export function App() {
     {currentMenu === '搜索配置' && <SearchConfigManagement />}
     {currentMenu === '账号管理' && <UserManagement />}
     {currentMenu === '推荐质量' && <RecommendationQualityPage />}
+    {currentMenu === '安全审计' && <SecurityAuditManagement />}
   </main>;
 }

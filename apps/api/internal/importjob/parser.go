@@ -8,6 +8,7 @@ import (
 	"path/filepath"
 	"strconv"
 	"strings"
+	"time"
 
 	"github.com/xuri/excelize/v2"
 )
@@ -24,6 +25,9 @@ var headerAliases = map[string]string{
 	"temperature_min": "temperature_min", "最低温度": "temperature_min", "temperature_max": "temperature_max", "最高温度": "temperature_max",
 	"ph_min": "ph_min", "最低ph": "ph_min", "ph_max": "ph_max", "最高ph": "ph_max", "oxygen_requirement": "oxygen_requirement", "氧需求": "oxygen_requirement",
 	"culture_time": "culture_time", "培养时间": "culture_time",
+	"external_source": "external_source", "数据来源": "external_source", "external_id": "external_id", "外部编号": "external_id",
+	"source_url": "source_url", "来源链接": "source_url", "original_summary": "original_summary", "英文原始摘要": "original_summary",
+	"localized_summary": "localized_summary", "中文待审摘要": "localized_summary", "retrieved_at": "retrieved_at", "采集时间": "retrieved_at",
 }
 
 func Parse(filename string, reader io.Reader) ([]SpeciesRow, error) {
@@ -76,7 +80,15 @@ func Parse(filename string, reader io.Reader) ([]SpeciesRow, error) {
 		if allEmpty(values) {
 			continue
 		}
-		row := SpeciesRow{RowNumber: index + 2, Slug: values["slug"], LatinName: values["latin_name"], ChineseName: values["chinese_name"], StrainNumber: values["strain_number"], OrganismType: normalizeOrganismType(values["organism_type"]), SourceEnvironment: values["source_environment"], SafetyLevel: values["safety_level"], Summary: values["summary"], MediumName: values["medium_name"], OxygenRequirement: values["oxygen_requirement"], CultureTime: values["culture_time"]}
+		row := SpeciesRow{RowNumber: index + 2, Slug: values["slug"], LatinName: values["latin_name"], ChineseName: values["chinese_name"], StrainNumber: values["strain_number"], OrganismType: normalizeOrganismType(values["organism_type"]), SourceEnvironment: values["source_environment"], SafetyLevel: values["safety_level"], Summary: values["summary"], MediumName: values["medium_name"], OxygenRequirement: values["oxygen_requirement"], CultureTime: values["culture_time"], ExternalSource: values["external_source"], ExternalID: values["external_id"], SourceURL: values["source_url"], OriginalSummary: values["original_summary"], LocalizedSummary: values["localized_summary"]}
+		if value := values["retrieved_at"]; value != "" {
+			parsed, parseErr := time.Parse(time.RFC3339, value)
+			if parseErr != nil {
+				row.Errors = append(row.Errors, "采集时间必须为 RFC3339 格式")
+			} else {
+				row.RetrievedAt = &parsed
+			}
+		}
 		row.IsModelOrganism = parseBool(values["is_model_organism"])
 		if value := values["function_tags"]; value != "" {
 			for _, tag := range strings.FieldsFunc(value, func(r rune) bool { return r == ',' || r == ';' || r == '，' || r == '；' }) {

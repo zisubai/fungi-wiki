@@ -1,5 +1,7 @@
 FROM golang:1.26-alpine AS builder
 WORKDIR /src/apps/api
+ARG GOPROXY=https://proxy.golang.org,direct
+ENV GOPROXY=$GOPROXY
 COPY apps/api/go.mod apps/api/go.sum ./
 RUN go mod download
 COPY apps/api/ ./

@@ -13,6 +13,7 @@ import (
 var ErrNotFound = errors.New("audit record not found")
 var ErrInvalidState = errors.New("invalid audit state")
 var ErrSpeciesNotFound = errors.New("species not found")
+var ErrPathwayNotFound = errors.New("pathway not found")
 
 type QualityGateError struct {
 	Score   float64
@@ -25,18 +26,19 @@ func (err *QualityGateError) Error() string {
 
 type Repository interface {
 	List(context.Context, string) ([]Record, error)
-	Submit(context.Context, string) (Record, error)
-	Review(context.Context, string, bool, string) (Record, error)
+	Submit(context.Context, string, string) (Record, error)
+	SubmitPathway(context.Context, string, string) (Record, error)
+	Review(context.Context, string, string, bool, string) (Record, error)
 }
 type PostgresRepository struct{ pool *pgxpool.Pool }
 
 func NewPostgresRepository(p *pgxpool.Pool) *PostgresRepository { return &PostgresRepository{p} }
 
-const selectSQL = `SELECT a.id::text,a.entity_type,a.entity_id::text,COALESCE(s.latin_name,''),a.action,a.status,COALESCE(a.comment,''),a.submitted_at,a.reviewed_at FROM audit_records a LEFT JOIN species s ON a.entity_type='species' AND s.id=a.entity_id`
+const selectSQL = `SELECT a.id::text,a.entity_type,a.entity_id::text,COALESCE(s.latin_name,p.name,''),a.action,a.status,COALESCE(a.comment,''),CASE WHEN a.entity_type='pathway' THEN jsonb_build_object('category',COALESCE(p.category,''),'description',COALESCE(p.description,''),'inputs',p.input_compounds,'outputs',p.output_compounds,'evidenceSummary',COALESCE(p.evidence_summary,''),'source',COALESCE(p.source_url,p.external_database||':'||p.external_id,'')) ELSE jsonb_build_object('safetyLevel',COALESCE(s.safety_level,''),'summary',COALESCE(s.summary,''),'qualityScore',COALESCE(s.data_quality_score,0)) END,a.submitted_at,a.reviewed_at FROM audit_records a LEFT JOIN species s ON a.entity_type='species' AND s.id=a.entity_id LEFT JOIN pathways p ON a.entity_type='pathway' AND p.id=a.entity_id`
 
 func scan(row interface{ Scan(...any) error }) (Record, error) {
 	var x Record
-	e := row.Scan(&x.ID, &x.EntityType, &x.EntityID, &x.EntityName, &x.Action, &x.Status, &x.Comment, &x.SubmittedAt, &x.ReviewedAt)
+	e := row.Scan(&x.ID, &x.EntityType, &x.EntityID, &x.EntityName, &x.Action, &x.Status, &x.Comment, &x.Details, &x.SubmittedAt, &x.ReviewedAt)
 	return x, e
 }
 
@@ -103,7 +105,7 @@ func (r *PostgresRepository) List(ctx context.Context, status string) ([]Record,
 	}
 	return xs, rows.Err()
 }
-func (r *PostgresRepository) Submit(ctx context.Context, v string) (Record, error) {
+func (r *PostgresRepository) Submit(ctx context.Context, v, submitterID string) (Record, error) {
 	tx, e := r.pool.Begin(ctx)
 	if e != nil {
 		return Record{}, e
@@ -125,7 +127,7 @@ func (r *PostgresRepository) Submit(ctx context.Context, v string) (Record, erro
 		return Record{}, e
 	}
 	var id string
-	e = tx.QueryRow(ctx, `INSERT INTO audit_records(entity_type,entity_id,action,status)VALUES('species',$1::uuid,'publish','pending')RETURNING id::text`, sid).Scan(&id)
+	e = tx.QueryRow(ctx, `INSERT INTO audit_records(entity_type,entity_id,action,status,submitter_id)VALUES('species',$1::uuid,'publish','pending',NULLIF($2,'')::uuid)RETURNING id::text`, sid, submitterID).Scan(&id)
 	if e != nil {
 		return Record{}, e
 	}
@@ -138,14 +140,63 @@ func (r *PostgresRepository) Submit(ctx context.Context, v string) (Record, erro
 	}
 	return scan(r.pool.QueryRow(ctx, selectSQL+` WHERE a.id::text=$1`, id))
 }
-func (r *PostgresRepository) Review(ctx context.Context, id string, approve bool, comment string) (Record, error) {
+
+func (r *PostgresRepository) SubmitPathway(ctx context.Context, value, submitterID string) (Record, error) {
+	tx, err := r.pool.Begin(ctx)
+	if err != nil {
+		return Record{}, err
+	}
+	defer tx.Rollback(ctx)
+	var id string
+	var description, evidence, source string
+	var inputs, outputs []string
+	err = tx.QueryRow(ctx, `SELECT id::text,COALESCE(description,''),input_compounds,output_compounds,COALESCE(evidence_summary,''),COALESCE(source_url,external_database||':'||external_id,'') FROM pathways WHERE (id::text=$1 OR code=$1) AND status IN('draft','archived') FOR UPDATE`, value).Scan(&id, &description, &inputs, &outputs, &evidence, &source)
+	if errors.Is(err, pgx.ErrNoRows) {
+		return Record{}, ErrPathwayNotFound
+	}
+	if err != nil {
+		return Record{}, err
+	}
+	missing := []string{}
+	if strings.TrimSpace(description) == "" {
+		missing = append(missing, "通路描述")
+	}
+	if len(inputs) == 0 {
+		missing = append(missing, "输入化合物")
+	}
+	if len(outputs) == 0 {
+		missing = append(missing, "输出化合物")
+	}
+	if strings.TrimSpace(evidence) == "" {
+		missing = append(missing, "证据摘要")
+	}
+	if strings.Trim(strings.TrimSpace(source), ":") == "" {
+		missing = append(missing, "数据来源")
+	}
+	if len(missing) > 0 {
+		return Record{}, &QualityGateError{Score: float64(5-len(missing)) * 20, Missing: missing}
+	}
+	var auditID string
+	err = tx.QueryRow(ctx, `INSERT INTO audit_records(entity_type,entity_id,action,status,submitter_id) VALUES('pathway',$1::uuid,'publish','pending',NULLIF($2,'')::uuid) RETURNING id::text`, id, submitterID).Scan(&auditID)
+	if err != nil {
+		return Record{}, err
+	}
+	if _, err = tx.Exec(ctx, `UPDATE pathways SET status='pending_review',updated_at=NOW() WHERE id=$1::uuid`, id); err != nil {
+		return Record{}, err
+	}
+	if err = tx.Commit(ctx); err != nil {
+		return Record{}, err
+	}
+	return scan(r.pool.QueryRow(ctx, selectSQL+` WHERE a.id::text=$1`, auditID))
+}
+func (r *PostgresRepository) Review(ctx context.Context, id, reviewerID string, approve bool, comment string) (Record, error) {
 	tx, e := r.pool.Begin(ctx)
 	if e != nil {
 		return Record{}, e
 	}
 	defer tx.Rollback(ctx)
-	var sid, status string
-	e = tx.QueryRow(ctx, `SELECT entity_id::text,status FROM audit_records WHERE id::text=$1 AND entity_type='species' FOR UPDATE`, id).Scan(&sid, &status)
+	var entityID, entityType, status string
+	e = tx.QueryRow(ctx, `SELECT entity_id::text,entity_type,status FROM audit_records WHERE id::text=$1 AND entity_type IN('species','pathway') FOR UPDATE`, id).Scan(&entityID, &entityType, &status)
 	if errors.Is(e, pgx.ErrNoRows) {
 		return Record{}, ErrNotFound
 	}
@@ -155,8 +206,8 @@ func (r *PostgresRepository) Review(ctx context.Context, id string, approve bool
 	if status != "pending" {
 		return Record{}, ErrInvalidState
 	}
-	if approve {
-		quality, qualityErr := loadSubmissionQuality(ctx, tx, sid)
+	if approve && entityType == "species" {
+		quality, qualityErr := loadSubmissionQuality(ctx, tx, entityID)
 		if qualityErr != nil {
 			return Record{}, qualityErr
 		}
@@ -168,11 +219,15 @@ func (r *PostgresRepository) Review(ctx context.Context, id string, approve bool
 	if approve {
 		nextAudit, nextSpecies = "approved", "published"
 	}
-	_, e = tx.Exec(ctx, `UPDATE audit_records SET status=$2,comment=NULLIF($3,''),reviewed_at=NOW() WHERE id::text=$1`, id, nextAudit, comment)
+	_, e = tx.Exec(ctx, `UPDATE audit_records SET status=$2,comment=NULLIF($3,''),reviewed_at=NOW(),reviewer_id=NULLIF($4,'')::uuid WHERE id::text=$1`, id, nextAudit, comment, reviewerID)
 	if e != nil {
 		return Record{}, e
 	}
-	_, e = tx.Exec(ctx, `UPDATE species SET status=$2,published_at=CASE WHEN $2='published' THEN NOW() ELSE NULL END WHERE id=$1::uuid`, sid, nextSpecies)
+	if entityType == "species" {
+		_, e = tx.Exec(ctx, `UPDATE species SET status=$2,published_at=CASE WHEN $2='published' THEN NOW() ELSE NULL END WHERE id=$1::uuid`, entityID, nextSpecies)
+	} else {
+		_, e = tx.Exec(ctx, `UPDATE pathways SET status=$2,updated_at=NOW() WHERE id=$1::uuid`, entityID, nextSpecies)
+	}
 	if e != nil {
 		return Record{}, e
 	}

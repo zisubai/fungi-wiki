@@ -12,7 +12,7 @@ export function LoginPage({ onLogin }: { onLogin: (user: AuthUser) => void }) {
     event.preventDefault(); setLoading(true); setError('');
     try {
       const data = await request<LoginResponse>('/api/auth/login', { method: 'POST', body: JSON.stringify({ email, password }) });
-      localStorage.setItem(authTokenKey, data.token); onLogin(data.user);
+      window.localStorage.setItem(authTokenKey, data.token); onLogin(data.user);
     } catch (cause) { setError(cause instanceof Error ? cause.message : '登录失败'); }
     finally { setLoading(false); }
   }

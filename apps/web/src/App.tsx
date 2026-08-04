@@ -1,11 +1,13 @@
 import { FormEvent, useEffect, useMemo, useRef, useState } from 'react';
-import { request } from './api';
+import { getUserToken, request, setUserToken } from './api';
 import { RecommendationPanel } from './features/recommend/RecommendationPanel';
 import { CombinationPanel } from './features/recommend/CombinationPanel';
 import { SearchHero } from './features/search/SearchHero';
 import { AccountPanel } from './features/account/AccountPanel';
+import { DesignProjectsPanel } from './features/design/DesignProjectsPanel';
+import { PathwayLibrary } from './features/pathway/PathwayLibrary';
 import { SpeciesComparisonPanel, SpeciesDetailPanel, SpeciesListPanel } from './features/species/SpeciesPanels';
-import type { ApplicationCase, CultureCondition, Evidence, FunctionTag, ListResponse, RecommendationResponse, SearchFilters, SearchHistory, Species, SpeciesAlias, SpeciesComparison, SpeciesFunction, User } from './types';
+import type { ApplicationCase, CultureCondition, Evidence, FunctionTag, ListResponse, RecommendationResponse, SearchFilters, SearchHistory, Species, SpeciesAlias, SpeciesComparison, SpeciesFunction, SpeciesProfile, User } from './types';
 const emptyFilters: SearchFilters = { functionTag: '', temperature: '', ph: '', safetyLevel: '', sourceEnvironment: '' };
 
 function getRouteSpeciesSlug() {
@@ -18,6 +20,8 @@ function getRoutePage() {
   if (path === '/recommend') return 'recommend';
   if (path === '/topics') return 'topics';
   if (path === '/account') return 'account';
+  if (path === '/designs') return 'designs';
+  if (path === '/pathways') return 'pathways';
   return 'search';
 }
 
@@ -41,6 +45,7 @@ export function App() {
   const [evidences, setEvidences] = useState<Evidence[]>([]);
   const [aliases, setAliases] = useState<SpeciesAlias[]>([]);
   const [applicationCases, setApplicationCases] = useState<ApplicationCase[]>([]);
+  const [speciesProfile,setSpeciesProfile]=useState<SpeciesProfile|null>(null);
   const [user,setUser]=useState<User|null>(null); const [favorites,setFavorites]=useState<Species[]>([]); const [history,setHistory]=useState<SearchHistory[]>([]);
   const [semanticEnabled,setSemanticEnabled]=useState(false); const [expandedTerms,setExpandedTerms]=useState<string[]>([]);
   const [functionTags, setFunctionTags] = useState<FunctionTag[]>([]);
@@ -85,18 +90,20 @@ export function App() {
     setError('');
     try {
       const data = await request<Species>(`/api/species/${idOrSlug}`);
-      const [functionData, conditionData, evidenceData, aliasData, caseData] = await Promise.all([
+      const [functionData, conditionData, evidenceData, aliasData, caseData, profileData] = await Promise.all([
         request<{ items: SpeciesFunction[] }>(`/api/species/${data.slug || data.id}/functions`),
         request<{ items: CultureCondition[] }>(`/api/species/${data.slug || data.id}/culture-conditions`),
         request<{ items: Evidence[] }>(`/api/species/${data.slug || data.id}/evidences`),
         request<{ items: SpeciesAlias[] }>(`/api/species/${data.slug || data.id}/aliases`),
         request<{ items: ApplicationCase[] }>(`/api/species/${data.slug || data.id}/application-cases`),
+        request<SpeciesProfile>(`/api/species/${data.slug || data.id}/profile`).catch(()=>null),
       ]);
       if (requestId !== detailRequest.current) return;
       setSelected(data);
       setSpeciesFunctions(functionData.items); setCultureConditions(conditionData.items); setEvidences(evidenceData.items);
       setAliases(aliasData.items);
       setApplicationCases(caseData.items);
+      setSpeciesProfile(profileData);
       if (shouldNavigate) {
         navigateTo(`/species/${encodeURIComponent(data.slug || data.id)}`);
       }
@@ -119,13 +126,13 @@ export function App() {
 
   function closeDetail() {
     detailRequest.current += 1;
-    setSelected(null); setSpeciesFunctions([]); setCultureConditions([]); setEvidences([]); setAliases([]); setApplicationCases([]);
+    setSelected(null); setSpeciesFunctions([]); setCultureConditions([]); setEvidences([]); setAliases([]); setApplicationCases([]);setSpeciesProfile(null);
     if (window.location.pathname !== '/') navigateTo('/');
   }
 
   function navigatePage(path: string) {
     detailRequest.current += 1; setDetailLoading(false);
-    if (path !== '/account') { setSelected(null); setSpeciesFunctions([]); setCultureConditions([]); setEvidences([]); setAliases([]); setApplicationCases([]); }
+    if (path !== '/account') { setSelected(null); setSpeciesFunctions([]); setCultureConditions([]); setEvidences([]); setAliases([]); setApplicationCases([]);setSpeciesProfile(null); }
     navigateTo(path);
   }
 
@@ -141,13 +148,13 @@ export function App() {
   }, []);
 
   async function loadLibrary(){const [a,b]=await Promise.all([request<{items:Species[]}>('/api/me/favorites'),request<{items:SearchHistory[]}>('/api/me/search-history')]);setFavorites(a.items);setHistory(b.items)}
-  async function login(email:string,password:string){const data=await request<{token:string;user:User}>('/api/auth/login',{method:'POST',body:JSON.stringify({email,password})});localStorage.setItem('fungi_user_token',data.token);setUser(data.user);await loadLibrary()}
-  async function register(displayName:string,email:string,password:string){const data=await request<{token:string;user:User}>('/api/auth/register',{method:'POST',body:JSON.stringify({displayName,email,password})});localStorage.setItem('fungi_user_token',data.token);setUser(data.user);await loadLibrary()}
-  function logout(){localStorage.removeItem('fungi_user_token');setUser(null);setFavorites([]);setHistory([])}
+  async function login(email:string,password:string){const data=await request<{token:string;user:User}>('/api/auth/login',{method:'POST',body:JSON.stringify({email,password})});setUserToken(data.token);setUser(data.user);await loadLibrary()}
+  async function register(displayName:string,email:string,password:string){const data=await request<{token:string;user:User}>('/api/auth/register',{method:'POST',body:JSON.stringify({displayName,email,password})});setUserToken(data.token);setUser(data.user);await loadLibrary()}
+  function logout(){setUserToken('');setUser(null);setFavorites([]);setHistory([])}
   async function toggleFavorite(item:Species){const exists=favorites.some(x=>x.id===item.id);await request(`/api/me/favorites/${item.slug||item.id}`,{method:exists?'DELETE':'PUT',body:exists?undefined:'{}'});await loadLibrary()}
   function runHistory(item:SearchHistory){const next={...emptyFilters,...item.filters};setQuery(item.query);setFilters(next);void loadSpecies(item.query,next,1,'relevance')}
   async function clearHistory(){await request('/api/me/search-history',{method:'DELETE'});setHistory([])}
-  useEffect(()=>{if(localStorage.getItem('fungi_user_token'))void request<User>('/api/auth/me').then(async u=>{setUser(u);await loadLibrary()}).catch(()=>logout())},[]);
+  useEffect(()=>{if(getUserToken())void request<User>('/api/auth/me').then(async u=>{setUser(u);await loadLibrary()}).catch(()=>logout())},[]);
 
   useEffect(() => {
     void loadSpecies('');
@@ -164,7 +171,7 @@ export function App() {
 
   return (
     <main className="page">
-      <header className="siteHeader"><button className="brand" onClick={() => navigatePage('/')}><span>菌</span><strong>Fungi Wiki</strong></button><nav aria-label="主导航"><button className={routePage === 'search' ? 'active' : ''} onClick={() => navigatePage('/')}>菌种检索</button><button className={routePage === 'recommend' ? 'active' : ''} onClick={() => navigatePage('/recommend')}>智能推荐</button><button className={routePage === 'topics' ? 'active' : ''} onClick={() => navigatePage('/topics')}>专题库</button><button className={routePage === 'account' ? 'active' : ''} onClick={() => navigatePage('/account')}>我的资料库</button></nav></header>
+      <header className="siteHeader"><button className="brand" onClick={() => navigatePage('/')}><span>菌</span><strong>Fungi Wiki</strong></button><nav aria-label="主导航"><button className={routePage === 'search' ? 'active' : ''} onClick={() => navigatePage('/')}>菌种检索</button><button className={routePage === 'recommend' ? 'active' : ''} onClick={() => navigatePage('/recommend')}>智能推荐</button><button className={routePage === 'pathways' ? 'active' : ''} onClick={() => navigatePage('/pathways')}>代谢通路</button><button className={routePage === 'designs' ? 'active' : ''} onClick={() => navigatePage('/designs')}>设计项目</button><button className={routePage === 'topics' ? 'active' : ''} onClick={() => navigatePage('/topics')}>专题库</button><button className={routePage === 'account' ? 'active' : ''} onClick={() => navigatePage('/account')}>我的资料库</button></nav></header>
 
       {routePage === 'search' && <>
         <SearchHero routeSlug={routeSlug} query={query} loading={loading} filters={filters} functionTags={functionTags} onBack={closeDetail} onQueryChange={setQuery} onFiltersChange={setFilters} onSubmit={submitSearch} />
@@ -188,7 +195,7 @@ export function App() {
 
         <section className={`contentGrid ${selected || detailLoading || routeSlug ? 'hasDetail' : 'listOnly'} ${routeSlug ? 'detailRoute' : ''}`}>
           <SpeciesListPanel items={items} selectedId={selected?.id} loading={loading} submittedQuery={submittedQuery} activeFilterCount={activeFilterCount} page={page} pageSize={pageSize} total={total} sort={sort} appliedFilters={appliedFilters} compareIds={compareIds} onReset={resetSearch} onSort={(value) => void loadSpecies(submittedQuery, appliedFilters, 1, value)} onPage={(target) => void loadSpecies(submittedQuery, appliedFilters, target)} onSelect={(slug) => void loadDetail(slug)} onToggleCompare={toggleCompare} onCompare={() => void loadComparison()} />
-          {(selected || detailLoading || routeSlug) && <SpeciesDetailPanel selected={selected} detailLoading={detailLoading} routeSlug={routeSlug} aliases={aliases} functions={speciesFunctions} conditions={cultureConditions} evidences={evidences} applicationCases={applicationCases} onClose={closeDetail} />}
+          {(selected || detailLoading || routeSlug) && <SpeciesDetailPanel selected={selected} profile={speciesProfile} detailLoading={detailLoading} routeSlug={routeSlug} aliases={aliases} functions={speciesFunctions} conditions={cultureConditions} evidences={evidences} applicationCases={applicationCases} onClose={closeDetail} />}
         </section>
         <SpeciesComparisonPanel items={comparison} loading={comparisonLoading} onClose={() => { setComparison([]); setCompareIds([]); }} />
       </>}
@@ -198,6 +205,10 @@ export function App() {
       {routePage === 'topics' && <section className="subPage"><div className="pageIntro"><p className="eyebrow">Curated Collections</p><h1>功能菌专题库</h1><p>按功能方向快速进入经过整理的已发布菌种集合。</p></div><section className="topicLibrary"><div>{functionTags.map((tag) => <button key={tag.id} onClick={() => { const next = { ...emptyFilters, functionTag: tag.code }; setFilters(next); navigateTo('/'); void loadSpecies('', next, 1, 'quality'); }}><strong>{tag.name}</strong><span>{tag.publishedSpeciesCount ?? 0} 个菌种</span><small>{tag.description || '查看该功能方向的候选菌种'}</small></button>)}</div></section></section>}
 
       {routePage === 'account' && <section className="subPage"><div className="pageIntro"><p className="eyebrow">Personal Library</p><h1>我的资料库</h1><p>集中管理收藏菌种和检索历史，随时继续上一次研究。</p></div><AccountPanel user={user} selected={selected} favorites={favorites} history={history} onLogin={login} onRegister={register} onLogout={logout} onToggleFavorite={(item)=>void toggleFavorite(item)} onRunHistory={(item) => { navigateTo('/'); runHistory(item); }} onClearHistory={()=>void clearHistory()} onOpenSpecies={(slug)=>void loadDetail(slug)}/></section>}
+
+      {routePage === 'designs' && <section className="subPage"><div className="pageIntro"><p className="eyebrow">Synthetic Biology Workspace</p><h1>设计项目空间</h1><p>从目标功能或产物出发，保存候选底盘与风险评估；所有建议仍需专家审核和实验验证。</p></div><DesignProjectsPanel user={user} /></section>}
+
+      {routePage === 'pathways' && <section className="subPage"><div className="pageIntro"><p className="eyebrow">Curated Metabolic Knowledge</p><h1>代谢通路库</h1><p>查询人工整理的通路、底物产物与外部数据库来源，不包含可直接执行的实验步骤。</p></div><PathwayLibrary /></section>}
 
     </main>
   );

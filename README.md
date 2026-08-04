@@ -71,6 +71,7 @@ scripts/               开发和数据库脚本
 - CSV / Excel 批量导入、逐行错误反馈和导入批次记录
 - 运营端登录、JWT 会话和运营/专家/管理员角色权限
 - 公开接口仅展示已发布数据
+- 登录、注册、后台写操作和限流拒绝的独立安全审计及管理员查询
 
 ## 环境要求
 
@@ -92,6 +93,14 @@ npm install
 ```bash
 ./scripts/dev.sh
 ```
+
+完整验收环境可通过一个命令启动并自动验证运营录入、专家审核、公开发布和项目关联：
+
+```bash
+npm run acceptance
+```
+
+详细说明见 [MVP 交付验收](docs/MVP交付验收.md)。
 
 也可以分别启动：
 
@@ -126,6 +135,7 @@ postgres://fungi:fungi@localhost:55432/fungi_wiki?sslmode=disable
 ```bash
 JWT_SECRET='请替换为高强度随机值' \
 ADMIN_PASSWORD='请替换管理员密码' \
+POSTGRES_PASSWORD='请替换数据库密码' \
 docker compose up -d --build
 ```
 
@@ -288,7 +298,7 @@ npm run release:check
 
 `npm run verify` 会执行用户端和运营端覆盖率门禁、前后端构建及 Go 测试，适合提交代码前一次性检查。CI 会将 HTML 报告保存为 `web-coverage` 和 `admin-coverage` 构建产物。
 
-后端 CI 还会启动 PostgreSQL 17，自动执行迁移与管理员初始化，再运行 `scripts/smoke-api.sh` 检查健康接口和公共菌种接口。
+后端 CI 还会启动 PostgreSQL 17，自动执行迁移与管理员初始化，再运行 `scripts/smoke-api.sh` 检查健康接口和公共菌种接口。`scripts/smoke-security-audit.sh` 会进一步验证真实哈希链写入、管理员完整性接口、直接篡改阻断和受控保留期清理。
 
 Go API 配置了请求读写超时，并在收到 `SIGINT` 或 `SIGTERM` 时最多等待 10 秒完成优雅关闭。`/healthz` 用于进程存活检查，`/readyz` 会访问 PostgreSQL，用于判断实例是否可以接收流量。
 
@@ -296,9 +306,33 @@ API 响应包含 `X-Request-ID` 和基础安全响应头；客户端也可以传
 
 `CORS_ALLOWED_ORIGINS` 使用逗号分隔允许访问 API 的前端来源；生产环境应填写实际用户端和运营端域名，不建议配置为 `*`。
 
+设置 `APP_ENV=production` 后，API 会在启动阶段强制检查安全配置：`JWT_SECRET` 至少 32 字符、管理员密码至少 12 字符且不能使用开发默认值，CORS 必须填写明确来源。
+
+登录/注册、智能搜索和菌种推荐按客户端 IP 执行固定时间窗限流，默认每分钟分别为 10、120 和 30 次。可通过 `LOGIN_RATE_LIMIT_PER_MINUTE`、`SEARCH_RATE_LIMIT_PER_MINUTE`、`RECOMMENDATION_RATE_LIMIT_PER_MINUTE` 调整；开发环境设为 `0` 可关闭对应限流，生产环境必须大于零。达到上限时 API 返回 `429`、`Retry-After` 和 `X-RateLimit-*` 响应头。单实例内存限流适用于当前部署规模，多副本部署应在网关或 Redis 中建立共享配额。
+
+设置 `METRICS_ENABLED=true` 后，API 在 `/metrics` 输出 Prometheus 文本指标，包括按路由模板、方法和状态码聚合的请求数与耗时、各限流范围的拒绝次数及进程运行时间。默认关闭；生产环境启用时应只允许监控网络访问，不要将该端点直接暴露到公网。
+
+可通过 `docker compose --profile observability up -d` 启动 Prometheus、Alertmanager 和 Grafana，默认分别访问 `http://localhost:9090`、`http://localhost:9093` 和 `http://localhost:3000`。Grafana 会自动加载菌百科 API 总览仪表盘；项目内置 API 不可用、5xx 错误率、平均延迟和持续限流告警，详见生产监控文档。
+
 `TRUSTED_PROXIES` 使用逗号分隔可信反向代理 IP 或 CIDR；只有来自这些代理的转发 IP 头会影响访问日志中的客户端 IP，配置非法时 API 会拒绝启动。
 
 API 访问日志包含 `request_id`、HTTP 方法、路径、状态码、耗时和客户端 IP，可使用响应头中的 Request ID 检索对应请求。
+
+安全事件持久化到 `security_events`，记录事件类型、结果、路由操作、操作者、客户端 IP 和请求 ID。系统不会在安全审计中保存密码、Token 或请求正文；只有管理员可以通过运营端“安全审计”页面查询。
+
+安全事件默认保留 180 天。API 启动时及每 24 小时执行一次过期清理，可通过 `SECURITY_AUDIT_RETENTION_DAYS` 调整；开发环境设为 `0` 可关闭自动清理，生产环境必须配置为大于零。
+
+`security_events` 使用数据库触发器保持追加写入：普通更新和删除会被拒绝，只有 API 保留期任务调用的受控数据库函数能够删除到期数据。
+
+每条安全事件还保存 SHA-256 前序哈希和事件哈希，形成按数据库链序号排列的哈希链。管理员可在运营端执行完整性校验；系统会报告校验数量及首个异常事件。哈希链用于发现意外修改或绕过应用层的数据改写，不替代数据库权限隔离和外部只写审计存储。
+
+API 会在启动时及每 6 小时自动校验哈希链。启用指标后，Prometheus 可读取 `fungi_security_audit_integrity_valid`、校验事件数和最后成功校验时间；链异常会触发 critical 告警，超过 12 小时未成功校验会触发 warning 告警。
+
+管理员安全事件接口支持 `eventType`、`outcome`、`limit` 和 `offset`，运营端使用服务端分页，不会因为日志量增长而一次加载全部事件。
+
+运营端可按当前事件类型和结果筛选导出 UTF-8 CSV，最多导出 10,000 条；超出时响应包含 `X-Export-Truncated: true`。文本字段会中和电子表格公式前缀，降低 CSV 公式注入风险。
+
+每次安全事件导出自身也会生成 `security_export` 审计事件，记录操作者、筛选条件、导出数量、是否截断、客户端 IP 和请求 ID，形成敏感数据访问闭环。
 
 用户端和运营端会在请求发出前生成 `X-Request-ID`，并在接口或网络错误消息中显示该值；即使没有收到后端响应，也能使用请求 ID 检索网关和 API 日志。
 
@@ -312,6 +346,7 @@ GitHub Actions 会在每次 push 和 pull request 时自动执行运营端测试
 - [本地开发启动说明](docs/本地开发启动说明.md)
 - [Go API 使用说明](apps/api/README.md)
 - [MVP 交付验收](docs/MVP交付验收.md)
+- [生产监控与告警](docs/生产监控与告警.md)
 
 ## 演进路线
 
@@ -322,3 +357,7 @@ GitHub Actions 会在每次 push 和 pull request 时自动执行运营端测试
 5. 扩展到底盘菌、代谢通路和合成生物设计辅助。
 
 当前代码已完成第 1–3 阶段及基于规则和实验反馈的第 4 阶段 MVP。第 5 阶段属于后续产品建设范围，不以未经验证的自动化设计替代专家和实验审核。
+
+第 5 阶段已启动项目空间基础能力：登录用户可以创建、编辑和删除自己的设计草稿，定义目标功能或目标产物，并从已发布模式菌中选择候选底盘。风险等级由后端依据底盘安全等级生成；当前版本只保存研究意图，不输出可直接执行的实验步骤。
+
+代谢通路库首版已经接入：运营端维护通路名称、分类、底物产物、证据摘要及 KEGG/MetaCyc 等外部来源；用户端公开查询已发布通路，登录用户可以把候选通路关联到自己的设计草稿。通路关联仅表示研究候选，不代表可直接执行或已经实验验证。

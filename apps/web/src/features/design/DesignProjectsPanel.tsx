@@ -1,0 +1,71 @@
+import { FormEvent, useEffect, useState } from 'react';
+import { request } from '../../api';
+import type { DesignProject, Pathway, ProjectPathway, Species, User } from '../../types';
+
+const emptyForm = { name: '', targetType: 'product' as const, targetValue: '', objective: '', chassisSpeciesId: '', notes: '' };
+
+export function DesignProjectsPanel({ user }: { user: User | null }) {
+  const [projects, setProjects] = useState<DesignProject[]>([]);
+  const [chassis, setChassis] = useState<Species[]>([]);
+  const [form, setForm] = useState<{name:string;targetType:'function'|'product';targetValue:string;objective:string;chassisSpeciesId:string;notes:string}>(emptyForm);
+  const [editingID, setEditingID] = useState('');
+  const [error, setError] = useState('');
+  const [notice, setNotice] = useState('');
+  const [pathways, setPathways] = useState<Pathway[]>([]);
+  const [projectPathways, setProjectPathways] = useState<ProjectPathway[]>([]);
+  const [activeProject, setActiveProject] = useState<DesignProject | null>(null);
+  const [pathwayQuery, setPathwayQuery] = useState('');
+  const [pathwayBusy, setPathwayBusy] = useState('');
+
+  async function load() {
+    if (!user) return;
+    try {
+      const [projectData, speciesData, pathwayData] = await Promise.all([
+        request<{items:DesignProject[]}>('/api/me/design-projects'),
+        request<{items:Species[]}>('/api/search?limit=100&offset=0&sort=quality'),
+        request<{items:Pathway[]}>('/api/pathways'),
+      ]);
+      setProjects(projectData.items);
+      setChassis(speciesData.items.filter((item) => item.isModelOrganism && item.status === 'published'));
+      setPathways(pathwayData.items);
+    } catch (cause) { setError(cause instanceof Error ? cause.message : '设计项目加载失败'); }
+  }
+
+  useEffect(() => { void load(); }, [user?.id]);
+  if (!user) return <div className="panel designLogin"><h2>登录后创建设计项目</h2><p>项目空间用于保存研究目标、候选底盘菌和风险说明。请先在“我的资料库”完成登录。</p></div>;
+
+  function edit(project: DesignProject) {
+    setEditingID(project.id);
+    setForm({ name: project.name, targetType: project.targetType, targetValue: project.targetValue, objective: project.objective, chassisSpeciesId: project.chassisSpeciesId ?? '', notes: project.notes });
+  }
+  function reset() { setEditingID(''); setForm(emptyForm); }
+  async function submit(event: FormEvent) {
+    event.preventDefault(); setError(''); setNotice('');
+    try {
+      await request(editingID ? `/api/me/design-projects/${editingID}` : '/api/me/design-projects', { method: editingID ? 'PUT' : 'POST', body: JSON.stringify(form) });
+      setNotice(editingID ? '设计项目已更新。' : '设计项目已创建。'); reset(); await load();
+    } catch (cause) { setError(cause instanceof Error ? cause.message : '设计项目保存失败'); }
+  }
+  async function remove(id: string) {
+    try { await request(`/api/me/design-projects/${id}`, { method: 'DELETE' }); if (editingID === id) reset(); await load(); }
+    catch (cause) { setError(cause instanceof Error ? cause.message : '设计项目删除失败'); }
+  }
+  async function managePathways(project: DesignProject) { setActiveProject(project);setPathwayQuery('');setError('');try { const data=await request<{items:ProjectPathway[]}>(`/api/me/design-projects/${project.id}/pathways`); setProjectPathways(data.items); } catch(cause){setError(cause instanceof Error?cause.message:'项目通路加载失败')} }
+  async function savePathway(pathwayID:string,role:ProjectPathway['role']){if(!activeProject)return;setPathwayBusy(pathwayID);setError('');try{await request(`/api/me/design-projects/${activeProject.id}/pathways`,{method:'PUT',body:JSON.stringify({pathwayId:pathwayID,role,notes:''})});const data=await request<{items:ProjectPathway[]}>(`/api/me/design-projects/${activeProject.id}/pathways`);setProjectPathways(data.items);setNotice(role==='candidate'?'候选通路已添加。':'通路角色已更新。')}catch(cause){setError(cause instanceof Error?cause.message:'通路关联失败')}finally{setPathwayBusy('')}}
+  async function unlinkPathway(pathwayID:string){if(!activeProject)return;setPathwayBusy(pathwayID);setError('');try{await request(`/api/me/design-projects/${activeProject.id}/pathways/${pathwayID}`,{method:'DELETE'});setProjectPathways(items=>items.filter(item=>item.id!==pathwayID));setNotice('通路已从项目移除。')}catch(cause){setError(cause instanceof Error?cause.message:'通路移除失败')}finally{setPathwayBusy('')}}
+
+  return <section className="designWorkspace">
+    {(error || notice) && <div className={`message ${error ? 'error' : 'success'}`}>{error || notice}</div>}
+    <div className="designGrid"><div className="panel"><div className="panelTitle"><div><h2>我的项目</h2><p>{projects.length} 个设计草稿</p></div></div>
+      <div className="designList">{projects.map((project) => <article key={project.id}><div><strong>{project.name}</strong><span>{project.targetType === 'product' ? '目标产物' : '目标功能'}：{project.targetValue}</span><small>底盘：{project.chassisLatinName || '待选择'} · 风险：{project.riskLevel}</small></div><div><button onClick={() => void managePathways(project)}>通路</button><button onClick={() => edit(project)}>编辑</button><button className="danger" onClick={() => void remove(project.id)}>删除</button></div></article>)}{!projects.length && <p className="empty">还没有设计项目，从右侧创建第一个草稿。</p>}</div>
+    </div><form className="panel designForm" onSubmit={submit}><div className="panelTitle"><div><h2>{editingID ? '编辑项目' : '新建设计项目'}</h2><p>当前仅保存设计目标，不生成可直接执行的实验步骤。</p></div>{editingID && <button type="button" onClick={reset}>取消</button>}</div>
+      <label><span>项目名称 *</span><input required maxLength={200} value={form.name} onChange={(event) => setForm({...form,name:event.target.value})} /></label>
+      <label><span>目标类型 *</span><select value={form.targetType} onChange={(event) => setForm({...form,targetType:event.target.value as 'function'|'product'})}><option value="product">目标产物</option><option value="function">目标功能</option></select></label>
+      <label><span>目标内容 *</span><input required maxLength={255} placeholder="例如：L-乳酸" value={form.targetValue} onChange={(event) => setForm({...form,targetValue:event.target.value})} /></label>
+      <label><span>研究目标</span><textarea rows={3} value={form.objective} onChange={(event) => setForm({...form,objective:event.target.value})} /></label>
+      <label><span>候选底盘菌</span><select value={form.chassisSpeciesId} onChange={(event) => setForm({...form,chassisSpeciesId:event.target.value})}><option value="">暂不选择</option>{chassis.map((item) => <option value={item.id} key={item.id}>{item.latinName} {item.chineseName && `· ${item.chineseName}`}</option>)}</select></label>
+      <label><span>备注</span><textarea rows={3} value={form.notes} onChange={(event) => setForm({...form,notes:event.target.value})} /></label>
+      <button className="primary" disabled={!form.name || !form.targetValue}>{editingID ? '保存修改' : '创建草稿'}</button>
+    </form></div>{activeProject&&<div className="panel projectPathways"><div className="panelTitle"><div><h2>{activeProject.name} · 项目通路</h2><p>已关联 {projectPathways.length} 条；候选关系不代表方案已经过实验验证。</p></div><button onClick={()=>setActiveProject(null)}>关闭</button></div><div className="linkedPathways">{projectPathways.map(item=><article key={item.id}><div><strong>{item.name}</strong><small>{item.inputCompounds.join('、')||'输入待补充'} → {item.outputCompounds.join('、')||'输出待补充'}</small></div><div><select aria-label={`${item.name}的项目角色`} value={item.role} disabled={pathwayBusy===item.id} onChange={event=>void savePathway(item.id,event.target.value as ProjectPathway['role'])}><option value="candidate">候选通路</option><option value="primary">主要通路</option><option value="supporting">辅助通路</option></select><button className="danger" disabled={pathwayBusy===item.id} onClick={()=>void unlinkPathway(item.id)}>{pathwayBusy===item.id?'处理中…':'移除'}</button></div></article>)}{!projectPathways.length&&<p className="empty">尚未关联通路，请从下方通路库添加候选。</p>}</div><div className="pathwayCandidates"><div className="candidateHeader"><strong>添加公开通路</strong><input aria-label="筛选候选通路" placeholder="按名称、分类或产物筛选" value={pathwayQuery} onChange={event=>setPathwayQuery(event.target.value)}/></div>{pathways.filter(item=>!projectPathways.some(link=>link.id===item.id)).filter(item=>!pathwayQuery||`${item.name} ${item.category} ${item.inputCompounds.join(' ')} ${item.outputCompounds.join(' ')}`.toLowerCase().includes(pathwayQuery.toLowerCase())).map(item=><button disabled={Boolean(pathwayBusy)} key={item.id} onClick={()=>void savePathway(item.id,'candidate')}><span>{pathwayBusy===item.id?'添加中…':`＋ ${item.name}`}</span><small>{item.category} · {item.inputCompounds.join('、')||'待补充'} → {item.outputCompounds.join('、')||'待补充'}</small></button>)}</div></div>}
+  </section>;
+}
