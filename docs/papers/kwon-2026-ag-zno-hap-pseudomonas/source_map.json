@@ -1,0 +1,46 @@
+{
+  "source": {
+    "title": "Differential Roles of Ag and ZnO in Bactericidal Activity of Ag/ZnO-Hydroxyapatite Nanocomposites against Multidrug-Resistant Clinical Isolates of Pseudomonas aeruginosa",
+    "doi": "10.4236/aim.2026.1610028",
+    "format": "pasted-text",
+    "page_anchors_available": false,
+    "visual_assets_provided": false
+  },
+  "blocks": [
+    {"id":"S001","type":"text","section":"Abstract","source_location":"Abstract"},
+    {"id":"S002","type":"text","section":"Abstract","source_location":"Abstract"},
+    {"id":"S003","type":"text","section":"Abstract","source_location":"Abstract"},
+    {"id":"S004","type":"text","section":"Abstract","source_location":"Abstract"},
+    {"id":"S005","type":"text","section":"Abstract","source_location":"Abstract"},
+    {"id":"S006","type":"text","section":"Introduction","source_location":"1. Introduction"},
+    {"id":"S007","type":"text","section":"Introduction","source_location":"1. Introduction"},
+    {"id":"S008","type":"text","section":"Introduction","source_location":"1. Introduction"},
+    {"id":"S009","type":"text","section":"Materials and Methods","source_location":"2.1 Bacterial Strains, Culture Conditions, and Chemicals"},
+    {"id":"S010","type":"text","section":"Materials and Methods","source_location":"2.1 Bacterial Strains, Culture Conditions, and Chemicals"},
+    {"id":"S011","type":"text","section":"Materials and Methods","source_location":"2.2 Agar Diffusion Test"},
+    {"id":"S012","type":"text","section":"Materials and Methods","source_location":"2.3 Bactericidal Assay and Log Reductions"},
+    {"id":"S013","type":"text","section":"Materials and Methods","source_location":"2.4 Time-Killing Assay and Time-Kill Kinetics"},
+    {"id":"S014","type":"text","section":"Materials and Methods","source_location":"2.5-2.6 MIC and MBC Determination"},
+    {"id":"S015","type":"text","section":"Results and Discussion","source_location":"3.1 Antibacterial Activity"},
+    {"id":"S016","type":"text","section":"Results and Discussion","source_location":"3.1 Antibacterial Activity"},
+    {"id":"S017","type":"text","section":"Results and Discussion","source_location":"3.2 Bactericidal Activity"},
+    {"id":"S018","type":"text","section":"Results and Discussion","source_location":"3.3 Time-Killing"},
+    {"id":"S019","type":"text","section":"Results and Discussion","source_location":"3.3 Time-Killing"},
+    {"id":"S020","type":"text","section":"Results and Discussion","source_location":"3.3 Time-Killing"},
+    {"id":"S021","type":"text","section":"Results and Discussion","source_location":"3.4 Clinical Isolates"},
+    {"id":"T001","type":"table","section":"Results and Discussion","source_location":"Table 1"},
+    {"id":"S022","type":"caption","section":"Results and Discussion","source_location":"Figure 1 caption"},
+    {"id":"S023","type":"caption","section":"Results and Discussion","source_location":"Figure 2 caption"},
+    {"id":"S024","type":"caption","section":"Results and Discussion","source_location":"Figure 3 caption"},
+    {"id":"S025","type":"text","section":"Conclusion","source_location":"4. Conclusion"},
+    {"id":"S026","type":"text","section":"Conflicts of Interest","source_location":"Conflicts of Interest"}
+  ],
+  "terminology": [
+    {"canonical":"铜绿假单胞菌","english":"Pseudomonas aeruginosa","variants":["P. aeruginosa"],"decision":"首次出现使用中英文全称，后文保留拉丁学名缩写形式"},
+    {"canonical":"羟基磷灰石","english":"hydroxyapatite","variants":["HAp"],"decision":"首次出现给出中文、英文和缩写"},
+    {"canonical":"最低杀菌浓度","english":"minimum bactericidal concentration","variants":["MBC"],"decision":"首次出现给出中文、英文和缩写"},
+    {"canonical":"最低抑菌浓度","english":"minimum inhibitory concentration","variants":["MIC"],"decision":"首次出现给出中文、英文和缩写"},
+    {"canonical":"特异性死亡速率","english":"specific death rate","variants":["k"],"decision":"保留符号 k 和单位 min^-1"},
+    {"canonical":"十进制降低时间","english":"decimal reduction time","variants":["D-value"],"decision":"中文使用“十进制降低时间（D值）”"}
+  ]
+}
