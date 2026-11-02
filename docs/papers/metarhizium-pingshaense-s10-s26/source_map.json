@@ -1,0 +1,59 @@
+{
+  "source": {
+    "title": "Assessment of Local Substrates from Burkina Faso for the Growth of Entomopathogenic Fungi Metarhizium pingshaense for Malaria Vector Control Perspectives",
+    "doi": "10.4236/aim.2025.152010",
+    "source_url": "https://content.scirp.org/pdf/aim2025152_42272143.pdf",
+    "source_type": "publisher_pdf",
+    "journal": "Advances in Microbiology",
+    "publication_year": 2025,
+    "page_range": "126-135",
+    "publisher_license": "CC BY 4.0",
+    "page_anchors_available": true,
+    "visual_assets_provided": true
+  },
+  "blocks": [
+    {"id": "S001", "type": "prose", "pages": [126]},
+    {"id": "S002", "type": "prose", "pages": [127]},
+    {"id": "S003", "type": "prose", "pages": [127]},
+    {"id": "S004", "type": "prose", "pages": [127, 128]},
+    {"id": "S005", "type": "prose", "pages": [128]},
+    {"id": "S006", "type": "prose", "pages": [128]},
+    {"id": "S007", "type": "prose", "pages": [128]},
+    {"id": "S008", "type": "prose", "pages": [129]},
+    {"id": "S009", "type": "prose", "pages": [129]},
+    {"id": "S010", "type": "prose", "pages": [129]},
+    {"id": "S011", "type": "prose", "pages": [129]},
+    {"id": "S012", "type": "prose", "pages": [129]},
+    {"id": "S013", "type": "prose", "pages": [129]},
+    {"id": "F001", "type": "figure", "pages": [130]},
+    {"id": "S014", "type": "prose", "pages": [130]},
+    {"id": "F002", "type": "figure", "pages": [131]},
+    {"id": "S015", "type": "prose", "pages": [130, 131]},
+    {"id": "F003", "type": "figure", "pages": [131]},
+    {"id": "S016", "type": "prose", "pages": [131, 132]},
+    {"id": "S017", "type": "prose", "pages": [132]},
+    {"id": "S018", "type": "prose", "pages": [132]},
+    {"id": "S019", "type": "prose", "pages": [132, 133]},
+    {"id": "S020", "type": "prose", "pages": [133]},
+    {"id": "S021", "type": "prose", "pages": [133]},
+    {"id": "S022", "type": "prose", "pages": [133]},
+    {"id": "S023", "type": "prose", "pages": [135]}
+  ],
+  "page_index": [
+    {"page": 126, "blocks": ["S001"]},
+    {"page": 127, "blocks": ["S002", "S003", "S004"]},
+    {"page": 128, "blocks": ["S004", "S005", "S006", "S007"]},
+    {"page": 129, "blocks": ["S008", "S009", "S010", "S011", "S012", "S013"]},
+    {"page": 130, "blocks": ["F001", "S014", "S015"]},
+    {"page": 131, "blocks": ["F002", "F003", "S015", "S016"]},
+    {"page": 132, "blocks": ["S016", "S017", "S018", "S019"]},
+    {"page": 133, "blocks": ["S019", "S020", "S021", "S022"]},
+    {"page": 134, "blocks": [], "note": "参考文献区，未重复翻译。"},
+    {"page": 135, "blocks": ["S023"], "note": "缩写区；参考文献区未重复翻译。"}
+  ],
+  "assets": [
+    {"id": "F001", "path": "assets/fig1.png", "source_page": 130, "description": "家庭食物消费频率饼图"},
+    {"id": "F002", "path": "assets/fig2.png", "source_page": 131, "description": "不同培养基上的真菌生长速率"},
+    {"id": "F003", "path": "assets/fig3.png", "source_page": 131, "description": "不同培养基条件下的蚊虫存活/菌株毒力曲线"}
+  ]
+}
