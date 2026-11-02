@@ -1,0 +1,43 @@
+{
+  "source": {
+    "title": "Identification and Distribution of Pathogenic Bacteria Isolated from Suppurative Infections at Kindia Regional Hospital in Guinea",
+    "doi": "10.4236/aim.2026.169024",
+    "format": "pasted-text",
+    "page_anchors_available": false,
+    "visual_assets_provided": false
+  },
+  "blocks": [
+    {"id":"S001","type":"text","section":"Abstract","source_location":"Abstract"},
+    {"id":"S002","type":"text","section":"Abstract","source_location":"Abstract"},
+    {"id":"S003","type":"text","section":"Abstract","source_location":"Abstract"},
+    {"id":"S004","type":"text","section":"Abstract","source_location":"Abstract"},
+    {"id":"S005","type":"text","section":"Introduction","source_location":"1. Introduction"},
+    {"id":"S006","type":"text","section":"Introduction","source_location":"1. Introduction"},
+    {"id":"S007","type":"text","section":"Introduction","source_location":"1. Introduction"},
+    {"id":"S008","type":"text","section":"Introduction","source_location":"1. Introduction"},
+    {"id":"S009","type":"text","section":"Methods","source_location":"2.1-2.5 Study design and sampling"},
+    {"id":"S010","type":"text","section":"Methods","source_location":"2.5 Sampling"},
+    {"id":"S011","type":"text","section":"Methods","source_location":"2.6 Microbiological Analysis"},
+    {"id":"S012","type":"text","section":"Methods","source_location":"2.6 Microbiological Analysis"},
+    {"id":"S013","type":"text","section":"Methods","source_location":"2.7 Statistical Analysis"},
+    {"id":"S014","type":"text","section":"Results","source_location":"3.1-3.4 Demographics"},
+    {"id":"S015","type":"text","section":"Results","source_location":"3.5-3.6 Suppuration and Pathogens"},
+    {"id":"S016","type":"caption","section":"Results","source_location":"Figures 1-5 captions"},
+    {"id":"S017","type":"text","section":"Results","source_location":"3.7 Hospital Unit Association"},
+    {"id":"S018","type":"text","section":"Results","source_location":"3.8 Gender Association"},
+    {"id":"S019","type":"text","section":"Discussion","source_location":"4. Discussion"},
+    {"id":"S020","type":"text","section":"Discussion","source_location":"4. Discussion"},
+    {"id":"S021","type":"text","section":"Discussion","source_location":"4. Discussion"},
+    {"id":"S022","type":"text","section":"Discussion","source_location":"4. Discussion"},
+    {"id":"S023","type":"text","section":"Discussion","source_location":"4. Discussion"},
+    {"id":"S024","type":"text","section":"Conclusion","source_location":"5. Conclusion"},
+    {"id":"S025","type":"text","section":"Limitations and Ethics","source_location":"6. Study Limitations and Ethical Considerations"},
+    {"id":"S026","type":"text","section":"Declarations","source_location":"Acknowledgements, Contributions, Abbreviations, Conflicts"}
+  ],
+  "terminology": [
+    {"canonical":"化脓性感染","english":"suppurative infection","variants":["pyogenic infection","purulent infection"],"decision":"统一译为化脓性感染，必要时括注脓毒性/脓性描述"},
+    {"canonical":"金黄色葡萄球菌","english":"Staphylococcus aureus","variants":["S. aureus"],"decision":"首次出现使用中英文全称，后文保留拉丁缩写"},
+    {"canonical":"普通变形杆菌","english":"Proteus vulgaris","variants":["P. vulgaris"],"decision":"保留物种级定量证据"},
+    {"canonical":"医院科室分布","english":"distribution across hospital units","variants":["ward association"],"decision":"用于描述病原菌与科室的关联，不解释为因果关系"}
+  ]
+}

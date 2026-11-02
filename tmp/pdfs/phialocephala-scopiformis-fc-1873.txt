@@ -1,0 +1,549 @@
+                                                                                         Advances in Microbiology, 2025, 15(5), 284-295
+                                                                                                     https://www.scirp.org/journal/aim
+                                                                                                                ISSN Online: 2165-3410
+                                                                                                                  ISSN Print: 2165-3402
+
+
+
+
+Cytotoxic and Cell Proliferation Activities of
+Isocoumarin Derivatives Isolated from
+Phialocephala scopiformis FC-1873
+
+Yuji Higashira1, Daigo Wakana1, Yuji Doi1, Hisashi Takeda1 , Nobutomo Ikarashi1 ,
+Satoshi Kitaoka1,2 , Fumiaki Sato1,3 , Hiyori Itagaki4,5 , Tsuyoshi Hosoya4 , Tomoo Hosoe1*
+1
+ School of Pharmacy and Pharmaceutical Sciences, Hoshi University, Tokyo, Japan
+2
+ Faculty of Pharmacy and Pharmaceutical Sciences, School of Pharmacy, Josai University, Saitama, Japan
+3
+ Faculty of Pharmacy, Juntendo University, Chiba, Japan
+4
+ Department of Botany, National Museum of Nature and Science, Ibaraki, Japan
+5
+ River Museum of Saitama, Saitama, Japan
+
+
+
+
+How to cite this paper: Higashira, Y.,               Abstract
+Wakana, D., Doi, Y., Takeda, H., Ikarashi,
+N., Kitaoka, S., Sato, F., Itagaki, H., Hosoya,      Phialocephala scopiformis (Ascomycota, Helotiales, Mollisiaceae) are fungi
+T. and Hosoe, T. (2025) Cytotoxic and Cell           known as both saprophytes and endophytes, forming small apothecia (1 - 3
+Proliferation Activities of Isocoumarin De-          mm in diameter) on decaying wood. In this study, three novel isocoumarin
+rivatives Isolated from Phialocephala scopi-
+                                                     derivatives (+)-phaeosphaerin A (1), (+)-phaeosphaerin B (2), and (S)-6-de-
+formis FC-1873. Advances in Microbiology,
+15, 284-295.                                         methylkigelin (3) were isolated from Phialocephala scopiformis FC-1873 col-
+https://doi.org/10.4236/aim.2025.155020              lected in Japan, along with two known isocoumarins, lignicol (4) and 6,8-di-
+                                                     hydroxy-3,5-dimethyl-1H-2-benzopyran-1-one (5). The cytotoxicity of 1 and
+Received: April 22, 2025
+                                                     4 were evaluated against HL-60, PANK-1, HepG2, HT-29, and T98G cell lines,
+Accepted: May 27, 2025
+Published: May 30, 2025                              as well as their effects on cell proliferation in the skin keratinocyte cell line
+                                                     HaCaT. These findings highlight the potential of mollisioid fungi as a source
+Copyright © 2025 by author(s) and                    of novel bioactive compounds.
+Scientific Research Publishing Inc.
+This work is licensed under the Creative
+                                                     Keywords
+Commons Attribution International
+License (CC BY 4.0).                                 (+)-Phaeosphaerin A, (S)-6-Demethylkigelin, Cytotoxicity, Cell Proliferation
+http://creativecommons.org/licenses/by/4.0/
+                                                     Effect, Phialocephala scopiformis
+                 Open Access
+
+
+
+                                                  1. Introduction
+                                                  Phialocephala scopiformis is a fungus that forms small disc-shaped apothecia on
+                                                  decaying wood and widely distributed in temperate region. The fungus is also fre-
+                                                  quently isolated from living conifer needles as an endophyte that inhabits inside
+                                                  healthy plant tissues without causing apparent symptoms to the host plant [1] [2].
+
+
+DOI: 10.4236/aim.2025.155020 May 30, 2025                              284                                    Advances in Microbiology
+                                                                                                   Y. Higashira et al.
+
+
+                               Infection of P. scopiformis affects the pest by producing rugulosin and gives a
+                               significant benefit to the host [1] [2].
+                                 Phialocephala is a member of “mollisioid fungi”, morphologically and phyloge-
+                               netically related with Mollisia [1]. Mollisia is also known to be a rich source of
+                               bioactive compounds. Zargozic acid derivatives F-10863B, F-10863C, F-10863D
+                               and zargozic acid D3 isolated from Mollisia sp. SANK 10294 are potent inhibitors
+                               of squalene synthase [3], benesudon isolated from M. benesuada A226-93 [4] and
+                               mollisianitrile isolated from Mollisia sp. A59-96 [5] show antimicrobial, cytotoxic
+                               and phytotoxic activities, chlorinated cyclopentane derivatives KS-504a-d isolated
+                               from Mollisia ventosa KAC-1148 are inhibitors of Ca2+ and calmodulin-depend-
+                               ent phosphodiesterase [6] and A11-99-1 isolated from Mollisia melaleuca A11-99
+                               shows inhibition of TNF-a promoter activity [7], and chlorinated pyrrole deriva-
+                               tives isolated from Mollisia sp. SCSIO41409 is showed antimicrobial and cytotoxic
+                               activities [8]. Therefore, discovery of new bioactive compounds from mollisioid
+                               fungi was expected.
+                                 In this study, we isolated new isocoumarin derivatives (+)-phaeosphaerin A (1),
+                               (+)-phaeosphaerin B (2) and (S)-6-demethylkigelin (3) and together with known
+                               isocoumarin derivatives lignicol (4) [9] and 6,8-dihydroxy-3,5-dimethyl-1H-2-
+                               benzopyran-1-one (5) [10] from Phialocephala scopiformis FC-1873 collected in
+                               Japan. These compounds are classified as isocoumarins, and cytotoxicities were
+                               reported in many isocoumarins [11] [12]. Therefore, we investigated the cytotox-
+                               icity against promyelocytic leukemia cell lines HL-60, pancreatic carcinoma cell
+                               lines PANK-1, hepatocellular carcinoma cell lines HepG2, Colon Adenocarci-
+                               noma cell lines HT-29, glioblastoma multiforma tumor cell lines T98G and cell
+                               proliferation activity against skin keratinocyte cell line HaCaT of 1 and 4.
+
+                               2. Materials and Methods
+                               2.1. Experimental Instruments
+                               For column chromatography, sephadex LH-20 (GE Healthcare, Chicago, IL, USA)
+                               was used. MPLC for isolation of compounds, HPLC pump SSC-3160 (Senshu Sci-
+                               ence, Tokyo, Japan), RI-UV detector YRU-883 (Yamazen, Osaka, Japan), glass
+                               column Ultra pack ODS-S-50B (26 × 300 mm, Yamazen), and chromatographic
+                               condition as below; flow rate: 8 mL/min, detected by RI-UV detector. HPLC for
+                               isolation of compounds, HPLC pump LC-20AT (Shimadzu, Kyoto, Japan), UV
+                               detector SPD-20A (Shimadzu), column oven CO-965 (JASCO, Tokyo, Japan) and
+                               HPLC column Inertsustain C18 (5 μm, 10 × 250 mm), and chromatographic con-
+                               dition as below; flow rate: 2 mL/min, detected wavelength; 210 nm. NMR spectra
+                               were measured by ECAII 600 spectrometer (JEOL, Tokyo, Japan). The chemical
+                               shifts (δ) are given in ppm, and the coupling constants (J) in Hz. Optical rotation
+                               measured by DIP-10000 polarimeter (JASCO), UV spectra measured by Ultrospec
+                               2100 pro spectrophotometer, and CD spectra measured by J-820 circular dichro-
+                               ism spectrometer (JASCO). Microplate reader was used as MPR-A100 (AS ONE,
+                               Osaka, Japan). ESI-MS were measured at negative mode on T-100LP mass spec-
+
+
+DOI: 10.4236/aim.2025.155020                         285                                  Advances in Microbiology
+Y. Higashira et al.
+
+
+                               trometer (JASCO).
+
+                               2.2. Fungal Material
+                               Fungal specimen of P. scopiformis was collected from decaying wood of Vibur-
+                               num sp. at Mt. Kasho, Gunma Pref. on 18 May 2009. The isolate (FC-1873) was
+                               obtained from ascospores discharged from fresh apothecium on a potato dextrose
+                               agar (PDA) and stored at 10˚C in the dark. Dried specimen is conserved in the
+                               fungarium in National Museum of Nature and Science (TNS F-25559).
+
+                               2.3. Cultivation and Isolation
+                               Rice medium was prepared that polished rice 100 g and purified water 105 g was
+                               added to Roux flask and sterilized by autoclave at 121˚C for 20 min. Mycelia of P.
+                               scopiformis FC-1873 cut from the developed colony on PDA was inoculated to 10
+                               × Roux flasks obtain rice medium and cultivated for 25˚C for 3 weeks. After cul-
+                               tivation, methanol 500 mL was added to each Roux flask and extracted overnight.
+                               This operation was repeated twice to obtain methanol extract 17.42 g.
+                                 This methanol extract was suspended by water and extracted with ethyl acetate
+                               and 1-butanol, in turn. The 1.0 g of ethyl acetate extract (4.8 g) was chromato-
+                               graphed on LH-20 with the mobile phase using 200 mL of hexane-chloroform 1:4,
+                               200 mL of chloroform-acetone 3:2, 200 mL of chloroform-acetone 1:4, 200 mL of
+                               acetone and 500 mL of methanol to obtain 10 fractions. The fourth fraction (123.3
+                               mg) was purified by MPLC (mobile phase: 25% acetonitrile) and HPLC (mobile
+                               phase: 25% acetonitrile) to get (S)-6-demethylkigelin (3, 2.1 mg). The sixth frac-
+                               tion (91.0 mg) was separated by MPLC (mobile phase: 25% acetonitrile) to obtain
+                               (+)-phaeospharin A (1, 18.8 mg) together with three fractions (fr. 6A: 19.8 mg, fr.
+                               6B: 17.0 mg, fr. 6C: 11.7 mg). Fr. 6A was purified by HPLC (mobile phase: 25%
+                               acetonitrile) to get lignicol (4, 15.2 mg). Fr. 6B was purified by HPLC (mobile
+                               phase: 30% acetonitrile) to obtain (+)-phaeospharin B (2, 5.3 mg), and Fr. 6C was
+                               purified by HPLC (mobile phase: 40% acetonitrile) to obtain 6,8-dihydroxy-3,5-
+                               dimethyl-1H-2-benzopyran-1-one (5, 8.6 mg).
+                                 (+)-phaeospharin A (1)
+                                 Colorless needles. [α]D +12.9˚ (c 0.485, MeOH). ESI-MS (negative mode) m/z:
+                               239.0538 calcd. 239.0561 for C11H11O6[M-H]−. UV (MeOH) λmax nm (log ε): 220
+                               (2.23), 273 (1.22), 305 (0.51). The 1H- and 13C-NMR data showed in Table 1.
+                                 (+)-phaeospharin B (2)
+                                 Brown solid. [α]D +5.8˚ (c 0.485, MeOH). ESI-MS (negative mode) m/z: 273.0166
+                               calcd. 273.0173 for C11H10O6Cl[M-H]−. UV (MeOH) λmax nm (log ε): 226 (2.45),
+                               273 (0.834), 318 (0.612). The 1H- and 13C-NMR data showed in Table 1.
+                                 (S)-demethylkigelin (3)
+                                 Brown solid. [α]D +45.7˚ (c 0.105, MeOH). ESI-MS (negative mode) m/z: 223.0571
+                               calcd. 239.0612 for C11H11O5[M-H]−. UV (MeOH) λmax nm (log ε): 220 (1.21), 274
+                               (0.77), 299 (0.25). The 1H- and 13C-NMR data showed in Table 1.
+                                 6,8-dihydroxy-3,5-dimethyl-1H-2-benzopyran-1-one (5)
+
+
+DOI: 10.4236/aim.2025.155020                        286                                   Advances in Microbiology
+                                                                                                                Y. Higashira et al.
+
+
+                                          Pale brown solid. RSI-MS (negative mode): m/z 205.0501 calcd. 205.0506 for
+                                        C11H9O4[M-H]−, 1H-NMR (DMSO-d6) δ 11.02 (s, 1H, 8-OH), δ 6.62 (s, 1H, 4-H),
+                                        δ 6.38 (s, 1H, 7-H), δ 2.23 (s, 3H, 3-Me), δ 2.06 (s, 3H, 5-Me) ppm. 13C-NMR
+                                        (DMSO-d6) δ 166.1 (C1), δ 163.8 (C6), δ 160.7 (C8), δ 153.6 (C3), δ 137.0 (C4a),
+                                        δ 109.3 (C5), δ 100.8 (C7), δ 97.5 (C8a), δ 19.1 (C3-Me), δ 9.9 (C5-Me) ppm.
+
+                    Table 1. 1H- and 13C-NMR data of 1-3.
+
+                               (+)-phaeosphaerin A (1)*a          (+)-phaeosphaerin B (2)*a       (S)-demethylkigelin (3)*b
+                       No.        δC          δH (J in Hz)              δC     δH (J in Hz)      δC            δH (J in Hz)
+                        1       171.4                                  171.1                    171.0
+                        3        79.9       4.61 qδ (6.6, 2.1)         79.6    4.61 brq (6.6)   76.7     4.69 δqδ (11.7, 6.2, 3.4)
+                        4        67.9         4.40 δ (2.1)             64.8      4.81 brs       34.6       2.81 δδ (16.1, 11.7)
+                                                                                                            2.91 δδ (16.1, 3.4)
+                       4a       139.1                                  135.7                    136.9
+                        5       109.1            6.46 s                112.6                    107.3             6.34 s
+                        6       159.7                                  155.1                    157.9
+                        7       136.4                                  137.1                    134.5
+                        8       157.4                                  156.0                    157.2
+                       8a       100.8                                  101.8                    101.9
+                     3-CH3       16.3         1.47 δ (6.6)             16.5     1.52 δ (6.6)    20.8           1.44 δ (6.2)
+                     7-OCH3      61.0            3.83 s                61.1        3.87 s       60.5              3.80 s
+
+                    *a: measured at methanol-d4, *b: measured at acetone-d6.
+
+                                        2.4. Cell Lines and Cell Culture
+                                        Human hepatoma cells (HepG2) were obtained from the National Institutes of
+                                        Bio-medical Innovation, Health, and Nutrition (Osaka, Japan). Human promye-
+                                        locytic leukemia cells (HL60), human pancreatic carcinoma cells (PANC-1), and
+                                        human glioblastoma multiforme tumor cells (T98G) were obtained from Riken
+                                        BioResource Research Center (Ibaraki, Japan). Human colon adenocarcinoma cells
+                                        (HT29) were obtained from KAC Co., Ltd. (Kyoto, Japan).
+                                          Cells were cultured in Dulbecco’s modified Eagle medium (DMEM: Nacalai
+                                        Tesque, Inc., Kyoto, Japan) or RPMI 1640 (Nacalai Tesque, Inc.) supplemented
+                                        with 10% heat-inactivated fetal bovine serum (Merck, Darmstadt, Germany) and
+                                        1% Antibiotic-Antimycotic Mixed Stock Solution (Nacalai Tesque, Inc.) at 37˚C
+                                        in a humid incubator containing ambient air supplemented with 5% CO2.
+                                          Human epidermal keratinocytes (HaCaT) were provided from Cell line service
+                                        (Eppelheim, Germany). HaCaT cell lines were cultured in DMEM containing po-
+                                        tassium penicillin G, streptomycin, and 10% fetal bovine serum.
+
+                                        2.5. Cytotoxicity against Human Cancer Cell Lines
+                                        Inhibition of cell growth for 1 and 4 was determined by WST-1 assay (Takara-Bio,
+
+
+DOI: 10.4236/aim.2025.155020                                     287                                    Advances in Microbiology
+Y. Higashira et al.
+
+
+                                   Shiga, Japan). The cell lines (HL-60, PANC-1, HepG2, HT-29 and T98G) were cul-
+                                   tured in RPMI 1640 medium supplemented with 5% fetal bovine serum at 37˚C
+                                   in humidified air containing 5% CO2. The cells were distributed at proper density
+                                   (HL-60: 1.0 × 104 cells/well, PANC-1: 2.0 × 104 cells/well, HepG2: 1.0 × 104
+                                   cells/well, HT-29: 2.0 × 104 cells/well, and T98G: 0.2 × 104 cells/well) in 96-well
+                                   plates and incubated for 48 hr. Compound 1 and 4 (Concentrations adjusted to
+                                   3.125, 6.25, 12.5, 25 and 50 μM each) were added and incubated for 24 hr. On the
+                                   addition of WST-1 solution (10 μL each), the suspensions were further incubated
+                                   for 2 hr under the same condition. The UV absorbance was measured at 450 nm.
+
+                                   2.6. Cell Proliferation Activity against Human Epidermal
+                                        Keratinocyte Line
+                                   Effect of cell growth for 1 and 4 was determined by WST-1 assay. The cell (Ha-
+                                   CaT) was cultured in DMEM containing potassium penicillin G, streptomycin,
+                                   and 10% fetal bovine serum at 37˚C in humidified air containing 5% CO2. The
+                                   cells were distributed at proper density (1.0 × 104 cells/well) in 96-well plates and
+                                   incubated for 24 hr. The cells transfer to serum-free medium and further incu-
+                                   bated for 24 hr. compound 1 and 4 (Concentrations adjusted to 0.78, 1.56, 3.125
+                                   and 6.25 μM each) were added and incubated for 24 hr. On the addition of WST-
+                                   1 solution (10 μL), the suspensions were further incubated for 2 hr under the same
+                                   condition. The UV absorbance was measured at 450 nm.
+
+                                   2.7. Statistical Analysis
+                                   Statistical analysis was performed using the multcomp package in R, version 4.1.0
+                                   [13]. Where appropriate, values are expressed as mean ± standard deviation (SD).
+                                   Comparisons to the respective negative controls were conducted using Dunnett’s
+                                   multiple comparisons test. Values of p < 0.05 were considered statistically signif-
+                                   icant.
+
+                                   3. Results
+                                   Phialocephala scopiformis FC-1873 was cultured on rice medium at 25˚C for 3
+                                   weeks, and extracted with methanol. The methanol extract was purified by liquid-
+                                   liquid extraction and various HPLC techniques to obtain new isocoumarin deriv-
+                                   atives (+)-phaeosphaerin A (1), (+)-phaeosphaerin B (2) and (S)-6-demethylki-
+                                   gelin (3) and together with known isocoumarin derivatives lignicol (4) [9] and
+                                   6,8-dihydroxy-3,5-dimethyl-1H-2-benzopyran-1-one (5) [10] (Figure 1).
+
+
+
+
+                      Figure 1. The chemical compounds isolated from Phialocephala scopiformis FC-1873.
+
+
+DOI: 10.4236/aim.2025.155020                             288                                    Advances in Microbiology
+                                                                                                   Y. Higashira et al.
+
+
+                               3.1. Characterization of Isolated Compounds
+                               The molecular formula of 1 was determined at C11H12O6 by HR-ESI-MS in nega-
+                               tive mode. The 1H-NMR spectrum showed an aromatic proton (δH 6.46, s), two
+                               oxygenated methine protons (δH 4.61, dq, J = 6.6, 2.1 Hz and δ4.30, brd, J = 2.1
+                               Hz), a methyl group (δH 1.47, d, J = 6.6 Hz) and a methoxy group (δH 3.83, s). 13C-
+                               NMR spectrum showed seven sp2 carbons including an ester carbon (δc 171.4),
+                               two oxygenated methine carbons (δc 67.9 and δc 79.9), a methyl carbon (δc 16.3)
+                               and a methoxy carbon (δc 61.0) (Table 1).
+                                   These data were good agreement to that of phaeosphaerin A [14]. The detailed
+                               analysis of 2D-NMR spectra supported this structure (Figure 2). However, the
+                               optical rotation value of 1 was opposite polarity in compare to that of phaeo-
+                               sphaerin A (1: +12.9˚ in methanol, phaeosphaerin A: −15.0˚ [14]). Therefore, (+)-
+                               phaeosphaerin A (1) was an enantiomer of phaeosphaerin A and the absolute con-
+                               figurations of 1 were determined to be 3S, 4S.
+
+
+
+
+                                        Figure 2. 2D-NMR correlations of 1 and 2.
+
+
+                                   The molecular formula of 2 was decided to C11H11O6Cl by HR-ESI-MS, one hy-
+                               drogen atom less and one chlorine atom more than 1. The molecular formula and
+                               H- and 13C-NMR data (Table 1) of 2 were good agreement to phaeosphaerin B
+                               1
+
+
+                               [14]. The detailed analysis of 2D-NMR spectra was supported this structure (Fig-
+                               ure 2). However, the optical rotation value of 2 was opposite polarity in compare
+                               to that of phaeosphaerin B (2: +5.8˚ in methanol, phaeosphaerin B: −6.0˚). There-
+                               fore, 2 was an enantiomer of phaeosphaerin B and the absolute configurations of
+                               2 were determined to be 3S, 4S.
+                                   Compound 3 showed the molecular formula as C11H12O5 by HR-ESI-MS. The
+                               H- and 13C-NMR data were match to that of 6-demethylkigelin [15], but the op-
+                               1
+
+
+                               tical rotation value of 3 showed opposite sign to 6-demethylkigelin (3: [α]D = +45˚,
+                               6-demethylkigelin: [α]D = −33˚ [15]). Therefore, the structure of 3 was determined
+                               as (S)-6-demethylkigelin (3), enantiomer of 6-demethylkigelin.
+
+                               3.2. Effect of the Compounds on the Cytotoxicity of Humann Cancer
+                                    Cell Lines
+                               The cytotoxicity of (+)-phaeosphaerin A (1) and lignicol (4) against HL-60,
+
+
+DOI: 10.4236/aim.2025.155020                        289                                   Advances in Microbiology
+Y. Higashira et al.
+
+
+                                        PANC-1, HepG2, HT-29 and T98G were investigated because many naturally oc-
+                                        curred isocoumarin derivatives showed cytotoxicity [11] [12]. These cell lines
+                                        were treated by 1 and 4 at concentration of 3.125, 6.25, 12.5, 25 and 50 μM and
+                                        cultivated under 5% CO2 at 37˚C for 24 hr. After cultivation, cytotoxicity of 1 and
+                                        4 was measured by WST assay. In the results, 1 and 4 showed weak cytotoxicity
+                                        against only HL-60 (Figure 3).
+
+
+
+
+               Figure 3. Cytotoxicity of 1 and 4 against HL60, HepG2, HT-29, PANC-1 and T98G cell lines.
+
+
+                                           The cytotoxicity of 1 and 4 isolated from Phialocephala scopiformis FC-1873
+                                        against these cell lines were tested by WST-1 assay. Each cell lines were preincu-
+                                        bated for 48 hr, and incubated for 24 hr treated with 1 and 4 (conc. 3.125, 6.25,
+                                        12.5, 25 and 50 μM). The absorbance at 450 nm was measured after added WST-
+
+DOI: 10.4236/aim.2025.155020                                  290                                    Advances in Microbiology
+                                                                                                          Y. Higashira et al.
+
+
+                               1 reagent. The Smirnov-Grubbs test was used to evaluate the outliers (a < 0.05).
+                               Data are mean ± SD (n = 3, *p < 0.05, **p < 0.01, ***p < 0.001 by student’s t-test).
+
+                               3.3. Cell Proliferation Effect of 1 and 4 against HaCaT Cell Line
+                               The cell proliferative effects of (+)-phaeosphaerin A (1) and lignicol (4) on human
+                               noncancer cells (HaCaT) were also examined.
+                                 HaCaT cells were seeded to 96 well plate and preincubated 24 hr. After prein-
+                               cubation, cells were transfer to serum-free medium and treated with 1 or 4 (conc.
+                               0,78, 1.56, 3.125 and 6.25 μM). After incubation for 24 hr, the activity was meas-
+                               ured by WST-1 assay. As the results, 1 and 4 showed the 120% - 150% increase of
+                               cells in the concentration range tested in this study (Figure 4).
+
+
+
+
+                                      Figure 4. Cell proliferation effect of 1 and 4 against HaCaT cell line.
+
+
+                                 The cell proliferation effect of 1 and 4 isolated from Phialocephala scopiformis
+                               FC-1873 against HaCaT cell line were tested by WST-1 assay. HaCaT cell was
+                               treated with 1 and 4 (conc. 0.78, 1.56, 3.125 and 6.25 μM). The absorbance at 450
+                               nm were measured after added WST-1 reagent. The Smirnov-Grubbs test was
+                               used to evaluate the outliers (a < 0.05). Data are mean ± SD (n = 3, *p < 0.05, **p
+                               < 0.01, ***p < 0.001 by student’s t-test).
+
+                               4. Discussion
+                               In the course of searching for new bioactive compounds from Phialocephala
+                               scopiformis FC-1873, new isocoumarin derivatives (+)-phaeosphaerin A (1), (+)-
+                               phaeosphaerin B (2) and (S)-6-demethylkigelin (3) and together with known iso-
+                               coumarin derivatives lignicol (4) and 6,8-dihydroxy-3,5-dimethyl-1H-2-benzopy-
+                               ran-1-one (5).
+                                 (+)-Phaeospharins A (1), B (2) isolated from Phialocephala scopiformis FC-
+                               1873 were enantiomer of phaeosphaerins A, B isolated from Phaeosphaeriopsis
+                               sp. WP-26, respectively, but these fungi don’t produce enantiomer or racemic
+
+
+DOI: 10.4236/aim.2025.155020                          291                                        Advances in Microbiology
+Y. Higashira et al.
+
+
+                               compounds reported to be isolation from each fungus. Therefore, stereochemistry
+                               of these compounds may be control by biosynthetic enzyme as opposed to spon-
+                               taneous reaction.
+                                 The cytotoxicity of (+)-phaeosphaerin A (1) and lignicol (4) against HL60,
+                               PANK-1, HepG2, HT-29 and T98 cell lines was investigated by WST-1 assay. In
+                               the results, 1 and 4 showed weak cytotoxicity against HL-60. Phaeosphaerins A-E
+                               don’t show the cytotoxicity against BEL-7402, SGC-7901, K562, A549 and HL-60
+                               [14], compounds of this family were expected to have no/weak cytotoxicity with-
+                               out regard for stereochemistry of C-3 or C-4 and existence of chlorine atom.
+                                 Variations in the intracellular concentrations of compounds 1 and 4 may un-
+                               derlie the differential cytotoxic effects observed across various cell lines. To date,
+                               no studies have elucidated the membrane permeation mechanisms of these com-
+                               pounds. Nonetheless, cellular uptake is likely governed by passive diffusion, active
+                               transport, or a combination of both. In the case of passive diffusion, physicochem-
+                               ical parameters such as molecular weight, logD, and pKa are critical determinants,
+                               and permeability can be approximated using Fick’s law. In contrast, carrier-me-
+                               diated transport would depend on the expression and activity of specific trans-
+                               porters associated with each compound, thereby influencing uptake kinetics. In
+                               cancer cells, efflux transporters such as P-glycoprotein (P-gp) and breast cancer
+                               resistance protein (BCRP) are commonly overexpressed and play a pivotal role in
+                               drug resistance. Therefore, efflux via these transporters could represent an addi-
+                               tional factor contributing to the observed cytotoxicity profiles. Notably, several
+                               3,4-dihydroisocoumarin derivatives have been reported to function as both sub-
+                               strates and inhibitors of P-gp and BCRP [16]. Given the structural similarity of
+                               com-pounds 1 and 4 to these derivatives, it is plausible that they may also interact
+                               with these transporters, thereby modulating their intracellular bioavailability and
+                               contributing to the cell line-dependent differences in cytotoxic response.
+                                 Gene expression of P-gp and BCRP in these cancer cell lines was examined in
+                               the database of Cancer Cell Line Encyclopedia (CCLE) and HL-60 had very low
+                               expression of both genes compared to other cancer cell lines (Supplementary Ta-
+                               ble) [16]. These results suggest that the reason why 1 and 4 were cytotoxic only to
+                               HL60 was because the different gene expression profiles of P-gp and BCRP led to
+                               different intracellular drug concentrations.
+                                 The cell proliferative effects of 1 and 4 on human noncancer cells (HaCaT) were
+                               also examined. For the results, 1 and 4 showed 120% - 150% cell proliferation
+                               effect against HaCaT cell line at 0.78 - 6.25 μM by WST-1 assay. In previous liter-
+                               ature, the ethanolic extract of rhizome of Boesenbergia rotunda was reported
+                               120% - 150% cell proliferation effect against HaCaT cell line and to stimulate
+                               wound healing, and the mechanism was reported to activation of extracellular sig-
+                               nal-regulated kinase (ERK) 1/2 and phosphatidylinositol 3-kinase (PI3K)/Akt
+                               pathway by phosphorylation [17]. In addition, tracheloside, lignan glycoside iso-
+                               lated from Trachelospermum jasminoides, showed cell proliferation effect against
+                               HaCaT cell line and the mechanism was reported to phosphorylation of ERK1/2
+
+DOI: 10.4236/aim.2025.155020                        292                                     Advances in Microbiology
+                                                                                                         Y. Higashira et al.
+
+
+                               [18]. Also, it was reported that mitogen-activated protein kinase (MAPK), im-
+                               portant for regulation of cell proliferation [19], was activated by isocoumarin de-
+                               rivative [20]. In this study, although the precise mechanisms underlying the pro-
+                               liferative effects of compounds 1 and 4 on HaCaT cells remain unclear, the ob-
+                               served responses suggest a possible involvement of the MAPK signaling pathway,
+                               particularly via phosphorylation of ERK, Jun-N-terminal kinase (JNK), and p38.
+                               However, this remains a hypothesis at present, as no direct experimental evidence
+                               has been provided. Further studies, including Western blot analysis for phosphor-
+                               ylated MAPK family members, are warranted to validate this possibility and are
+                               planned for future investigation.
+
+                               5. Conclusion
+                               In this study, the novel isocoumarin derivatives (+)-phaeosphaerin A (1), (+)-
+                               phaeosphaerin B (2) and (S)-6-demethylkigelin (3) were isolated from Phialo-
+                               cephala scopiformis FC-1873. Compounds 1 and 4 showed weak cytotoxicity only
+                               against cancer cell HL60 and strong cell proliferative activity against HaCaT cells.
+                               In the near future, elucidation of the mechanism of proliferative action of HCaT
+                               cells exhibited by 1 and 4 may be used for cosmetic and skin treatment applica-
+                               tions.
+
+                               Acknowledgements
+                               We thank the Research Center for Fundamental Practice at Hoshi University of
+                               Pharmacy and Life Sciences for providing the cell culture experimental facilities.
+
+                               Conflicts of Interest
+                               The authors declare no conflicts of interest regarding the publication of this paper.
+
+                               References
+                               [1]   Tanney, J.B., Douglas, B. and Seifert, K.A. (2016) Sexual and Asexual States of Some
+                                     Endophytic Phialocephala Species of Picea. Mycologia, 108, 255-280.
+                                     https://doi.org/10.3852/15-136
+                               [2]   Miller, J.D., Mackenzie, S., Foto, M., Adams, G.W. and Findlay, J.A. (2002) Needles
+                                     of White Spruce Inoculated with Rugulosin-Producing Endophytes Contain Rugu-
+                                     losin Reducing Spruce Budworm Growth Rate. Mycological Research, 106, 471-479.
+                                     https://doi.org/10.1017/s0953756202005671
+                               [3]   Tanimoto, T., Hamano, K., Onodera, K., Hosoya, T., Kakusaka, M., Hirayama, T., et
+                                     al. (1997) Biological Activities of Novel Zaragozic Acids, the Potent Inhibitors of
+                                     Squalene Synthase, Produced by the Fungus, Mollisia Sp. SANK 10294. The Journal
+                                     of Antibiotics, 50, 390-394. https://doi.org/10.7164/antibiotics.50.390
+                               [4]   Thines, E., Arendholz, W., Anke, H. and Sterner, O. (1997) Benesudon, a New Anti-
+                                     biotic Fungal Metabolite from Cultures of Mollisia benesuada (tul.) Phill. The Journal
+                                     of Antibiotics, 50, 13-17. https://doi.org/10.7164/antibiotics.50.13
+                               [5]   Weber, D., Sterner, O. and Anke, T. (2007) Mollisianitrile, a New Antibiotic from
+                                     Mollisia sp. A59-96. Zeitschrift für Naturforschung C, 62, 567-570.
+
+
+DOI: 10.4236/aim.2025.155020                          293                                       Advances in Microbiology
+Y. Higashira et al.
+
+
+                                      https://doi.org/10.1515/znc-2007-7-817
+                                [6]   Nakanishi, S., Ando, K., Kawamoto, I., Yasuzawa, T., Sano, H. and Kase, H. (1989)
+                                      KS-504 Compounds, Novel Inhibitors of Ca2+ and Calmodulin-Dependent Cyclic
+                                      Nucleotide Phosphodiesterase from Mollisia ventosa. The Journal of Antibiotics, 42,
+                                      1775-1783. https://doi.org/10.7164/antibiotics.42.1775
+                                [7]   Rether, J., Erkel, G., Sterner, O. and Anke, T. (2005) Inhibition of TNF-α Promoter
+                                      Activity and Synthesis by A11-99-1, a New Cyclopentenone from the Ascomycete
+                                      Mollisia melaleuca. Zeitschrift für Naturforschung C, 60, 478-484.
+                                      https://doi.org/10.1515/znc-2005-5-617
+                                [8]   Cai, J., Wang, X., Gan, X., Zhou, Q., Luo, X., Yang, B., et al. (2022) New Chlorinated
+                                      Metabolites and Antiproliferative Polyketone from the Mangrove Sediments-Derived
+                                      Fungus Mollisia sp. SCSIO41409. Marine Drugs, 21, Article 32.
+                                      https://doi.org/10.3390/md21010032
+                                [9]   Ayer, W.A., Lu, P., Orszanska, H. and Sigler, L. (1993) Deoxyscytalidin and Lignicol:
+                                      New Metabolites from Scytalidium Species. Journal of Natural Products, 56, 1835-
+                                      1838. https://doi.org/10.1021/np50100a029
+                               [10]   Nakajima, T., Kuroda, A., Tsuji, E. and Yoshida, M. (2002) Isocoumarins and Bron-
+                                      chodilators Containing Them. JP Patent, 2002-1610.
+                               [11]   Prajapati, J., Goswami, D. and Rawal, R.M. (2021) Endophytic Fungi: A Treasure
+                                      Trove of Novel Anticancer Compounds. Current Research in Pharmacology and
+                                      Drug Discovery, 2, Article ID: 100050. https://doi.org/10.1016/j.crphar.2021.100050
+                               [12]   Noor, A.O., Almasri, D.M., Bagalagel, A.A., Abdallah, H.M., Mohamed, S.G.A., Mo-
+                                      hamed, G.A., et al. (2020) Naturally Occurring Isocoumarins Derivatives from Endo-
+                                      phytic Fungi: Sources, Isolation, Structural Characterization, Biosynthesis, and Bio-
+                                      logical Activities. Molecules, 25, Article 395.
+                                      https://doi.org/10.3390/molecules25020395
+                               [13]   Hothorn, T., Bretz, F. and Westfall, P. (2008) Simultaneous Inference in General Par-
+                                      ametric Models. Biometrical Journal, 50, 346-363.
+                                      https://doi.org/10.1002/bimj.200810425
+                               [14]   Wang, P., Wang, H., Yang, J., Yang, L., Cai, C., Yuan, J., et al. (2023) New Isocouma-
+                                      rins from the Marine Fungus Phaeosphaeriopsis sp. WP-26. Marine Drugs, 21, Arti-
+                                      cle 150. https://doi.org/10.3390/md21030150
+                               [15]   Shimada, A., Inokuchi, T., Kusano, M., Takeuchi, S., Inoue, R., Tanita, M., et al.
+                                      (2004) 4-Hydroxykigelin and 6-Demethylkigelin, Root Growth Promoters, Produced
+                                      by Aspergillus Terreus. Zeitschrift für Naturforschung C, 59, 218-222.
+                                      https://doi.org/10.1515/znc-2004-3-417
+                               [16]   Ghandi, M., Huang, F.W., Jané-Valbuena, J., Kryukov, G.V., Lo, C.C., McDonald,
+                                      E.R., et al. (2019) Next-Generation Characterization of the Cancer Cell Line Encyclo-
+                                      pedia. Nature, 569, 503-508. https://doi.org/10.1038/s41586-019-1186-3
+                               [17]   Ruttanapattanakul, J., Wikan, N., Okonogi, S., Na Takuathung, M., Buacheen, P.,
+                                      Pitchakarn, P., et al. (2021) Boesenbergia rotunda Extract Accelerates Human Kerat-
+                                      inocyte Proliferation through Activating ERK1/2 and PI3K/Akt Kinases. Biomedicine
+                                      & Pharmacotherapy, 133, Article ID: 111002.
+                                      https://doi.org/10.1016/j.biopha.2020.111002
+                               [18]   Kim, J., Shin, Y. and Kim, K. (2018) Promotion of Keratinocyte Proliferation by
+                                      Tracheloside through ERK1/2 Stimulation. Evidence-Based Complementary and Al-
+                                      ternative Medicine, 2018, Article ID: 4580627. https://doi.org/10.1155/2018/4580627
+                               [19]   Zhang, W. and Liu, H.T. (2002) MAPK Signal Pathways in the Regulation of Cell
+
+
+DOI: 10.4236/aim.2025.155020                           294                                       Advances in Microbiology
+                                                                                                           Y. Higashira et al.
+
+
+                                      Proliferation in Mammalian Cells. Cell Research, 12, 9-18.
+                                      https://doi.org/10.1038/sj.cr.7290105
+                               [20]   Liu, M., Zhou, D., Liu, Q., Xie, F., Xiang, D., Tang, G., et al. (2019) Osteogenesis
+                                      Activity of Isocoumarin a through the Activation of the PI3K-Akt/Erk Cascade-Ac-
+                                      tivated BMP/RUNX2 Signaling Pathway. European Journal of Pharmacology, 858,
+                                      Article ID: 172480. https://doi.org/10.1016/j.ejphar.2019.172480
+
+
+
+
+                                Supplementary Table
+                                                          Gene           ABCB1                            ABCG2
+                                Cell line                              (MDR1: P-gp)                       (BCRP)
+                                             HL60                       0.028569152                     0.014355293
+                                            HEPG2                       4.110196178                     3.270528942
+                                             HT-29                      0.137503524                     4.114367025
+                                            PANC1                       0.042644337                     5.271649772
+                                             T98G                       0.097610797                     3.752748591
+
+
+
+
+DOI: 10.4236/aim.2025.155020                           295                                         Advances in Microbiology
+
