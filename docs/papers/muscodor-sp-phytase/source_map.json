@@ -1,0 +1,54 @@
+{
+  "source": {
+    "title": "Production and Partial Characterization of an Extracellular Phytase Produced by Muscodor sp. under Submerged Fermentation",
+    "doi": "10.4236/aim.2016.61003",
+    "source_url": "https://www.scirp.org/pdf/aim_2016012215220668.pdf",
+    "article_url": "https://www.scirp.org/journal/paperinformation?paperid=62944",
+    "source_type": "publisher_pdf",
+    "journal": "Advances in Microbiology",
+    "publication_year": 2016,
+    "page_range": "23-32",
+    "publisher_license": "CC BY 4.0",
+    "page_anchors_available": true,
+    "visual_assets_provided": true
+  },
+  "blocks": [
+    {"id": "S001", "type": "prose", "pages": [23, 24]},
+    {"id": "S002", "type": "prose", "pages": [24]},
+    {"id": "S003", "type": "prose", "pages": [24]},
+    {"id": "S004", "type": "prose", "pages": [24]},
+    {"id": "S005", "type": "prose", "pages": [25]},
+    {"id": "S006", "type": "prose", "pages": [25]},
+    {"id": "S007", "type": "prose", "pages": [25]},
+    {"id": "S008", "type": "prose", "pages": [25]},
+    {"id": "S009", "type": "prose", "pages": [26]},
+    {"id": "T001", "type": "table", "pages": [26]},
+    {"id": "S010", "type": "prose", "pages": [27]},
+    {"id": "T002", "type": "table", "pages": [27]},
+    {"id": "S011", "type": "prose", "pages": [27, 28]},
+    {"id": "S012", "type": "prose", "pages": [28]},
+    {"id": "F001", "type": "figure", "pages": [28]},
+    {"id": "S013", "type": "prose", "pages": [28, 29]},
+    {"id": "S014", "type": "prose", "pages": [29, 30]},
+    {"id": "T003", "type": "table", "pages": [30]},
+    {"id": "S015", "type": "prose", "pages": [29]}
+  ],
+  "page_index": [
+    {"page": 23, "blocks": ["S001"]},
+    {"page": 24, "blocks": ["S001", "S002", "S003", "S004"]},
+    {"page": 25, "blocks": ["S005", "S006", "S007", "S008"]},
+    {"page": 26, "blocks": ["S009", "T001"]},
+    {"page": 27, "blocks": ["S010", "T002", "S011"]},
+    {"page": 28, "blocks": ["S011", "S012", "F001", "S013"]},
+    {"page": 29, "blocks": ["S013", "S014", "S015"]},
+    {"page": 30, "blocks": ["T003"]},
+    {"page": 31, "blocks": [], "note": "参考文献区，未重复翻译。"},
+    {"page": 32, "blocks": [], "note": "参考文献区，未重复翻译。"}
+  ],
+  "assets": [
+    {"id": "F001", "path": "assets/fig3.png", "source_page": 28, "description": "初始 pH、温度、摇床转速和培养时间对植酸酶活性及生物量的影响"},
+    {"id": "F002", "path": "assets/fig1.png", "source_page": 26, "description": "Muscodor sp. UBSX 在 PDA 上的菌落图"},
+    {"id": "F003", "path": "assets/fig2.png", "source_page": 26, "description": "Muscodor sp. UBSX 的植酸水解圈图"},
+    {"id": "F004", "path": "assets/fig4.png", "source_page": 29, "description": "植酸酶热稳定性和 pH 稳定性"}
+  ]
+}

@@ -1,0 +1,1776 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head id="Head1"><title>
+	fungal - Articles - Scientific Research Publishing
+</title><meta name="Keywords" content="fungal" /><meta name="description" content="fungal" /><meta charset="utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" /><meta name="format-detection" content="telephone=no" /><meta http-equiv="Content-Type" content="text/html; charset=utf-8" /><meta name="robots" content="all" /><link href="/favicon.ico" rel="shortcut icon" /><meta name="MSSmartTagsPreventParsing" content="True" /><meta http-equiv="MSThemeCompatible" content="Yes" />
+    <script type="text/javascript" src="/js/common.js" ></script>
+    <script type="text/javascript" src="/js/jquery-3.7.1.min.js"></script>
+    <script type="text/javascript" src="/js/gtm.js"></script>
+    
+        
+    <link id="bootstrapmin" rel="stylesheet" href="/css/bootstrap.min.css?v=202610300001" /><link id="bootstrapoverrides" rel="stylesheet" href="/css/bootstrap-overrides.css?v=202610300001" /><link href="/css/font-awesome.min.css" rel="stylesheet" /><link id="styletwocss" rel="stylesheet" href="/css/styletwo.css?v=202610300001" /><link href="https://fonts.googleapis.com/css?family=Open+Sans" rel="stylesheet" /><link href="https://fonts.googleapis.com/css?family=Poppins:300,500,600,700,800" rel="stylesheet" />
+    <script src="/js/modernizr.js" type="text/javascript"></script>
+
+    
+<script src="/js/my97datepicker/wdatepicker.js" type="text/javascript"></script>
+
+    <script type="text/javascript">
+
+        var ajaxj = {//xmlhttp request
+            tryList: function () {
+                var xhrj = null;
+                for (var i = 0; i < arguments.length; i++) {
+                    var lambda = arguments[i];
+                    try { xhrj = lambda(); break; } catch (e) { }
+                }
+                return xhrj;
+            },
+            init: function () {
+                return this.tryList(
+                function () { return new ActiveXObject('MSXML2.XMLHttp.6.0'); },
+                function () { return new ActiveXObject('MSXML2.XMLHttp.3.0'); },
+                function () { return new XMLHttpRequest(); },
+                function () { return new ActiveXObject('MSXML2.XMLHttp.5.0'); },
+                function () { return new ActiveXObject('MSXML2.XMLHttp.4.0'); },
+                function () { return new ActiveXObject('Msxml2.XMLHTTP'); },
+                function () { return new ActiveXObject('MSXML.XMLHttp'); },
+                function () { return new ActiveXObject('Microsoft.XMLHTTP'); }
+                ) || null;
+            },
+            post: function (sUrl, sArgs, bAsync, fCallBack, errmsg) {
+                var xhrj = this.init();
+                xhrj.onreadystatechange = function () {
+                    if (xhrj.readyState == 4) {
+                        if (xhrj.responseText) {
+                            if (fCallBack.constructor == Function) { fCallBack(xhrj); }
+                        } else {
+                            //    alert(errmsg);
+                        }
+                    }
+                };
+                xhrj.open('POST', encodeURI(sUrl), bAsync);
+                //xhrj.setRequestHeader('Content-Length',sArgs.length);
+                xhrj.setRequestHeader('Content-Type', 'application/x-www-form-urlencoded');
+                xhrj.send(sArgs);
+            },
+            get: function (sUrl, bAsync, fCallBack, errmsg) {
+                var xhrj = this.init();
+                xhrj.onreadystatechange = function () {
+                    if (xhrj.readyState == 4) {
+                        if (xhrj.responseText) {
+                            if (fCallBack.constructor == Function) { fCallBack(xhrj); }
+                        } else {
+                            //alert(errmsg);
+                        }
+                    }
+                };
+                xhrj.open('GET', encodeURI(sUrl), bAsync);
+                xhrj.send('Null');
+            }
+        }
+
+        var ajax2 = {//xmlhttp request
+            tryList: function () {
+                var xhr2 = null;
+                for (var i = 0; i < arguments.length; i++) {
+                    var lambda = arguments[i];
+                    try { xhr2 = lambda(); break; } catch (e) { }
+                }
+                return xhr2;
+            },
+            init: function () {
+                return this.tryList(
+                function () { return new ActiveXObject('MSXML2.XMLHttp.6.0'); },
+                function () { return new ActiveXObject('MSXML2.XMLHttp.3.0'); },
+                function () { return new XMLHttpRequest(); },
+                function () { return new ActiveXObject('MSXML2.XMLHttp.5.0'); },
+                function () { return new ActiveXObject('MSXML2.XMLHttp.4.0'); },
+                function () { return new ActiveXObject('Msxml2.XMLHTTP'); },
+                function () { return new ActiveXObject('MSXML.XMLHttp'); },
+                function () { return new ActiveXObject('Microsoft.XMLHTTP'); }
+                ) || null;
+            },
+            post: function (sUrl, sArgs, bAsync, fCallBack, errmsg) {
+                var xhr2 = this.init();
+                xhr2.onreadystatechange = function () {
+                    if (xhr2.readyState == 4) {
+                        if (xhr2.responseText) {
+                            if (fCallBack.constructor == Function) { fCallBack(xhr2); }
+                        } else {
+                            //alert(errmsg);
+                        }
+                    }
+                };
+                xhr2.open('POST', encodeURI(sUrl), bAsync);
+                xhr2.setRequestHeader('Content-Length', sArgs.length);
+                xhr2.setRequestHeader('Content-Type', 'application/x-www-form-urlencoded');
+                xhr2.send(sArgs);
+            },
+            get: function (sUrl, bAsync, fCallBack, errmsg) {
+                var xhr2 = this.init();
+                xhr2.onreadystatechange = function () {
+                    if (xhr2.readyState == 4) {
+                        if (xhr2.responseText) {
+                            if (fCallBack.constructor == Function) { fCallBack(xhr2); }
+                        } else {
+                            alert(errmsg);
+                        }
+                    }
+                };
+                xhr2.open('GET', encodeURI(sUrl), bAsync);
+                xhr2.send('Null');
+            }
+        }
+
+        function RndNum(n) {
+            var rnd = "";
+            for (var i = 0; i < n; i++)
+                rnd += Math.floor(Math.random() * 10);
+            return rnd;
+        }
+
+        function SetNum(item) {
+            var url = "../journal/senddownloadnum";
+            var args = "paperid=" + item;
+            url = url + "?" + args + "&rand=" + RndNum(4);
+            window.setTimeout("show('" + url + "')", 500);
+        }
+
+        function show(url) {
+            var callback = function (xhrj) { }
+
+            ajaxj.get(url, true, callback, "try");
+        }
+
+        function SetSearchLink(item) {
+
+            var url = "../journal/recordsearchinformation";
+            var skid = $(":hidden[id$=HiddenField_SKID]").val();
+            var args = "skid=" + skid;
+            url = url + "?" + args + "&urllink=" + item;
+            window.setTimeout("showSearchUrl('" + url + "')", 300);
+        }
+
+        function showSearchUrl(url) {
+            var callback2 = function (xhr2) { }
+
+            ajax2.get(url, true, callback2, "try");
+        }
+
+    </script>
+
+    <script type="text/javascript">
+
+        function ClearSearchText() {
+            var searchCode = document.getElementById("ContentPlaceHolder1_txtSearch").value;
+
+            if (trim(searchCode) == "Search Title, Keywords, Author, etc.") {
+                document.getElementById("ContentPlaceHolder1_txtSearch").value = "";
+            }
+        }
+
+        function ShowSearchText() {
+            var searchCode = document.getElementById("ContentPlaceHolder1_txtSearch").value;
+
+            if (searchCode == "") {
+                document.getElementById("ContentPlaceHolder1_txtSearch").value = "Search Title, Keywords, Author, etc.";
+            }
+        }
+
+        function checkLog() {
+
+            var keywords = document.getElementById("ContentPlaceHolder1_txtSearch").value;  //keywords
+            var chkPubDate = document.getElementById('ContentPlaceHolder1_CheckBox_pubdate');//check pubdate
+            var txtStart = document.getElementById('ContentPlaceHolder1_Txt_PubStartDate');//startdate
+            var txtEnd = document.getElementById('ContentPlaceHolder1_Txt_PubEndDate');//enddate
+
+            if (trim(keywords) == "") {
+                alert('Please enter keywords!');
+                return false;
+            }
+
+            if (trim(keywords) == "Search Title, Keywords, Author, etc.") {
+                alert('Please enter keywords!');
+                return false;
+            }
+
+
+            if (chkPubDate && chkPubDate.checked) {
+                var startVal = txtStart.value.trim();
+                var endVal = txtEnd.value.trim();
+                if (startVal === "" || endVal === "") {
+                    alert("Please enter both start date and end date.");
+                    return false;
+                }
+
+                // 严格匹配 yyyy-MM-dd 格式
+                var datePattern = /^\d{4}-\d{2}-\d{2}$/;
+                if (!datePattern.test(startVal) || !datePattern.test(endVal)) {
+                    alert("Date format must be YYYY-MM-DD.");
+                    return false;
+                }
+
+                // 拆分年月日创建日期对象，避免浏览器解析问题
+                var startParts = startVal.split("-");
+                var endParts = endVal.split("-");
+
+                var startDate = new Date(startParts[0], startParts[1] - 1, startParts[2]);
+                var endDate = new Date(endParts[0], endParts[1] - 1, endParts[2]);
+
+                if (isNaN(startDate.getTime()) || isNaN(endDate.getTime())) {
+                    alert("Invalid date.");
+                    return false;
+                }
+
+                if (startDate > endDate) {
+                    alert("Start date cannot be later than end date.");
+                    return false;
+                }
+            }
+
+            return true;
+        }
+
+        //除去左右空格
+        function trim(string) {
+            return string.replace(/(^\s*)|(\s*$)/g, "");
+        }
+    </script>
+
+    <script type="text/javascript">
+        //选择all 则其他选项不选中ContentPlaceHolder1_cblSearchFields_0
+        function SelectAll(CheckBox) {
+            var checkBox_list = document.getElementById("ContentPlaceHolder1_cblSearchFields");
+            var list = checkBox_list.getElementsByTagName("input");
+            var list_length = list.length;
+
+            for (var i = 1; i < list_length; i++) {
+                if (CheckBox.checked == true) {
+                    list[i].checked = false;
+                }
+            }
+        }
+        //选择all以外的选项 则不选中all
+        function NoSelectAll(CheckBox) {
+            var checkboxitem = document.getElementById("ContentPlaceHolder1_cblSearchFields_0");
+            if (CheckBox.checked == true) {
+                checkboxitem.checked = false;
+            }
+        }
+
+    </script>
+
+
+    <script type="text/javascript">
+
+        function showOptions() {
+            $('#moreOptions').show();
+            $('#showOptions').hide();
+            $('#hideOptions').show();
+        }
+        function hideOptions() {
+            $('#moreOptions').hide();
+            $('#showOptions').show();
+            $('#hideOptions').hide();
+        }
+
+    </script>
+
+
+
+
+</head>
+<body>
+    <form method="post" action="./articles?page=1&amp;searchcode=fungal&amp;searchfield=keyword" id="form1">
+<div class="aspNetHidden">
+<input type="hidden" name="__EVENTTARGET" id="__EVENTTARGET" value="" />
+<input type="hidden" name="__EVENTARGUMENT" id="__EVENTARGUMENT" value="" />
+<input type="hidden" name="__VIEWSTATE" id="__VIEWSTATE" value="/wEPDwUKLTY3MzAyMzM0NA8WAh4TVmFsaWRhdGVSZXF1ZXN0TW9kZQIBFgJmD2QWBGYPZBYGAg0PFgIeBGhyZWYFJS9jc3MvYm9vdHN0cmFwLm1pbi5jc3M/dj0yMDI2MTAzMDAwMDFkAg4PFgIfAQUrL2Nzcy9ib290c3RyYXAtb3ZlcnJpZGVzLmNzcz92PTIwMjYxMDMwMDAwMWQCEA8WAh8BBSAvY3NzL3N0eWxldHdvLmNzcz92PTIwMjYxMDMwMDAwMWQCAQ9kFgQCCA9kFgYCAw9kFgICAQ8WAh4LXyFJdGVtQ291bnQCFBYoZg9kFhBmDxUCKC9qb3VybmFsL3BhcGVyaW5mb3JtYXRpb24/cGFwZXJpZD0xNDExOTg3UHJvZ3Jlc3MgaW4gRGlhZ25vc2lzIGFuZCBUcmVhdG1lbnQgb2YgRnVuZ2FsIEtlcmF0aXRpc2QCAQ8WAh4Fc3R5bGUFGGNvbG9yOmdyYXk7RGlzcGxheTpOb25lOxYCZg8VAQhBcnRpY2xlc2QCAw8WAh4EVGV4dAXfATxhIGhyZWY9Jy9qb3VybmFsL2FydGljbGVzP3NlYXJjaGNvZGU9SmllamluZytXdSZzZWFyY2hmaWVsZD1hdXRob3JzJnBhZ2U9MScgdGFyZ2V0PSdfYmxhbmsnID5KaWVqaW5nIFd1PC9hPiwgPGEgaHJlZj0nL2pvdXJuYWwvYXJ0aWNsZXM/c2VhcmNoY29kZT1HYW9odWErTGlhbmcmc2VhcmNoZmllbGQ9YXV0aG9ycyZwYWdlPTEnIHRhcmdldD0nX2JsYW5rJyA+R2FvaHVhIExpYW5nPC9hPiBkAgQPFQcnL2pvdXJuYWwvam91cm5hbGFydGljbGVzP2pvdXJuYWxpZD0yNDM1JEpvdXJuYWwgb2YgQmlvc2NpZW5jZXMgYW5kIE1lZGljaW5lcxsvam91cm5hbC9ob21lP2lzc3VlaWQ9MjAzODkLVm9sLjEzIE5vLjMFTWFyY2gCMTMEMjAyNWQCBQ9kFgICAQ8PFgIeC05hdmlnYXRlVXJsBSlodHRwczovL2RvaS5vcmcvMTAuNDIzNiUyRmpibS4yMDI1LjEzMzAxMWQWAmYPFQEXMTAuNDIzNi9qYm0uMjAyNS4xMzMwMTFkAgcPDxYCHwQFAzEzNWRkAgkPDxYCHwQFAzcwN2RkAgsPFgIfAwUNRGlzcGxheTpOb25lOxYCZg8VATsvam91cm5hbC9wYXBlcmNpdGF0aW9uZGV0YWlscz9wYXBlcmlkPTE0MTE5OCZKb3VybmFsSUQ9MjQzNWQCAQ9kFhBmDxUCJy9qb3VybmFsL3BhcGVyaW5mb3JtYXRpb24/cGFwZXJpZD0yODc3OFdTcGVjdHJhbCBmb290cHJpbnQgb2YgPGk+Qm90cnl0aXMgY2luZXJlYTwvaT4sIGEgbm92ZWwgd2F5IGZvciAgZnVuZ2FsIGNoYXJhY3Rlcml6YXRpb25kAgEPFgIfAwUYY29sb3I6Z3JheTtEaXNwbGF5Ok5vbmU7FgJmDxUBCEFydGljbGVzZAIDDxYCHwQF9QE8YSBocmVmPScvam91cm5hbC9hcnRpY2xlcz9zZWFyY2hjb2RlPU1vaGFtZWQrQWJvZWxnaGFyJnNlYXJjaGZpZWxkPWF1dGhvcnMmcGFnZT0xJyB0YXJnZXQ9J19ibGFuaycgPk1vaGFtZWQgQWJvZWxnaGFyPC9hPiwgPGEgaHJlZj0nL2pvdXJuYWwvYXJ0aWNsZXM/c2VhcmNoY29kZT1IYWxhK0FiZGVsK1dhaGFiJnNlYXJjaGZpZWxkPWF1dGhvcnMmcGFnZT0xJyB0YXJnZXQ9J19ibGFuaycgPkhhbGEgQWJkZWwgV2FoYWI8L2E+IGQCBA8VByYvam91cm5hbC9qb3VybmFsYXJ0aWNsZXM/am91cm5hbGlkPTE2NChBZHZhbmNlcyBpbiBCaW9zY2llbmNlIGFuZCBCaW90ZWNobm9sb2d5Gi9qb3VybmFsL2hvbWU/aXNzdWVpZD0yNjk4ClZvbC40IE5vLjMFTWFyY2gCMjAEMjAxM2QCBQ9kFgICAQ8PFgIfBQUoaHR0cHM6Ly9kb2kub3JnLzEwLjQyMzYlMkZhYmIuMjAxMy40MzA1MGQWAmYPFQEWMTAuNDIzNi9hYmIuMjAxMy40MzA1MGQCBw8PFgIfBAUFNSw5MjZkZAIJDw8WAh8EBQU5LDU4M2RkAgsPFgIfAwUPRGlzcGxheTppbmxpbmU7FgJmDxUBOS9qb3VybmFsL3BhcGVyY2l0YXRpb25kZXRhaWxzP3BhcGVyaWQ9Mjg3NzgmSm91cm5hbElEPTE2NGQCAg9kFhBmDxUCJy9qb3VybmFsL3BhcGVyaW5mb3JtYXRpb24/cGFwZXJpZD02NjQwMFBGdW5nYWwgS2VyYXRpdGlzIGFuZCBPY3VsYXIgU3VyZmFjZSBTcXVhbW91cyBOZW9wbGFzaWEgaW4gYSBISVYgUG9zaXRpdmUgUGF0aWVudGQCAQ8WAh8DBRhjb2xvcjpncmF5O0Rpc3BsYXk6Tm9uZTsWAmYPFQEIQXJ0aWNsZXNkAgMPFgIfBAXrATxhIGhyZWY9Jy9qb3VybmFsL2FydGljbGVzP3NlYXJjaGNvZGU9VGhhbnVqYStQcmFkZWVwJnNlYXJjaGZpZWxkPWF1dGhvcnMmcGFnZT0xJyB0YXJnZXQ9J19ibGFuaycgPlRoYW51amEgUHJhZGVlcDwvYT4sIDxhIGhyZWY9Jy9qb3VybmFsL2FydGljbGVzP3NlYXJjaGNvZGU9UmFteWErTWFyYXBwYSZzZWFyY2hmaWVsZD1hdXRob3JzJnBhZ2U9MScgdGFyZ2V0PSdfYmxhbmsnID5SYW15YSBNYXJhcHBhPC9hPiBkAgQPFQcmL2pvdXJuYWwvam91cm5hbGFydGljbGVzP2pvdXJuYWxpZD04MDUdT3BlbiBKb3VybmFsIG9mIE9waHRoYWxtb2xvZ3kaL2pvdXJuYWwvaG9tZT9pc3N1ZWlkPTc5MzcKVm9sLjYgTm8uMgNNYXkCMTIEMjAxNmQCBQ9kFgICAQ8PFgIfBQUqaHR0cHM6Ly9kb2kub3JnLzEwLjQyMzYlMkZvam9waC4yMDE2LjYyMDE1ZBYCZg8VARgxMC40MjM2L29qb3BoLjIwMTYuNjIwMTVkAgcPDxYCHwQFBTIsMzAyZGQCCQ8PFgIfBAUFMyw1ODdkZAILDxYCHwMFDURpc3BsYXk6Tm9uZTsWAmYPFQE5L2pvdXJuYWwvcGFwZXJjaXRhdGlvbmRldGFpbHM/cGFwZXJpZD02NjQwMCZKb3VybmFsSUQ9ODA1ZAIDD2QWEGYPFQIoL2pvdXJuYWwvcGFwZXJpbmZvcm1hdGlvbj9wYXBlcmlkPTEzMDMxNy5BZHZhbmNlcyBpbiBEcnVnIFRyZWF0bWVudCBvZiBGdW5nYWwgS2VyYXRpdGlzZAIBDxYCHwMFGGNvbG9yOmdyYXk7RGlzcGxheTpOb25lOxYCZg8VAQhBcnRpY2xlc2QCAw8WAh8EBd0BPGEgaHJlZj0nL2pvdXJuYWwvYXJ0aWNsZXM/c2VhcmNoY29kZT1YdWVyb25nK1d1JnNlYXJjaGZpZWxkPWF1dGhvcnMmcGFnZT0xJyB0YXJnZXQ9J19ibGFuaycgPlh1ZXJvbmcgV3U8L2E+LCA8YSBocmVmPScvam91cm5hbC9hcnRpY2xlcz9zZWFyY2hjb2RlPUppbmh1YStXYW5nJnNlYXJjaGZpZWxkPWF1dGhvcnMmcGFnZT0xJyB0YXJnZXQ9J19ibGFuaycgPkppbmh1YSBXYW5nPC9hPiBkAgQPFQcmL2pvdXJuYWwvam91cm5hbGFydGljbGVzP2pvdXJuYWxpZD04MDUdT3BlbiBKb3VybmFsIG9mIE9waHRoYWxtb2xvZ3kbL2pvdXJuYWwvaG9tZT9pc3N1ZWlkPTE4ODI4C1ZvbC4xNCBOby4xCERlY2VtYmVyAjI5BDIwMjNkAgUPZBYCAgEPDxYCHwUFK2h0dHBzOi8vZG9pLm9yZy8xMC40MjM2JTJGb2pvcGguMjAyNC4xNDEwMDFkFgJmDxUBGTEwLjQyMzYvb2pvcGguMjAyNC4xNDEwMDFkAgcPDxYCHwQFAzI3NGRkAgkPDxYCHwQFBTEsMTM1ZGQCCw8WAh8DBQ1EaXNwbGF5Ok5vbmU7FgJmDxUBOi9qb3VybmFsL3BhcGVyY2l0YXRpb25kZXRhaWxzP3BhcGVyaWQ9MTMwMzE3JkpvdXJuYWxJRD04MDVkAgQPZBYQZg8VAicvam91cm5hbC9wYXBlcmluZm9ybWF0aW9uP3BhcGVyaWQ9NDk4NTQ4QW4gVW51c3VhbCBQcmVzZW50YXRpb24gb2YgRnVuZ2FsIE1hc3MgaW4gQ29uY2hhIEJ1bGxvc2FkAgEPFgIfAwUYY29sb3I6Z3JheTtEaXNwbGF5Ok5vbmU7FgJmDxUBCEFydGljbGVzZAIDDxYCHwQFrwQ8YSBocmVmPScvam91cm5hbC9hcnRpY2xlcz9zZWFyY2hjb2RlPUdhbmVzaCtLdW1hcitCYWxhc3VicmFtYW5pYW0mc2VhcmNoZmllbGQ9YXV0aG9ycyZwYWdlPTEnIHRhcmdldD0nX2JsYW5rJyA+R2FuZXNoIEt1bWFyIEJhbGFzdWJyYW1hbmlhbTwvYT4sIDxhIGhyZWY9Jy9qb3VybmFsL2FydGljbGVzP3NlYXJjaGNvZGU9UmFtYW5hdGhhbitUaGlydW5hdnVrYXJhc3Umc2VhcmNoZmllbGQ9YXV0aG9ycyZwYWdlPTEnIHRhcmdldD0nX2JsYW5rJyA+UmFtYW5hdGhhbiBUaGlydW5hdnVrYXJhc3U8L2E+LCA8YSBocmVmPScvam91cm5hbC9hcnRpY2xlcz9zZWFyY2hjb2RlPVJhbWVzaCtCYWJ1K0thbHlhbmFzdW5kYXJhbSZzZWFyY2hmaWVsZD1hdXRob3JzJnBhZ2U9MScgdGFyZ2V0PSdfYmxhbmsnID5SYW1lc2ggQmFidSBLYWx5YW5hc3VuZGFyYW08L2E+LCA8YSBocmVmPScvam91cm5hbC9hcnRpY2xlcz9zZWFyY2hjb2RlPUdpdGFuamFsaStOYXJlbmRyYW4mc2VhcmNoZmllbGQ9YXV0aG9ycyZwYWdlPTEnIHRhcmdldD0nX2JsYW5rJyA+R2l0YW5qYWxpIE5hcmVuZHJhbjwvYT4gZAIEDxUHJy9qb3VybmFsL2pvdXJuYWxhcnRpY2xlcz9qb3VybmFsaWQ9MTQ3N0NJbnRlcm5hdGlvbmFsIEpvdXJuYWwgb2YgT3RvbGFyeW5nb2xvZ3kgYW5kIEhlYWQgJmFtcDsgTmVjayBTdXJnZXJ5Gi9qb3VybmFsL2hvbWU/aXNzdWVpZD01MzkzClZvbC4zIE5vLjUJU2VwdGVtYmVyAjE4BDIwMTRkAgUPZBYCAgEPDxYCHwUFK2h0dHBzOi8vZG9pLm9yZy8xMC40MjM2JTJGaWpvaG5zLjIwMTQuMzUwNDhkFgJmDxUBGTEwLjQyMzYvaWpvaG5zLjIwMTQuMzUwNDhkAgcPDxYCHwQFBTQsNjA3ZGQCCQ8PFgIfBAUFNiw0NjBkZAILDxYCHwMFD0Rpc3BsYXk6aW5saW5lOxYCZg8VATovam91cm5hbC9wYXBlcmNpdGF0aW9uZGV0YWlscz9wYXBlcmlkPTQ5ODU0JkpvdXJuYWxJRD0xNDc3ZAIFD2QWEGYPFQInL2pvdXJuYWwvcGFwZXJpbmZvcm1hdGlvbj9wYXBlcmlkPTg3MDg5VUVuZG9zY29waWMgU3VyZ2ljYWwgUHJvY2VkdXJlcyBmb3IgRnVuZ2FsIE1heGlsbGFyeSBTaW51c2l0aXM6IEhvdyB0byBEbyBJdCwgYSBSZXZpZXdkAgEPFgIfAwUYY29sb3I6Z3JheTtEaXNwbGF5Ok5vbmU7FgJmDxUBCEFydGljbGVzZAIDDxYCHwQFgwE8YSBocmVmPScvam91cm5hbC9hcnRpY2xlcz9zZWFyY2hjb2RlPU1vdG9oaXJvK1Nhd2F0c3ViYXNoaSZzZWFyY2hmaWVsZD1hdXRob3JzJnBhZ2U9MScgdGFyZ2V0PSdfYmxhbmsnID5Nb3RvaGlybyBTYXdhdHN1YmFzaGk8L2E+IGQCBA8VBycvam91cm5hbC9qb3VybmFsYXJ0aWNsZXM/am91cm5hbGlkPTE0NzdDSW50ZXJuYXRpb25hbCBKb3VybmFsIG9mIE90b2xhcnluZ29sb2d5IGFuZCBIZWFkICZhbXA7IE5lY2sgU3VyZ2VyeRsvam91cm5hbC9ob21lP2lzc3VlaWQ9MTEzNzUKVm9sLjcgTm8uNQlTZXB0ZW1iZXIBMwQyMDE4ZAIFD2QWAgIBDw8WAh8FBStodHRwczovL2RvaS5vcmcvMTAuNDIzNiUyRmlqb2hucy4yMDE4Ljc1MDI5ZBYCZg8VARkxMC40MjM2L2lqb2hucy4yMDE4Ljc1MDI5ZAIHDw8WAh8EBQUxLDk3OWRkAgkPDxYCHwQFBTksMjMyZGQCCw8WAh8DBQ9EaXNwbGF5OmlubGluZTsWAmYPFQE6L2pvdXJuYWwvcGFwZXJjaXRhdGlvbmRldGFpbHM/cGFwZXJpZD04NzA4OSZKb3VybmFsSUQ9MTQ3N2QCBg9kFhBmDxUCJy9qb3VybmFsL3BhcGVyaW5mb3JtYXRpb24/cGFwZXJpZD0xNjg2M0tJZGVudGlmaWNhdGlvbiBvZiBGdW5nYWwgQ29tbXVuaXRpZXMgaW4gUHJvZHVjaW5nIENvbXBvc3QgYnkgV2luZHJvdyBNZXRob2RkAgEPFgIfAwUYY29sb3I6Z3JheTtEaXNwbGF5Ok5vbmU7FgJmDxUBCEFydGljbGVzZAIDDxYCHwQF8QY8YSBocmVmPScvam91cm5hbC9hcnRpY2xlcz9zZWFyY2hjb2RlPVJvdWh1bGxhaCtEZWhnaGFuaSZzZWFyY2hmaWVsZD1hdXRob3JzJnBhZ2U9MScgdGFyZ2V0PSdfYmxhbmsnID5Sb3VodWxsYWggRGVoZ2hhbmk8L2E+LCA8YSBocmVmPScvam91cm5hbC9hcnRpY2xlcz9zZWFyY2hjb2RlPU1vaGFtbWFkK0FsaStBc2FkaSZzZWFyY2hmaWVsZD1hdXRob3JzJnBhZ2U9MScgdGFyZ2V0PSdfYmxhbmsnID5Nb2hhbW1hZCBBbGkgQXNhZGk8L2E+LCA8YSBocmVmPScvam91cm5hbC9hcnRpY2xlcz9zZWFyY2hjb2RlPUVzbWFpbCtDaGFya2hsb28mc2VhcmNoZmllbGQ9YXV0aG9ycyZwYWdlPTEnIHRhcmdldD0nX2JsYW5rJyA+RXNtYWlsIENoYXJraGxvbzwvYT4sIDxhIGhyZWY9Jy9qb3VybmFsL2FydGljbGVzP3NlYXJjaGNvZGU9R2hvbGFtcmV6YStNb3N0YWZhaWUmc2VhcmNoZmllbGQ9YXV0aG9ycyZwYWdlPTEnIHRhcmdldD0nX2JsYW5rJyA+R2hvbGFtcmV6YSBNb3N0YWZhaWU8L2E+LCA8YSBocmVmPScvam91cm5hbC9hcnRpY2xlcz9zZWFyY2hjb2RlPU1vaG1vdWQrU2FmZmFyaSZzZWFyY2hmaWVsZD1hdXRob3JzJnBhZ2U9MScgdGFyZ2V0PSdfYmxhbmsnID5Nb2htb3VkIFNhZmZhcmk8L2E+LCA8YSBocmVmPScvam91cm5hbC9hcnRpY2xlcz9zZWFyY2hjb2RlPUdob2xhbStBYmJhcytNb3VzYXZpJnNlYXJjaGZpZWxkPWF1dGhvcnMmcGFnZT0xJyB0YXJnZXQ9J19ibGFuaycgPkdob2xhbSBBYmJhcyBNb3VzYXZpPC9hPiwgPGEgaHJlZj0nL2pvdXJuYWwvYXJ0aWNsZXM/c2VhcmNoY29kZT1Nb2hhbW1hZCtQb3VyYmFiYWVpJnNlYXJjaGZpZWxkPWF1dGhvcnMmcGFnZT0xJyB0YXJnZXQ9J19ibGFuaycgPk1vaGFtbWFkIFBvdXJiYWJhZWk8L2E+IGQCBA8VByYvam91cm5hbC9qb3VybmFsYXJ0aWNsZXM/am91cm5hbGlkPTE0NCNKb3VybmFsIG9mIEVudmlyb25tZW50YWwgUHJvdGVjdGlvbhovam91cm5hbC9ob21lP2lzc3VlaWQ9MTM1NgpWb2wuMyBOby4xB0phbnVhcnkBNQQyMDEyZAIFD2QWAgIBDw8WAh8FBShodHRwczovL2RvaS5vcmcvMTAuNDIzNiUyRmplcC4yMDEyLjMxMDA4ZBYCZg8VARYxMC40MjM2L2plcC4yMDEyLjMxMDA4ZAIHDw8WAh8EBQU3LDgwNWRkAgkPDxYCHwQFBjEzLDE5NWRkAgsPFgIfAwUPRGlzcGxheTppbmxpbmU7FgJmDxUBOS9qb3VybmFsL3BhcGVyY2l0YXRpb25kZXRhaWxzP3BhcGVyaWQ9MTY4NjMmSm91cm5hbElEPTE0NGQCBw9kFhBmDxUCJy9qb3VybmFsL3BhcGVyaW5mb3JtYXRpb24/cGFwZXJpZD00MzI0MzhPdmVydmlldyBvbiB0aGUgRnVuZ2FsIE1ldGFib2xpdGVzIEludm9sdmVkIGluIE15Y29wYXRoeWQCAQ8WAh8DBRhjb2xvcjpncmF5O0Rpc3BsYXk6Tm9uZTsWAmYPFQEGUmV2aWV3ZAIDDxYCHwQFhQE8YSBocmVmPScvam91cm5hbC9hcnRpY2xlcz9zZWFyY2hjb2RlPUFiZHVsa2F3aStBbGkrQWwtRmFraWgmc2VhcmNoZmllbGQ9YXV0aG9ycyZwYWdlPTEnIHRhcmdldD0nX2JsYW5rJyA+QWJkdWxrYXdpIEFsaSBBbC1GYWtpaDwvYT4gZAIEDxUHJi9qb3VybmFsL2pvdXJuYWxhcnRpY2xlcz9qb3VybmFsaWQ9OTk5JE9wZW4gSm91cm5hbCBvZiBNZWRpY2FsIE1pY3JvYmlvbG9neRovam91cm5hbC9ob21lP2lzc3VlaWQ9NDQyMApWb2wuNCBOby4xCEZlYnJ1YXJ5AjI2BDIwMTRkAgUPZBYCAgEPDxYCHwUFKWh0dHBzOi8vZG9pLm9yZy8xMC40MjM2JTJGb2ptbS4yMDE0LjQxMDA2ZBYCZg8VARcxMC40MjM2L29qbW0uMjAxNC40MTAwNmQCBw8PFgIfBAUFNyw4MjZkZAIJDw8WAh8EBQYxMywyMTFkZAILDxYCHwMFD0Rpc3BsYXk6aW5saW5lOxYCZg8VATkvam91cm5hbC9wYXBlcmNpdGF0aW9uZGV0YWlscz9wYXBlcmlkPTQzMjQzJkpvdXJuYWxJRD05OTlkAggPZBYQZg8VAicvam91cm5hbC9wYXBlcmluZm9ybWF0aW9uP3BhcGVyaWQ9ODI5OTFsU3ludGhlc2lzIGFuZCBBbnRpZnVuZ2FsIEFjdGl2aXR5IG9mIFNvbWUgTmV3IEZsdW9yaW5lLVN1YnN0aXR1dGVkIDQtVGhpYXpvbGlkaW5vbmUgQmVhcmluZyAxLDIsNC1Ucmlhemlub25lZAIBDxYCHwMFGGNvbG9yOmdyYXk7RGlzcGxheTpOb25lOxYCZg8VAQhBcnRpY2xlc2QCAw8WAh8EBXM8YSBocmVmPScvam91cm5hbC9hcnRpY2xlcz9zZWFyY2hjb2RlPUxheWxhK0EuK1RhaWImc2VhcmNoZmllbGQ9YXV0aG9ycyZwYWdlPTEnIHRhcmdldD0nX2JsYW5rJyA+TGF5bGEgQS4gVGFpYjwvYT4gZAIEDxUHJi9qb3VybmFsL2pvdXJuYWxhcnRpY2xlcz9qb3VybmFsaWQ9NTI3KkludGVybmF0aW9uYWwgSm91cm5hbCBvZiBPcmdhbmljIENoZW1pc3RyeRsvam91cm5hbC9ob21lP2lzc3VlaWQ9MTA1MjkKVm9sLjggTm8uMQVNYXJjaAIxNAQyMDE4ZAIFD2QWAgIBDw8WAh8FBSlodHRwczovL2RvaS5vcmcvMTAuNDIzNiUyRmlqb2MuMjAxOC44MTAxMmQWAmYPFQEXMTAuNDIzNi9pam9jLjIwMTguODEwMTJkAgcPDxYCHwQFBTEsNTQ0ZGQCCQ8PFgIfBAUFMyw5ODhkZAILDxYCHwMFD0Rpc3BsYXk6aW5saW5lOxYCZg8VATkvam91cm5hbC9wYXBlcmNpdGF0aW9uZGV0YWlscz9wYXBlcmlkPTgyOTkxJkpvdXJuYWxJRD01MjdkAgkPZBYQZg8VAicvam91cm5hbC9wYXBlcmluZm9ybWF0aW9uP3BhcGVyaWQ9OTk1MjZLVW5pbGF0ZXJhbCBGcm9udGFsIFNpbnVzIEFzcGVyZ2lsbG9zaXM6IEEgQ2FzZSBSZXBvcnQgYW5kIFJldmlldyBMaXRlcmF0dXJlZAIBDxYCHwMFGGNvbG9yOmdyYXk7RGlzcGxheTpOb25lOxYCZg8VAQhBcnRpY2xlc2QCAw8WAh8EBesIPGEgaHJlZj0nL2pvdXJuYWwvYXJ0aWNsZXM/c2VhcmNoY29kZT1ZYW5uaWNrK0NhbnRvbitLZXNzZWx5JnNlYXJjaGZpZWxkPWF1dGhvcnMmcGFnZT0xJyB0YXJnZXQ9J19ibGFuaycgPllhbm5pY2sgQ2FudG9uIEtlc3NlbHk8L2E+LCA8YSBocmVmPScvam91cm5hbC9hcnRpY2xlcz9zZWFyY2hjb2RlPUZlbGljaWVuK0cuK1RvdWRqaW5nYXImc2VhcmNoZmllbGQ9YXV0aG9ycyZwYWdlPTEnIHRhcmdldD0nX2JsYW5rJyA+RmVsaWNpZW4gRy4gVG91ZGppbmdhcjwvYT4sIDxhIGhyZWY9Jy9qb3VybmFsL2FydGljbGVzP3NlYXJjaGNvZGU9TG9vYiVjMyVhOStSZWdpcytNd2FiYW55b2wmc2VhcmNoZmllbGQ9YXV0aG9ycyZwYWdlPTEnIHRhcmdldD0nX2JsYW5rJyA+TG9vYsOpIFJlZ2lzIE13YWJhbnlvbDwvYT4sIDxhIGhyZWY9Jy9qb3VybmFsL2FydGljbGVzP3NlYXJjaGNvZGU9TWFoYW1hdCtBbGkrQm9sdGkmc2VhcmNoZmllbGQ9YXV0aG9ycyZwYWdlPTEnIHRhcmdldD0nX2JsYW5rJyA+TWFoYW1hdCBBbGkgQm9sdGk8L2E+LCA8YSBocmVmPScvam91cm5hbC9hcnRpY2xlcz9zZWFyY2hjb2RlPUFib3ViYWthcitBb3VhbWkmc2VhcmNoZmllbGQ9YXV0aG9ycyZwYWdlPTEnIHRhcmdldD0nX2JsYW5rJyA+QWJvdWJha2FyIEFvdWFtaTwvYT4sIDxhIGhyZWY9Jy9qb3VybmFsL2FydGljbGVzP3NlYXJjaGNvZGU9S2FkZXIrTmRpYXllJnNlYXJjaGZpZWxkPWF1dGhvcnMmcGFnZT0xJyB0YXJnZXQ9J19ibGFuaycgPkthZGVyIE5kaWF5ZTwvYT4sIDxhIGhyZWY9Jy9qb3VybmFsL2FydGljbGVzP3NlYXJjaGNvZGU9T2xpdmllcitPdWFtYmkmc2VhcmNoZmllbGQ9YXV0aG9ycyZwYWdlPTEnIHRhcmdldD0nX2JsYW5rJyA+T2xpdmllciBPdWFtYmk8L2E+LCA8YSBocmVmPScvam91cm5hbC9hcnRpY2xlcz9zZWFyY2hjb2RlPVl1c3JhK0Fib3VsYmFjaGFyK0FsaSZzZWFyY2hmaWVsZD1hdXRob3JzJnBhZ2U9MScgdGFyZ2V0PSdfYmxhbmsnID5ZdXNyYSBBYm91bGJhY2hhciBBbGk8L2E+LCA8YSBocmVmPScvam91cm5hbC9hcnRpY2xlcz9zZWFyY2hjb2RlPU1vbWFyK0NvZGUrQmEmc2VhcmNoZmllbGQ9YXV0aG9ycyZwYWdlPTEnIHRhcmdldD0nX2JsYW5rJyA+TW9tYXIgQ29kZSBCYTwvYT4gZAIEDxUHJi9qb3VybmFsL2pvdXJuYWxhcnRpY2xlcz9qb3VybmFsaWQ9NjE1HVdvcmxkIEpvdXJuYWwgb2YgTmV1cm9zY2llbmNlGy9qb3VybmFsL2hvbWU/aXNzdWVpZD0xMzc5MwtWb2wuMTAgTm8uMgVBcHJpbAIxNQQyMDIwZAIFD2QWAgIBDw8WAh8FBSpodHRwczovL2RvaS5vcmcvMTAuNDIzNiUyRndqbnMuMjAyMC4xMDIwMTFkFgJmDxUBGDEwLjQyMzYvd2pucy4yMDIwLjEwMjAxMWQCBw8PFgIfBAUDODAzZGQCCQ8PFgIfBAUFMiw0NDRkZAILDxYCHwMFDURpc3BsYXk6Tm9uZTsWAmYPFQE5L2pvdXJuYWwvcGFwZXJjaXRhdGlvbmRldGFpbHM/cGFwZXJpZD05OTUyNiZKb3VybmFsSUQ9NjE1ZAIKD2QWEGYPFQIoL2pvdXJuYWwvcGFwZXJpbmZvcm1hdGlvbj9wYXBlcmlkPTEwNzU1NlNQYXRob2xvZ2ljYWwgUm9sZSBvZiBGdW5nYWwgQmlvZmlsbXMgaW4gRnVuZ2FsIFJoaW5vc2ludXNpdGlzOiBBIENhc2UtQ29udHJvbCBTdHVkeWQCAQ8WAh8DBRhjb2xvcjpncmF5O0Rpc3BsYXk6Tm9uZTsWAmYPFQEIQXJ0aWNsZXNkAgMPFgIfBAXJAzxhIGhyZWY9Jy9qb3VybmFsL2FydGljbGVzP3NlYXJjaGNvZGU9V2FsZWVkK0YuK0V6emF0JnNlYXJjaGZpZWxkPWF1dGhvcnMmcGFnZT0xJyB0YXJnZXQ9J19ibGFuaycgPldhbGVlZCBGLiBFenphdDwvYT4sIDxhIGhyZWY9Jy9qb3VybmFsL2FydGljbGVzP3NlYXJjaGNvZGU9QW5hcytBc2tvdXJhJnNlYXJjaGZpZWxkPWF1dGhvcnMmcGFnZT0xJyB0YXJnZXQ9J19ibGFuaycgPkFuYXMgQXNrb3VyYTwvYT4sIDxhIGhyZWY9Jy9qb3VybmFsL2FydGljbGVzP3NlYXJjaGNvZGU9SGVzaGFtK0ZhbGFoJnNlYXJjaGZpZWxkPWF1dGhvcnMmcGFnZT0xJyB0YXJnZXQ9J19ibGFuaycgPkhlc2hhbSBGYWxhaDwvYT4sIDxhIGhyZWY9Jy9qb3VybmFsL2FydGljbGVzP3NlYXJjaGNvZGU9QWhtZWQrTmVnbSZzZWFyY2hmaWVsZD1hdXRob3JzJnBhZ2U9MScgdGFyZ2V0PSdfYmxhbmsnID5BaG1lZCBOZWdtPC9hPiBkAgQPFQcnL2pvdXJuYWwvam91cm5hbGFydGljbGVzP2pvdXJuYWxpZD0xNDc3Q0ludGVybmF0aW9uYWwgSm91cm5hbCBvZiBPdG9sYXJ5bmdvbG9neSBhbmQgSGVhZCAmYW1wOyBOZWNrIFN1cmdlcnkbL2pvdXJuYWwvaG9tZT9pc3N1ZWlkPTE1MDE2C1ZvbC4xMCBOby4yBU1hcmNoATQEMjAyMWQCBQ9kFgICAQ8PFgIfBQUsaHR0cHM6Ly9kb2kub3JnLzEwLjQyMzYlMkZpam9obnMuMjAyMS4xMDIwMDhkFgJmDxUBGjEwLjQyMzYvaWpvaG5zLjIwMjEuMTAyMDA4ZAIHDw8WAh8EBQM2ODZkZAIJDw8WAh8EBQUxLDc4OGRkAgsPFgIfAwUPRGlzcGxheTppbmxpbmU7FgJmDxUBOy9qb3VybmFsL3BhcGVyY2l0YXRpb25kZXRhaWxzP3BhcGVyaWQ9MTA3NTU2JkpvdXJuYWxJRD0xNDc3ZAILD2QWEGYPFQIoL2pvdXJuYWwvcGFwZXJpbmZvcm1hdGlvbj9wYXBlcmlkPTEzODQyOWlBIENhc2Ugb2YgUHNvcmlhc2lzIFNlY29uZGFyeSB0byBUaW5lYSBDb3Jwb3JpcyBUcmVhdGVkIHdpdGggU2t1Y2xpenVtYWIgYW5kIFJldmlldyBvZiBSZWxhdGVkIExpdGVyYXR1cmVkAgEPFgIfAwUYY29sb3I6Z3JheTtEaXNwbGF5Ok5vbmU7FgJmDxUBCEFydGljbGVzZAIDDxYCHwQFmwU8YSBocmVmPScvam91cm5hbC9hcnRpY2xlcz9zZWFyY2hjb2RlPVFpbmdsaStab3Umc2VhcmNoZmllbGQ9YXV0aG9ycyZwYWdlPTEnIHRhcmdldD0nX2JsYW5rJyA+UWluZ2xpIFpvdTwvYT4sIDxhIGhyZWY9Jy9qb3VybmFsL2FydGljbGVzP3NlYXJjaGNvZGU9WmhvdStZYW4mc2VhcmNoZmllbGQ9YXV0aG9ycyZwYWdlPTEnIHRhcmdldD0nX2JsYW5rJyA+WmhvdSBZYW48L2E+LCA8YSBocmVmPScvam91cm5hbC9hcnRpY2xlcz9zZWFyY2hjb2RlPVNodXhpYW4rU2hhbmcmc2VhcmNoZmllbGQ9YXV0aG9ycyZwYWdlPTEnIHRhcmdldD0nX2JsYW5rJyA+U2h1eGlhbiBTaGFuZzwvYT4sIDxhIGhyZWY9Jy9qb3VybmFsL2FydGljbGVzP3NlYXJjaGNvZGU9WGlhb2xhbitGZW5nJnNlYXJjaGZpZWxkPWF1dGhvcnMmcGFnZT0xJyB0YXJnZXQ9J19ibGFuaycgPlhpYW9sYW4gRmVuZzwvYT4sIDxhIGhyZWY9Jy9qb3VybmFsL2FydGljbGVzP3NlYXJjaGNvZGU9UGluZytYaWEmc2VhcmNoZmllbGQ9YXV0aG9ycyZwYWdlPTEnIHRhcmdldD0nX2JsYW5rJyA+UGluZyBYaWE8L2E+LCA8YSBocmVmPScvam91cm5hbC9hcnRpY2xlcz9zZWFyY2hjb2RlPVhpYW95b25nK1pob3Umc2VhcmNoZmllbGQ9YXV0aG9ycyZwYWdlPTEnIHRhcmdldD0nX2JsYW5rJyA+WGlhb3lvbmcgWmhvdTwvYT4gZAIEDxUHJy9qb3VybmFsL2pvdXJuYWxhcnRpY2xlcz9qb3VybmFsaWQ9MjAzMyFDYXNlIFJlcG9ydHMgaW4gQ2xpbmljYWwgTWVkaWNpbmUbL2pvdXJuYWwvaG9tZT9pc3N1ZWlkPTIwMDc4DFZvbC4xMyBOby4xMghEZWNlbWJlcgIyNQQyMDI0ZAIFD2QWAgIBDw8WAh8FBStodHRwczovL2RvaS5vcmcvMTAuNDIzNiUyRmNyY20uMjAyNC4xMzEyMDcwZBYCZg8VARkxMC40MjM2L2NyY20uMjAyNC4xMzEyMDcwZAIHDw8WAh8EBQMxNDFkZAIJDw8WAh8EBQUxLDA2MmRkAgsPFgIfAwUNRGlzcGxheTpOb25lOxYCZg8VATsvam91cm5hbC9wYXBlcmNpdGF0aW9uZGV0YWlscz9wYXBlcmlkPTEzODQyOSZKb3VybmFsSUQ9MjAzM2QCDA9kFhBmDxUCJi9qb3VybmFsL3BhcGVyaW5mb3JtYXRpb24/cGFwZXJpZD00MzM2LFBvbHl1cmV0aGFuZSBhcyBzdWJzdHJhdGUgZm9yIGZ1bmdhbCBzdHJhaW5zZAIBDxYCHwMFGGNvbG9yOmdyYXk7RGlzcGxheTpOb25lOxYCZg8VAQhBcnRpY2xlc2QCAw8WAh8EBa8FPGEgaHJlZj0nL2pvdXJuYWwvYXJ0aWNsZXM/c2VhcmNoY29kZT1BcmFjZWxpK0xvcmVkby1UcmV2aSVjMyViMW8mc2VhcmNoZmllbGQ9YXV0aG9ycyZwYWdlPTEnIHRhcmdldD0nX2JsYW5rJyA+QXJhY2VsaSBMb3JlZG8tVHJldmnDsW88L2E+LCA8YSBocmVmPScvam91cm5hbC9hcnRpY2xlcz9zZWFyY2hjb2RlPUdpbGJlcnRvK0dhcmMlYzMlYWRhJnNlYXJjaGZpZWxkPWF1dGhvcnMmcGFnZT0xJyB0YXJnZXQ9J19ibGFuaycgPkdpbGJlcnRvIEdhcmPDrWE8L2E+LCA8YSBocmVmPScvam91cm5hbC9hcnRpY2xlcz9zZWFyY2hjb2RlPUFicmFoYW0rVmVsYXNjby1UJWMzJWE5bGxleiZzZWFyY2hmaWVsZD1hdXRob3JzJnBhZ2U9MScgdGFyZ2V0PSdfYmxhbmsnID5BYnJhaGFtIFZlbGFzY28tVMOpbGxlejwvYT4sIDxhIGhyZWY9Jy9qb3VybmFsL2FydGljbGVzP3NlYXJjaGNvZGU9UmElYzMlYmFsK1JvZHIlYzMlYWRndWV6LUhlcnJlcmEmc2VhcmNoZmllbGQ9YXV0aG9ycyZwYWdlPTEnIHRhcmdldD0nX2JsYW5rJyA+UmHDumwgUm9kcsOtZ3Vlei1IZXJyZXJhPC9hPiwgPGEgaHJlZj0nL2pvdXJuYWwvYXJ0aWNsZXM/c2VhcmNoY29kZT1DcmlzdCVjMyViM2JhbCtOLitBZ3VpbGFyJnNlYXJjaGZpZWxkPWF1dGhvcnMmcGFnZT0xJyB0YXJnZXQ9J19ibGFuaycgPkNyaXN0w7NiYWwgTi4gQWd1aWxhcjwvYT4gZAIEDxUHJi9qb3VybmFsL2pvdXJuYWxhcnRpY2xlcz9qb3VybmFsaWQ9MTY0KEFkdmFuY2VzIGluIEJpb3NjaWVuY2UgYW5kIEJpb3RlY2hub2xvZ3kZL2pvdXJuYWwvaG9tZT9pc3N1ZWlkPTY3OQpWb2wuMiBOby4yBU1hcmNoAjE4BDIwMTFkAgUPZBYCAgEPDxYCHwUFKGh0dHBzOi8vZG9pLm9yZy8xMC40MjM2JTJGYWJiLjIwMTEuMjIwMDlkFgJmDxUBFjEwLjQyMzYvYWJiLjIwMTEuMjIwMDlkAgcPDxYCHwQFBTksNjM4ZGQCCQ8PFgIfBAUGMjAsMzA0ZGQCCw8WAh8DBQ9EaXNwbGF5OmlubGluZTsWAmYPFQE4L2pvdXJuYWwvcGFwZXJjaXRhdGlvbmRldGFpbHM/cGFwZXJpZD00MzM2JkpvdXJuYWxJRD0xNjRkAg0PZBYQZg8VAicvam91cm5hbC9wYXBlcmluZm9ybWF0aW9uP3BhcGVyaWQ9NDA1ODRGUHVsbW9uYXJ5IGNyeXB0b2NvY2Nvc2lzIGluIGFuIGltbXVub2NvbXBldGVudCBwYXRpZW504oCUQSBjYXNlIHJlcG9ydGQCAQ8WAh8DBRhjb2xvcjpncmF5O0Rpc3BsYXk6Tm9uZTsWAmYPFQEIQXJ0aWNsZXNkAgMPFgIfBAXVAzxhIGhyZWY9Jy9qb3VybmFsL2FydGljbGVzP3NlYXJjaGNvZGU9RmVybmFuZG8rTW9yYmVjayZzZWFyY2hmaWVsZD1hdXRob3JzJnBhZ2U9MScgdGFyZ2V0PSdfYmxhbmsnID5GZXJuYW5kbyBNb3JiZWNrPC9hPiwgPGEgaHJlZj0nL2pvdXJuYWwvYXJ0aWNsZXM/c2VhcmNoY29kZT1SYWZhZWwrRnJhbmNvJnNlYXJjaGZpZWxkPWF1dGhvcnMmcGFnZT0xJyB0YXJnZXQ9J19ibGFuaycgPlJhZmFlbCBGcmFuY288L2E+LCA8YSBocmVmPScvam91cm5hbC9hcnRpY2xlcz9zZWFyY2hjb2RlPVNlcmdpbytGdXJsYW4mc2VhcmNoZmllbGQ9YXV0aG9ycyZwYWdlPTEnIHRhcmdldD0nX2JsYW5rJyA+U2VyZ2lvIEZ1cmxhbjwvYT4sIDxhIGhyZWY9Jy9qb3VybmFsL2FydGljbGVzP3NlYXJjaGNvZGU9TWFyY29zK0R1YXJ0ZSZzZWFyY2hmaWVsZD1hdXRob3JzJnBhZ2U9MScgdGFyZ2V0PSdfYmxhbmsnID5NYXJjb3MgRHVhcnRlPC9hPiBkAgQPFQcnL2pvdXJuYWwvam91cm5hbGFydGljbGVzP2pvdXJuYWxpZD0yMDMzIUNhc2UgUmVwb3J0cyBpbiBDbGluaWNhbCBNZWRpY2luZRovam91cm5hbC9ob21lP2lzc3VlaWQ9NDA4MQpWb2wuMiBOby45CERlY2VtYmVyATkEMjAxM2QCBQ9kFgICAQ8PFgIfBQUpaHR0cHM6Ly9kb2kub3JnLzEwLjQyMzYlMkZjcmNtLjIwMTMuMjkxMzBkFgJmDxUBFzEwLjQyMzYvY3JjbS4yMDEzLjI5MTMwZAIHDw8WAh8EBQUzLDk3OWRkAgkPDxYCHwQFBTcsMDQxZGQCCw8WAh8DBQ1EaXNwbGF5Ok5vbmU7FgJmDxUBOi9qb3VybmFsL3BhcGVyY2l0YXRpb25kZXRhaWxzP3BhcGVyaWQ9NDA1ODQmSm91cm5hbElEPTIwMzNkAg4PZBYQZg8VAicvam91cm5hbC9wYXBlcmluZm9ybWF0aW9uP3BhcGVyaWQ9NDIwMzZCTmFzYWwgUmhpbm9zcG9yaWRpb3NpcyBpbiBhIE5pZ2VyaWFuIENoaWxkOiBBIFJhcmUgQ2xpbmljYWwgRW50aXR5ZAIBDxYCHwMFGGNvbG9yOmdyYXk7RGlzcGxheTpOb25lOxYCZg8VAQhBcnRpY2xlc2QCAw8WAh8EBfcBPGEgaHJlZj0nL2pvdXJuYWwvYXJ0aWNsZXM/c2VhcmNoY29kZT1EYW5pZWwrQWxpeXUmc2VhcmNoZmllbGQ9YXV0aG9ycyZwYWdlPTEnIHRhcmdldD0nX2JsYW5rJyA+RGFuaWVsIEFsaXl1PC9hPiwgPGEgaHJlZj0nL2pvdXJuYWwvYXJ0aWNsZXM/c2VhcmNoY29kZT1TYWRpa2t1K01hbGxhbWkrU2FoYWJpJnNlYXJjaGZpZWxkPWF1dGhvcnMmcGFnZT0xJyB0YXJnZXQ9J19ibGFuaycgPlNhZGlra3UgTWFsbGFtaSBTYWhhYmk8L2E+IGQCBA8VBycvam91cm5hbC9qb3VybmFsYXJ0aWNsZXM/am91cm5hbGlkPTE0NzdDSW50ZXJuYXRpb25hbCBKb3VybmFsIG9mIE90b2xhcnluZ29sb2d5IGFuZCBIZWFkICZhbXA7IE5lY2sgU3VyZ2VyeRovam91cm5hbC9ob21lP2lzc3VlaWQ9NDIzOApWb2wuMyBOby4xB0phbnVhcnkCMTYEMjAxNGQCBQ9kFgICAQ8PFgIfBQUraHR0cHM6Ly9kb2kub3JnLzEwLjQyMzYlMkZpam9obnMuMjAxNC4zMTAxMWQWAmYPFQEZMTAuNDIzNi9pam9obnMuMjAxNC4zMTAxMWQCBw8PFgIfBAUFNCw1MzRkZAIJDw8WAh8EBQU2LDk5NWRkAgsPFgIfAwUPRGlzcGxheTppbmxpbmU7FgJmDxUBOi9qb3VybmFsL3BhcGVyY2l0YXRpb25kZXRhaWxzP3BhcGVyaWQ9NDIwMzYmSm91cm5hbElEPTE0NzdkAg8PZBYQZg8VAicvam91cm5hbC9wYXBlcmluZm9ybWF0aW9uP3BhcGVyaWQ9OTIxMTZuSW50cmFjcmFuaWFsIEZ1bmdhbCBJbmZlY3Rpb25zOiBPdmVydmlldyBmcm9tIFR3byBMYXJnZSBUZXJ0aWFyeSBIb3NwaXRhbCBpbiBVcHBlciBFZ3lwdCBhbmQgTGl0ZXJhdHVyZSBSZXZpZXdkAgEPFgIfAwUYY29sb3I6Z3JheTtEaXNwbGF5Ok5vbmU7FgJmDxUBCEFydGljbGVzZAIDDxYCHwQF/wE8YSBocmVmPScvam91cm5hbC9hcnRpY2xlcz9zZWFyY2hjb2RlPU1vaGFtZWQrS2hhbGxhZiZzZWFyY2hmaWVsZD1hdXRob3JzJnBhZ2U9MScgdGFyZ2V0PSdfYmxhbmsnID5Nb2hhbWVkIEtoYWxsYWY8L2E+LCA8YSBocmVmPScvam91cm5hbC9hcnRpY2xlcz9zZWFyY2hjb2RlPUFiZGluK0toYWlyLUFsbGFoK0thc2ltJnNlYXJjaGZpZWxkPWF1dGhvcnMmcGFnZT0xJyB0YXJnZXQ9J19ibGFuaycgPkFiZGluIEtoYWlyLUFsbGFoIEthc2ltPC9hPiBkAgQPFQcmL2pvdXJuYWwvam91cm5hbGFydGljbGVzP2pvdXJuYWxpZD04MjIjT3BlbiBKb3VybmFsIG9mIE1vZGVybiBOZXVyb3N1cmdlcnkbL2pvdXJuYWwvaG9tZT9pc3N1ZWlkPTEyMjQ4ClZvbC45IE5vLjIFQXByaWwCMjgEMjAxOWQCBQ9kFgICAQ8PFgIfBQUpaHR0cHM6Ly9kb2kub3JnLzEwLjQyMzYlMkZvam1uLjIwMTkuOTIwMThkFgJmDxUBFzEwLjQyMzYvb2ptbi4yMDE5LjkyMDE4ZAIHDw8WAh8EBQM4MDZkZAIJDw8WAh8EBQUyLDU1OWRkAgsPFgIfAwUPRGlzcGxheTppbmxpbmU7FgJmDxUBOS9qb3VybmFsL3BhcGVyY2l0YXRpb25kZXRhaWxzP3BhcGVyaWQ9OTIxMTYmSm91cm5hbElEPTgyMmQCEA9kFhBmDxUCKC9qb3VybmFsL3BhcGVyaW5mb3JtYXRpb24/cGFwZXJpZD0xMDYwNDNIRnVuZ2FsIFJlbWFpbnMgZnJvbSB0aGUgU3ViYXRodSBGb3JtYXRpb24gb2YgRG9nYWRkYSwgVXR0YXJha2hhbmQsIEluZGlhZAIBDxYCHwMFGGNvbG9yOmdyYXk7RGlzcGxheTpOb25lOxYCZg8VAQhBcnRpY2xlc2QCAw8WAh8EBdUCPGEgaHJlZj0nL2pvdXJuYWwvYXJ0aWNsZXM/c2VhcmNoY29kZT1SYXNobWkrUGFud2FyJnNlYXJjaGZpZWxkPWF1dGhvcnMmcGFnZT0xJyB0YXJnZXQ9J19ibGFuaycgPlJhc2htaSBQYW53YXI8L2E+LCA8YSBocmVmPScvam91cm5hbC9hcnRpY2xlcz9zZWFyY2hjb2RlPU8uK1AuK1RoYWt1ciZzZWFyY2hmaWVsZD1hdXRob3JzJnBhZ2U9MScgdGFyZ2V0PSdfYmxhbmsnID5PLiBQLiBUaGFrdXI8L2E+LCA8YSBocmVmPScvam91cm5hbC9hcnRpY2xlcz9zZWFyY2hjb2RlPU4uK04uK0RvZ3JhJnNlYXJjaGZpZWxkPWF1dGhvcnMmcGFnZT0xJyB0YXJnZXQ9J19ibGFuaycgPk4uIE4uIERvZ3JhPC9hPiBkAgQPFQcmL2pvdXJuYWwvam91cm5hbGFydGljbGVzP2pvdXJuYWxpZD01ODcXT3BlbiBKb3VybmFsIG9mIEdlb2xvZ3kbL2pvdXJuYWwvaG9tZT9pc3N1ZWlkPTE0NzE2DFZvbC4xMCBOby4xMghEZWNlbWJlcgIyMwQyMDIwZAIFD2QWAgIBDw8WAh8FBSpodHRwczovL2RvaS5vcmcvMTAuNDIzNiUyRm9qZy4yMDIwLjEwMTIwNTlkFgJmDxUBGDEwLjQyMzYvb2pnLjIwMjAuMTAxMjA1OWQCBw8PFgIfBAUDNTI0ZGQCCQ8PFgIfBAUFMSw5MzZkZAILDxYCHwMFD0Rpc3BsYXk6aW5saW5lOxYCZg8VATovam91cm5hbC9wYXBlcmNpdGF0aW9uZGV0YWlscz9wYXBlcmlkPTEwNjA0MyZKb3VybmFsSUQ9NTg3ZAIRD2QWEGYPFQIoL2pvdXJuYWwvcGFwZXJpbmZvcm1hdGlvbj9wYXBlcmlkPTEyMjUwOX1DaGFsbGVuZ2VzIG9mIHRoZSBHbG9iYWwgQ09WSUQtMTkgUGFuZGVtaWMgYW5kIEludmFzaXZlIEZ1bmdhbCBQYXRob2dlbnMgaW4gU0FSUy1DT1YtMiBBc3NvY2lhdGlvbnM6IEEgRGFuZ2Vyb3VzIFJlbGF0aW9uc2hpcGQCAQ8WAh8DBRhjb2xvcjpncmF5O0Rpc3BsYXk6Tm9uZTsWAmYPFQEIQXJ0aWNsZXNkAgMPFgIfBAWZCzxhIGhyZWY9Jy9qb3VybmFsL2FydGljbGVzP3NlYXJjaGNvZGU9QWxlc3NhbmRyYStHb21lcytNYXJpc2NhbCZzZWFyY2hmaWVsZD1hdXRob3JzJnBhZ2U9MScgdGFyZ2V0PSdfYmxhbmsnID5BbGVzc2FuZHJhIEdvbWVzIE1hcmlzY2FsPC9hPiwgPGEgaHJlZj0nL2pvdXJuYWwvYXJ0aWNsZXM/c2VhcmNoY29kZT1CZWF0cml6K0Zlcm5hbmRhK1NpcXVlaXJhK01hdGlhcyZzZWFyY2hmaWVsZD1hdXRob3JzJnBhZ2U9MScgdGFyZ2V0PSdfYmxhbmsnID5CZWF0cml6IEZlcm5hbmRhIFNpcXVlaXJhIE1hdGlhczwvYT4sIDxhIGhyZWY9Jy9qb3VybmFsL2FydGljbGVzP3NlYXJjaGNvZGU9QyVjMyVhZG50aWErQmF0aXN0YStkZStBbG1laWRhJnNlYXJjaGZpZWxkPWF1dGhvcnMmcGFnZT0xJyB0YXJnZXQ9J19ibGFuaycgPkPDrW50aWEgQmF0aXN0YSBkZSBBbG1laWRhPC9hPiwgPGEgaHJlZj0nL2pvdXJuYWwvYXJ0aWNsZXM/c2VhcmNoY29kZT1OYWRpcitDbCVjMyVhOWlhK0FsdmVzK2RlK1NhbnRhbmEmc2VhcmNoZmllbGQ9YXV0aG9ycyZwYWdlPTEnIHRhcmdldD0nX2JsYW5rJyA+TmFkaXIgQ2zDqWlhIEFsdmVzIGRlIFNhbnRhbmE8L2E+LCA8YSBocmVmPScvam91cm5hbC9hcnRpY2xlcz9zZWFyY2hjb2RlPVNpbW9uZStNYXRvcytkZStDYW1wb3Mmc2VhcmNoZmllbGQ9YXV0aG9ycyZwYWdlPTEnIHRhcmdldD0nX2JsYW5rJyA+U2ltb25lIE1hdG9zIGRlIENhbXBvczwvYT4sIDxhIGhyZWY9Jy9qb3VybmFsL2FydGljbGVzP3NlYXJjaGNvZGU9Um9zZWxpK2RlK1NvdXphJnNlYXJjaGZpZWxkPWF1dGhvcnMmcGFnZT0xJyB0YXJnZXQ9J19ibGFuaycgPlJvc2VsaSBkZSBTb3V6YTwvYT4sIDxhIGhyZWY9Jy9qb3VybmFsL2FydGljbGVzP3NlYXJjaGNvZGU9S2xhdWNpYStSb2RyaWd1ZXMrVmFzY29uY2Vsb3Mmc2VhcmNoZmllbGQ9YXV0aG9ycyZwYWdlPTEnIHRhcmdldD0nX2JsYW5rJyA+S2xhdWNpYSBSb2RyaWd1ZXMgVmFzY29uY2Vsb3M8L2E+LCA8YSBocmVmPScvam91cm5hbC9hcnRpY2xlcz9zZWFyY2hjb2RlPU1hcmdhcmV0aCtMJWMzJWE5YStkYStTaWx2YStNYWlhJnNlYXJjaGZpZWxkPWF1dGhvcnMmcGFnZT0xJyB0YXJnZXQ9J19ibGFuaycgPk1hcmdhcmV0aCBMw6lhIGRhIFNpbHZhIE1haWE8L2E+LCA8YSBocmVmPScvam91cm5hbC9hcnRpY2xlcz9zZWFyY2hjb2RlPUNyaXN0aWFuZStDb2ltYnJhK2RlK1BhdWxhJnNlYXJjaGZpZWxkPWF1dGhvcnMmcGFnZT0xJyB0YXJnZXQ9J19ibGFuaycgPkNyaXN0aWFuZSBDb2ltYnJhIGRlIFBhdWxhPC9hPiwgPGEgaHJlZj0nL2pvdXJuYWwvYXJ0aWNsZXM/c2VhcmNoY29kZT1EaW5peitQZXJlaXJhK0xlaXRlK0olYzMlYmFuaW9yJnNlYXJjaGZpZWxkPWF1dGhvcnMmcGFnZT0xJyB0YXJnZXQ9J19ibGFuaycgPkRpbml6IFBlcmVpcmEgTGVpdGUgSsO6bmlvcjwvYT4gZAIEDxUHJy9qb3VybmFsL2pvdXJuYWxhcnRpY2xlcz9qb3VybmFsaWQ9MTAwMBhBZHZhbmNlcyBpbiBNaWNyb2Jpb2xvZ3kbL2pvdXJuYWwvaG9tZT9pc3N1ZWlkPTE3NTY4C1ZvbC4xMyBOby4xB0phbnVhcnkCMTgEMjAyM2QCBQ9kFgICAQ8PFgIfBQUpaHR0cHM6Ly9kb2kub3JnLzEwLjQyMzYlMkZhaW0uMjAyMy4xMzEwMDFkFgJmDxUBFzEwLjQyMzYvYWltLjIwMjMuMTMxMDAxZAIHDw8WAh8EBQMzNzlkZAIJDw8WAh8EBQUxLDcyMmRkAgsPFgIfAwUPRGlzcGxheTppbmxpbmU7FgJmDxUBOy9qb3VybmFsL3BhcGVyY2l0YXRpb25kZXRhaWxzP3BhcGVyaWQ9MTIyNTA5JkpvdXJuYWxJRD0xMDAwZAISD2QWEGYPFQIoL2pvdXJuYWwvcGFwZXJpbmZvcm1hdGlvbj9wYXBlcmlkPTEyNzAwMJcBQm90YW5pY2FscywgYXMgYSBTdXN0YWluYWJsZSBBZ3JvZWNvbG9naWNhbCBBbHRlcm5hdGl2ZSB0byBTeW50aGV0aWMgUGVzdGljaWRlIGZvciBDb250cm9sbGluZyBMZWFmIE1pbmVyIChQaW53b3JtKSBhbmQgRnVzYXJpdW0gV2lsdCBEaXNlYXNlIG9mIFRvbWF0b2QCAQ8WAh8DBRhjb2xvcjpncmF5O0Rpc3BsYXk6Tm9uZTsWAmYPFQEIQXJ0aWNsZXNkAgMPFgIfBAXvBTxhIGhyZWY9Jy9qb3VybmFsL2FydGljbGVzP3NlYXJjaGNvZGU9VG9tK1RhYmkrT2JlbiZzZWFyY2hmaWVsZD1hdXRob3JzJnBhZ2U9MScgdGFyZ2V0PSdfYmxhbmsnID5Ub20gVGFiaSBPYmVuPC9hPiwgPGEgaHJlZj0nL2pvdXJuYWwvYXJ0aWNsZXM/c2VhcmNoY29kZT1Eb3JpcytCZXNlbStBcnJleSZzZWFyY2hmaWVsZD1hdXRob3JzJnBhZ2U9MScgdGFyZ2V0PSdfYmxhbmsnID5Eb3JpcyBCZXNlbSBBcnJleTwvYT4sIDxhIGhyZWY9Jy9qb3VybmFsL2FydGljbGVzP3NlYXJjaGNvZGU9R2VvcmdlK1RlYm9oK01iYWgmc2VhcmNoZmllbGQ9YXV0aG9ycyZwYWdlPTEnIHRhcmdldD0nX2JsYW5rJyA+R2VvcmdlIFRlYm9oIE1iYWg8L2E+LCA8YSBocmVmPScvam91cm5hbC9hcnRpY2xlcz9zZWFyY2hjb2RlPURhdmlkK1RhdmkrQWdib3Imc2VhcmNoZmllbGQ9YXV0aG9ycyZwYWdlPTEnIHRhcmdldD0nX2JsYW5rJyA+RGF2aWQgVGF2aSBBZ2JvcjwvYT4sIDxhIGhyZWY9Jy9qb3VybmFsL2FydGljbGVzP3NlYXJjaGNvZGU9RW5la2UrRXNvZXlhbmcrVGFtYmUrQmVjaGVtJnNlYXJjaGZpZWxkPWF1dGhvcnMmcGFnZT0xJyB0YXJnZXQ9J19ibGFuaycgPkVuZWtlIEVzb2V5YW5nIFRhbWJlIEJlY2hlbTwvYT4sIDxhIGhyZWY9Jy9qb3VybmFsL2FydGljbGVzP3NlYXJjaGNvZGU9RWdiZStFbm93K0FuZHJldyZzZWFyY2hmaWVsZD1hdXRob3JzJnBhZ2U9MScgdGFyZ2V0PSdfYmxhbmsnID5FZ2JlIEVub3cgQW5kcmV3PC9hPiBkAgQPFQcmL2pvdXJuYWwvam91cm5hbGFydGljbGVzP2pvdXJuYWxpZD0xOTEVQWdyaWN1bHR1cmFsIFNjaWVuY2VzGy9qb3VybmFsL2hvbWU/aXNzdWVpZD0xODMxMQtWb2wuMTQgTm8uOAZBdWd1c3QCMTYEMjAyM2QCBQ9kFgICAQ8PFgIfBQUoaHR0cHM6Ly9kb2kub3JnLzEwLjQyMzYlMkZhcy4yMDIzLjE0ODA2OGQWAmYPFQEWMTAuNDIzNi9hcy4yMDIzLjE0ODA2OGQCBw8PFgIfBAUDMzQyZGQCCQ8PFgIfBAUFMSw1MzNkZAILDxYCHwMFD0Rpc3BsYXk6aW5saW5lOxYCZg8VATovam91cm5hbC9wYXBlcmNpdGF0aW9uZGV0YWlscz9wYXBlcmlkPTEyNzAwMCZKb3VybmFsSUQ9MTkxZAITD2QWEGYPFQIoL2pvdXJuYWwvcGFwZXJpbmZvcm1hdGlvbj9wYXBlcmlkPTEyOTk4NTJDbGluaWNhbCBBbmFseXNpcyBvZiAxMzcgQ2FzZXMgb2YgRnVuZ2FsIEtlcmF0aXRpc2QCAQ8WAh8DBRhjb2xvcjpncmF5O0Rpc3BsYXk6Tm9uZTsWAmYPFQEIQXJ0aWNsZXNkAgMPFgIfBAW1AzxhIGhyZWY9Jy9qb3VybmFsL2FydGljbGVzP3NlYXJjaGNvZGU9VGlhbitUaWFuJnNlYXJjaGZpZWxkPWF1dGhvcnMmcGFnZT0xJyB0YXJnZXQ9J19ibGFuaycgPlRpYW4gVGlhbjwvYT4sIDxhIGhyZWY9Jy9qb3VybmFsL2FydGljbGVzP3NlYXJjaGNvZGU9U2h1K1poYW5nJnNlYXJjaGZpZWxkPWF1dGhvcnMmcGFnZT0xJyB0YXJnZXQ9J19ibGFuaycgPlNodSBaaGFuZzwvYT4sIDxhIGhyZWY9Jy9qb3VybmFsL2FydGljbGVzP3NlYXJjaGNvZGU9WWFubmkrWmh1JnNlYXJjaGZpZWxkPWF1dGhvcnMmcGFnZT0xJyB0YXJnZXQ9J19ibGFuaycgPllhbm5pIFpodTwvYT4sIDxhIGhyZWY9Jy9qb3VybmFsL2FydGljbGVzP3NlYXJjaGNvZGU9Smlua3VpK0NoZW5nJnNlYXJjaGZpZWxkPWF1dGhvcnMmcGFnZT0xJyB0YXJnZXQ9J19ibGFuaycgPkppbmt1aSBDaGVuZzwvYT4gZAIEDxUHJy9qb3VybmFsL2pvdXJuYWxhcnRpY2xlcz9qb3VybmFsaWQ9MjQ2NRBZYW5ndHplIE1lZGljaW5lGy9qb3VybmFsL2hvbWU/aXNzdWVpZD0xODc3OQpWb2wuNyBOby40CERlY2VtYmVyAjI1BDIwMjNkAgUPZBYCAgEPDxYCHwUFJ2h0dHBzOi8vZG9pLm9yZy8xMC40MjM2JTJGeW0uMjAyMy43NDAyMWQWAmYPFQEVMTAuNDIzNi95bS4yMDIzLjc0MDIxZAIHDw8WAh8EBQMxODJkZAIJDw8WAh8EBQM3NzNkZAILDxYCHwMFDURpc3BsYXk6Tm9uZTsWAmYPFQE7L2pvdXJuYWwvcGFwZXJjaXRhdGlvbmRldGFpbHM/cGFwZXJpZD0xMjk5ODUmSm91cm5hbElEPTI0NjVkAgUPFgIeB1Zpc2libGVoZAIJDw8WBB4QQ3VycmVudFBhZ2VJbmRleAIBHgtSZWNvcmRjb3VudAJbZGQCCw9kFgICAQ9kFgICAQ9kFgICAw8QDxYGHg1EYXRhVGV4dEZpZWxkBQlTaG9ydE5hbWUeDkRhdGFWYWx1ZUZpZWxkBQlKb3VybmFsSUQeC18hRGF0YUJvdW5kZ2QQFYECDlNlbGVjdCBKb3VybmFsAkFBA0FBRANBQVIGQUFTb2NpBEFBU1QDQUJCA0FCQwRBQkNSBEFDRVMDQUNTA0FDVAJBRANBRFICQUUDQUVSA0FIUwNBSUQDQWlNBEFJUlIDQUlUBEFKQUMDQUpDBEFKQ0MEQUpDTQVBSklCTQRBSk1CBEFKT1IEQUpQUwVBTEFNVANBTEMDQUxTAkFNA0FNSQRBTVBDA0FOUANBUEQDQVBFA0FQTQNBUlMFQVJTY2kCQVMDQVNNA0JMUgJDQwJDRQdDZWxsQmlvBkNoblN0ZAJDTQNDTUICQ04EQ1JDTQJDUwRDU1RBA0NVUwVDV0VFRQlEZXRlY3Rpb24ERU1BRQNFTkcDRVBFBEVUU04ERk1BUgNGTlMDR0VQA0dJUwJHTQhHcmFwaGVuZQNHU0MGSGVhbHRoAklCA0lDQQNJSU0ESUpBQQZJSkFNU0MFSUpDQ0UESUpDTQVJSkNOUwNJSkcFSUpJRFMESUpJUwZJSk1OVEEISUpNUENFUk8ESUpOTQRJSk9DBklKT0hOUwtJbmZyYU1hdGljcwVKQUNFTgRKQU1QBUpBU01JBEpCQlMFSkJDUFIFSkJpU0UDSkJNBEpCTkIESkJQQwNKQ0MFSkNEU0EESkNQVANKQ1QFSkRBSVADSkRNBEpFQVMFSkVDVEMFSkVNQUEDSkVQBUpGQ01WBEpGUk0ESkdJUwZKSEVQR0MFSkhSU1MGSklCVFZBBUpJTFNBA0pJUwNKTUYGSk1HQk5EBUpNTUNFA0pNUARKUEVFBEpRSVMESlNCUwRKU0VBBkpTRU1BVARKU0lQA0pTUwRKU1NNA0pTVANKVFIESlRTVARKVFRzBUpXQVJQA0xDRQJNQwJNRQJNSQNNTUUFTU5TTVMDTVBTAk1SA01SQwNNUkkDTVNBBE1TQ0UETkpHQwJOTQJOUgJOUwVPQUxpYgZPQUxpYkoET0RFTQNPSkEET0pBQgZPSkFjY3QGT0pBbmVzBE9KQVAFT0pBcG8GT0pBcHBTBU9KQVByBE9KQVMET0pCRAdPSkJJUEhZBE9KQk0DT0pDBE9KQ0IET0pDRARPSkNFBE9KQ00DT0pEBU9KRGVyBE9KRE0DT0pFBE9KRUUET0pFTQVPSkVNRAVPSkVwaQRPSkVSA09KRgRPSkZEA09KRwVPSkdhcwVPSkdlbgNPSkkET0pJQwRPSklNBU9KSU5NA09KTANPSk0ET0pNQwdPSk1ldGFsBE9KTUgET0pNSQVPSk1JUARPSk1MBE9KTU0ET0pNTgRPSk1QBE9KTVMFT0pNU2kDT0pOBk9KTmVwaANPSk8ET0pPRwZPSk9HYXMET0pPcAVPSk9waAVPSk9QTQVPSk9UUwtPSlBhdGhvbG9neQRPSlBDB09KUENoZW0FT0pQZWQET0pQTQRPSlBQBE9KUFMHT0pQc3ljaARPSlJBBU9KUmFkBE9KUkQET0pSTQNPSlMET0pTUwVPSlNTVARPSlNUBU9KU1RBBE9KVFIET0pUUwNPSlUET0pWTQNPUEoDUE9TAlBQA1BTVAVQU1lDSANTQVIDU0NEBFNHUkUCU00CU04DU05MBFNvZnQCU1MDVEVMAlRJBFVPQUoCVlADV0VUA1dKQQRXSkNEBVdKQ01QBFdKQ1MEV0pFVANXSk0EV0pOUwVXSk5TRQVXSk5TVANXSlYDV1NOAllNFYECATADNzM3BDE0MDgEMTQwNgQxMDAyBDI0MjMDMTY0AzYxMQQxNDc4AzQ3MwM0OTIEMTU3OQQyNDM3BDI0NDIEMjQ0NAQyNDI2BDIzMTYDODAzBDEwMDAEMjQ2NwM0NzYDMjAzBDI0MjIEMTMwNAM1MzUDODg0AzUzMgM1MjkDMjA3Azk5NgQxNTE3BDIzMTcDMTYwAzQ3NwM2NzUEMTU3MwQxNTc0Azc0MwM1MTMEMTU3NQQyNDQ1AzE5MQM4MTIDMjYwBDI0NTUDMTM2BDIwNzQEMTQ5MwMxMjIDOTg5AjkyBDIwMzMDMTczBDE0OTIEMjQzOAQxNTE4BDI0NTQEMjQ1NwI2NAI5MwQxMzExBDIzMTUDMjA4BDI0MzIEMjQ2MgM1NDEEMTY5MAM1MTICNjUDMTAzAzE3NgMxMTEDNDkwBDI0NDkEMTM5MQMyMDIBNAMyMDkEMjQyOAM3NDcEMTI2MQQxNTc4BDE1MTkDNTI3BDE0NzcEMTI5OAQxOTgwBDI0MzYDNTI1AzQ3NQQyNDQzAjMwBDI0MzUDMjMwAzE2MgQyNDMxAzUzMAM1MjYDMTI1BDI0MjUDNDc5AzUzMQM2OTECMjkDMTQ0BDE5ODYEMTM5NQMxMTQEMjQ2MQQyNDIxBDE0MTEDMTAyAzE3NQM2NDgDMzk3BDE3NTMDMTcyBDI0MzMDNTkxAzk5MAI0NQM1NDMDMzM5BDI0MzACMjgDNDc4BDI0MzkEMjQ2MAMzNTcCNDYDMjEwBDE0ODUDMTYzAzc4NwM3ODYDOTE3AzgxNQQyNDQxBDE0ODcEMTU3NgMxNzQEMjQzNAM1MjgDMjA1AzE5MgI2OQQyNDU5BDI0NjMEMjQ1MwM3MzgEMTQ4MAQxNTkwAzgxNAQxNDA3BDE0NzkEMTAwMwQyNDQ2AzYwMQM4MDYDNzg1BDI0NDcEMjQ1MgM5OTcDNjA2Azc4OAM3OTIEMTk3NwM4MTADNTg2AzYxNAQxNTc3BDI0NTYDODExAzgxNgQxOTc5AzczNgQxMDA0AzU4NwM4MTcDNjEzAzYwMgM1OTIDNTkzAzc5MwQxMTg2AzU4OAM3OTADNzg0AzczOQM4MjADNjEyAzc0MgM5OTkDODIyAzk5OAM1OTYEMjQyNAM2MDUDODIxAzgwNAM2MDQEMjQ2NAQxOTc4AzgwNQM3OTQDODIzAzgxMwM1ODkDNzkxAzYwOQM2MTADNzQxAzc0NAM2MDMDODA3Azc4OQM4MjQEMTM5NAM1OTADNzM1AzYwMAM2MDcEMTQ4NgQyNDQ4AzgwOAM1MDkEMTAwMQM1NDcCNzEDMjA2BDI0NDADMTQ4BDI0NTADNTMzAzEzNQM0NzQEMTU4OQM0OTEEMjAzNAMyMDQDNjY2AzEwNAQxNDA1BDI0NTgDMTQ2AzUxMQM4MTgDNTAyAzgwOQQyNDUxAzUwNgM2MTUDNDkzAzUzNAM1MTACNDEEMjQ2NRQrA4ECZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dkZBgBBR5fX0NvbnRyb2xzUmVxdWlyZVBvc3RCYWNrS2V5X18WDgUqY3RsMDAkQ29udGVudFBsYWNlSG9sZGVyMSRDaGVja0JveF9wdWJkYXRlBStjdGwwMCRDb250ZW50UGxhY2VIb2xkZXIxJENoZWNrQm94X2NvbXBsZXRlBSljdGwwMCRDb250ZW50UGxhY2VIb2xkZXIxJENoZWNrQm94X2VkaXRvcgUrY3RsMDAkQ29udGVudFBsYWNlSG9sZGVyMSRjYmxTZWFyY2hGaWVsZHMkMAUrY3RsMDAkQ29udGVudFBsYWNlSG9sZGVyMSRjYmxTZWFyY2hGaWVsZHMkMQUrY3RsMDAkQ29udGVudFBsYWNlSG9sZGVyMSRjYmxTZWFyY2hGaWVsZHMkMgUrY3RsMDAkQ29udGVudFBsYWNlSG9sZGVyMSRjYmxTZWFyY2hGaWVsZHMkMwUrY3RsMDAkQ29udGVudFBsYWNlSG9sZGVyMSRjYmxTZWFyY2hGaWVsZHMkNAUrY3RsMDAkQ29udGVudFBsYWNlSG9sZGVyMSRjYmxTZWFyY2hGaWVsZHMkNQUrY3RsMDAkQ29udGVudFBsYWNlSG9sZGVyMSRjYmxTZWFyY2hGaWVsZHMkNgUrY3RsMDAkQ29udGVudFBsYWNlSG9sZGVyMSRjYmxTZWFyY2hGaWVsZHMkNwUrY3RsMDAkQ29udGVudFBsYWNlSG9sZGVyMSRjYmxTZWFyY2hGaWVsZHMkOAUrY3RsMDAkQ29udGVudFBsYWNlSG9sZGVyMSRjYmxTZWFyY2hGaWVsZHMkOQUrY3RsMDAkQ29udGVudFBsYWNlSG9sZGVyMSRjYmxTZWFyY2hGaWVsZHMkOWiRQmmoUM26+dr2Pg5x9Z+A7rMq9EKo+rKDqc4hDhjd" />
+</div>
+
+<script type="text/javascript">
+//<![CDATA[
+var theForm = document.forms['form1'];
+if (!theForm) {
+    theForm = document.form1;
+}
+function __doPostBack(eventTarget, eventArgument) {
+    if (!theForm.onsubmit || (theForm.onsubmit() != false)) {
+        theForm.__EVENTTARGET.value = eventTarget;
+        theForm.__EVENTARGUMENT.value = eventArgument;
+        theForm.submit();
+    }
+}
+//]]>
+</script>
+
+
+<script src="/WebResource.axd?d=3GzTg5F6ZY4IeSNOOwB4GG6wO8zrXmNOihXKsWU-7yKk9HQguXW_69ETxSt2mhxg7Q_9HoaH4OIDDNtIP5C9bhocmKH8Uy-3gWZRsEgFEJk1&amp;t=638901824248157332" type="text/javascript"></script>
+
+
+<script src="/ScriptResource.axd?d=ViDdUedC71JLYODgWDBeTG4wz_Ct9fbV6d3wnwdTzaVNgBVlI9pg1W39t7YXMtkwOnSAX607sOPOZ241-zJX2oRTpoc6aENwaedS7BzgOfiirqvqVGGDK8Mqad9IR1cZXJ07KwHCjO384pnuravem5AFzrmKGfHBHqpfPj2UFMI5fotdYPrq6HubruSTuA2O0&amp;t=5c0e0825" type="text/javascript"></script>
+<script src="/ScriptResource.axd?d=-RYZc7HF0_YU43USUeDrbHgTwE_4JHpzUUlJhhMp49GkHiKteI54Hp23Q7NP-Ab9dtRcVckEmjLXApzdgkO-ofJJ8ALAwoEctl7ATvpqtosae_-Fh07i1tG-Zc0Rdhnc8wK6CIjqK2JVD76iwdvMoxpiv6zkmOPozy_Fn_PMTtGge0IDqduZ1lwnxSTTE7xAarUEMg-5FZBceBqyJGPmCw2&amp;t=5c0e0825" type="text/javascript"></script>
+<div class="aspNetHidden">
+
+	<input type="hidden" name="__VIEWSTATEGENERATOR" id="__VIEWSTATEGENERATOR" value="A7050782" />
+	<input type="hidden" name="__EVENTVALIDATION" id="__EVENTVALIDATION" value="/wEdAJYCSDlOj288v1T16cZeSl/H+hoDpEbP8dJ0ILGkO9rI+6qOTFulzGhY80/Z1HbCJJ6LoqMc6WMgbEhRRgHQhgoMEwKke7QefjnUYj9cf1VmWSsgH5PxDWGhtUvkUMUWJOoqYwB/YU00c+SOz2bFgEajufUX9Vy3dfX8Ga2i6Smwhq1aycOJJ0LD1tQWVFz0QxyaDGGzSLSnAGXQalMgI/hyxGviXj4SrUOrK7+HH5m597alqayaZtemRS3U+10gyfVE9VEbMZAcQKceDt9DC59AtbrDkCwkYSR0bCEmHs5aerBEsYR8SCMTHckp1/1lAYpQqeNMWtgoKNoC+E58KGuyfXhk79XZEPsrq/5HmDgdHIYEksD0n9n6ahRCwTTDqKqCuyw1qnB2DWa2nQ4E29fpKIKpuDYSSm4VLG/ajsw8+fgWkOdS7vWEyOcvlA/EXgl2AgqufPN0WDsrkAQ0HYASiUPTWEnqQL8SB7FCBAbMyBfZFQMPjrSqUqNp2NC+U0u6Y2XCOGtrm8+BWVCf6niLHEDYxRXrYzELvoDwCotXLrtHVwE7vGUzLBCClBHhCt/mgaH6L16pjTYAcKyQgBUqtgqP5r72jRRqstvJ8iPr7+sn94E8OdaY7sD97eq4wLz+cdZWx3CjOTP0Ts6rlB6/ZTXllpJRY/XCtUxWaUHVJ1s4j0d6sDZ9EnBTZmQMLP46QZvNI3LLmb/VwwXlNigdd+kwD5nrXsIrUrfcBjWEyGPVCYRTzPtIQ7u3MDClaafpppw/PqTGtch2EWMy0MR+Z9UP6qg6bTPZHyWwtSOKvcS/d3G2gDEOLRuASVhgswFuybWr5oFKOjUIvqxsqY0rwK+1HcmdE91tCjiADixlpd6vTgjFRrdqtLALFG4QMhgVtuXBGmd5gTLevPBJyonG57M64Q6M6m1Nf0Bi8z2MqYDKkjyR3LLIHgI03ekUZ06Tia79YTE2NZDlfTWsp0Nt4k3hPOt4dJMuSH53gHwSKGEXzVOmqApOcP993/I1YZs73Mx2Mp0CiXMt6zEk4bZtHa3hp73ilkmhQ68IQ9EuHu7mH4dHVFenyMrPdfKvPAarlWIPQXJv6qEYUc19rp3HMrSfWq7Z32HMAYnVl0TMWBU5uyFXLai4/e6Zq7nZMkXAqGqiGqisfIlm3uHniNtHuheR72RH4AF733pHHMKbHUv/jYjeVr0CRiK5SaHiYT1GTkN1j8qIuUT7b2y+O2GYg810qBmUD12/CmMBJW14Kj+SzLS4xo4T5qXNTvZ5nWuW9HoLdEYD0mayv+iK3aHkdZjGw3WcVcGoluBfDPSJiHskJRik5b6NsAuFGYu/1SmxfYQj53dbTZipKE0Ny3cj3hKr16dcwW25VE9YYIXWg3VOUzxpAL4Hjkt8d8UKdnPoqVG4/oa8SojxUN2L6xOczvUmfndWuUprdS5dxG4JwB74ZDHJ8d8P/Bn56uC+n6GzHjxVP1eKHw8Di+PVo21CUsKxd7NqUmNeOASX9wBrtquMOQAh7qskN/0o8Y8zCgotYgFUz2cupG9OfjGza4IexmIA5nxjkgC4pl4Cud4x5grz6ktG8REIOQZRG4LK5duxHn2H8AB1oq88zYFPhJIo2PRSz81BT34wj2EM2AxmjDL3EI7AE112eIp3kmJfWIRMi5JZK7aBqVPcJngylFAaoh+/PzRfx+7IbIUXbAc/8dx0c/jHQ4FILF0+TneNRC0BDqDxqRx0rsqvh16gN5TKd/2XVjqVt/okLw2hJswD69zw7xCqsHa1La+/yBKJKgiEn/vQY6ah3Yc9i6aASamfy+AsDPlxxlQDtuRVSg5vJVlX9mbVSHg7PDntfpEM+0r1q5sGiSjWnmByMwha+bhP5PjWmMoLJw3vRorkTgzAVzqptGnMjN5pRQi/mqJaDd1m9dX/0z0jCgxQB1hQflQwDkAkMJ81SQnWr6fmwizFQIHo2rTICiqgXAWM6PxltCNQ/n+r8MZQkMe1pkMTHOrra0vB97Xw+yBawO4gttXfYEVfTuMNJN1zYIc7bGLp+E5EaDkvSUGBGXizTOnoFz9iAESeILZ6d7JZINDaLDk2FUq7cckC5me6vvRXuLDMNwbBAjYgNH/7b5kMB8gP4wzz7Rc1pSVoiBfx+yMyoPYlYPFrySftF5mI+AyoCYTtpzHIyUp0y2TpeEePBzbnCngCWV4NZvNUbNAu25SYF8tGFvV24heI0uyL/JEunhZk9Qnbt1/rltTVqcbhYi0ngsz3LWQWBQ+RpkIPsbdbodSX8fKcEUn1Rup4Zqry9orX9hB8W+ktgaDRskuYkhvsjVUG0ZF5/GKhy8iSO4GcVsogbUG+ndt2o4Ki2hvNGFMh8k/PXJuvYPr8MS8UJXa15uR2V5kq2AuhtnqJ6NVa67VVnElax+VR/kCF1Y0+zvwy7vFUeaaJ9OGE2EddW5NyNaA5zT6Fru34XME/3DyRqwljjjJmek5vJgM7Vl0Fxv70jdETMSl4S8mLNSiCjHa4vLxxGrfKnqWaYy/JO3WrXAYkqvdE3a+unVvP0gLVfnw5u0H/lW0qsvCLBhNnglzMBKGbj0CRl/BkdBNkvKNjepLiNs+LT2kY1fD64ZLce7i0NdputrtSYitVMnqe3YFL4hXagBEa5/x3XT5sUYThHFvxfk5av2jw0/82RKYICTEhUL4CPsR0gmyYsOd/NMhsOwlS0f8rso96ItsWOENSucDHrA7b/2h9KTAmDvjLspMgNX+eCzcyi+pj4PBXOdwn13vmIvIKLNK6vbP8ChbFCeC7JUltNWW2y9dhp7vb8YKi+m8SgtaWZ/hKDpi7gEG7lFiu4KTk3sx7PEi/VBDy2MN2GgZeoBtatEUUNbHcUrigcMK8kkeOafjLUbVAGw0O9aQizO5dboTUpTPp22hLA+PTADRKyieD0NdaG1i5L2O0fhK0zVlP7q2pi/G0Amd0BDQ0U1XXn3sT/Lou17Undk/W3DO8GkH9/RjFZpMMdnva7s2VJWgJKOdZ41YIF+mm15yXbtIk7SeM317yMeAPCY8LY2UiAaarjqT3uO5QPaVKMgH/4B7INRoHLmgiFN2Dog15ZOCRRPPJcLfh+w68RvSHHCZt46Ny1VoTfHSlOKNZOwqZJ4bMh1ry6gmRly5NtYdWhEHqHkNzvatwjPWUDmEmCF8YvIUbEPpvsCtDBkeMhIts/DEliQVvEuwKsw4QxU0JzEZ3HnrDXjpWqqMIiaQ8O8oUdRD+Nj34XJVzXbQKIw4yJ4ePLh3JWiY5J/qA8ySQ93gKVyxCiKkDFmAtPEbrsUKlwQf97BL96BuZbHThXXD3Hnj5PwaR9A5vGLM/BBlC895mboosG+ua8tinUJocBDGnXllMBOzuiR/tLl4+jaBQjpSnNE9SAx60AKdc59r8xK6t/nouTMO9lKVGmsld8VymOc1GV7tmFH6fOKmICLq3p8nFEHixioS7FmKRnSxL+mfvqLJ7zEzSr60Uk1HkAQQf+tx/zDJcnUj2f4c31LRDrQ0fTPqp0WQpyDEaZtDzGjEiTxPlyxjK4ccnxPeq/iYADWSDBaZxQFBxsXnKvhhDHCbO0yRwIQy3poC98Lx/q2gkXRjPJhfqo/WXoE2+yhJMSg0mYeFdD0eOtLhRITrIJjLPCZ47XYw7hTXF6KkZH57xMulDoKpedqKsE9gazP6CUnJM4O50YvMidp8q1qSGOVubZM0wV8lv70Tc44d+yr7Y4ltO3plcm5/Ftt07LWl5wpX67slMUNp0Yw41JO54G8MAfKmR6zKNbjK7Bfnq2V23vrhH/vs5bZOMPBvRxwmks3iBm48l0UY8OjzOlE2kIQ56k4lx9Sj0jzMb2rBXNO5NiPEMUODYQXPDPWF6nr0WnFgnF50673oH8OfDmME+N2vY+xMv99WAbitGuKF5s6NcdR+qKCUNeR/zma9B/LBZHMiwIBiewCod3MHAm5LGGh+YMpnqQBwhTn00v7YmL9mU18QpCCN6dciQ5BdzJvIWAWTof5+yC9eQXqC5bSYr/3rJ+7v6fYOkYCvMCfxSDvPIB+l6TMu1ZPpSyBdlE2IhryCSJ3rGnSymn8PnLm7ah4MGFKdeXp1rfT36Ruiq8vQRlHtF5u50G5/Ig0Q5I2Sley34sLMdyhldxkGRqAuvEbPkuvc6atxpmsjOWrlfhl4UQ06b3ZtsyktBUPggyhlER1UpskihoNX8ImrnP3ARUMH9wLv0W+t4+QUThu6XVoUU/LKLSQ4qqD+HGj84lpdJb71Ygb6+uwm8+Cu6b1nLJoeSbN6VrN437Ic8vHLXM1X2PJlOiiCxl/pFnecVGmdfGYyVWcfQ5WBb7YyiG2p97Yop9f9WcXSPKnftSMPr40jPnOuf3oVL5Uwk0ZZHY7nzjYubDrrQBlpiXfwRaqNLXVIdtyis3B+VgEsY5IGFgKB8jJUsZRNs9h/MSA1CpMefEDUY+weoGs60JYwSQH+7N3iiLVdYLJ6kpIbuU2nHEXN0ONf3w5zoXNtWyYsgRSV1SQltGFmu+mV9lgQvQcQiuvSEDblhtsyo+Cxp1o2zYvQ8vo0khS9oFmP7hYkPOD6pcLEZ0o2VRsa7gMe7mNj2OCBD8z5stjDvRJhB6yrx6i5/DSBXL5Ulcs5v/zLhHTARgfvJFY5zy9M4uvNIYJbjgYmVjINudYS6/EyK/5qjvXn4JM9MIqgEGwhx9LngPCNqVGpf+12Kizpz9HiXxEHH5sSzYj86EU9wbLXpR1wGhuADowNeoOI3yodQTl50HLzfo2l8KVt+0V+d/J8Iig2j8ugt6nMPTdB7MXuYd6RbTvByRTr7tD1h0htJVWFitVY3LhX1Is232sM0/aUvSrM/f+77sUJVelWx6lFEegC67BkKogTL2mPwfzSGnupjc+xZ/Kbk8XA8OkOvDlu1XLSdhc/OZJTtSrVH7GUjJfwaO0l24FVnzBuTppNS4r8w9YmtkGvrAl1N4Z9m3rZNLY+9RfwGzOfZdgVZr4oLQAYeEc6Wb7YAkdU9mXJSrXsKXnXTZ2UBgfMr7QAbfaQ9PYa6jJM4TwEjLpm6YYhKuxf0+2+slBP3vevu262s4l2ZKy7NmZ63iRr2zgoGHamc2lKenkoq9skF7/a7ySOtqdlUAOQ2QQo4Rd6mrhjOkxpLELcyVgsWGcWSAjllVEzOY74479iCw/JPzJE/Fkg0QombFV9Hqjb92VcC95Eb6SaCxw9XMbZ9T7tFhZ0noDt1hSqb7dB5cpozrQ5oLGyw2ibdjI7bt6SW3diVAiKnfq6hYHFp3CFbpeviGnMb59WipYcI4HhbS2QHhizZ9XH+7iFZ41qveidTBYiverLNKF1C6rXIug4YPDrYd9cKkeD7YyA/PHQPfRm+9NFajIsJPkpdF9uEIdzR+3p4SppXYGybU9DVp1GnFqz5gqXo4zRd8Fgjt74P89MJXyQaSIEWOO7TdUMTjNrmvKADkeWbY3Dtn+PCWDNm77GerivmwpfCo7YaI7RjPSmE0xqX+6P2NAfTWvqNk5Zl0Zi/bkcHXykPUGeeF4W+AgF3gD5jPN3jjjllhgE+LUqNTGFaSeZDfEy2T5V6QSzK3k6xFOijex2yseUXRLfAE7w8yHaFenO1XQ26XbQhk6As1lefDr2jYpWyI+DcvU6/Zxx60j+XvyGqlKJqXv1QN61NQpHqN1JPtEj+03EeCprZVmkDq+BTCEm3v8n4FIYExLwQkCx//2PxBfM4+4A0A0X2fqrH0zxUWbfOcdSeBiH+2gM+ESJ+JaYV7z9ao7jxrEtbnrwA21Z2OfkN+Wt0yFQlzFIqUxjqF9RE5/iUoPZZXMysEZQTIzWL8iKgskXgaUyUgk9Y/D3Aoalq/iiTKJI1bJDGWW0CgDnRJxUjeiscxnB+iynWG7D8BljzWJDbDmDTuzs13XLwrmCzoLoYw9chDKg7fufMiIwWeffYy1grWztAmkmokTyB1w==" />
+</div>
+        <script type="text/javascript">
+//<![CDATA[
+Sys.WebForms.PageRequestManager._initialize('ctl00$ScriptManager1', 'form1', [], [], [], 90, 'ctl00');
+//]]>
+</script>
+
+
+        
+
+
+
+
+<header>
+    <div class="container row clearfix center-block">
+        <div class="col-sm-8 col-xs-9 column" style="padding: 10px 0;"><a href="/index" title="SCIRP - An Academic Publisher" target="_blank">
+            <img src="/images/SRP_logo.svg" height="50"></a>
+        </div>
+        <div class="col-sm-3 col-xs-3 column text-center" style="padding: 20px 0;">
+            <a href="/journal/openaccess" title="OPEN ACCESS" target="_blank">
+                <img src="/images/Open-Access.svg" height="30"></a>
+        </div>
+        <div class="col-sm-1 col-xs-2 column visible-lg visible-md visible-sm " style="padding: 20px 0;">
+            <a href="https://papersubmission.scirp.org/login.jsp" target="_blank" title="Login">
+                <button type="button" class="btn btn-default btn-xs" style="font-size: 18px; font-family: Arial, Helvetica, sans-serif; padding: 0 15px; border: #2f2f2f 1px solid; border-radius: 5px; float: right;">Login</button></a>
+        </div>
+    </div>
+</header>
+
+
+<nav class="navbar navbar-inverse" role="navigation" style="margin-bottom: 10px;">
+    <div class="container container-fluid center-block">
+        <div class="navbar-header">
+            <a href="https://papersubmission.scirp.org/login.jsp" target="_blank" ><button type="button" class="btn btn-xs btn-default navbar-brand visible-xs" style="width: 80px; height: 30px; font-size: 18px; font-family: Arial, Helvetica, sans-serif; margin: 10px; padding: 0 15px; border-radius: 5px;">Login</button></a>
+            <button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#example-navbar-collapse">
+                <span class="sr-only">切换导航</span>
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+            </button>
+        </div>
+        
+
+
+
+
+<div class="collapse navbar-collapse" id="example-navbar-collapse">
+    <ul class="nav navbar-nav" style="font-size: 18px;">
+        <li><a href="../" target="_top">Home</a></li>
+        <li><a href="../journal/articles" target="_top">Articles</a></li>
+        <li><a href="../journal/" target="_top">Journals</a></li>
+        <li><a href="../book/" target="_top">Books</a></li>
+        <li><a href="../news/" target="_top">News</a></li>
+        <li><a href="../aboutus/" target="_top">About</a></li>
+        <li><a href="../author/" target="_top">Services</a></li>
+        <li><a href="//papersubmission.scirp.org/login.jsp?sub=true" target="_blank">Submit</a></li>
+    </ul>
+</div>
+
+
+    </div>
+</nav>
+
+
+        <div class="container-fluid link_here" style="margin-bottom: 15px;">
+            <div class="row container center-block clearfix" style="padding: 0;">
+                <!--页面导航栏-->
+                <div class="col-md-7 column" style="padding: 0;">
+                    
+    <ul class="breadcrumb">
+        <li><i class="fa fa-home" style="color: #d71318;"></i>&nbsp;&nbsp;<a href="/index">Home</a></li>
+        <li><a href="/journal/index">Journals</a></li>
+        <li class="active">Articles</li>
+    </ul>
+
+                </div>
+            </div>
+        </div>
+        <div class="container">
+            <div class="row clearfix">
+                <div class="col-md-3 column">
+                    
+
+
+<div class="row clearfix sidebar-card">
+    <div class="column txt1"><a href="../journal/indexbytitle"><strong>Journals A-Z</strong></a></div>
+</div>
+
+
+                    
+
+
+ <div class="row clearfix sidebar-card">
+    <div class="column visible-md visible-lg txt2">
+        <div class="title_up">Browse Subjects</div>
+        <ul class="list-unstyled">
+            <li><a href="../journal/articles?searchcode=Biomedical Life Sciences&searchfield=subject_complete&page=1" target="_blank">Biomedical &amp; Life Sci.</a> </li>
+            <li><a href="../journal/articles?searchcode=Business Economics&searchfield=subject_complete&page=1" target="_blank">Business &amp; Economics</a> </li>
+            <li><a href="../journal/articles?searchcode=Chemistry Materials Science&searchfield=subject_complete&page=1" target="_blank">Chemistry &amp; Materials Sci.</a> </li>
+            <li><a href="../journal/articles?searchcode=Computer Science Communications&searchfield=subject_complete&page=1" target="_blank">Computer Sci. &amp; Commun.</a> </li>
+            <li><a href="../journal/articles?searchcode=Earth Environmental Sciences&searchfield=subject_complete&page=1" target="_blank">Earth &amp; Environmental Sci.</a> </li>
+            <li><a href="../journal/articles?searchcode=Engineering&searchfield=subject_complete&page=1" target="_blank">Engineering</a> </li>
+            <li><a href="../journal/articles?searchcode=Medicine Healthcare&searchfield=subject_complete&page=1" target="_blank">Medicine &amp; Healthcare</a> </li>
+            <li><a href="../journal/articles?searchcode=Physics Mathematics&searchfield=subject_complete&page=1" target="_blank">Physics &amp; Mathematics</a> </li>
+            <li><a href="../journal/articles?searchcode=Social Sciences Humanities&searchfield=subject_complete&page=1" target="_blank">Social Sci. &amp; Humanities</a> </li>
+        </ul>
+    </div>
+
+    <div class="panel-group column visible-xs visible-sm" id="accordion" style="margin-bottom: 0;">
+        <div class="panel panel-default" style="border: none;">
+            <div class="panel-heading" style="background: #fff; padding: 0; margin: 0;">
+                <h4 class="panel-title">
+                    <a class="link1" data-toggle="collapse" data-parent="#accordion" href="#collapse1">Browse Subjects&nbsp;&nbsp;<i class="fa fa-angle-down"></i>
+                    </a>
+                </h4>
+            </div>
+            <div id="collapse1" class="panel-collapse collapse">
+                <div class="panel-body" style="padding: 10px 0 0 0;">
+                    <ul class="list-unstyled">
+                        <li><a href="../journal/articles?searchcode=Biomedical Life Sciences&searchfield=subject_complete&page=1" target="_blank">Biomedical &amp; Life Sciences</a> </li>
+                        <li><a href="../journal/articles?searchcode=Business Economics&searchfield=subject_complete&page=1" target="_blank">Business &amp; Economics</a> </li>
+                        <li><a href="../journal/articles?searchcode=Chemistry Materials Science&searchfield=subject_complete&page=1" target="_blank">Chemistry &amp; Materials Science</a></li>
+                        <li><a href="../journal/articles?searchcode=Computer Science Communications&searchfield=subject_complete&page=1" target="_blank">Computer Science &amp; Communications</a></li>
+                        <li><a href="../journal/articles?searchcode=Earth Environmental Sciences&searchfield=subject_complete&page=1" target="_blank">Earth &amp; Environmental Sciences</a> </li>
+                        <li><a href="../journal/articles?searchcode=Engineering&searchfield=subject_complete&page=1" target="_blank">Engineering</a> </li>
+                        <li><a href="../journal/articles?searchcode=Medicine Healthcare&searchfield=subject_complete&page=1" target="_blank">Medicine &amp; Healthcare</a> </li>
+                        <li><a href="../journal/articles?searchcode=Physics Mathematics&searchfield=subject_complete&page=1" target="_blank">Physics &amp; Mathematics</a> </li>
+                        <li><a href="../journal/articles?searchcode=Social Sciences Humanities&searchfield=subject_complete&page=1" target="_blank">Social Sciences &amp; Humanities</a> </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+                    
+
+
+
+<div class="row clearfix sidebar-card">
+    <div class="column visible-md visible-lg txt2">
+        <div class="title_up">Publish with us</div>
+        <ul class="list-unstyled">
+            <li><a href="https://papersubmission.scirp.org/login.jsp?sub=true" target="_blank">Paper Submission</a></li>
+            <li><a href="../aboutus/forauthors" target="_blank">Information for Authors</a></li>
+            <li><a href="../journal/peer-review" target="_blank">Peer-Review Resources</a></li>
+            <li><a href="../specialissues/specialissueslist" target="_blank">Open Special Issues</a></li>
+            <li><a href="../journal/openaccess" target="_blank">Open Access Statement</a></li>
+            <li><a href="../aboutus/faq" target="_blank">FAQ</a></li>
+        </ul>
+    </div>
+
+    <div class="panel-group column visible-xs visible-sm" id="accordion2" style="margin-bottom: 0;">
+        <div class="panel panel-default" style="border: none;">
+            <div class="panel-heading" style="background: #fff; padding: 0; margin: 0;">
+                <h4 class="panel-title">
+                    <a class="link1" data-toggle="collapse" data-parent="#accordion" href="#collapse2">Publish with us&nbsp;&nbsp;<i class="fa fa-angle-down"></i>
+                    </a>
+                </h4>
+            </div>
+            <div id="collapse2" class="panel-collapse collapse">
+                <div class="panel-body" style="padding: 10px 0 0 0;">
+                    <ul class="list-unstyled">
+                        <li><a href="https://papersubmission.scirp.org/login.jsp?sub=true" target="_blank">Paper Submission</a></li>
+                        <li><a href="../aboutus/forauthors" target="_blank">Information for Authors</a></li>
+                        <li><a href="../journal/peer-review" target="_blank">Peer-Review Resources</a></li>
+                        <li><a href="../specialissues/specialissueslist" target="_blank">Open Special Issues</a></li>
+                        <li><a href="../journal/openaccess" target="_blank">Open Access Statement</a></li>
+                        <li><a href="../aboutus/faq" target="_blank">FAQ</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+                    <div class="row clearfix bg_w visible-md visible-lg">
+                        
+
+
+
+<div class="column">
+    <div class="title_up">Follow SCIRP</div>
+    <div style="padding-top: 2px;">
+        <table class="social-icons" width="100%" border="0" cellspacing="0" cellpadding="0">
+            <tr>
+                <td align="left"><a href="https://twitter.com/Scirp_Papers" class="tooltip-hide" data-toggle="tooltip" data-placement="left" title="Twitter" target="_blank">
+                    <img src="/images/Twitter.svg" height="32" alt="Twitter"></a></td>
+                <td align="left"><a href="https://www.facebook.com/Scientific-Research-Publishing-267429817016644/" class="tooltip-hide" data-toggle="tooltip" data-placement="left" title="Facebook" target="_blank">
+                    <img src="/images/fb.svg" height="30" alt="Facebook"></a></td>
+                <td align="left"><a href="https://www.linkedin.com/company/scientific-research-publishing/" class="tooltip-hide" data-toggle="tooltip" data-placement="left" title="Linkedin" target="_blank">
+                    <img src="/images/in.svg" height="30" alt="Linkedin"></a></td>
+                <td align="left"><a href="http://e.weibo.com/scirp" class="tooltip-hide" data-toggle="tooltip" data-placement="left" title="Weibo" target="_blank">
+                    <img src="/images/weibo.svg" height="30" alt="Weibo"></a></td>
+                
+            </tr>
+        </table>
+    </div>
+</div>
+
+
+                    </div>
+                    <div class="row clearfix bg_w visible-md visible-lg">
+                        
+
+
+
+<div class="column">
+    <div class="title_up">Contact us</div>
+    <div style="padding-top: 0;">
+        <table width="100%" border="0" cellspacing="0" cellpadding="0">
+             
+            <tr>
+                <td style="text-align:left; width:32px;" ><img border='0' src="../images/emailsrp.png"  style="float: left;" /></td>
+                <td style="padding-left:5px;"><a href="mailto:customer@scirp.org" target="_blank">customer@scirp.org</a></td>           
+            </tr>
+            <tr>
+                <td><img border='0' src="../images/whatsapplogo.jpg" alt='WhatsApp' title='WhatsApp' style="float: left;" /></td>
+                <td style="padding-left:5px; font-size:13px; line-height:1.2em;">+86 18163351462<br />(WhatsApp)</td>
+            </tr>
+            <tr>
+                <td><a target='_blank' href='http://wpa.qq.com/msgrd?v=3&uin=1655362766&site=qq&menu=yes' rel="nofollow"><img border='0' src="../Images/qq25.jpg" alt='Click here to send a message to me' title='Click here to send a message to me' style="float: left;" /></a></td>
+                <td style="padding-left:5px;"><a target='_blank' href='http://wpa.qq.com/msgrd?v=3&uin=1655362766&site=qq&menu=yes' rel="nofollow">1655362766</a></td>
+            </tr>
+            <tr>
+                <td style="vertical-align:top;"><img border='0' src="../images/weixinlogo.jpg"  /></td>
+                <td style="padding-left:5px; line-height:1.2em;"><img border='0' src="../images/weixinsrp120.jpg" style="width:120px; height:auto;" /><br />SCIRP WeChat</td>
+            </tr>
+        </table>
+    </div>
+</div>
+
+
+
+
+
+
+
+                    </div>
+                </div>
+                <div class="col-md-9 column">
+                    
+
+
+
+    <div class="clearfix con_main">
+        <div class="column">
+            <div id="ContentPlaceHolder1_ArticlesSearchPanel" onkeypress="javascript:return WebForm_FireDefaultButton(event, &#39;ContentPlaceHolder1_btnSearch&#39;)">
+	
+                <div style="float: left; width: 100%; margin-top: 9px; padding-left: 5px;">
+
+
+                    <div class="col-md-8 col-sm-8 column" style="padding: 0;">
+                        <div class="form-inline search2">
+                            <input name="ctl00$ContentPlaceHolder1$txtSearch" type="text" value="fungal" id="ContentPlaceHolder1_txtSearch" class="input3" onFocus="return ClearSearchText();" onBlur="return ShowSearchText();" style="height: 28px;" />
+                            <button class="btn-md btn_or" type="button" style="width:60px;"> 
+
+                            <input type="submit" name="ctl00$ContentPlaceHolder1$btnSearch" value="Search" onclick="return checkLog();" id="ContentPlaceHolder1_btnSearch" style="color:white;  background: none; border:none; " />
+                            </button>
+                            
+                        </div>
+                 
+
+                    
+                    </div>
+
+                    <div style="float: left; margin-top: 10px; width: 100%;">
+                        <div style="float: left; width: 100%;">
+                        <div style="float: left; margin-left: 5px;">
+                        <input id="ContentPlaceHolder1_CheckBox_pubdate" type="checkbox" name="ctl00$ContentPlaceHolder1$CheckBox_pubdate" /><label for="ContentPlaceHolder1_CheckBox_pubdate"> Publication Date:</label> 
+                        </div>
+                        <div style="float: left; margin-left: 5px;">📅<input name="ctl00$ContentPlaceHolder1$Txt_PubStartDate" type="text" maxlength="32" id="ContentPlaceHolder1_Txt_PubStartDate" onClick="WdatePicker({ lang:&#39;en&#39; })" style="height:22px;width:100px;" />--📅<input name="ctl00$ContentPlaceHolder1$Txt_PubEndDate" type="text" maxlength="32" id="ContentPlaceHolder1_Txt_PubEndDate" onClick="WdatePicker({ lang:&#39;en&#39; })" style="height:22px;width:100px;" /></div>
+                        </div>
+
+                        <div style="float: left; margin-left: 5px;">
+                            <span class="checkbox-inline"><input id="ContentPlaceHolder1_CheckBox_complete" type="checkbox" name="ctl00$ContentPlaceHolder1$CheckBox_complete" /><label for="ContentPlaceHolder1_CheckBox_complete">Complete Matching</label></span>
+                        </div>
+                        <div style="float: left; margin-left: 5px;">
+                            <span class="checkbox-inline"><input id="ContentPlaceHolder1_CheckBox_editor" type="checkbox" name="ctl00$ContentPlaceHolder1$CheckBox_editor" /><label for="ContentPlaceHolder1_CheckBox_editor">Editorial Board</label></span>
+                        </div>
+
+
+                        <div id="showOptions" onclick="showOptions();" style="float: left; margin-right: 0.625em; line-height: 2em; font-size: 1em; color: #0b4fa7; cursor: pointer; display: inline;">Show/Hide Options</div>
+                        <div id="hideOptions" onclick="hideOptions();" style="margin-left: 5px; margin-right: 0.625em; line-height: 2em; font-size: 1em; color: #0b4fa7; cursor: pointer; display: none;">Show/Hide Options</div>
+
+
+                        
+                        
+                        <div id="moreOptions" style="float: left; margin-left: 5px; display: none;">
+                            <table id="ContentPlaceHolder1_cblSearchFields">
+		<tr>
+			<td><span class="checkbox-inline"><input id="ContentPlaceHolder1_cblSearchFields_0" type="checkbox" name="ctl00$ContentPlaceHolder1$cblSearchFields$0" onclick="SelectAll(this);" value="all" /><label for="ContentPlaceHolder1_cblSearchFields_0">All</label></span></td><td><span class="checkbox-inline"><input id="ContentPlaceHolder1_cblSearchFields_1" type="checkbox" name="ctl00$ContentPlaceHolder1$cblSearchFields$1" onclick="NoSelectAll(this);" value="title" /><label for="ContentPlaceHolder1_cblSearchFields_1">Title</label></span></td><td><span class="checkbox-inline"><input id="ContentPlaceHolder1_cblSearchFields_2" type="checkbox" name="ctl00$ContentPlaceHolder1$cblSearchFields$2" onclick="NoSelectAll(this);" value="abstract" /><label for="ContentPlaceHolder1_cblSearchFields_2">Abstract</label></span></td><td><span class="checkbox-inline"><input id="ContentPlaceHolder1_cblSearchFields_3" type="checkbox" name="ctl00$ContentPlaceHolder1$cblSearchFields$3" checked="checked" onclick="NoSelectAll(this);" value="keyword" /><label for="ContentPlaceHolder1_cblSearchFields_3">Keywords</label></span></td>
+		</tr><tr>
+			<td><span class="checkbox-inline"><input id="ContentPlaceHolder1_cblSearchFields_4" type="checkbox" name="ctl00$ContentPlaceHolder1$cblSearchFields$4" onclick="NoSelectAll(this);" value="doi" /><label for="ContentPlaceHolder1_cblSearchFields_4">DOI</label></span></td><td><span class="checkbox-inline"><input id="ContentPlaceHolder1_cblSearchFields_5" type="checkbox" name="ctl00$ContentPlaceHolder1$cblSearchFields$5" onclick="NoSelectAll(this);" value="authors" /><label for="ContentPlaceHolder1_cblSearchFields_5">Author</label></span></td><td><span class="checkbox-inline"><input id="ContentPlaceHolder1_cblSearchFields_6" type="checkbox" name="ctl00$ContentPlaceHolder1$cblSearchFields$6" onclick="NoSelectAll(this);" value="jname" /><label for="ContentPlaceHolder1_cblSearchFields_6">Journal</label></span></td><td><span class="checkbox-inline"><input id="ContentPlaceHolder1_cblSearchFields_7" type="checkbox" name="ctl00$ContentPlaceHolder1$cblSearchFields$7" onclick="NoSelectAll(this);" value="affs" /><label for="ContentPlaceHolder1_cblSearchFields_7">Affiliation</label></span></td>
+		</tr><tr>
+			<td><span class="checkbox-inline"><input id="ContentPlaceHolder1_cblSearchFields_8" type="checkbox" name="ctl00$ContentPlaceHolder1$cblSearchFields$8" onclick="NoSelectAll(this);" value="issn" /><label for="ContentPlaceHolder1_cblSearchFields_8">ISSN</label></span></td><td><span class="checkbox-inline"><input id="ContentPlaceHolder1_cblSearchFields_9" type="checkbox" name="ctl00$ContentPlaceHolder1$cblSearchFields$9" onclick="NoSelectAll(this);" value="subject" /><label for="ContentPlaceHolder1_cblSearchFields_9">Subject</label></span></td><td></td><td></td>
+		</tr>
+	</table>
+                        </div>
+                    </div>
+                </div>
+            
+</div>
+        </div>
+    </div>
+
+    <div class="clearfix con_main">
+        <div id="ContentPlaceHolder1_div_showpaper">
+            <div class="col-md-12 column" style="padding: 0;">
+                <ul class="list-unstyled list_link">
+                    
+                            <li>
+                                <div class="list_t">
+                                    <span style="font-weight: bold;"><a href='/journal/paperinformation?paperid=141198' target="_blank">
+                                        Progress in Diagnosis and Treatment of Fungal Keratitis</a></span> <span id="ContentPlaceHolder1_Rep_Paper_reviewpaper_show_0" style="color:gray;Display:None;">(Articles)</span>
+
+                                </div>
+                                <div class="txt5">
+                                    <a href='/journal/articles?searchcode=Jiejing+Wu&searchfield=authors&page=1' target='_blank' >Jiejing Wu</a>, <a href='/journal/articles?searchcode=Gaohua+Liang&searchfield=authors&page=1' target='_blank' >Gaohua Liang</a> 
+
+                                </div>
+                                <div class="list_unit">
+                                    <a href='/journal/journalarticles?journalid=2435' target="_blank">
+                                        <i>Journal of Biosciences and Medicines</i></a>
+                                    <a href='/journal/home?issueid=20389'
+                                        target="_blank">Vol.13 No.3</a>, March 13, 2025
+                                </div>
+
+                                <div class="list_doi">
+                                    <span id="ContentPlaceHolder1_Rep_Paper_sp_showdoi_0">DOI: 
+                                    <a id="ContentPlaceHolder1_Rep_Paper_HyperLink_doiurl_0" onclick="SetNum(&lt;%# Eval(&quot;PaperID&quot;) %>);" href="https://doi.org/10.4236%2Fjbm.2025.133011" target="_blank">10.4236/jbm.2025.133011</a>
+                                    </span>
+                                    &nbsp;&nbsp;<span style="color: #535353;"><span id="ContentPlaceHolder1_Rep_Paper_Lb_downCount_0">135</span></span> <span style="color: #535353;">Downloads</span>&nbsp;&nbsp;<span style="color: #535353;"><span id="ContentPlaceHolder1_Rep_Paper_Label_viewCount_0">707</span></span> <span style="color: #535353;">Views</span>&nbsp;&nbsp;<span id="ContentPlaceHolder1_Rep_Paper_span_citations_0" style="Display:None;"><a href='/journal/papercitationdetails?paperid=141198&JournalID=2435' target="_blank">Citations</a></span>
+                                    <br />
+                                    
+                                </div>
+
+
+                            </li>
+                        
+                            <li>
+                                <div class="list_t">
+                                    <span style="font-weight: bold;"><a href='/journal/paperinformation?paperid=28778' target="_blank">
+                                        Spectral footprint of <i>Botrytis cinerea</i>, a novel way for  fungal characterization</a></span> <span id="ContentPlaceHolder1_Rep_Paper_reviewpaper_show_1" style="color:gray;Display:None;">(Articles)</span>
+
+                                </div>
+                                <div class="txt5">
+                                    <a href='/journal/articles?searchcode=Mohamed+Aboelghar&searchfield=authors&page=1' target='_blank' >Mohamed Aboelghar</a>, <a href='/journal/articles?searchcode=Hala+Abdel+Wahab&searchfield=authors&page=1' target='_blank' >Hala Abdel Wahab</a> 
+
+                                </div>
+                                <div class="list_unit">
+                                    <a href='/journal/journalarticles?journalid=164' target="_blank">
+                                        <i>Advances in Bioscience and Biotechnology</i></a>
+                                    <a href='/journal/home?issueid=2698'
+                                        target="_blank">Vol.4 No.3</a>, March 20, 2013
+                                </div>
+
+                                <div class="list_doi">
+                                    <span id="ContentPlaceHolder1_Rep_Paper_sp_showdoi_1">DOI: 
+                                    <a id="ContentPlaceHolder1_Rep_Paper_HyperLink_doiurl_1" onclick="SetNum(&lt;%# Eval(&quot;PaperID&quot;) %>);" href="https://doi.org/10.4236%2Fabb.2013.43050" target="_blank">10.4236/abb.2013.43050</a>
+                                    </span>
+                                    &nbsp;&nbsp;<span style="color: #535353;"><span id="ContentPlaceHolder1_Rep_Paper_Lb_downCount_1">5,926</span></span> <span style="color: #535353;">Downloads</span>&nbsp;&nbsp;<span style="color: #535353;"><span id="ContentPlaceHolder1_Rep_Paper_Label_viewCount_1">9,583</span></span> <span style="color: #535353;">Views</span>&nbsp;&nbsp;<span id="ContentPlaceHolder1_Rep_Paper_span_citations_1" style="Display:inline;"><a href='/journal/papercitationdetails?paperid=28778&JournalID=164' target="_blank">Citations</a></span>
+                                    <br />
+                                    
+                                </div>
+
+
+                            </li>
+                        
+                            <li>
+                                <div class="list_t">
+                                    <span style="font-weight: bold;"><a href='/journal/paperinformation?paperid=66400' target="_blank">
+                                        Fungal Keratitis and Ocular Surface Squamous Neoplasia in a HIV Positive Patient</a></span> <span id="ContentPlaceHolder1_Rep_Paper_reviewpaper_show_2" style="color:gray;Display:None;">(Articles)</span>
+
+                                </div>
+                                <div class="txt5">
+                                    <a href='/journal/articles?searchcode=Thanuja+Pradeep&searchfield=authors&page=1' target='_blank' >Thanuja Pradeep</a>, <a href='/journal/articles?searchcode=Ramya+Marappa&searchfield=authors&page=1' target='_blank' >Ramya Marappa</a> 
+
+                                </div>
+                                <div class="list_unit">
+                                    <a href='/journal/journalarticles?journalid=805' target="_blank">
+                                        <i>Open Journal of Ophthalmology</i></a>
+                                    <a href='/journal/home?issueid=7937'
+                                        target="_blank">Vol.6 No.2</a>, May 12, 2016
+                                </div>
+
+                                <div class="list_doi">
+                                    <span id="ContentPlaceHolder1_Rep_Paper_sp_showdoi_2">DOI: 
+                                    <a id="ContentPlaceHolder1_Rep_Paper_HyperLink_doiurl_2" onclick="SetNum(&lt;%# Eval(&quot;PaperID&quot;) %>);" href="https://doi.org/10.4236%2Fojoph.2016.62015" target="_blank">10.4236/ojoph.2016.62015</a>
+                                    </span>
+                                    &nbsp;&nbsp;<span style="color: #535353;"><span id="ContentPlaceHolder1_Rep_Paper_Lb_downCount_2">2,302</span></span> <span style="color: #535353;">Downloads</span>&nbsp;&nbsp;<span style="color: #535353;"><span id="ContentPlaceHolder1_Rep_Paper_Label_viewCount_2">3,587</span></span> <span style="color: #535353;">Views</span>&nbsp;&nbsp;<span id="ContentPlaceHolder1_Rep_Paper_span_citations_2" style="Display:None;"><a href='/journal/papercitationdetails?paperid=66400&JournalID=805' target="_blank">Citations</a></span>
+                                    <br />
+                                    
+                                </div>
+
+
+                            </li>
+                        
+                            <li>
+                                <div class="list_t">
+                                    <span style="font-weight: bold;"><a href='/journal/paperinformation?paperid=130317' target="_blank">
+                                        Advances in Drug Treatment of Fungal Keratitis</a></span> <span id="ContentPlaceHolder1_Rep_Paper_reviewpaper_show_3" style="color:gray;Display:None;">(Articles)</span>
+
+                                </div>
+                                <div class="txt5">
+                                    <a href='/journal/articles?searchcode=Xuerong+Wu&searchfield=authors&page=1' target='_blank' >Xuerong Wu</a>, <a href='/journal/articles?searchcode=Jinhua+Wang&searchfield=authors&page=1' target='_blank' >Jinhua Wang</a> 
+
+                                </div>
+                                <div class="list_unit">
+                                    <a href='/journal/journalarticles?journalid=805' target="_blank">
+                                        <i>Open Journal of Ophthalmology</i></a>
+                                    <a href='/journal/home?issueid=18828'
+                                        target="_blank">Vol.14 No.1</a>, December 29, 2023
+                                </div>
+
+                                <div class="list_doi">
+                                    <span id="ContentPlaceHolder1_Rep_Paper_sp_showdoi_3">DOI: 
+                                    <a id="ContentPlaceHolder1_Rep_Paper_HyperLink_doiurl_3" onclick="SetNum(&lt;%# Eval(&quot;PaperID&quot;) %>);" href="https://doi.org/10.4236%2Fojoph.2024.141001" target="_blank">10.4236/ojoph.2024.141001</a>
+                                    </span>
+                                    &nbsp;&nbsp;<span style="color: #535353;"><span id="ContentPlaceHolder1_Rep_Paper_Lb_downCount_3">274</span></span> <span style="color: #535353;">Downloads</span>&nbsp;&nbsp;<span style="color: #535353;"><span id="ContentPlaceHolder1_Rep_Paper_Label_viewCount_3">1,135</span></span> <span style="color: #535353;">Views</span>&nbsp;&nbsp;<span id="ContentPlaceHolder1_Rep_Paper_span_citations_3" style="Display:None;"><a href='/journal/papercitationdetails?paperid=130317&JournalID=805' target="_blank">Citations</a></span>
+                                    <br />
+                                    
+                                </div>
+
+
+                            </li>
+                        
+                            <li>
+                                <div class="list_t">
+                                    <span style="font-weight: bold;"><a href='/journal/paperinformation?paperid=49854' target="_blank">
+                                        An Unusual Presentation of Fungal Mass in Concha Bullosa</a></span> <span id="ContentPlaceHolder1_Rep_Paper_reviewpaper_show_4" style="color:gray;Display:None;">(Articles)</span>
+
+                                </div>
+                                <div class="txt5">
+                                    <a href='/journal/articles?searchcode=Ganesh+Kumar+Balasubramaniam&searchfield=authors&page=1' target='_blank' >Ganesh Kumar Balasubramaniam</a>, <a href='/journal/articles?searchcode=Ramanathan+Thirunavukarasu&searchfield=authors&page=1' target='_blank' >Ramanathan Thirunavukarasu</a>, <a href='/journal/articles?searchcode=Ramesh+Babu+Kalyanasundaram&searchfield=authors&page=1' target='_blank' >Ramesh Babu Kalyanasundaram</a>, <a href='/journal/articles?searchcode=Gitanjali+Narendran&searchfield=authors&page=1' target='_blank' >Gitanjali Narendran</a> 
+
+                                </div>
+                                <div class="list_unit">
+                                    <a href='/journal/journalarticles?journalid=1477' target="_blank">
+                                        <i>International Journal of Otolaryngology and Head &amp; Neck Surgery</i></a>
+                                    <a href='/journal/home?issueid=5393'
+                                        target="_blank">Vol.3 No.5</a>, September 18, 2014
+                                </div>
+
+                                <div class="list_doi">
+                                    <span id="ContentPlaceHolder1_Rep_Paper_sp_showdoi_4">DOI: 
+                                    <a id="ContentPlaceHolder1_Rep_Paper_HyperLink_doiurl_4" onclick="SetNum(&lt;%# Eval(&quot;PaperID&quot;) %>);" href="https://doi.org/10.4236%2Fijohns.2014.35048" target="_blank">10.4236/ijohns.2014.35048</a>
+                                    </span>
+                                    &nbsp;&nbsp;<span style="color: #535353;"><span id="ContentPlaceHolder1_Rep_Paper_Lb_downCount_4">4,607</span></span> <span style="color: #535353;">Downloads</span>&nbsp;&nbsp;<span style="color: #535353;"><span id="ContentPlaceHolder1_Rep_Paper_Label_viewCount_4">6,460</span></span> <span style="color: #535353;">Views</span>&nbsp;&nbsp;<span id="ContentPlaceHolder1_Rep_Paper_span_citations_4" style="Display:inline;"><a href='/journal/papercitationdetails?paperid=49854&JournalID=1477' target="_blank">Citations</a></span>
+                                    <br />
+                                    
+                                </div>
+
+
+                            </li>
+                        
+                            <li>
+                                <div class="list_t">
+                                    <span style="font-weight: bold;"><a href='/journal/paperinformation?paperid=87089' target="_blank">
+                                        Endoscopic Surgical Procedures for Fungal Maxillary Sinusitis: How to Do It, a Review</a></span> <span id="ContentPlaceHolder1_Rep_Paper_reviewpaper_show_5" style="color:gray;Display:None;">(Articles)</span>
+
+                                </div>
+                                <div class="txt5">
+                                    <a href='/journal/articles?searchcode=Motohiro+Sawatsubashi&searchfield=authors&page=1' target='_blank' >Motohiro Sawatsubashi</a> 
+
+                                </div>
+                                <div class="list_unit">
+                                    <a href='/journal/journalarticles?journalid=1477' target="_blank">
+                                        <i>International Journal of Otolaryngology and Head &amp; Neck Surgery</i></a>
+                                    <a href='/journal/home?issueid=11375'
+                                        target="_blank">Vol.7 No.5</a>, September 3, 2018
+                                </div>
+
+                                <div class="list_doi">
+                                    <span id="ContentPlaceHolder1_Rep_Paper_sp_showdoi_5">DOI: 
+                                    <a id="ContentPlaceHolder1_Rep_Paper_HyperLink_doiurl_5" onclick="SetNum(&lt;%# Eval(&quot;PaperID&quot;) %>);" href="https://doi.org/10.4236%2Fijohns.2018.75029" target="_blank">10.4236/ijohns.2018.75029</a>
+                                    </span>
+                                    &nbsp;&nbsp;<span style="color: #535353;"><span id="ContentPlaceHolder1_Rep_Paper_Lb_downCount_5">1,979</span></span> <span style="color: #535353;">Downloads</span>&nbsp;&nbsp;<span style="color: #535353;"><span id="ContentPlaceHolder1_Rep_Paper_Label_viewCount_5">9,232</span></span> <span style="color: #535353;">Views</span>&nbsp;&nbsp;<span id="ContentPlaceHolder1_Rep_Paper_span_citations_5" style="Display:inline;"><a href='/journal/papercitationdetails?paperid=87089&JournalID=1477' target="_blank">Citations</a></span>
+                                    <br />
+                                    
+                                </div>
+
+
+                            </li>
+                        
+                            <li>
+                                <div class="list_t">
+                                    <span style="font-weight: bold;"><a href='/journal/paperinformation?paperid=16863' target="_blank">
+                                        Identification of Fungal Communities in Producing Compost by Windrow Method</a></span> <span id="ContentPlaceHolder1_Rep_Paper_reviewpaper_show_6" style="color:gray;Display:None;">(Articles)</span>
+
+                                </div>
+                                <div class="txt5">
+                                    <a href='/journal/articles?searchcode=Rouhullah+Dehghani&searchfield=authors&page=1' target='_blank' >Rouhullah Dehghani</a>, <a href='/journal/articles?searchcode=Mohammad+Ali+Asadi&searchfield=authors&page=1' target='_blank' >Mohammad Ali Asadi</a>, <a href='/journal/articles?searchcode=Esmail+Charkhloo&searchfield=authors&page=1' target='_blank' >Esmail Charkhloo</a>, <a href='/journal/articles?searchcode=Gholamreza+Mostafaie&searchfield=authors&page=1' target='_blank' >Gholamreza Mostafaie</a>, <a href='/journal/articles?searchcode=Mohmoud+Saffari&searchfield=authors&page=1' target='_blank' >Mohmoud Saffari</a>, <a href='/journal/articles?searchcode=Gholam+Abbas+Mousavi&searchfield=authors&page=1' target='_blank' >Gholam Abbas Mousavi</a>, <a href='/journal/articles?searchcode=Mohammad+Pourbabaei&searchfield=authors&page=1' target='_blank' >Mohammad Pourbabaei</a> 
+
+                                </div>
+                                <div class="list_unit">
+                                    <a href='/journal/journalarticles?journalid=144' target="_blank">
+                                        <i>Journal of Environmental Protection</i></a>
+                                    <a href='/journal/home?issueid=1356'
+                                        target="_blank">Vol.3 No.1</a>, January 5, 2012
+                                </div>
+
+                                <div class="list_doi">
+                                    <span id="ContentPlaceHolder1_Rep_Paper_sp_showdoi_6">DOI: 
+                                    <a id="ContentPlaceHolder1_Rep_Paper_HyperLink_doiurl_6" onclick="SetNum(&lt;%# Eval(&quot;PaperID&quot;) %>);" href="https://doi.org/10.4236%2Fjep.2012.31008" target="_blank">10.4236/jep.2012.31008</a>
+                                    </span>
+                                    &nbsp;&nbsp;<span style="color: #535353;"><span id="ContentPlaceHolder1_Rep_Paper_Lb_downCount_6">7,805</span></span> <span style="color: #535353;">Downloads</span>&nbsp;&nbsp;<span style="color: #535353;"><span id="ContentPlaceHolder1_Rep_Paper_Label_viewCount_6">13,195</span></span> <span style="color: #535353;">Views</span>&nbsp;&nbsp;<span id="ContentPlaceHolder1_Rep_Paper_span_citations_6" style="Display:inline;"><a href='/journal/papercitationdetails?paperid=16863&JournalID=144' target="_blank">Citations</a></span>
+                                    <br />
+                                    
+                                </div>
+
+
+                            </li>
+                        
+                            <li>
+                                <div class="list_t">
+                                    <span style="font-weight: bold;"><a href='/journal/paperinformation?paperid=43243' target="_blank">
+                                        Overview on the Fungal Metabolites Involved in Mycopathy</a></span> <span id="ContentPlaceHolder1_Rep_Paper_reviewpaper_show_7" style="color:gray;Display:None;">(Review)</span>
+
+                                </div>
+                                <div class="txt5">
+                                    <a href='/journal/articles?searchcode=Abdulkawi+Ali+Al-Fakih&searchfield=authors&page=1' target='_blank' >Abdulkawi Ali Al-Fakih</a> 
+
+                                </div>
+                                <div class="list_unit">
+                                    <a href='/journal/journalarticles?journalid=999' target="_blank">
+                                        <i>Open Journal of Medical Microbiology</i></a>
+                                    <a href='/journal/home?issueid=4420'
+                                        target="_blank">Vol.4 No.1</a>, February 26, 2014
+                                </div>
+
+                                <div class="list_doi">
+                                    <span id="ContentPlaceHolder1_Rep_Paper_sp_showdoi_7">DOI: 
+                                    <a id="ContentPlaceHolder1_Rep_Paper_HyperLink_doiurl_7" onclick="SetNum(&lt;%# Eval(&quot;PaperID&quot;) %>);" href="https://doi.org/10.4236%2Fojmm.2014.41006" target="_blank">10.4236/ojmm.2014.41006</a>
+                                    </span>
+                                    &nbsp;&nbsp;<span style="color: #535353;"><span id="ContentPlaceHolder1_Rep_Paper_Lb_downCount_7">7,826</span></span> <span style="color: #535353;">Downloads</span>&nbsp;&nbsp;<span style="color: #535353;"><span id="ContentPlaceHolder1_Rep_Paper_Label_viewCount_7">13,211</span></span> <span style="color: #535353;">Views</span>&nbsp;&nbsp;<span id="ContentPlaceHolder1_Rep_Paper_span_citations_7" style="Display:inline;"><a href='/journal/papercitationdetails?paperid=43243&JournalID=999' target="_blank">Citations</a></span>
+                                    <br />
+                                    
+                                </div>
+
+
+                            </li>
+                        
+                            <li>
+                                <div class="list_t">
+                                    <span style="font-weight: bold;"><a href='/journal/paperinformation?paperid=82991' target="_blank">
+                                        Synthesis and Antifungal Activity of Some New Fluorine-Substituted 4-Thiazolidinone Bearing 1,2,4-Triazinone</a></span> <span id="ContentPlaceHolder1_Rep_Paper_reviewpaper_show_8" style="color:gray;Display:None;">(Articles)</span>
+
+                                </div>
+                                <div class="txt5">
+                                    <a href='/journal/articles?searchcode=Layla+A.+Taib&searchfield=authors&page=1' target='_blank' >Layla A. Taib</a> 
+
+                                </div>
+                                <div class="list_unit">
+                                    <a href='/journal/journalarticles?journalid=527' target="_blank">
+                                        <i>International Journal of Organic Chemistry</i></a>
+                                    <a href='/journal/home?issueid=10529'
+                                        target="_blank">Vol.8 No.1</a>, March 14, 2018
+                                </div>
+
+                                <div class="list_doi">
+                                    <span id="ContentPlaceHolder1_Rep_Paper_sp_showdoi_8">DOI: 
+                                    <a id="ContentPlaceHolder1_Rep_Paper_HyperLink_doiurl_8" onclick="SetNum(&lt;%# Eval(&quot;PaperID&quot;) %>);" href="https://doi.org/10.4236%2Fijoc.2018.81012" target="_blank">10.4236/ijoc.2018.81012</a>
+                                    </span>
+                                    &nbsp;&nbsp;<span style="color: #535353;"><span id="ContentPlaceHolder1_Rep_Paper_Lb_downCount_8">1,544</span></span> <span style="color: #535353;">Downloads</span>&nbsp;&nbsp;<span style="color: #535353;"><span id="ContentPlaceHolder1_Rep_Paper_Label_viewCount_8">3,988</span></span> <span style="color: #535353;">Views</span>&nbsp;&nbsp;<span id="ContentPlaceHolder1_Rep_Paper_span_citations_8" style="Display:inline;"><a href='/journal/papercitationdetails?paperid=82991&JournalID=527' target="_blank">Citations</a></span>
+                                    <br />
+                                    
+                                </div>
+
+
+                            </li>
+                        
+                            <li>
+                                <div class="list_t">
+                                    <span style="font-weight: bold;"><a href='/journal/paperinformation?paperid=99526' target="_blank">
+                                        Unilateral Frontal Sinus Aspergillosis: A Case Report and Review Literature</a></span> <span id="ContentPlaceHolder1_Rep_Paper_reviewpaper_show_9" style="color:gray;Display:None;">(Articles)</span>
+
+                                </div>
+                                <div class="txt5">
+                                    <a href='/journal/articles?searchcode=Yannick+Canton+Kessely&searchfield=authors&page=1' target='_blank' >Yannick Canton Kessely</a>, <a href='/journal/articles?searchcode=Felicien+G.+Toudjingar&searchfield=authors&page=1' target='_blank' >Felicien G. Toudjingar</a>, <a href='/journal/articles?searchcode=Loob%c3%a9+Regis+Mwabanyol&searchfield=authors&page=1' target='_blank' >Loobé Regis Mwabanyol</a>, <a href='/journal/articles?searchcode=Mahamat+Ali+Bolti&searchfield=authors&page=1' target='_blank' >Mahamat Ali Bolti</a>, <a href='/journal/articles?searchcode=Aboubakar+Aouami&searchfield=authors&page=1' target='_blank' >Aboubakar Aouami</a>, <a href='/journal/articles?searchcode=Kader+Ndiaye&searchfield=authors&page=1' target='_blank' >Kader Ndiaye</a>, <a href='/journal/articles?searchcode=Olivier+Ouambi&searchfield=authors&page=1' target='_blank' >Olivier Ouambi</a>, <a href='/journal/articles?searchcode=Yusra+Aboulbachar+Ali&searchfield=authors&page=1' target='_blank' >Yusra Aboulbachar Ali</a>, <a href='/journal/articles?searchcode=Momar+Code+Ba&searchfield=authors&page=1' target='_blank' >Momar Code Ba</a> 
+
+                                </div>
+                                <div class="list_unit">
+                                    <a href='/journal/journalarticles?journalid=615' target="_blank">
+                                        <i>World Journal of Neuroscience</i></a>
+                                    <a href='/journal/home?issueid=13793'
+                                        target="_blank">Vol.10 No.2</a>, April 15, 2020
+                                </div>
+
+                                <div class="list_doi">
+                                    <span id="ContentPlaceHolder1_Rep_Paper_sp_showdoi_9">DOI: 
+                                    <a id="ContentPlaceHolder1_Rep_Paper_HyperLink_doiurl_9" onclick="SetNum(&lt;%# Eval(&quot;PaperID&quot;) %>);" href="https://doi.org/10.4236%2Fwjns.2020.102011" target="_blank">10.4236/wjns.2020.102011</a>
+                                    </span>
+                                    &nbsp;&nbsp;<span style="color: #535353;"><span id="ContentPlaceHolder1_Rep_Paper_Lb_downCount_9">803</span></span> <span style="color: #535353;">Downloads</span>&nbsp;&nbsp;<span style="color: #535353;"><span id="ContentPlaceHolder1_Rep_Paper_Label_viewCount_9">2,444</span></span> <span style="color: #535353;">Views</span>&nbsp;&nbsp;<span id="ContentPlaceHolder1_Rep_Paper_span_citations_9" style="Display:None;"><a href='/journal/papercitationdetails?paperid=99526&JournalID=615' target="_blank">Citations</a></span>
+                                    <br />
+                                    
+                                </div>
+
+
+                            </li>
+                        
+                            <li>
+                                <div class="list_t">
+                                    <span style="font-weight: bold;"><a href='/journal/paperinformation?paperid=107556' target="_blank">
+                                        Pathological Role of Fungal Biofilms in Fungal Rhinosinusitis: A Case-Control Study</a></span> <span id="ContentPlaceHolder1_Rep_Paper_reviewpaper_show_10" style="color:gray;Display:None;">(Articles)</span>
+
+                                </div>
+                                <div class="txt5">
+                                    <a href='/journal/articles?searchcode=Waleed+F.+Ezzat&searchfield=authors&page=1' target='_blank' >Waleed F. Ezzat</a>, <a href='/journal/articles?searchcode=Anas+Askoura&searchfield=authors&page=1' target='_blank' >Anas Askoura</a>, <a href='/journal/articles?searchcode=Hesham+Falah&searchfield=authors&page=1' target='_blank' >Hesham Falah</a>, <a href='/journal/articles?searchcode=Ahmed+Negm&searchfield=authors&page=1' target='_blank' >Ahmed Negm</a> 
+
+                                </div>
+                                <div class="list_unit">
+                                    <a href='/journal/journalarticles?journalid=1477' target="_blank">
+                                        <i>International Journal of Otolaryngology and Head &amp; Neck Surgery</i></a>
+                                    <a href='/journal/home?issueid=15016'
+                                        target="_blank">Vol.10 No.2</a>, March 4, 2021
+                                </div>
+
+                                <div class="list_doi">
+                                    <span id="ContentPlaceHolder1_Rep_Paper_sp_showdoi_10">DOI: 
+                                    <a id="ContentPlaceHolder1_Rep_Paper_HyperLink_doiurl_10" onclick="SetNum(&lt;%# Eval(&quot;PaperID&quot;) %>);" href="https://doi.org/10.4236%2Fijohns.2021.102008" target="_blank">10.4236/ijohns.2021.102008</a>
+                                    </span>
+                                    &nbsp;&nbsp;<span style="color: #535353;"><span id="ContentPlaceHolder1_Rep_Paper_Lb_downCount_10">686</span></span> <span style="color: #535353;">Downloads</span>&nbsp;&nbsp;<span style="color: #535353;"><span id="ContentPlaceHolder1_Rep_Paper_Label_viewCount_10">1,788</span></span> <span style="color: #535353;">Views</span>&nbsp;&nbsp;<span id="ContentPlaceHolder1_Rep_Paper_span_citations_10" style="Display:inline;"><a href='/journal/papercitationdetails?paperid=107556&JournalID=1477' target="_blank">Citations</a></span>
+                                    <br />
+                                    
+                                </div>
+
+
+                            </li>
+                        
+                            <li>
+                                <div class="list_t">
+                                    <span style="font-weight: bold;"><a href='/journal/paperinformation?paperid=138429' target="_blank">
+                                        A Case of Psoriasis Secondary to Tinea Corporis Treated with Skuclizumab and Review of Related Literature</a></span> <span id="ContentPlaceHolder1_Rep_Paper_reviewpaper_show_11" style="color:gray;Display:None;">(Articles)</span>
+
+                                </div>
+                                <div class="txt5">
+                                    <a href='/journal/articles?searchcode=Qingli+Zou&searchfield=authors&page=1' target='_blank' >Qingli Zou</a>, <a href='/journal/articles?searchcode=Zhou+Yan&searchfield=authors&page=1' target='_blank' >Zhou Yan</a>, <a href='/journal/articles?searchcode=Shuxian+Shang&searchfield=authors&page=1' target='_blank' >Shuxian Shang</a>, <a href='/journal/articles?searchcode=Xiaolan+Feng&searchfield=authors&page=1' target='_blank' >Xiaolan Feng</a>, <a href='/journal/articles?searchcode=Ping+Xia&searchfield=authors&page=1' target='_blank' >Ping Xia</a>, <a href='/journal/articles?searchcode=Xiaoyong+Zhou&searchfield=authors&page=1' target='_blank' >Xiaoyong Zhou</a> 
+
+                                </div>
+                                <div class="list_unit">
+                                    <a href='/journal/journalarticles?journalid=2033' target="_blank">
+                                        <i>Case Reports in Clinical Medicine</i></a>
+                                    <a href='/journal/home?issueid=20078'
+                                        target="_blank">Vol.13 No.12</a>, December 25, 2024
+                                </div>
+
+                                <div class="list_doi">
+                                    <span id="ContentPlaceHolder1_Rep_Paper_sp_showdoi_11">DOI: 
+                                    <a id="ContentPlaceHolder1_Rep_Paper_HyperLink_doiurl_11" onclick="SetNum(&lt;%# Eval(&quot;PaperID&quot;) %>);" href="https://doi.org/10.4236%2Fcrcm.2024.1312070" target="_blank">10.4236/crcm.2024.1312070</a>
+                                    </span>
+                                    &nbsp;&nbsp;<span style="color: #535353;"><span id="ContentPlaceHolder1_Rep_Paper_Lb_downCount_11">141</span></span> <span style="color: #535353;">Downloads</span>&nbsp;&nbsp;<span style="color: #535353;"><span id="ContentPlaceHolder1_Rep_Paper_Label_viewCount_11">1,062</span></span> <span style="color: #535353;">Views</span>&nbsp;&nbsp;<span id="ContentPlaceHolder1_Rep_Paper_span_citations_11" style="Display:None;"><a href='/journal/papercitationdetails?paperid=138429&JournalID=2033' target="_blank">Citations</a></span>
+                                    <br />
+                                    
+                                </div>
+
+
+                            </li>
+                        
+                            <li>
+                                <div class="list_t">
+                                    <span style="font-weight: bold;"><a href='/journal/paperinformation?paperid=4336' target="_blank">
+                                        Polyurethane as substrate for fungal strains</a></span> <span id="ContentPlaceHolder1_Rep_Paper_reviewpaper_show_12" style="color:gray;Display:None;">(Articles)</span>
+
+                                </div>
+                                <div class="txt5">
+                                    <a href='/journal/articles?searchcode=Araceli+Loredo-Trevi%c3%b1o&searchfield=authors&page=1' target='_blank' >Araceli Loredo-Treviño</a>, <a href='/journal/articles?searchcode=Gilberto+Garc%c3%ada&searchfield=authors&page=1' target='_blank' >Gilberto García</a>, <a href='/journal/articles?searchcode=Abraham+Velasco-T%c3%a9llez&searchfield=authors&page=1' target='_blank' >Abraham Velasco-Téllez</a>, <a href='/journal/articles?searchcode=Ra%c3%bal+Rodr%c3%adguez-Herrera&searchfield=authors&page=1' target='_blank' >Raúl Rodríguez-Herrera</a>, <a href='/journal/articles?searchcode=Crist%c3%b3bal+N.+Aguilar&searchfield=authors&page=1' target='_blank' >Cristóbal N. Aguilar</a> 
+
+                                </div>
+                                <div class="list_unit">
+                                    <a href='/journal/journalarticles?journalid=164' target="_blank">
+                                        <i>Advances in Bioscience and Biotechnology</i></a>
+                                    <a href='/journal/home?issueid=679'
+                                        target="_blank">Vol.2 No.2</a>, March 18, 2011
+                                </div>
+
+                                <div class="list_doi">
+                                    <span id="ContentPlaceHolder1_Rep_Paper_sp_showdoi_12">DOI: 
+                                    <a id="ContentPlaceHolder1_Rep_Paper_HyperLink_doiurl_12" onclick="SetNum(&lt;%# Eval(&quot;PaperID&quot;) %>);" href="https://doi.org/10.4236%2Fabb.2011.22009" target="_blank">10.4236/abb.2011.22009</a>
+                                    </span>
+                                    &nbsp;&nbsp;<span style="color: #535353;"><span id="ContentPlaceHolder1_Rep_Paper_Lb_downCount_12">9,638</span></span> <span style="color: #535353;">Downloads</span>&nbsp;&nbsp;<span style="color: #535353;"><span id="ContentPlaceHolder1_Rep_Paper_Label_viewCount_12">20,304</span></span> <span style="color: #535353;">Views</span>&nbsp;&nbsp;<span id="ContentPlaceHolder1_Rep_Paper_span_citations_12" style="Display:inline;"><a href='/journal/papercitationdetails?paperid=4336&JournalID=164' target="_blank">Citations</a></span>
+                                    <br />
+                                    
+                                </div>
+
+
+                            </li>
+                        
+                            <li>
+                                <div class="list_t">
+                                    <span style="font-weight: bold;"><a href='/journal/paperinformation?paperid=40584' target="_blank">
+                                        Pulmonary cryptococcosis in an immunocompetent patient—A case report</a></span> <span id="ContentPlaceHolder1_Rep_Paper_reviewpaper_show_13" style="color:gray;Display:None;">(Articles)</span>
+
+                                </div>
+                                <div class="txt5">
+                                    <a href='/journal/articles?searchcode=Fernando+Morbeck&searchfield=authors&page=1' target='_blank' >Fernando Morbeck</a>, <a href='/journal/articles?searchcode=Rafael+Franco&searchfield=authors&page=1' target='_blank' >Rafael Franco</a>, <a href='/journal/articles?searchcode=Sergio+Furlan&searchfield=authors&page=1' target='_blank' >Sergio Furlan</a>, <a href='/journal/articles?searchcode=Marcos+Duarte&searchfield=authors&page=1' target='_blank' >Marcos Duarte</a> 
+
+                                </div>
+                                <div class="list_unit">
+                                    <a href='/journal/journalarticles?journalid=2033' target="_blank">
+                                        <i>Case Reports in Clinical Medicine</i></a>
+                                    <a href='/journal/home?issueid=4081'
+                                        target="_blank">Vol.2 No.9</a>, December 9, 2013
+                                </div>
+
+                                <div class="list_doi">
+                                    <span id="ContentPlaceHolder1_Rep_Paper_sp_showdoi_13">DOI: 
+                                    <a id="ContentPlaceHolder1_Rep_Paper_HyperLink_doiurl_13" onclick="SetNum(&lt;%# Eval(&quot;PaperID&quot;) %>);" href="https://doi.org/10.4236%2Fcrcm.2013.29130" target="_blank">10.4236/crcm.2013.29130</a>
+                                    </span>
+                                    &nbsp;&nbsp;<span style="color: #535353;"><span id="ContentPlaceHolder1_Rep_Paper_Lb_downCount_13">3,979</span></span> <span style="color: #535353;">Downloads</span>&nbsp;&nbsp;<span style="color: #535353;"><span id="ContentPlaceHolder1_Rep_Paper_Label_viewCount_13">7,041</span></span> <span style="color: #535353;">Views</span>&nbsp;&nbsp;<span id="ContentPlaceHolder1_Rep_Paper_span_citations_13" style="Display:None;"><a href='/journal/papercitationdetails?paperid=40584&JournalID=2033' target="_blank">Citations</a></span>
+                                    <br />
+                                    
+                                </div>
+
+
+                            </li>
+                        
+                            <li>
+                                <div class="list_t">
+                                    <span style="font-weight: bold;"><a href='/journal/paperinformation?paperid=42036' target="_blank">
+                                        Nasal Rhinosporidiosis in a Nigerian Child: A Rare Clinical Entity</a></span> <span id="ContentPlaceHolder1_Rep_Paper_reviewpaper_show_14" style="color:gray;Display:None;">(Articles)</span>
+
+                                </div>
+                                <div class="txt5">
+                                    <a href='/journal/articles?searchcode=Daniel+Aliyu&searchfield=authors&page=1' target='_blank' >Daniel Aliyu</a>, <a href='/journal/articles?searchcode=Sadikku+Mallami+Sahabi&searchfield=authors&page=1' target='_blank' >Sadikku Mallami Sahabi</a> 
+
+                                </div>
+                                <div class="list_unit">
+                                    <a href='/journal/journalarticles?journalid=1477' target="_blank">
+                                        <i>International Journal of Otolaryngology and Head &amp; Neck Surgery</i></a>
+                                    <a href='/journal/home?issueid=4238'
+                                        target="_blank">Vol.3 No.1</a>, January 16, 2014
+                                </div>
+
+                                <div class="list_doi">
+                                    <span id="ContentPlaceHolder1_Rep_Paper_sp_showdoi_14">DOI: 
+                                    <a id="ContentPlaceHolder1_Rep_Paper_HyperLink_doiurl_14" onclick="SetNum(&lt;%# Eval(&quot;PaperID&quot;) %>);" href="https://doi.org/10.4236%2Fijohns.2014.31011" target="_blank">10.4236/ijohns.2014.31011</a>
+                                    </span>
+                                    &nbsp;&nbsp;<span style="color: #535353;"><span id="ContentPlaceHolder1_Rep_Paper_Lb_downCount_14">4,534</span></span> <span style="color: #535353;">Downloads</span>&nbsp;&nbsp;<span style="color: #535353;"><span id="ContentPlaceHolder1_Rep_Paper_Label_viewCount_14">6,995</span></span> <span style="color: #535353;">Views</span>&nbsp;&nbsp;<span id="ContentPlaceHolder1_Rep_Paper_span_citations_14" style="Display:inline;"><a href='/journal/papercitationdetails?paperid=42036&JournalID=1477' target="_blank">Citations</a></span>
+                                    <br />
+                                    
+                                </div>
+
+
+                            </li>
+                        
+                            <li>
+                                <div class="list_t">
+                                    <span style="font-weight: bold;"><a href='/journal/paperinformation?paperid=92116' target="_blank">
+                                        Intracranial Fungal Infections: Overview from Two Large Tertiary Hospital in Upper Egypt and Literature Review</a></span> <span id="ContentPlaceHolder1_Rep_Paper_reviewpaper_show_15" style="color:gray;Display:None;">(Articles)</span>
+
+                                </div>
+                                <div class="txt5">
+                                    <a href='/journal/articles?searchcode=Mohamed+Khallaf&searchfield=authors&page=1' target='_blank' >Mohamed Khallaf</a>, <a href='/journal/articles?searchcode=Abdin+Khair-Allah+Kasim&searchfield=authors&page=1' target='_blank' >Abdin Khair-Allah Kasim</a> 
+
+                                </div>
+                                <div class="list_unit">
+                                    <a href='/journal/journalarticles?journalid=822' target="_blank">
+                                        <i>Open Journal of Modern Neurosurgery</i></a>
+                                    <a href='/journal/home?issueid=12248'
+                                        target="_blank">Vol.9 No.2</a>, April 28, 2019
+                                </div>
+
+                                <div class="list_doi">
+                                    <span id="ContentPlaceHolder1_Rep_Paper_sp_showdoi_15">DOI: 
+                                    <a id="ContentPlaceHolder1_Rep_Paper_HyperLink_doiurl_15" onclick="SetNum(&lt;%# Eval(&quot;PaperID&quot;) %>);" href="https://doi.org/10.4236%2Fojmn.2019.92018" target="_blank">10.4236/ojmn.2019.92018</a>
+                                    </span>
+                                    &nbsp;&nbsp;<span style="color: #535353;"><span id="ContentPlaceHolder1_Rep_Paper_Lb_downCount_15">806</span></span> <span style="color: #535353;">Downloads</span>&nbsp;&nbsp;<span style="color: #535353;"><span id="ContentPlaceHolder1_Rep_Paper_Label_viewCount_15">2,559</span></span> <span style="color: #535353;">Views</span>&nbsp;&nbsp;<span id="ContentPlaceHolder1_Rep_Paper_span_citations_15" style="Display:inline;"><a href='/journal/papercitationdetails?paperid=92116&JournalID=822' target="_blank">Citations</a></span>
+                                    <br />
+                                    
+                                </div>
+
+
+                            </li>
+                        
+                            <li>
+                                <div class="list_t">
+                                    <span style="font-weight: bold;"><a href='/journal/paperinformation?paperid=106043' target="_blank">
+                                        Fungal Remains from the Subathu Formation of Dogadda, Uttarakhand, India</a></span> <span id="ContentPlaceHolder1_Rep_Paper_reviewpaper_show_16" style="color:gray;Display:None;">(Articles)</span>
+
+                                </div>
+                                <div class="txt5">
+                                    <a href='/journal/articles?searchcode=Rashmi+Panwar&searchfield=authors&page=1' target='_blank' >Rashmi Panwar</a>, <a href='/journal/articles?searchcode=O.+P.+Thakur&searchfield=authors&page=1' target='_blank' >O. P. Thakur</a>, <a href='/journal/articles?searchcode=N.+N.+Dogra&searchfield=authors&page=1' target='_blank' >N. N. Dogra</a> 
+
+                                </div>
+                                <div class="list_unit">
+                                    <a href='/journal/journalarticles?journalid=587' target="_blank">
+                                        <i>Open Journal of Geology</i></a>
+                                    <a href='/journal/home?issueid=14716'
+                                        target="_blank">Vol.10 No.12</a>, December 23, 2020
+                                </div>
+
+                                <div class="list_doi">
+                                    <span id="ContentPlaceHolder1_Rep_Paper_sp_showdoi_16">DOI: 
+                                    <a id="ContentPlaceHolder1_Rep_Paper_HyperLink_doiurl_16" onclick="SetNum(&lt;%# Eval(&quot;PaperID&quot;) %>);" href="https://doi.org/10.4236%2Fojg.2020.1012059" target="_blank">10.4236/ojg.2020.1012059</a>
+                                    </span>
+                                    &nbsp;&nbsp;<span style="color: #535353;"><span id="ContentPlaceHolder1_Rep_Paper_Lb_downCount_16">524</span></span> <span style="color: #535353;">Downloads</span>&nbsp;&nbsp;<span style="color: #535353;"><span id="ContentPlaceHolder1_Rep_Paper_Label_viewCount_16">1,936</span></span> <span style="color: #535353;">Views</span>&nbsp;&nbsp;<span id="ContentPlaceHolder1_Rep_Paper_span_citations_16" style="Display:inline;"><a href='/journal/papercitationdetails?paperid=106043&JournalID=587' target="_blank">Citations</a></span>
+                                    <br />
+                                    
+                                </div>
+
+
+                            </li>
+                        
+                            <li>
+                                <div class="list_t">
+                                    <span style="font-weight: bold;"><a href='/journal/paperinformation?paperid=122509' target="_blank">
+                                        Challenges of the Global COVID-19 Pandemic and Invasive Fungal Pathogens in SARS-COV-2 Associations: A Dangerous Relationship</a></span> <span id="ContentPlaceHolder1_Rep_Paper_reviewpaper_show_17" style="color:gray;Display:None;">(Articles)</span>
+
+                                </div>
+                                <div class="txt5">
+                                    <a href='/journal/articles?searchcode=Alessandra+Gomes+Mariscal&searchfield=authors&page=1' target='_blank' >Alessandra Gomes Mariscal</a>, <a href='/journal/articles?searchcode=Beatriz+Fernanda+Siqueira+Matias&searchfield=authors&page=1' target='_blank' >Beatriz Fernanda Siqueira Matias</a>, <a href='/journal/articles?searchcode=C%c3%adntia+Batista+de+Almeida&searchfield=authors&page=1' target='_blank' >Cíntia Batista de Almeida</a>, <a href='/journal/articles?searchcode=Nadir+Cl%c3%a9ia+Alves+de+Santana&searchfield=authors&page=1' target='_blank' >Nadir Cléia Alves de Santana</a>, <a href='/journal/articles?searchcode=Simone+Matos+de+Campos&searchfield=authors&page=1' target='_blank' >Simone Matos de Campos</a>, <a href='/journal/articles?searchcode=Roseli+de+Souza&searchfield=authors&page=1' target='_blank' >Roseli de Souza</a>, <a href='/journal/articles?searchcode=Klaucia+Rodrigues+Vasconcelos&searchfield=authors&page=1' target='_blank' >Klaucia Rodrigues Vasconcelos</a>, <a href='/journal/articles?searchcode=Margareth+L%c3%a9a+da+Silva+Maia&searchfield=authors&page=1' target='_blank' >Margareth Léa da Silva Maia</a>, <a href='/journal/articles?searchcode=Cristiane+Coimbra+de+Paula&searchfield=authors&page=1' target='_blank' >Cristiane Coimbra de Paula</a>, <a href='/journal/articles?searchcode=Diniz+Pereira+Leite+J%c3%banior&searchfield=authors&page=1' target='_blank' >Diniz Pereira Leite Júnior</a> 
+
+                                </div>
+                                <div class="list_unit">
+                                    <a href='/journal/journalarticles?journalid=1000' target="_blank">
+                                        <i>Advances in Microbiology</i></a>
+                                    <a href='/journal/home?issueid=17568'
+                                        target="_blank">Vol.13 No.1</a>, January 18, 2023
+                                </div>
+
+                                <div class="list_doi">
+                                    <span id="ContentPlaceHolder1_Rep_Paper_sp_showdoi_17">DOI: 
+                                    <a id="ContentPlaceHolder1_Rep_Paper_HyperLink_doiurl_17" onclick="SetNum(&lt;%# Eval(&quot;PaperID&quot;) %>);" href="https://doi.org/10.4236%2Faim.2023.131001" target="_blank">10.4236/aim.2023.131001</a>
+                                    </span>
+                                    &nbsp;&nbsp;<span style="color: #535353;"><span id="ContentPlaceHolder1_Rep_Paper_Lb_downCount_17">379</span></span> <span style="color: #535353;">Downloads</span>&nbsp;&nbsp;<span style="color: #535353;"><span id="ContentPlaceHolder1_Rep_Paper_Label_viewCount_17">1,722</span></span> <span style="color: #535353;">Views</span>&nbsp;&nbsp;<span id="ContentPlaceHolder1_Rep_Paper_span_citations_17" style="Display:inline;"><a href='/journal/papercitationdetails?paperid=122509&JournalID=1000' target="_blank">Citations</a></span>
+                                    <br />
+                                    
+                                </div>
+
+
+                            </li>
+                        
+                            <li>
+                                <div class="list_t">
+                                    <span style="font-weight: bold;"><a href='/journal/paperinformation?paperid=127000' target="_blank">
+                                        Botanicals, as a Sustainable Agroecological Alternative to Synthetic Pesticide for Controlling Leaf Miner (Pinworm) and Fusarium Wilt Disease of Tomato</a></span> <span id="ContentPlaceHolder1_Rep_Paper_reviewpaper_show_18" style="color:gray;Display:None;">(Articles)</span>
+
+                                </div>
+                                <div class="txt5">
+                                    <a href='/journal/articles?searchcode=Tom+Tabi+Oben&searchfield=authors&page=1' target='_blank' >Tom Tabi Oben</a>, <a href='/journal/articles?searchcode=Doris+Besem+Arrey&searchfield=authors&page=1' target='_blank' >Doris Besem Arrey</a>, <a href='/journal/articles?searchcode=George+Teboh+Mbah&searchfield=authors&page=1' target='_blank' >George Teboh Mbah</a>, <a href='/journal/articles?searchcode=David+Tavi+Agbor&searchfield=authors&page=1' target='_blank' >David Tavi Agbor</a>, <a href='/journal/articles?searchcode=Eneke+Esoeyang+Tambe+Bechem&searchfield=authors&page=1' target='_blank' >Eneke Esoeyang Tambe Bechem</a>, <a href='/journal/articles?searchcode=Egbe+Enow+Andrew&searchfield=authors&page=1' target='_blank' >Egbe Enow Andrew</a> 
+
+                                </div>
+                                <div class="list_unit">
+                                    <a href='/journal/journalarticles?journalid=191' target="_blank">
+                                        <i>Agricultural Sciences</i></a>
+                                    <a href='/journal/home?issueid=18311'
+                                        target="_blank">Vol.14 No.8</a>, August 16, 2023
+                                </div>
+
+                                <div class="list_doi">
+                                    <span id="ContentPlaceHolder1_Rep_Paper_sp_showdoi_18">DOI: 
+                                    <a id="ContentPlaceHolder1_Rep_Paper_HyperLink_doiurl_18" onclick="SetNum(&lt;%# Eval(&quot;PaperID&quot;) %>);" href="https://doi.org/10.4236%2Fas.2023.148068" target="_blank">10.4236/as.2023.148068</a>
+                                    </span>
+                                    &nbsp;&nbsp;<span style="color: #535353;"><span id="ContentPlaceHolder1_Rep_Paper_Lb_downCount_18">342</span></span> <span style="color: #535353;">Downloads</span>&nbsp;&nbsp;<span style="color: #535353;"><span id="ContentPlaceHolder1_Rep_Paper_Label_viewCount_18">1,533</span></span> <span style="color: #535353;">Views</span>&nbsp;&nbsp;<span id="ContentPlaceHolder1_Rep_Paper_span_citations_18" style="Display:inline;"><a href='/journal/papercitationdetails?paperid=127000&JournalID=191' target="_blank">Citations</a></span>
+                                    <br />
+                                    
+                                </div>
+
+
+                            </li>
+                        
+                            <li>
+                                <div class="list_t">
+                                    <span style="font-weight: bold;"><a href='/journal/paperinformation?paperid=129985' target="_blank">
+                                        Clinical Analysis of 137 Cases of Fungal Keratitis</a></span> <span id="ContentPlaceHolder1_Rep_Paper_reviewpaper_show_19" style="color:gray;Display:None;">(Articles)</span>
+
+                                </div>
+                                <div class="txt5">
+                                    <a href='/journal/articles?searchcode=Tian+Tian&searchfield=authors&page=1' target='_blank' >Tian Tian</a>, <a href='/journal/articles?searchcode=Shu+Zhang&searchfield=authors&page=1' target='_blank' >Shu Zhang</a>, <a href='/journal/articles?searchcode=Yanni+Zhu&searchfield=authors&page=1' target='_blank' >Yanni Zhu</a>, <a href='/journal/articles?searchcode=Jinkui+Cheng&searchfield=authors&page=1' target='_blank' >Jinkui Cheng</a> 
+
+                                </div>
+                                <div class="list_unit">
+                                    <a href='/journal/journalarticles?journalid=2465' target="_blank">
+                                        <i>Yangtze Medicine</i></a>
+                                    <a href='/journal/home?issueid=18779'
+                                        target="_blank">Vol.7 No.4</a>, December 25, 2023
+                                </div>
+
+                                <div class="list_doi">
+                                    <span id="ContentPlaceHolder1_Rep_Paper_sp_showdoi_19">DOI: 
+                                    <a id="ContentPlaceHolder1_Rep_Paper_HyperLink_doiurl_19" onclick="SetNum(&lt;%# Eval(&quot;PaperID&quot;) %>);" href="https://doi.org/10.4236%2Fym.2023.74021" target="_blank">10.4236/ym.2023.74021</a>
+                                    </span>
+                                    &nbsp;&nbsp;<span style="color: #535353;"><span id="ContentPlaceHolder1_Rep_Paper_Lb_downCount_19">182</span></span> <span style="color: #535353;">Downloads</span>&nbsp;&nbsp;<span style="color: #535353;"><span id="ContentPlaceHolder1_Rep_Paper_Label_viewCount_19">773</span></span> <span style="color: #535353;">Views</span>&nbsp;&nbsp;<span id="ContentPlaceHolder1_Rep_Paper_span_citations_19" style="Display:None;"><a href='/journal/papercitationdetails?paperid=129985&JournalID=2465' target="_blank">Citations</a></span>
+                                    <br />
+                                    
+                                </div>
+
+
+                            </li>
+                        
+                </ul>
+            </div>
+        </div>
+
+        
+
+        
+
+        <div class="aspnetpagercss">
+
+            
+<!-- AspNetPager V7.2.1 for VS2005 & VS2008  Copyright:2003-2007 Webdiyer (www.webdiyer.com) -->
+<div id="ContentPlaceHolder1_AspNetPager" class="paginator">
+<a disabled="disabled" style="margin-right:5px;">First</a><a disabled="disabled" style="margin-right:5px;">&lt;</a><span class="cpb" style="margin-right:5px;">1</span><a href="articles?page=2&amp;searchcode=fungal&amp;searchfield=keyword" class="paginator" style="margin-right:5px;">2</a><a href="articles?page=3&amp;searchcode=fungal&amp;searchfield=keyword" class="paginator" style="margin-right:5px;">3</a><a class="paginator" href="articles?page=4&amp;searchcode=fungal&amp;searchfield=keyword" style="margin-right:5px;">...</a><a class="paginator" href="articles?page=2&amp;searchcode=fungal&amp;searchfield=keyword" style="margin-right:5px;">&gt;</a><a class="paginator" href="articles?page=5&amp;searchcode=fungal&amp;searchfield=keyword" style="margin-right:5px;">Last</a>
+</div>
+<!-- AspNetPager V7.2.1 for VS2005 & VS2008 End -->
+
+
+
+        </div>
+
+
+    </div>
+
+
+
+
+    <input type="hidden" name="ctl00$ContentPlaceHolder1$HiddenField_SKID" id="ContentPlaceHolder1_HiddenField_SKID" />
+
+    <script type="text/javascript">
+        function myfun() {
+            $("div.acc a").each(function () {
+                var content = $(this).html();
+                content = content.replace("</i&gt", "</i>");
+                $(this).html(content);
+            });
+        }
+        myfun();
+    </script>
+
+                </div>
+                <div class="col-md-3 column">
+                    
+                    <div class="row clearfix bg_w visible-sm visible-xs">
+                        
+
+
+<div class="column">
+    <div class="title_up">Follow SCIRP</div>
+    <table class="social-icons" width="100%" border="0" cellspacing="0" cellpadding="0">
+        <tr>
+            <td align="left"><a href="https://twitter.com/Scirp_Papers" title="Twitter" target="_blank">
+                <img src="../images/Twitter.svg" height="32" alt="Twitter"></a></td>
+            <td align="left"><a href="https://www.facebook.com/Scientific-Research-Publishing-267429817016644/" title="Facebook" target="_blank">
+                <img src="../images/fb.svg" height="30" alt="Facebook"></a></td>
+            <td align="left"><a href="https://www.linkedin.com/company/scientific-research-publishing/" title="Linkedin" target="_blank">
+                <img src="../images/in.svg" height="30" alt="Linkedin"></a></td>
+            <td align="left"><a href="http://e.weibo.com/scirp" title="Weibo" target="_blank">
+                <img src="../images/weibo.svg" height="30" alt="Weibo"></a></td>
+            
+        </tr>
+    </table>
+</div>
+
+
+                    </div>
+                    <div class="row clearfix bg_w visible-sm visible-xs">
+                        
+
+
+<div class="column">
+    <div class="title_up">Contact us</div>
+    <div style="padding-top: 10px;">
+        <table width="100%" border="0" cellspacing="0" cellpadding="0">
+            
+            
+            <tr>
+                <td style="text-align:left; width:25px;" ><img border='0' src="../images/emailsrp.png"  style="float: left;" /></td>
+                <td style="padding-left:5px;"><a href="mailto:customer@scirp.org" target="_blank">customer@scirp.org</a></td>           
+            </tr>
+            <tr>
+                <td><img border='0' src="../images/whatsapplogo.jpg" alt='WhatsApp' title='WhatsApp' style="float: left;" /></td>
+                <td style="padding-left:5px;">+86 18163351462(WhatsApp)</td>
+            </tr>
+            <tr>
+                <td><a target='_blank' href='http://wpa.qq.com/msgrd?v=3&uin=1655362766&site=qq&menu=yes' rel="nofollow"><img border='0' src="../Images/qq25.jpg" alt='Click here to send a message to me' title='Click here to send a message to me' style="float: left;" /></a></td>
+                <td style="padding-left:5px;"><a target='_blank' href='http://wpa.qq.com/msgrd?v=3&uin=1655362766&site=qq&menu=yes' rel="nofollow">1655362766</a></td>
+            </tr>
+            <tr>
+                <td style="vertical-align:top;"><img border='0' src="../images/weixinlogo.jpg"  /></td>
+                <td style="padding-left:5px;"><img border='0' src="../images/weixinsrp120.jpg"  /></td>
+            </tr>
+            <tr>
+                <td></td>
+                <td style="padding-left:5px;">Paper Publishing WeChat</td>
+            </tr>
+        </table>
+    </div>
+</div>
+
+
+
+
+
+
+
+                    </div>
+                </div>
+
+
+            </div>
+        </div>
+
+        
+
+
+
+<div style="border-top: #d71318 8px solid; padding: 20px 0; margin-top: 20px;">
+    <div class="container row clearfix center-block" style="padding: 0;">
+        
+
+<script type="text/javascript">
+    function checksubscribe() {
+        var email = $("#UserControl_footer_UserControl_NewsletterSubscription_TextBox_nls_email").val();
+        if (email == "" || email == "E-mail address") {
+            alert('Please enter an email address!');
+            return false;
+        }
+        var emailRegExp = new RegExp("[a-z0-9!#$%&'*+/=?^_`{|}~-]+(?:\.[a-z0-9!#$%&'*+/=?^_`{|}~-]+)*@(?:[a-z0-9](?:[a-z0-9-]*[a-z0-9])?\.)+[a-z0-9](?:[a-z0-9-]*[a-z0-9])?");
+        if (!emailRegExp.test(email) || email.indexOf('.') == -1) {
+            alert('The email address that you entered is invalid!');
+            return false;
+        }
+        return true;
+    }
+</script>
+
+<style type="text/css">
+    .nl-widget {
+        background: #fff;
+        border: 1px solid #e8e8e8;
+        border-top: 3px solid #d71318;
+        border-radius: 6px;
+        padding: 16px;
+        margin-bottom: 10px;
+    }
+    .nl-widget-title {
+        font-size: 14px;
+        font-weight: 700;
+        color: #d71318;
+        margin-bottom: 10px;
+        display: flex;
+        align-items: center;
+        gap: 6px;
+    }
+    .nl-widget input.form-control,
+    .nl-widget select.form-control {
+        height: 32px;
+        border: 1px solid #ced4da;
+        border-radius: 4px;
+        font-size: 13px;
+        padding: 0 10px;
+        width: 100%;
+        margin-bottom: 8px;
+        color: #495057;
+    }
+    .nl-widget select.form-control { padding: 0 8px; }
+    .nl-widget input.form-control:focus,
+    .nl-widget select.form-control:focus {
+        border-color: #d71318;
+        outline: none;
+        box-shadow: 0 0 0 2px rgba(215,19,24,0.12);
+    }
+    .nl-subscribe-btn {
+        background: #d71318;
+        color: #fff;
+        border: none;
+        border-radius: 4px;
+        padding: 4px 14px;
+        font-size: 12px;
+        font-weight: 600;
+        cursor: pointer;
+        margin-top: 2px;
+        transition: background 0.15s;
+    }
+    .nl-subscribe-btn:hover { background: #b51015; }
+</style>
+
+<div class="col-sm-3 column" style="padding-right: 30px;">
+    <div class="nl-widget">
+        <div class="nl-widget-title">
+            <i class="fa fa-envelope-o"></i> SCIRP Newsletter
+        </div>
+        <div role="form">
+            <div id="UserControl_footer_UserControl_NewsletterSubscription_panel_newsletter" onkeypress="javascript:return WebForm_FireDefaultButton(event, &#39;UserControl_footer_UserControl_NewsletterSubscription_btnSubscribe&#39;)">
+	
+                <input name="ctl00$UserControl_footer$UserControl_NewsletterSubscription$TextBox_nls_email" type="text" id="UserControl_footer_UserControl_NewsletterSubscription_TextBox_nls_email" class="form-control" placeholder="E-mail address" />
+
+                <select name="ctl00$UserControl_footer$UserControl_NewsletterSubscription$DropDownList_journal" id="UserControl_footer_UserControl_NewsletterSubscription_DropDownList_journal" class="form-control">
+		<option value="0">Select Journal</option>
+		<option value="737">AA</option>
+		<option value="1408">AAD</option>
+		<option value="1406">AAR</option>
+		<option value="1002">AASoci</option>
+		<option value="2423">AAST</option>
+		<option value="164">ABB</option>
+		<option value="611">ABC</option>
+		<option value="1478">ABCR</option>
+		<option value="473">ACES</option>
+		<option value="492">ACS</option>
+		<option value="1579">ACT</option>
+		<option value="2437">AD</option>
+		<option value="2442">ADR</option>
+		<option value="2444">AE</option>
+		<option value="2426">AER</option>
+		<option value="2316">AHS</option>
+		<option value="803">AID</option>
+		<option value="1000">AiM</option>
+		<option value="2467">AIRR</option>
+		<option value="476">AIT</option>
+		<option value="203">AJAC</option>
+		<option value="2422">AJC</option>
+		<option value="1304">AJCC</option>
+		<option value="535">AJCM</option>
+		<option value="884">AJIBM</option>
+		<option value="532">AJMB</option>
+		<option value="529">AJOR</option>
+		<option value="207">AJPS</option>
+		<option value="996">ALAMT</option>
+		<option value="1517">ALC</option>
+		<option value="2317">ALS</option>
+		<option value="160">AM</option>
+		<option value="477">AMI</option>
+		<option value="675">AMPC</option>
+		<option value="1573">ANP</option>
+		<option value="1574">APD</option>
+		<option value="743">APE</option>
+		<option value="513">APM</option>
+		<option value="1575">ARS</option>
+		<option value="2445">ARSci</option>
+		<option value="191">AS</option>
+		<option value="812">ASM</option>
+		<option value="260">BLR</option>
+		<option value="2455">CC</option>
+		<option value="136">CE</option>
+		<option value="2074">CellBio</option>
+		<option value="1493">ChnStd</option>
+		<option value="122">CM</option>
+		<option value="989">CMB</option>
+		<option value="92">CN</option>
+		<option value="2033">CRCM</option>
+		<option value="173">CS</option>
+		<option value="1492">CSTA</option>
+		<option value="2438">CUS</option>
+		<option value="1518">CWEEE</option>
+		<option value="2454">Detection</option>
+		<option value="2457">EMAE</option>
+		<option value="64">ENG</option>
+		<option value="93">EPE</option>
+		<option value="1311">ETSN</option>
+		<option value="2315">FMAR</option>
+		<option value="208">FNS</option>
+		<option value="2432">GEP</option>
+		<option value="2462">GIS</option>
+		<option value="541">GM</option>
+		<option value="1690">Graphene</option>
+		<option value="512">GSC</option>
+		<option value="65">Health</option>
+		<option value="103">IB</option>
+		<option value="176">ICA</option>
+		<option value="111">IIM</option>
+		<option value="490">IJAA</option>
+		<option value="2449">IJAMSC</option>
+		<option value="1391">IJCCE</option>
+		<option value="202">IJCM</option>
+		<option value="4">IJCNS</option>
+		<option value="209">IJG</option>
+		<option value="2428">IJIDS</option>
+		<option value="747">IJIS</option>
+		<option value="1261">IJMNTA</option>
+		<option value="1578">IJMPCERO</option>
+		<option value="1519">IJNM</option>
+		<option value="527">IJOC</option>
+		<option value="1477">IJOHNS</option>
+		<option value="1298">InfraMatics</option>
+		<option value="1980">JACEN</option>
+		<option value="2436">JAMP</option>
+		<option value="525">JASMI</option>
+		<option value="475">JBBS</option>
+		<option value="2443">JBCPR</option>
+		<option value="30">JBiSE</option>
+		<option value="2435">JBM</option>
+		<option value="230">JBNB</option>
+		<option value="162">JBPC</option>
+		<option value="2431">JCC</option>
+		<option value="530">JCDSA</option>
+		<option value="526">JCPT</option>
+		<option value="125">JCT</option>
+		<option value="2425">JDAIP</option>
+		<option value="479">JDM</option>
+		<option value="531">JEAS</option>
+		<option value="691">JECTC</option>
+		<option value="29">JEMAA</option>
+		<option value="144">JEP</option>
+		<option value="1986">JFCMV</option>
+		<option value="1395">JFRM</option>
+		<option value="114">JGIS</option>
+		<option value="2461">JHEPGC</option>
+		<option value="2421">JHRSS</option>
+		<option value="1411">JIBTVA</option>
+		<option value="102">JILSA</option>
+		<option value="175">JIS</option>
+		<option value="648">JMF</option>
+		<option value="397">JMGBND</option>
+		<option value="1753">JMMCE</option>
+		<option value="172">JMP</option>
+		<option value="2433">JPEE</option>
+		<option value="591">JQIS</option>
+		<option value="990">JSBS</option>
+		<option value="45">JSEA</option>
+		<option value="543">JSEMAT</option>
+		<option value="339">JSIP</option>
+		<option value="2430">JSS</option>
+		<option value="28">JSSM</option>
+		<option value="478">JST</option>
+		<option value="2439">JTR</option>
+		<option value="2460">JTST</option>
+		<option value="357">JTTs</option>
+		<option value="46">JWARP</option>
+		<option value="210">LCE</option>
+		<option value="1485">MC</option>
+		<option value="163">ME</option>
+		<option value="787">MI</option>
+		<option value="786">MME</option>
+		<option value="917">MNSMS</option>
+		<option value="815">MPS</option>
+		<option value="2441">MR</option>
+		<option value="1487">MRC</option>
+		<option value="1576">MRI</option>
+		<option value="174">MSA</option>
+		<option value="2434">MSCE</option>
+		<option value="528">NJGC</option>
+		<option value="205">NM</option>
+		<option value="192">NR</option>
+		<option value="69">NS</option>
+		<option value="2459">OALib</option>
+		<option value="2463">OALibJ</option>
+		<option value="2453">ODEM</option>
+		<option value="738">OJA</option>
+		<option value="1480">OJAB</option>
+		<option value="1590">OJAcct</option>
+		<option value="814">OJAnes</option>
+		<option value="1407">OJAP</option>
+		<option value="1479">OJApo</option>
+		<option value="1003">OJAppS</option>
+		<option value="2446">OJAPr</option>
+		<option value="601">OJAS</option>
+		<option value="806">OJBD</option>
+		<option value="785">OJBIPHY</option>
+		<option value="2447">OJBM</option>
+		<option value="2452">OJC</option>
+		<option value="997">OJCB</option>
+		<option value="606">OJCD</option>
+		<option value="788">OJCE</option>
+		<option value="792">OJCM</option>
+		<option value="1977">OJD</option>
+		<option value="810">OJDer</option>
+		<option value="586">OJDM</option>
+		<option value="614">OJE</option>
+		<option value="1577">OJEE</option>
+		<option value="2456">OJEM</option>
+		<option value="811">OJEMD</option>
+		<option value="816">OJEpi</option>
+		<option value="1979">OJER</option>
+		<option value="736">OJF</option>
+		<option value="1004">OJFD</option>
+		<option value="587">OJG</option>
+		<option value="817">OJGas</option>
+		<option value="613">OJGen</option>
+		<option value="602">OJI</option>
+		<option value="592">OJIC</option>
+		<option value="593">OJIM</option>
+		<option value="793">OJINM</option>
+		<option value="1186">OJL</option>
+		<option value="588">OJM</option>
+		<option value="790">OJMC</option>
+		<option value="784">OJMetal</option>
+		<option value="739">OJMH</option>
+		<option value="820">OJMI</option>
+		<option value="612">OJMIP</option>
+		<option value="742">OJML</option>
+		<option value="999">OJMM</option>
+		<option value="822">OJMN</option>
+		<option value="998">OJMP</option>
+		<option value="596">OJMS</option>
+		<option value="2424">OJMSi</option>
+		<option value="605">OJN</option>
+		<option value="821">OJNeph</option>
+		<option value="804">OJO</option>
+		<option value="604">OJOG</option>
+		<option value="2464">OJOGas</option>
+		<option value="1978">OJOp</option>
+		<option value="805">OJOph</option>
+		<option value="794">OJOPM</option>
+		<option value="823">OJOTS</option>
+		<option value="813">OJPathology</option>
+		<option value="589">OJPC</option>
+		<option value="791">OJPChem</option>
+		<option value="609">OJPed</option>
+		<option value="610">OJPM</option>
+		<option value="741">OJPP</option>
+		<option value="744">OJPS</option>
+		<option value="603">OJPsych</option>
+		<option value="807">OJRA</option>
+		<option value="789">OJRad</option>
+		<option value="824">OJRD</option>
+		<option value="1394">OJRM</option>
+		<option value="590">OJS</option>
+		<option value="735">OJSS</option>
+		<option value="600">OJSST</option>
+		<option value="607">OJST</option>
+		<option value="1486">OJSTA</option>
+		<option value="2448">OJTR</option>
+		<option value="808">OJTS</option>
+		<option value="509">OJU</option>
+		<option value="1001">OJVM</option>
+		<option value="547">OPJ</option>
+		<option value="71">POS</option>
+		<option value="206">PP</option>
+		<option value="2440">PST</option>
+		<option value="148">PSYCH</option>
+		<option value="2450">SAR</option>
+		<option value="533">SCD</option>
+		<option value="135">SGRE</option>
+		<option value="474">SM</option>
+		<option value="1589">SN</option>
+		<option value="491">SNL</option>
+		<option value="2034">Soft</option>
+		<option value="204">SS</option>
+		<option value="666">TEL</option>
+		<option value="104">TI</option>
+		<option value="1405">UOAJ</option>
+		<option value="2458">VP</option>
+		<option value="146">WET</option>
+		<option value="511">WJA</option>
+		<option value="818">WJCD</option>
+		<option value="502">WJCMP</option>
+		<option value="809">WJCS</option>
+		<option value="2451">WJET</option>
+		<option value="506">WJM</option>
+		<option value="615">WJNS</option>
+		<option value="493">WJNSE</option>
+		<option value="534">WJNST</option>
+		<option value="510">WJV</option>
+		<option value="41">WSN</option>
+		<option value="2465">YM</option>
+
+	</select>
+
+                <div style="text-align: center;">
+                    <input type="submit" name="ctl00$UserControl_footer$UserControl_NewsletterSubscription$btnSubscribe" value="Subscribe" onclick="return checksubscribe();" id="UserControl_footer_UserControl_NewsletterSubscription_btnSubscribe" class="nl-subscribe-btn" />
+                </div>
+            
+</div>
+        </div>
+    </div>
+</div>
+
+        <div class="col-sm-9 column">
+        
+
+
+
+    <div class="row clearfix foot_links">
+        <div class="col-sm-3 col-xs-6 column f_link1" style="margin-bottom: 10px;">
+            <ul class="list-unstyled" >
+                <li><h4><strong><a href="/" target="_top">Home</a></strong></h4></li>
+                <li><a href="../journal/indexbytitle" target="_blank">Journals A-Z</a></li>
+                <li><a href="../journal/" target="_blank">Subject</a></li>
+                <li><a href="../book/" target="_blank">Books</a></li>
+                <li><a href="../sitemap/index.xml" target="_blank">Sitemap</a></li>
+                <li><a href="../aboutus/#contactus" target="_blank">Contact Us</a></li>
+                <li><a href="../news/" target="_blank">News</a></li>
+            </ul>
+        </div>
+        <div class="col-sm-3 col-xs-6 column f_link1" style="margin-bottom: 10px;">
+            <ul class="list-unstyled">
+                <li><h4><strong><a href="/aboutus/" target="_blank">About SCIRP</a></strong></h4></li>
+                <li><a href="/publicationethics" target="_blank">Ethics</a></li>
+                <li><a href="/editorialpolicies" target="_blank">Editorial Policies</a></li>
+                <li><a href="../aboutus/forauthors" target="_blank">For Authors</a></li>
+                <li><a href="../journal/peer-review" target="_blank">Peer-Review Issues</a></li>
+                <li><a href="../aboutus/publicationfees" target="_blank">Publication Fees</a></li>
+                <li><a href="../journal/callforspecialissueproposals" target="_blank">Special Issues</a></li>
+                
+            </ul>
+        </div>
+        <div class="col-sm-3 col-xs-6 column f_link2" style="margin-bottom: 10px;">
+            <ul class="list-unstyled">
+                <li><h4><strong><a href="/careers/" target="_blank">Service</a></strong></h4></li>
+                <li><a href="//papersubmission.scirp.org" target="_blank">Manuscript Tracking System</a></li>
+                <li><a href="../aboutus/subscription" target="_blank">Order Print Copies</a></li>
+                <li><a href="../author/" target="_blank">Translation & Proofreading</a></li>
+                <li><a href="../aboutus/faq" target="_blank">FAQ</a></li>
+                <li><a href="/journalvolume.html" target="_blank">Volume & Issue</a></li>
+            </ul>
+        </div>
+        <div class="col-sm-3 col-xs-6 column f_link3" style="margin-bottom: 10px;">
+            <ul class="list-unstyled">
+                <li><h4><strong><a href="/aboutus/policies" target="_blank">Policies</a></strong></h4></li>
+                <li><a href="../journal/openaccess" target="_blank">Open Access</a></li>
+                <li><a href="../aboutus/publicationethics" target="_blank">Publication Ethics</a></li>
+                <li><a href="../aboutus/preservation" target="_blank">Preservation</a></li>
+                <li><a href="../aboutus/retraction" target="_blank">Retraction</a></li>
+                <li><a href="../aboutus/privacypolicy" target="_blank">Privacy Policy</a></li>
+            </ul>
+        </div>
+    </div>
+
+
+            </div>
+    </div>
+</div>
+
+
+<div style="background: #dddddd; line-height: 2em; padding: 10px; color: #666;">
+    <div class="text-center">
+        Copyright &copy; 2006-2026 Scientific Research Publishing Inc. All Rights Reserved.    
+    </div>
+</div>
+
+<a href="#0" class="cd-top">Top</a>
+
+
+
+
+
+
+
+        <div style="display: none;">
+            <img id="papersub_img" onerror="goPaperByIp();" src="https://papersubmission.scirp.org/images/logo_scirp.gif?timspan=1031453367" alt="" />
+        </div>
+
+       
+    </form>
+
+    
+
+    <script type="text/javascript">
+
+
+        function goPaperByIp() {
+            $("a[name='papersubmit']").each(function (i) {
+                //this.href = this.href.replace("papersubmission.scirp.org", "23.226.65.83");
+            });
+        }
+
+    </script>
+
+
+
+
+
+<!-- jQuery Frameworks    ============================================= -->
+  <script src="/js/bootstrap.min.js" type="text/javascript"></script>
+  <script src="/js/main.js" type="text/javascript"></script>
+
+</body>
+</html>
