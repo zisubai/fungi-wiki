@@ -1,0 +1,51 @@
+{
+  "paper": {
+    "title": "Extracellular Enzymatic Activity of Tuber maculatum and Tuber aestivum Mycelia",
+    "title_zh": "斑点块菌与夏块菌菌丝的胞外酶活性",
+    "doi": "10.4236/aim.2015.57054",
+    "journal": "Advances in Microbiology",
+    "year": 2015,
+    "pages": "523-530",
+    "source_url": "https://www.scirp.org/journal/paperinformation?paperid=57817",
+    "pdf_url": "https://www.scirp.net/pdf/aim_2015070911422168.pdf",
+    "xml_url": "https://www.scirp.org/xml/57817.xml",
+    "license": "CC BY 4.0"
+  },
+  "blocks": [
+    {"id":"S001","page":"523","type":"body","section":"Abstract","paper_md_anchor":"#S001","evidence":"研究比较和 T. aestivum 三类阳性酶概览"},
+    {"id":"S002","page":"523-524","type":"body","section":"1. Introduction","paper_md_anchor":"#S002","evidence":"夏块菌与宿主植物共生及胞外酶背景"},
+    {"id":"S003","page":"524","type":"body","section":"1. Introduction","paper_md_anchor":"#S003","evidence":"研究目标"},
+    {"id":"S004","page":"524","type":"body","section":"2.1 Isolation and Culture","paper_md_anchor":"#S004","evidence":"子囊果处理、内部组织分离、MEA 培养和 4℃保存"},
+    {"id":"S005","page":"524-526","type":"body","section":"2.2-2.10 Enzyme Tests","paper_md_anchor":"#S005","evidence":"特异性酶底物和显色/气泡检测方法"},
+    {"id":"S006","page":"526-527","type":"body","section":"3. Results","paper_md_anchor":"#S006","evidence":"T. aestivum 的 +/++/− 结果"},
+    {"id":"T001","page":"526","type":"table","section":"3. Results","paper_md_anchor":"#S006","asset":"assets/table2.html","evidence":"两种块菌的酶活性定性比较"},
+    {"id":"F001","page":"526","type":"figure","section":"3. Results","paper_md_anchor":"#S006","asset":"assets/fig1.png","evidence":"淀粉酶比较"},
+    {"id":"F004","page":"527","type":"figure","section":"3. Results","paper_md_anchor":"#S006","asset":"assets/fig4.png","evidence":"过氧化物酶比较"},
+    {"id":"F008","page":"529","type":"figure","section":"3. Results","paper_md_anchor":"#S006","asset":"assets/fig8.png","evidence":"T. aestivum 过氧化氢酶气泡反应"},
+    {"id":"S007","page":"527-528","type":"body","section":"3. Results and Discussion","paper_md_anchor":"#S007","evidence":"与 T. maculatum 的酶谱比较"},
+    {"id":"S008","page":"527-529","type":"body","section":"4. Conclusion","paper_md_anchor":"#S008","evidence":"初步酶学潜力和后续研究方向"},
+    {"id":"S009","page":"529","type":"body","section":"Project Interpretation","paper_md_anchor":"#S009","evidence":"定性数据边界"}
+  ],
+  "assets": [
+    {"id":"F001","path":"assets/fig1.png","source":"https://html.scirp.org/file/5-2270571x6.png","page":"526","caption":"Figure 1. Comparison of amylase activity."},
+    {"id":"F002","path":"assets/fig2.png","source":"https://html.scirp.org/file/5-2270571x7.png","page":"526","caption":"Figure 2. Comparison of protease activity."},
+    {"id":"F003","path":"assets/fig3.png","source":"https://html.scirp.org/file/5-2270571x8.png","page":"527","caption":"Figure 3. Lipase activity observed only in Tuber maculatum."},
+    {"id":"F004","path":"assets/fig4.png","source":"https://html.scirp.org/file/5-2270571x9.png","page":"527","caption":"Figure 4. Comparison of peroxidase activity."},
+    {"id":"F005","path":"assets/fig5.png","source":"https://html.scirp.org/file/5-2270571x10.png","page":"527","caption":"Figure 5. Laccase activity production by Tuber maculatum."},
+    {"id":"F006","path":"assets/fig6.png","source":"https://html.scirp.org/file/5-2270571x11.png","page":"528","caption":"Figure 6. Cellulase activity positive only for Tuber maculatum."},
+    {"id":"F007","path":"assets/fig7.png","source":"https://html.scirp.org/file/5-2270571x12.png","page":"528","caption":"Figure 7. Xylanase enzyme production by Tuber maculatum."},
+    {"id":"F008","path":"assets/fig8.png","source":"https://html.scirp.org/file/5-2270571x13.png","page":"529","caption":"Figure 8. Catalase enzyme production by Tuber aestivum."},
+    {"id":"T001","path":"assets/table2.html","source":"https://html.scirp.org/file/_5-2270571_2.htm","page":"526","caption":"Table 2. Enzymatic activity of Tuber aestivum and Tuber maculatum."}
+  ],
+  "terminology": [
+    {"en":"summer truffle","zh":"夏块菌"},
+    {"en":"ascocarp","zh":"子囊果"},
+    {"en":"extracellular enzyme","zh":"胞外酶"},
+    {"en":"indicator solid medium","zh":"指示固体培养基"},
+    {"en":"qualitative activity","zh":"定性活性"}
+  ],
+  "references": {
+    "range": "R001-R023",
+    "note": "论文参考文献保留在原文 PDF/HTML；未将比较物种或参考文献中的菌种自动加入本轮项目。"
+  }
+}

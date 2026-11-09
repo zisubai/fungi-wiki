@@ -1,0 +1,49 @@
+{
+  "source": {
+    "title": "Three New Anamorph of Ceramothyrium from Fallen Leaves in Vietnam",
+    "doi": "10.4236/aim.2018.84021",
+    "source_url": "https://www.scirp.org/pdf/aim_2018050315081515.pdf",
+    "article_url": "https://www.scirp.org/journal/paperinformation?paperid=84341",
+    "source_type": "publisher_pdf",
+    "journal": "Advances in Microbiology",
+    "publication_year": 2018,
+    "page_range": "314-323",
+    "publisher_license": "CC BY 4.0",
+    "page_anchors_available": true,
+    "visual_assets_provided": true
+  },
+  "blocks": [
+    {"id": "S001", "type": "prose", "pages": [314]},
+    {"id": "S002", "type": "prose", "pages": [314, 315]},
+    {"id": "S003", "type": "prose", "pages": [315]},
+    {"id": "S004", "type": "prose", "pages": [315]},
+    {"id": "S005", "type": "prose", "pages": [315]},
+    {"id": "S006", "type": "prose", "pages": [315, 316]},
+    {"id": "S007", "type": "prose", "pages": [316]},
+    {"id": "S008", "type": "prose", "pages": [316, 317]},
+    {"id": "F001", "type": "figure", "pages": [317]},
+    {"id": "F002", "type": "figure", "pages": [317]},
+    {"id": "S009", "type": "prose", "pages": [317, 318]},
+    {"id": "F003", "type": "figure", "pages": [318]},
+    {"id": "S010", "type": "prose", "pages": [318, 319]},
+    {"id": "F004", "type": "figure", "pages": [318]}
+  ],
+  "page_index": [
+    {"page": 314, "blocks": ["S001", "S002"]},
+    {"page": 315, "blocks": ["S002", "S003", "S004", "S005", "S006"]},
+    {"page": 316, "blocks": ["S006", "S007", "S008"]},
+    {"page": 317, "blocks": ["S008", "F001", "F002", "S009"]},
+    {"page": 318, "blocks": ["S009", "F003", "S010", "F004"]},
+    {"page": 319, "blocks": ["S010"], "note": "同文另外两株新种的详细描述，未重复翻译。"},
+    {"page": 320, "blocks": [], "note": "比较表和讨论区，未重复翻译。"},
+    {"page": 321, "blocks": [], "note": "讨论和参考文献区，未重复翻译。"},
+    {"page": 322, "blocks": [], "note": "参考文献区，未重复翻译。"},
+    {"page": 323, "blocks": [], "note": "参考文献区，未重复翻译。"}
+  ],
+  "assets": [
+    {"id": "F001", "path": "assets/fig2.png", "source_page": 317, "description": "LSU D1/D2 系统发育树"},
+    {"id": "F002", "path": "assets/fig3.png", "source_page": 317, "description": "ITS 系统发育树"},
+    {"id": "F003", "path": "assets/fig4.png", "source_page": 318, "description": "三辐射状分生孢子形态"},
+    {"id": "F004", "path": "assets/fig5.png", "source_page": 318, "description": "分生孢子形成过程"}
+  ]
+}

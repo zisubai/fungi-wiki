@@ -1,0 +1,1042 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE article PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Publishing DTD v1.4 20241031//EN" "JATS-journalpublishing1-4.dtd">
+<article xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xlink="http://www.w3.org/1999/xlink" article-type="research-article" dtd-version="1.4" xml:lang="en">
+  <front>
+    <journal-meta>
+      <journal-id journal-id-type="publisher-id">aim</journal-id>
+      <journal-title-group>
+        <journal-title>Advances in Microbiology</journal-title>
+      </journal-title-group>
+      <issn pub-type="epub">2165-3410</issn>
+      <issn pub-type="ppub">2165-3402</issn>
+      <publisher>
+        <publisher-name>Scientific Research Publishing</publisher-name>
+      </publisher>
+    </journal-meta>
+    <article-meta>
+      <article-id pub-id-type="doi">10.4236/aim.2026.169023</article-id>
+      <article-id pub-id-type="publisher-id">aim-153943</article-id>
+      <article-categories>
+        <subj-group>
+          <subject>Article</subject>
+        </subj-group>
+        <subj-group>
+          <subject>Biomedical</subject>
+          <subject>Life Sciences</subject>
+        </subj-group>
+      </article-categories>
+      <title-group>
+        <article-title>In Silico Structural and Functional Analysis of Azo Dye Degrading Enzymes in Lentinus sp.</article-title>
+      </title-group>
+      <contrib-group>
+        <contrib contrib-type="author">
+          <contrib-id contrib-id-type="orcid">0009-0001-9295-0462</contrib-id>
+          <name name-style="western">
+            <surname>Mathur</surname>
+            <given-names>Anshu</given-names>
+          </name>
+          <xref ref-type="aff" rid="aff1">1</xref>
+        </contrib>
+        <contrib contrib-type="author">
+          <name name-style="western">
+            <surname>Verma</surname>
+            <given-names>Shalja</given-names>
+          </name>
+          <xref ref-type="aff" rid="aff1">1</xref>
+        </contrib>
+        <contrib contrib-type="author">
+          <name name-style="western">
+            <surname>Kumar</surname>
+            <given-names>Pravindra</given-names>
+          </name>
+          <xref ref-type="aff" rid="aff1">1</xref>
+        </contrib>
+        <contrib contrib-type="author">
+          <name name-style="western">
+            <surname>Singh</surname>
+            <given-names>Rajesh Pratap</given-names>
+          </name>
+          <xref ref-type="aff" rid="aff1">1</xref>
+        </contrib>
+        <contrib contrib-type="author" corresp="yes">
+          <name name-style="western">
+            <surname>Prasad</surname>
+            <given-names>Ramasare</given-names>
+          </name>
+          <xref ref-type="aff" rid="aff1">1</xref>
+        </contrib>
+      </contrib-group>
+      <aff id="aff1"><label>1</label> Department of Biosciences and Bioengineering, Indian Institute of Technology Roorkee, Roorkee, India </aff>
+      <author-notes>
+        <fn fn-type="conflict" id="fn-conflict">
+          <p>The authors declare that they have no conflict of interest.</p>
+        </fn>
+      </author-notes>
+      <pub-date pub-type="epub">
+        <day>14</day>
+        <month>09</month>
+        <year>2026</year>
+      </pub-date>
+      <pub-date pub-type="collection">
+        <month>09</month>
+        <year>2026</year>
+      </pub-date>
+      <volume>16</volume>
+      <issue>09</issue>
+      <fpage>405</fpage>
+      <lpage>423</lpage>
+      <history>
+        <date date-type="received">
+          <day>29</day>
+          <month>07</month>
+          <year>2026</year>
+        </date>
+        <date date-type="accepted">
+          <day>15</day>
+          <month>09</month>
+          <year>2026</year>
+        </date>
+        <date date-type="published">
+          <day>18</day>
+          <month>09</month>
+          <year>2026</year>
+        </date>
+      </history>
+      <permissions>
+        <copyright-statement>© 2026 by the authors and Scientific Research Publishing Inc.</copyright-statement>
+        <copyright-year>2026</copyright-year>
+        <license license-type="open-access">
+          <license-p> This article is an open access article distributed under the terms and conditions of the Creative Commons Attribution (CC BY) license ( <ext-link ext-link-type="uri" xlink:href="https://creativecommons.org/licenses/by/4.0/">https://creativecommons.org/licenses/by/4.0/</ext-link> ). </license-p>
+        </license>
+      </permissions>
+      <self-uri content-type="doi" xlink:href="https://doi.org/10.4236/aim.2026.169023">https://doi.org/10.4236/aim.2026.169023</self-uri>
+      <abstract>
+        <p>Structural and functional evaluation of azo dye degrading enzymes were undertaken employing <italic>in silico</italic> analysis. 3D structure models for laccase (Q5EBY5) and hemeperoxidase (A0A1Q3E2I9) from the <italic>Lentinus</italic>sp. was generated using AlphaFold. Molecular docking was performed with AutoDock software for binding energy calculation, after identification of active site residues based on literature. Further, molecular dynamics simulation analysis was performed to evaluate the consistent binding of the dye molecules at the active site of the proteins. Molecular docking analysis revealed significant binding of three azo dyes, Amido Black 10B, Reactive Blue160, and Reactive Black 5 at the catalytic site of laccase (Q5EBY5) with significant binding energies of −7.6 kcal/mol, −7.4 kcal/mol and −6.9 kcal/mol respectively indicating Q5EBY5 laccase as the competent enzyme for remediation of dyes. Further heme peroxidase (A0A1Q3E2I9) had shown higher negative binding energy of −7.7 kcal/mol, −6.4 kcal/mol for Amido Black 10B, Reactive Black 5, respectively. The number of hydrogen bonds in both the complexes between the protein and the ligand were consistent during the simulation and revealed effective interactions.</p>
+      </abstract>
+      <kwd-group kwd-group-type="author-generated" xml:lang="en">
+        <kwd>Fungus</kwd>
+        <kwd>Biodegradation</kwd>
+        <kwd>Homology Modelling</kwd>
+        <kwd>Molecular Docking</kwd>
+        <kwd>Textile Dyes</kwd>
+      </kwd-group>
+    </article-meta>
+  </front>
+  <body>
+    <sec id="sec1">
+      <title>1. Introduction</title>
+      <p>The discharge from the textile industry is the leading contributor to water pollution, generating substantial volumes of wastewater to natural bodies like rivers and lakes, thereby posing the environmental challenge [<xref ref-type="bibr" rid="B1">1</xref>]. Globally, approximately 10,000 dyes and pigments are produced annually, amounting to about 0.7 million tons of synthetic dyes [<xref ref-type="bibr" rid="B2">2</xref>]. A prominent subset within this spectrum comprises azo dyes, characterized by their extensive diversity and prevalence in textile applications, accompanied by inherent challenges such as recalcitrance, limited biodegradability, and enduring presence in the environment [<xref ref-type="bibr" rid="B3">3</xref>]. Azo dyes, consisting of the azo bonds, exhibit remarkable stability across a broad spectrum of pH, temperature and various light exposure conditions [<xref ref-type="bibr" rid="B4">4</xref>]. Molecular docking serves as a pivotal tool in bioremediation strategies, facilitating the prediction of various parameters such as ligand-protein interactions, theoretical mechanisms, and toxicity. This enables a productive technology transfer to real-time setup [<xref ref-type="bibr" rid="B5">5</xref>]. Its application extends to the prediction and screening of pollutants for bioremediation through enzymatic systems [<xref ref-type="bibr" rid="B6">6</xref>]. Utilizing <italic>in silico</italic> approach, it can forecast the chemical nature of contaminants, propose novel xenobiotics biodegradation pathways and identify microorganisms capable of biotransformation [<xref ref-type="bibr" rid="B7">7</xref>][<xref ref-type="bibr" rid="B8">8</xref>]. The proposed approach advocates a combination of dry lab <italic>in silico</italic> analysis followed by experimental confirmation as a time and cost effective strategy. This is particularly significant due to increasing levels of xenobiotics and employing promising approaches for remediation purposes.</p>
+    </sec>
+    <sec id="sec2">
+      <title>2. Materials and Methods</title>
+      <sec id="sec2dot1">
+        <title>2.1. Dyes and Chemicals</title>
+        <p>Table 1. Details of azo dyes used.</p>
+        <table-wrap id="tbl1">
+          <label>Table 1</label>
+          <table>
+            <tbody>
+              <tr>
+                <td>Azo dyes</td>
+                <td>PubChem CID</td>
+                <td>Chemical formula</td>
+                <td>Chemical structure</td>
+              </tr>
+              <tr>
+                <td>Amido Black 10B</td>
+                <td>135442942</td>
+                <td>
+                  C
+                  <sub>22</sub>
+                  H
+                  <sub>14</sub>
+                  N
+                  <sub>6</sub>
+                  Na
+                  <sub>2</sub>
+                  O
+                  <sub>9</sub>
+                  S
+                  <sub>2</sub>
+                </td>
+                <td>
+                  <inline-graphic xlink:href="https://html.scirp.org/file/2272301-rId19.jpeg?20260921084127">
+                  </inline-graphic>
+                </td>
+              </tr>
+              <tr>
+                <td>Reactive Black 5</td>
+                <td>135442967</td>
+                <td>
+                  C
+                  <sub>26</sub>
+                  H
+                  <sub>21</sub>
+                  N
+                  <sub>5</sub>
+                  Na
+                  <sub>4</sub>
+                  O
+                  <sub>19</sub>
+                  S
+                  <sub>6</sub>
+                </td>
+                <td>
+                  <inline-graphic xlink:href="https://html.scirp.org/file/2272301-rId20.jpeg?20260921084127">
+                  </inline-graphic>
+                </td>
+              </tr>
+              <tr>
+                <td>Reactive Blue 160</td>
+                <td>9577218</td>
+                <td>
+                  C
+                  <sub>38</sub>
+                  H
+                  <sub>23</sub>
+                  C
+                  <sub>l2</sub>
+                  N
+                  <sub>14</sub>
+                  Na
+                  <sub>5</sub>
+                  O
+                  <sub>18</sub>
+                  S
+                  <sub>5</sub>
+                </td>
+                <td>
+                  <inline-graphic xlink:href="https://html.scirp.org/file/2272301-rId21.jpeg?20260921084127">
+                  </inline-graphic>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </table-wrap>
+        <p>The dyes used in the study consist of Amido Black 10B (AB10B), Reactive Black 5 (RB5), Reactive Blue 160 (RB160). The information concerning the azo dyes, including their molecular formula and structure, is illustrated in <bold>Table 1</bold>.</p>
+      </sec>
+      <sec id="sec2dot2">
+        <title>2.2. Phylogenetic Analysis</title>
+        <p>The pair-wise sequence alignment of laccase (uniport id: Q5EBY5) with Iron permease FTR1, Cu-oxidase-domain-containing protein, Solute carrier family 40 protein, Glyco_hydro_79C domain-containing protein and several uncharacterized proteins, and heme peroxidase (uniport id: A0A1Q3E2I9) from <italic>Lentinula edodes</italic> was performed by BLAST analysis using a non-redundant sequence database. The top 10 hits were selected and the multiple-sequence alignment of these sequences was performed using Clustal Omega. The phylogenetic tree from multiple sequence alignment was generated to deduce the evolutionary relationship between the high similarity sequences [<xref ref-type="bibr" rid="B9">9</xref>][<xref ref-type="bibr" rid="B10">10</xref>]. </p>
+      </sec>
+      <sec id="sec2dot3">
+        <title>2.3. Protein Network Analysis</title>
+        <p>Protein network analysis was performed for laccase (uniport id: Q5EBY5) and heme peroxidase (uniport id: A0A1Q3E2I9) using STRING protein-protein interaction database by selecting <italic>Lentinus tigrinus</italic> and <italic>Lentinula edodes</italic> as organisms respectively. The proteins found to be interacting were evaluated for their functional association with the laccase and heme peroxidase.</p>
+      </sec>
+      <sec id="sec2dot4">
+        <title>2.4. Structure Modelling and Ramachandran Analysis</title>
+        <p>The protein structure was predicted by using Alpha Fold (<ext-link ext-link-type="uri" xlink:href="https://colab.research.google.com/github/sokrypton/ColabFold/blob/main/AlphaFold2.ipynb">https://colab.research.google.com/github/sokrypton/ColabFold/blob/main/AlphaFold2.ipynb</ext-link>) developed by DeepMind and the quality of the model was evaluated by generating the Ramachandran plot using Discovery Studio software. The quality of the structure was evaluated based on the number of residues in the favorable region of the Ramachandran Plot.</p>
+      </sec>
+      <sec id="sec2dot5">
+        <title>2.5. Grid Preparation and Molecular Docking of Ligands</title>
+        <p>The modeled structure of laccase (Q5EBY5) and heme peroxidase (A0A1Q3E2I9) were used for molecular docking with the dye molecules including Amido Black 10B, Reactive Black 5, and Reactive Blue 160. The 3D structures of the dye molecules were prepared using an online smile translator. Molecular docking was performed using AutoDock tools 1.5.6 version using search parameters of Lamarckian GA algorithm 4.2. The grid box dimensions considered were center X = −13.65, center Y = −4.18, and center Z = −5.79 and the grid size was X = 23.62, Y = 23.55, and Z = 28.73 for laccase (Q5EBY5) and center X = −2.76, center Y = −1.18, and center Z = 26.41 and the grid size was X = 28.6, Y = 29.32, ad Z = 32.49 for heme peroxidase (A0A1Q3E2I9). The genetic algorithm was used as search parameters including the number of GA runs of 10. The clustering of docked conformations was done using default RMSD tolerance of 2.0 Å. The proteins were prepared for docking by polar hydrogen addition, merging of non-polar hydrogens and addition of Kollman charges. The high negative binding energy of docking and the number of hydrogen bond interactions at the active site of the enzyme were considered for the evaluation of the best binding pose [<xref ref-type="bibr" rid="B11">11</xref>]-[<xref ref-type="bibr" rid="B13">13</xref>]. </p>
+        <p>Table 2. Details of proteins interacting with laccase Q5EBY5.</p>
+        <table-wrap id="tbl2">
+          <label>Table 2</label>
+          <table>
+            <tbody>
+              <tr>
+                <td>Accession No.</td>
+                <td>Proteins</td>
+              </tr>
+              <tr>
+                <td>A0A5C2S0T8</td>
+                <td>Iron permease FTR1</td>
+              </tr>
+              <tr>
+                <td>A0A5C2S1A8</td>
+                <td>Cu-oxidase-domain-containing protein</td>
+              </tr>
+              <tr>
+                <td>A0A5C2S2R5</td>
+                <td>Solute carrier family 40 protein</td>
+              </tr>
+              <tr>
+                <td>A0A5C2SSW2</td>
+                <td>Glyco_hydro_79C domain-containing protein</td>
+              </tr>
+              <tr>
+                <td>A0A5C2SIH4</td>
+                <td>uncharacterized proteins</td>
+              </tr>
+              <tr>
+                <td>A0A5C2SWJ8</td>
+                <td>uncharacterized proteins</td>
+              </tr>
+            </tbody>
+          </table>
+        </table-wrap>
+      </sec>
+      <sec id="sec2dot6">
+        <title>2.6. Molecular Dynamic Simulation</title>
+        <p>The complexes of protein-dye molecules having high negative binding energy were considered for MD simulation for a duration of 100 ns. The ligands topologies were made using CHARMM General Force Field online server. The protein topology was made using CHARMM36 force field. The systems were solvated in dodecahedron box using Simple Point Charge water model and ions were added to neutralize the systems. The energy minimization was performed keeping maximum force limit of 10 kJ/mol. The equilibrations at number of atom pressure temperature and number of atom volume temperature at 300 K and 1 bar pressure for a duration of 100 ps each were performed for all the systems. Lastly, the systems were exposed to molecular dynamic run of 100 ns. The analysis of simulation runs was performed by considering the variations in Root Mean Square Deviation (RMSD), Root Mean Square Fluctuation (RMSF), Radius of gyration (Rg) and number of hydrogen bonds formed at each picosecond during the simulation trajectory [<xref ref-type="bibr" rid="B14">14</xref>].</p>
+      </sec>
+    </sec>
+    <sec id="sec3">
+      <title>3. Results and Discussion</title>
+      <sec id="sec3dot1">
+        <title>
+          3.1.
+          <italic>In</italic>
+          <italic>Silico</italic>
+          Analysis of
+          <italic>Lentinus laccase and</italic>
+          Heme Peroxidase
+        </title>
+        <p>The three-dimensional structure of the <italic>Lentinus</italic> sp. laccase and heme peroxidase were modelled using AlphaFold. Docking analysis serves as a valuable tool for investigating the interaction between proteins and ligands to elucidate the formation of stable docked complexes. This approach is instrumental in exploring both the binding and would also enable in deciphering the mechanistics of enzyme derived catalysis [<xref ref-type="bibr" rid="B14">14</xref>][<xref ref-type="bibr" rid="B15">15</xref>]. </p>
+      </sec>
+      <sec id="sec3dot2">
+        <title>3.2. Sequence Based Alignment and Phylogenetic Analysis of Laccase</title>
+        <p>Sequence based alignment of laccase of <italic>Lentinus</italic>(Uniprot ID: Q5EBY5) showed high sequence identity of 87.93% with laccase of <italic>Polyporus brumalis</italic> 82.54% with laccase of <italic>Ganoderma lucidum</italic> and 82.72% with laccase of <italic>Ganoderma weberianum</italic>. Further multiple sequence alignment followed by phylogenetic analysis revealed close evolutionary affiliation of laccase of <italic>Lentinus tigrinus</italic> with <italic>Polyporus brumalis</italic> (ABN13591.1), <italic>Cerioporus squamosus</italic> (KAI0699344.1), <italic>Ganoderma lucidum</italic> (AHA83584.1) while the considered laccase is relatively less evolutionarily related with <italic>Ganoderma weberianum</italic> (ANA53145.1) and multiple sequence alignment analysis of laccase showed 100% similarity with <italic>Lentinus</italic> (<xref ref-type="fig" rid="fig1">Figure 1(a)</xref>, <xref ref-type="fig" rid="fig1">Figure 1(b)</xref>). </p>
+        <fig id="fig1">
+          <label>Figure 1</label>
+          <graphic xlink:href="https://html.scirp.org/file/2272301-rId23.jpeg?20260921084137" />
+        </fig>
+        <p>(a)</p>
+        <fig id="fig2">
+          <label>Figure 2</label>
+          <graphic xlink:href="https://html.scirp.org/file/2272301-rId24.jpeg?20260921084137" />
+        </fig>
+        <p>(b)</p>
+        <p>Figure 1. Phylogenetic tree (a) and multiple sequence alignment (b) analysis of laccase (Q5EBY5).</p>
+      </sec>
+      <sec id="sec3dot3">
+        <title>3.3. Protein-Protein Interaction Network Analysis and Structural Modeling Analysis</title>
+        <p>Network analysis of Laccase of <italic>Lentinus</italic>(Uniprot ID: Q5EBY5) displayed close interaction of laccase (<xref ref-type="fig" rid="fig2">Figure 2</xref>) with Iron permease FTR1 (A0A5C2S0T8), Cu-oxidase-domain-containing protein (A0A5C2S1A8), Solute carrier family 40 protein (A0A5C2S2R5), Glyco_hydro_79C domain-containing protein (A0A5C2SSW2) and several uncharacterized proteins (A0A5C2SIH4, A0A5C2SWJ8) (<bold>Table 2</bold>).</p>
+        <p>The Ramachandran plot analysis denoted most of the residues in favorable region explaining the high accuracy of the structure (<xref ref-type="fig" rid="fig3">Figure 3(a)</xref>).<italic>In silico</italic> analyses illustrate the enzymatic capability of <italic>Lentinus</italic> sp. laccase in mitigating diazo dyes through the formation of hydrogen bonds. The 3D structure of laccase (Uniprot ID: Q5EBY5) was modelled using Alpha Fold which is an AI based high accuracy protein structure prediction tool (<xref ref-type="fig" rid="fig3">Figure 3(b)</xref>).</p>
+        <fig id="fig3">
+          <label>Figure 3</label>
+          <graphic xlink:href="https://html.scirp.org/file/2272301-rId25.jpeg?20260921084138" />
+        </fig>
+        <p>Figure 2. String network of proteins interacting with laccase (Red).</p>
+        <p>Table 3. Structural and catalytic features of laccase and heme peroxidase used for molecular docking.</p>
+        <table-wrap id="tbl3">
+          <label>Table 3</label>
+          <table>
+            <tbody>
+              <tr>
+                <td>
+                  <bold>Enzyme</bold>
+                </td>
+                <td>
+                  <bold>Catalytic site basis</bold>
+                </td>
+                <td>
+                  <bold>Docking region</bold>
+                </td>
+                <td>
+                  <bold>Catalytic residues</bold>
+                </td>
+              </tr>
+              <tr>
+                <td>Laccase (Q5EBY5)</td>
+                <td>Annotated copper-binding center</td>
+                <td>Grid box encompassing the catalytic center</td>
+                <td>Gly101, Val402, and Gln441</td>
+              </tr>
+              <tr>
+                <td>Heme peroxidase (A0A1Q3E2I9)</td>
+                <td>Annotated heme catalytic region</td>
+                <td>Grid box encompassing catalytic region</td>
+                <td>Arg980, Ile803</td>
+              </tr>
+            </tbody>
+          </table>
+        </table-wrap>
+        <fig id="fig4">
+          <label>Figure 4</label>
+          <graphic xlink:href="https://html.scirp.org/file/2272301-rId26.jpeg?20260921084138" />
+        </fig>
+        <p>(a) </p>
+        <fig id="fig5">
+          <label>Figure 5</label>
+          <graphic xlink:href="https://html.scirp.org/file/2272301-rId27.jpeg?20260921084137" />
+        </fig>
+        <p>(b)</p>
+        <p>Figure 3. Ramachandran Plot (a) and modeled structure (b) of Q5EBY5 laccase of <italic>Lentinus</italic>.</p>
+      </sec>
+      <sec id="sec3dot4">
+        <title>3.4. Molecular Docking Analysis of Laccase</title>
+        <p>Molecular docking analysis revealed significant binding of three azo dyes, Amido black 10B (AB10B), Reactive Black 5 (RB5) and Reactive blue 160 (RB160), at the catalytic site of laccase (Q5EBY5) with significant binding energies of −7.6 kcal/mol, −6.9 kcal/mol and −7.4 kcal/mol respectively. Further interaction analysis revealed that Amido black 10B formed 3 hydrogen bonds with Gly101, Val402, and Gln441 (<xref ref-type="fig" rid="fig4">Figure 4(a)</xref>, <xref ref-type="fig" rid="fig4">Figure 4(b)</xref>) [<xref ref-type="bibr" rid="B16">16</xref>]-[<xref ref-type="bibr" rid="B18">18</xref>]. Additionally, these analyses indicate a slight shift in the enzyme’s conformational state due to laccase-azo dyes interaction. These findings encourage the refinement of technologies tailored for synthetic dye treatment.</p>
+        <fig id="fig6">
+          <label>Figure 6</label>
+          <graphic xlink:href="https://html.scirp.org/file/2272301-rId28.jpeg?20260921084138" />
+        </fig>
+        <p>(a)</p>
+        <fig id="fig7">
+          <label>Figure 7</label>
+          <graphic xlink:href="https://html.scirp.org/file/2272301-rId29.jpeg?20260921084138" />
+        </fig>
+        <p>(b)</p>
+        <fig id="fig8">
+          <label>Figure 8</label>
+          <graphic xlink:href="https://html.scirp.org/file/2272301-rId30.jpeg?20260921084139" />
+        </fig>
+        <p>(c)</p>
+        <fig id="fig9">
+          <label>Figure 9</label>
+          <graphic xlink:href="https://html.scirp.org/file/2272301-rId31.jpeg?20260921084139" />
+        </fig>
+        <p>(d)</p>
+        <fig id="fig10">
+          <label>Figure 10</label>
+          <graphic xlink:href="https://html.scirp.org/file/2272301-rId32.jpeg?20260921084139" />
+        </fig>
+        <p>(e)</p>
+        <fig id="fig11">
+          <label>Figure 11</label>
+          <graphic xlink:href="https://html.scirp.org/file/2272301-rId33.jpeg?20260921084139" />
+        </fig>
+        <p>(f)</p>
+        <p><bold>Figure 4</bold><bold>.</bold> Docked complex of Amido black 10B with laccase (a), representation of molecular interactions in the organic residue of AB10B dye from the enzyme-ligand complex (b). Gly101, Val402, and Gln441—conventional hydrogen bonding; PHE69—Pi-sulfur; MET 310—Pi-Sigma; PRO313—Pi-Alkyl; THR306—Pi-donor hydrogen bond. Docked complex of Reactive Blue 160 with laccase (c), representation of molecular interactions in the organic residue of RB160 dye from the enzyme-ligand complex (d), LYS71, ASP443, HIS401, VAL402, THR308, AND SER227—ASP128 conventional hydrogen bonding; GLY101—carbon-hydrogen bond; MET310—Pi-Sigma; PRO132—Pi-Alkyl. Docked complex of Reactive Black 5 with laccase (e), representation of molecular interactions in the organic residue of RB5 dye from the enzyme-ligand complex (f). ASP443, PHE440, THR308, SER227—conventional hydrogen bonding; PHE69, MET310—Pi-sulfur; PRO132—Pi-Alkyl.</p>
+        <p>The interactions of Reactive black 160 had demarcated 7 hydrogen bonds with Lys71, Asp443, His401, Val402, Thr308, Ser227 and Asp128 (<xref ref-type="fig" rid="fig4">Figure 4(c)</xref>, <xref ref-type="fig" rid="fig4">Figure 4(d)</xref>). </p>
+        <p>Reactive Black 5 upon docking with laccase had resulted in 4 hydrogen bonds with Asp443, Phe440, Thr308, and Ser227 (<xref ref-type="fig" rid="fig4">Figure 4(e)</xref>, <xref ref-type="fig" rid="fig4">Figure 4(f)</xref>). Thus, these indicate a potential interaction of the azo dyes with the active site of the laccase and hence further accelerate the laccase in the azo dye degradation (as shown <bold>Table 3</bold>) [<xref ref-type="bibr" rid="B14">14</xref>].</p>
+      </sec>
+      <sec id="sec3dot5">
+        <title>3.5. Molecular Dynamic Simulation of Laccase</title>
+        <fig id="fig12">
+          <label>Figure 12</label>
+          <graphic xlink:href="https://html.scirp.org/file/2272301-rId34.jpeg?20260921084140" />
+        </fig>
+        <p><bold>Figure 5.</bold> Analysis of MD simulation parameters for Q5EBY5-Amido black 10B complex stability, (a) Root mean square deviation (RMSD), (b) Root mean square fluctuation (RMSF), (c) Radius of gyration, (d) Hydrogen bonds analysis for Q5EBY5-Amido black 10B complex during the MD simulation trajectory of 100 ns.</p>
+        <p>Molecular dynamic simulation analysis was performed using GROMACS software for the high binding energy best docked complex of Q5EBY5 with AB10B to evaluate the stability of protein with the azo dye. Molecular dynamic simulation of apo-protein was also performed for comparative analysis. The RMSD analysis was done to assess the structural stability of the obtained complexes after virtual screening, and also to evaluate structural agreement with the crystal structure. The RMSF for each protein-ligand complex and native protein were calculated for fluctuation of the atom coordinates of the Cα to assess the flexibility of the structures, these values were evaluated with respect to the residues in the protein to estimate the motion in various residues. The RMSD values tend to converge after 20 ns and deviate from 0.12 to 0.32 nm with an average value of 0.22 nm. The RMSD values of apo and complex forms were closer, delineating stable interaction of the ligand at the binding site (<xref ref-type="fig" rid="fig5">Figure 5(a)</xref>). The RMSF values of apo and complex showed the small fluctuation within 0.5nm in turn demarcating high stability of ligand interaction (<xref ref-type="fig" rid="fig5">Figure 5(b)</xref>). The Rg values indicated high compactness of the structure in both apo and complex forms providing evidence that the ligand binding did not impact into any major change in the structure of enzyme (<xref ref-type="fig" rid="fig5">Figure 5(c)</xref>). This study was used to assess the changes brought about by ligand binding to the protein. The consistent hydrogen bonds formed during the trajectory of 100ns apparently prove effective interaction of the AB10B at the catalytic site of the enzyme (<xref ref-type="fig" rid="fig5">Figure 5(d)</xref>). Hence, these denote Q5EBY5 laccase as effective an competent enzyme that can lead into degradation of AB10B with higher efficiency [<xref ref-type="bibr" rid="B14">14</xref>][<xref ref-type="bibr" rid="B16">16</xref>][<xref ref-type="bibr" rid="B19">19</xref>].</p>
+      </sec>
+      <sec id="sec3dot6">
+        <title>3.6. Sequence Based Alignment and Phylogenetic Analysis of Heme Peroxidase</title>
+        <fig id="fig13">
+          <label>Figure 13</label>
+          <graphic xlink:href="https://html.scirp.org/file/2272301-rId35.jpeg?20260921084141" />
+        </fig>
+        <p>(a)</p>
+        <fig id="fig14">
+          <label>Figure 14</label>
+          <graphic xlink:href="https://html.scirp.org/file/2272301-rId36.jpeg?20260921084141" />
+        </fig>
+        <p>(b)</p>
+        <p>Figure 6. Phylogenetic (a) and multiple sequence alignment analysis of A0A1Q3E2I9 heme peroxidase from <italic>Lentinula edodes</italic> (b) and with heme peroxidase of different species.</p>
+        <p>The multiple sequence alignment followed by phylogenetic analysis of heme peroxidase from <italic>Lentinula edodes</italic>(A0A1Q3E2I9) revealed the effective evolutionary relationship with heme peroxidase of <italic>Lentinula lateritia</italic>(KAJ4494436.1). These two closely related heme peroxidases in turn showed phylogenetic relationship with heme peroxidases of <italic>Lentinula novae-zelandiae</italic>(<italic>KAJ3865441.1</italic>) and <italic>Lentinula lateritia</italic>(<italic>KAJ3854868.1</italic>). Moreover, heme peroxidases of <italic>Lentinula aff. lateritia</italic>(<italic>KAJ3812978.1</italic>), <italic>Lentinula novae zelandiae</italic>, <italic>Lentinula aciculospora</italic>(<italic>KAJ4490906.1</italic>), <italic>Lentinula boryana</italic>(<italic>KAJ3993518.1</italic>), and <italic>Lentinula detonsa</italic>(<italic>KAJ3749620.1</italic>) were found to have significant sequence identity and phylogenetic association with the heme peroxidase of <italic>Lentinula edodes.</italic>Multiple sequence alignment analysis of heme peroxidase showed 100% similarity with <italic>Lentinus</italic> (<xref ref-type="fig" rid="fig6">Figure 6(a)</xref>, <xref ref-type="fig" rid="fig6">Figure 6(b)</xref>).</p>
+      </sec>
+      <sec id="sec3dot7">
+        <title>3.7. Protein-Protein Interaction and Structural Modeling Analysis</title>
+        <p>The protein-protein network analysis revealed the closely associated proteins with that of heme peroxidase in <italic>Lentinula edodes</italic> (A0A1Q3E2I9) (<xref ref-type="fig" rid="fig7">Figure 7</xref>). The considered heme peroxidase closely interacts with two aspartate aminotransferases (A0A1Q3EHG3; A0A1Q3EG41) and one lipoxygenase (A0A1Q3ERW1). The other interacting enzymes with that of the considered heme peroxidase are given in <bold>Table 4</bold> which include two lysophospholipase (A0A1Q3E3F4), glycoside hydrolase (A0A1Q3EQ81), protein transport protein (A0A1Q3ET19), and transmembrane protein (A0A1Q3E2D7). </p>
+        <fig id="fig15">
+          <label>Figure 15</label>
+          <graphic xlink:href="https://html.scirp.org/file/2272301-rId37.jpeg?20260921084142" />
+        </fig>
+        <p>Figure 7. Protein-protein interaction network of heme peroxidase A0A1Q3E2I9 (LENED_ 003065) in <italic>Lentinula edodes</italic>. </p>
+        <p>Table 4. Details of proteins interacting with heme peroxidase A0A1Q3E2I9 (LENED_003065).</p>
+        <table-wrap id="tbl4">
+          <label>Table 4</label>
+          <table>
+            <tbody>
+              <tr>
+                <td>Accession No.</td>
+                <td>Proteins</td>
+              </tr>
+              <tr>
+                <td>LENED_002984</td>
+                <td>Transmembrane protein</td>
+              </tr>
+              <tr>
+                <td>LENED_012167</td>
+                <td>Lipoxygenase</td>
+              </tr>
+              <tr>
+                <td>LENED_012576</td>
+                <td>Protein transport protein sec16</td>
+              </tr>
+              <tr>
+                <td>LENED_011349</td>
+                <td>HSP20-like chaperone</td>
+              </tr>
+              <tr>
+                <td>LENED_011510</td>
+                <td>Glycoside hydrolase family 74 protein</td>
+              </tr>
+              <tr>
+                <td>LENED_003065</td>
+                <td>Heme peroxidase</td>
+              </tr>
+              <tr>
+                <td>LENED_008562</td>
+                <td>Aspartate aminotransferase</td>
+              </tr>
+              <tr>
+                <td>LENED_008027</td>
+                <td>Aspartate aminotransferase</td>
+              </tr>
+              <tr>
+                <td>LENED_002883</td>
+                <td>Lysophospholipase</td>
+              </tr>
+              <tr>
+                <td>LENED_005805</td>
+                <td>Meiotically up-regulated 190 protein</td>
+              </tr>
+            </tbody>
+          </table>
+        </table-wrap>
+      </sec>
+      <sec id="sec3dot8">
+        <title>3.8. Protein Structure Modeling and Ramachandran Analysis of Heme Peroxidase</title>
+        <p>The 3D structure of heme peroxidase (A0A1Q3E2I9) was predicted by Alpha Fold and the Ramachandran analysis was performed to evaluate the modeled structure quality (<xref ref-type="fig" rid="fig8">Figure 8(a)</xref>, <xref ref-type="fig" rid="fig8">Figure 8(b)</xref>). Most of the residues are in favorable regions of the Ramachandran plot proving high quality of the predicted structure [<xref ref-type="bibr" rid="B20">20</xref>].</p>
+        <fig id="fig16">
+          <label>Figure 16</label>
+          <graphic xlink:href="https://html.scirp.org/file/2272301-rId38.jpeg?20260921084143" />
+        </fig>
+        <p>(a)</p>
+        <fig id="fig17">
+          <label>Figure 17</label>
+          <graphic xlink:href="https://html.scirp.org/file/2272301-rId39.jpeg?20260921084143" />
+        </fig>
+        <p>(b)</p>
+        <p>Figure 8. Ramachandran Plot (a) and modelled structure (b) of A0A1Q3E2I9 heme peroxidase of <italic>Lentinula edodes</italic>.</p>
+      </sec>
+      <sec id="sec3dot9">
+        <title>3.9. Molecular Docking Analysis of Heme Peroxidase</title>
+        <p>Molecular docking analysis of A0A1Q3E2I9 heme peroxidase of <italic>Lentinula edodes</italic> resulted in high negative binding energies of −7.7, −6.4 kcal/mol for Amido Black 10B form Arg980, Ile803 in conventional hydrogen bonding and Gly688-carbon-hydrogen bond (<xref ref-type="fig" rid="fig9">Figure 9(a)</xref>, <xref ref-type="fig" rid="fig9">Figure 9(b)</xref>). The interaction of RB5 shows multiple hydrogen bonds involving Tyr622, Gln685, Ile803, Thr804, Thr818, Tyr955, Asp1061, in addition Gly688, Ala821, and Lys1060 involved in carbon hydrogen bond (<xref ref-type="fig" rid="fig9">Figure 9(c)</xref>, <xref ref-type="fig" rid="fig9">Figure 9(d)</xref>). The interaction analysis showed several hydrogen bonds between heme peroxidase and AB10B and RB5. The interaction analysis of heme peroxidase with RB160 displayed unfavorable interactions of the ligand with the protein (as shown in <bold>Table 3</bold>) [<xref ref-type="bibr" rid="B21">21</xref>].</p>
+        <fig id="fig18">
+          <label>Figure 18</label>
+          <graphic xlink:href="https://html.scirp.org/file/2272301-rId40.jpeg?20260921084144" />
+        </fig>
+        <p>(a)</p>
+        <fig id="fig19">
+          <label>Figure 19</label>
+          <graphic xlink:href="https://html.scirp.org/file/2272301-rId41.jpeg?20260921084144" />
+        </fig>
+        <p>(b)</p>
+        <fig id="fig20">
+          <label>Figure 20</label>
+          <graphic xlink:href="https://html.scirp.org/file/2272301-rId42.jpeg?20260921084144" />
+        </fig>
+        <p>(c)</p>
+        <fig id="fig21">
+          <label>Figure 21</label>
+          <graphic xlink:href="https://html.scirp.org/file/2272301-rId43.jpeg?20260921084143" />
+        </fig>
+        <p>(d)</p>
+        <p>Figure 9. Docking interactions between heme peroxidase and Amido Black 10B (a), representation of molecular interactions in the organic residue of AB10B dye from the enzyme-ligand complex (b). ARG980, ILE803 conventional hydrogen bonding; GLY688—carbon-hydrogen bond; LEU814, THR818—Pi-Sigma. Docking interactions between heme peroxidase and Reactive Black 5 (c), representation of molecular interactions in the organic residue of RB5 dye from the enzyme-ligand complex (d). TYR622, GLN685, ILE803, THR804, THR818, TYR955, ASP1061—conventional hydrogen bonding; GLY688, ALA821, LYS1060—carbon-hydrogen bond; LEU814—Pi-Sigma; PHE822—Pi-Sulfur.</p>
+      </sec>
+      <sec id="sec3dot10">
+        <title>3.10. Molecular Dynamic Simulation of Heme Peroxidase</title>
+        <p>Molecular dynamic simulation of the apo-heme peroxidase and complexes of heme peroxidase with Amido Black 10B and Reactive Black 5 were performed. The RMSD values with respect to time of apo-protein as well as that of complexes were in the range of 0.15 to 0.5 nm with an average value of 0.3 nm during the trajectory denoting high stability of the complexes due to the least deviations in complexes (<xref ref-type="fig" rid="fig10">Figure 10(a)</xref>). Stable interaction have been observed earlier [<xref ref-type="bibr" rid="B22">22</xref>]. The RMSF values showed similar fluctuations in AB10B complex to that of the apo-heme peroxidase denoting relatively higher stability of the interactions compared to the other dye RB5 (<xref ref-type="fig" rid="fig10">Figure 10(b)</xref>). The overall fluctuations were less than 1nm thus both the ligands did not pose any major structural change in the protein and demarcated higher stability of complexes. The Rg values of both the complexes were similar to that of the apo-protein and varied in the range of 2.80 to 3.00 nm during the simulation trajectory thus attributing high compactness of the protein during simulation period of 100 ns (<xref ref-type="fig" rid="fig10">Figure 10(c)</xref>). The number of hydrogen bonds calculated at each picosecond in both the complexes between the protein and the ligand were consistent during the simulation and revealed effective interactions between protein and ligand during the 100 ns simulation (<xref ref-type="fig" rid="fig10">Figure 10(d)</xref>).</p>
+        <p>Several structural characteristics contributing to novel structural, catalytic, and stability features have been unveiled through bioinformatics driven genome-wide analysis [<xref ref-type="bibr" rid="B23">23</xref>][<xref ref-type="bibr" rid="B24">24</xref>].</p>
+        <fig id="fig22">
+          <label>Figure 22</label>
+          <graphic xlink:href="https://html.scirp.org/file/2272301-rId44.jpeg?20260921084145" />
+        </fig>
+        <p>Figure 10. Analysis of MD simulation parameters for A0A1Q3E2I9-ligand complex stability, (a) RMSD, (b) RMSF, (c) Rg, (d) Number of hydrogen bonds with respect to time in A0A1Q3E2I9-ligand complexes during the trajectory period of 100 ns.</p>
+      </sec>
+    </sec>
+    <sec id="sec4">
+      <title>4. Conclusion</title>
+      <p>The catabolism of azo dyes denoted the pivotal enzymes involved in dye degradation mainly laccase, manganese peroxidase, lignin peroxidase, and other enzyme associated with the dye. Molecular docking analysis revealed binding of three azo dyes, AB10B, RB5, and RB160 at the catalytic site of laccase (Q5EBY5) with significant binding energies. Laccase (Q5EBY5) effective enzyme for remediation of the dyes. In addition, heme peroxidase had also shown stable interaction with AB10B and RB5. The number of hydrogen bonds in both the complexes between the protein and the ligand were consistent during the simulation and revealed effective interactions. Thus, effective binding and significant interactions of the azo dyes with active sites illustrate the potential of the enzymes in the degradation of dyes. In our previous study, Mathur <italic>et al.</italic> (2024), <italic>Lentinus squarrosulus</italic> AF5 demonstrated efficient azo dye degradation. Chromatographic and spectroscopic analyses confirmed the transformation of the dyes and the formation of degradation products, while subsequent phytotoxicity and cytotoxicity assessments indicated substantially reduced toxicity of the metabolites. These findings established <italic>L. squarrosulus</italic> AF5 as a promising fungal biocatalyst for azo dye bioremediation and provided the basis for further investigation of the molecular mechanisms underlying enzyme-dye interactions and degradation. Building on this previous work, the present study further explores the potential involvement of ligninolytic enzymes through molecular docking and structural analysis. These results expand our understanding of the fungal mechanisms involved in dye degradation and serve as a catalyst for scaling up this process for the treatment of textile effluents. </p>
+    </sec>
+    <sec id="sec5">
+      <title>Author Contributions</title>
+      <p>Anshu Mathur: Conceptualization, Investigation, Visualization, Writing-Original Draft Shalja Verma: Investigation, Validation and visualization. </p>
+      <p>Pravindra Kumar: Software, Validation.</p>
+      <p>R. Prasad: Supervision, Writing-Review &amp; Editing. </p>
+      <p>R. P. Singh: Supervision, Visualization, Writing-Review &amp; Editing. </p>
+    </sec>
+    <sec id="sec6">
+      <title>Acknowledgements</title>
+      <p>The author AM gratefully acknowledge Department of Biotechnology, Govt. of India for the financial assistantship and the Institute Instrument Center, IIT Roorkee for the instrumentation facility. </p>
+    </sec>
+  </body>
+  <back>
+    <ref-list>
+      <title>References</title>
+      <ref id="B1">
+        <label>1.</label>
+        <citation-alternatives>
+          <mixed-citation publication-type="other">Hassan, M.M. and Carr, C.M. (2018) A Critical Review on Recent Advancements of the Removal of Reactive Dyes from Dyehouse Effluent by Ion-Exchange Adsorbents. <italic>Chemosphere</italic>, 209, 201-219. https://doi.org/10.1016/j.chemosphere.2018.06.043 <pub-id pub-id-type="doi">10.1016/j.chemosphere.2018.06.043</pub-id><pub-id pub-id-type="pmid">29933158</pub-id><ext-link ext-link-type="uri" xlink:href="https://doi.org/10.1016/j.chemosphere.2018.06.043">https://doi.org/10.1016/j.chemosphere.2018.06.043</ext-link></mixed-citation>
+          <element-citation publication-type="other">
+            <person-group person-group-type="author">
+              <string-name>Hassan, M.M.</string-name>
+              <string-name>Carr, C.M.</string-name>
+            </person-group>
+            <year>2018</year>
+            <article-title>A Critical Review on Recent Advancements of the Removal of Reactive Dyes from Dyehouse Effluent by Ion-Exchange Adsorbents</article-title>
+            <source>Chemosphere</source>
+            <volume>209</volume>
+            <pub-id pub-id-type="doi">10.1016/j.chemosphere.2018.06.043</pub-id>
+            <pub-id pub-id-type="pmid">29933158</pub-id>
+          </element-citation>
+        </citation-alternatives>
+      </ref>
+      <ref id="B2">
+        <label>2.</label>
+        <citation-alternatives>
+          <mixed-citation publication-type="journal">Shah, M. (2014) Effective Treatment Systems for Azo Dye Degradation: A Joint Venture between Physico-Chemical &amp; Microbiological Process. <italic>Inter</italic><italic>national</italic><italic>Journal of Environmental Bioremediation &amp; Biodegradation</italic>, 2, 231-242.</mixed-citation>
+          <element-citation publication-type="journal">
+            <person-group person-group-type="author">
+              <string-name>Shah, M.</string-name>
+            </person-group>
+            <year>2014</year>
+            <article-title>Effective Treatment Systems for Azo Dye Degradation: A Joint Venture between Physico-Chemical &amp; Microbiological Process</article-title>
+            <source>International Journal of Environmental Bioremediation &amp; Biodegradation</source>
+            <volume>2</volume>
+          </element-citation>
+        </citation-alternatives>
+      </ref>
+      <ref id="B3">
+        <label>3.</label>
+        <citation-alternatives>
+          <mixed-citation publication-type="other">Gayathri, K., Saranraj, P., Nayak, A.K., Kesavardhini, K., Lokeshwari, B. and Cardoso, A.M. (2026) Microbial Innovations for Sustainable Wastewater Management: A Comprehensive Review of Azo Dye Bioremediation. <italic>Sustainability</italic>, 18, Article No. 3041. https://doi.org/10.3390/su18063041 <pub-id pub-id-type="doi">10.3390/su18063041</pub-id><ext-link ext-link-type="uri" xlink:href="https://doi.org/10.3390/su18063041">https://doi.org/10.3390/su18063041</ext-link></mixed-citation>
+          <element-citation publication-type="other">
+            <person-group person-group-type="author">
+              <string-name>Gayathri, K.</string-name>
+              <string-name>Saranraj, P.</string-name>
+              <string-name>Nayak, A.K.</string-name>
+              <string-name>Kesavardhini, K.</string-name>
+              <string-name>Lokeshwari, B.</string-name>
+              <string-name>Cardoso, A.M.</string-name>
+            </person-group>
+            <year>2026</year>
+            <article-title>Microbial Innovations for Sustainable Wastewater Management: A Comprehensive Review of Azo Dye Bioremediation</article-title>
+            <source>Sustainability</source>
+            <volume>18</volume>
+            <elocation-id>No</elocation-id>
+            <pub-id pub-id-type="doi">10.3390/su18063041</pub-id>
+          </element-citation>
+        </citation-alternatives>
+      </ref>
+      <ref id="B4">
+        <label>4.</label>
+        <citation-alternatives>
+          <mixed-citation publication-type="other">Kamal, I.M., Abdeltawab, N.F., Ragab, Y.M., Farag, M.A. and Ramadan, M.A. (2022) Biodegradation, Decolorization, and Detoxification of Di-Azo Dye Direct Red 81 by Halotolerant, Alkali-Thermo-Tolerant Bacterial Mixed Cultures. <italic>Microorganisms</italic>, 10, Article No. 994. https://doi.org/10.3390/microorganisms10050994 <pub-id pub-id-type="doi">10.3390/microorganisms10050994</pub-id><pub-id pub-id-type="pmid">35630437</pub-id><ext-link ext-link-type="uri" xlink:href="https://doi.org/10.3390/microorganisms10050994">https://doi.org/10.3390/microorganisms10050994</ext-link></mixed-citation>
+          <element-citation publication-type="other">
+            <person-group person-group-type="author">
+              <string-name>Kamal, I.M.</string-name>
+              <string-name>Abdeltawab, N.F.</string-name>
+              <string-name>Ragab, Y.M.</string-name>
+              <string-name>Farag, M.A.</string-name>
+              <string-name>Ramadan, M.A.</string-name>
+              <string-name>Biodegradation, D</string-name>
+              <string-name>Halotolerant, A</string-name>
+            </person-group>
+            <year>2022</year>
+            <article-title>Biodegradation, Decolorization, and Detoxification of Di-Azo Dye Direct Red 81 by Halotolerant, Alkali-Thermo-Tolerant Bacterial Mixed Cultures</article-title>
+            <source>Microorganisms</source>
+            <volume>10</volume>
+            <elocation-id>No</elocation-id>
+            <pub-id pub-id-type="doi">10.3390/microorganisms10050994</pub-id>
+            <pub-id pub-id-type="pmid">35630437</pub-id>
+          </element-citation>
+        </citation-alternatives>
+      </ref>
+      <ref id="B5">
+        <label>5.</label>
+        <citation-alternatives>
+          <mixed-citation publication-type="journal">Verma, S., Singh, A., Kumar, P. and Singla, J. (2024) <italic>In</italic>- <italic>Silico</italic> Characterization of a Hypothetical Protein of Sulfobacillus Sp. Hq2 for Degradation of Phthalate Diesters. <italic>Inter</italic><italic>national</italic><italic>Journal</italic><italic>of</italic><italic>Biological</italic><italic>Macromolecules</italic>, 280, Article ID: 136006. https://doi.org/10.1016/j.ijbiomac.2024.136006 <pub-id pub-id-type="doi">10.1016/j.ijbiomac.2024.136006</pub-id><pub-id pub-id-type="pmid">39326604</pub-id><ext-link ext-link-type="uri" xlink:href="https://doi.org/10.1016/j.ijbiomac.2024.136006">https://doi.org/10.1016/j.ijbiomac.2024.136006</ext-link></mixed-citation>
+          <element-citation publication-type="journal">
+            <person-group person-group-type="author">
+              <string-name>Verma, S.</string-name>
+              <string-name>Singh, A.</string-name>
+              <string-name>Kumar, P.</string-name>
+              <string-name>Singla, J.</string-name>
+            </person-group>
+            <year>2024</year>
+            <article-title>In-Silico Characterization of a Hypothetical Protein of Sulfobacillus Sp</article-title>
+            <source>Hq2 for Degradation of Phthalate Diesters. International Journal of Biological Macromolecules</source>
+            <volume>280</volume>
+            <fpage>136006</fpage>
+            <elocation-id>ID</elocation-id>
+            <pub-id pub-id-type="doi">10.1016/j.ijbiomac.2024.136006</pub-id>
+            <pub-id pub-id-type="pmid">39326604</pub-id>
+          </element-citation>
+        </citation-alternatives>
+      </ref>
+      <ref id="B6">
+        <label>6.</label>
+        <citation-alternatives>
+          <mixed-citation publication-type="journal">Suresh, P.S., Kumar, A., Kumar, R. and Singh, V.P. (2008) <italic>An Insilco</italic> Approach to Bioremediation: Laccase as a Case Study. <italic>Journal</italic><italic>of</italic><italic>Molecular</italic><italic>Graphics</italic><italic>and</italic><italic>Modelling</italic>, 26, 845-849. https://doi.org/10.1016/j.jmgm.2007.05.005 <pub-id pub-id-type="doi">10.1016/j.jmgm.2007.05.005</pub-id><pub-id pub-id-type="pmid">17606396</pub-id><ext-link ext-link-type="uri" xlink:href="https://doi.org/10.1016/j.jmgm.2007.05.005">https://doi.org/10.1016/j.jmgm.2007.05.005</ext-link></mixed-citation>
+          <element-citation publication-type="journal">
+            <person-group person-group-type="author">
+              <string-name>Suresh, P.S.</string-name>
+              <string-name>Kumar, A.</string-name>
+              <string-name>Kumar, R.</string-name>
+              <string-name>Singh, V.P.</string-name>
+            </person-group>
+            <year>2008</year>
+            <article-title>An Insilco Approach to Bioremediation: Laccase as a Case Study</article-title>
+            <source>Journal of Molecular Graphics and Modelling</source>
+            <volume>26</volume>
+            <pub-id pub-id-type="doi">10.1016/j.jmgm.2007.05.005</pub-id>
+            <pub-id pub-id-type="pmid">17606396</pub-id>
+          </element-citation>
+        </citation-alternatives>
+      </ref>
+      <ref id="B7">
+        <label>7.</label>
+        <citation-alternatives>
+          <mixed-citation publication-type="journal">Sarkar, C., Jaimini, D., Shabnam, A.A. and Sarkar, C. (2012) <italic>In</italic>- <italic>Silico</italic> Feasibility of Novel Biodegradation Pathways For1-Naphthyl Methylcarbamate. <italic>The Journal of Toxicological Sciences</italic>, 4, 89-93.</mixed-citation>
+          <element-citation publication-type="journal">
+            <person-group person-group-type="author">
+              <string-name>Sarkar, C.</string-name>
+              <string-name>Jaimini, D.</string-name>
+              <string-name>Shabnam, A.A.</string-name>
+              <string-name>Sarkar, C.</string-name>
+            </person-group>
+            <year>2012</year>
+            <article-title>In-Silico Feasibility of Novel Biodegradation Pathways For1-Naphthyl Methylcarbamate</article-title>
+            <source>The Journal of Toxicological Sciences</source>
+            <volume>4</volume>
+          </element-citation>
+        </citation-alternatives>
+      </ref>
+      <ref id="B8">
+        <label>8.</label>
+        <citation-alternatives>
+          <mixed-citation publication-type="other">Reena, Dhall, P., Kumar, R. and Kumar, A. (2014) Validation of Computationally Predicted Substrates for Laccase. <italic>Brazilian</italic><italic>Archives</italic><italic>of</italic><italic>Biology</italic><italic>and</italic><italic>Technology</italic>, 57, 803-809. https://doi.org/10.1590/s1516-8913201402239 <pub-id pub-id-type="doi">10.1590/s1516-8913201402239</pub-id><ext-link ext-link-type="uri" xlink:href="https://doi.org/10.1590/s1516-8913201402239">https://doi.org/10.1590/s1516-8913201402239</ext-link></mixed-citation>
+          <element-citation publication-type="other">
+            <person-group person-group-type="author">
+              <string-name>Reena, D</string-name>
+              <string-name>Kumar, R.</string-name>
+              <string-name>Kumar, A.</string-name>
+            </person-group>
+            <year>2014</year>
+            <article-title>Validation of Computationally Predicted Substrates for Laccase</article-title>
+            <source>Brazilian Archives of Biology and Technology</source>
+            <volume>57</volume>
+            <pub-id pub-id-type="doi">10.1590/s1516-8913201402239</pub-id>
+          </element-citation>
+        </citation-alternatives>
+      </ref>
+      <ref id="B9">
+        <label>9.</label>
+        <citation-alternatives>
+          <mixed-citation publication-type="journal">Altschul, S.F., Gish, W., Miller, W., Myers, E.W. and Lipman, D.J. (1990) Basic Local Alignment Search Tool. <italic>Journal</italic><italic>of</italic><italic>Molecular</italic><italic>Biology</italic>, 215, 403-410. https://doi.org/10.1016/s0022-2836(05)80360-2 <pub-id pub-id-type="doi">10.1016/s0022-2836(05)80360-2</pub-id><pub-id pub-id-type="pmid">2231712</pub-id><ext-link ext-link-type="uri" xlink:href="https://doi.org/10.1016/s0022-2836(05)80360-2">https://doi.org/10.1016/s0022-2836(05)80360-2</ext-link></mixed-citation>
+          <element-citation publication-type="journal">
+            <person-group person-group-type="author">
+              <string-name>Altschul, S.F.</string-name>
+              <string-name>Gish, W.</string-name>
+              <string-name>Miller, W.</string-name>
+              <string-name>Myers, E.W.</string-name>
+              <string-name>Lipman, D.J.</string-name>
+            </person-group>
+            <year>1990</year>
+            <article-title>Basic Local Alignment Search Tool</article-title>
+            <source>Journal of Molecular Biology</source>
+            <volume>2836</volume>
+            <issue>05</issue>
+            <pub-id pub-id-type="doi">10.1016/s0022-2836(05)80360-2</pub-id>
+            <pub-id pub-id-type="pmid">2231712</pub-id>
+          </element-citation>
+        </citation-alternatives>
+      </ref>
+      <ref id="B10">
+        <label>10.</label>
+        <citation-alternatives>
+          <mixed-citation publication-type="journal">Coelho, G.D., Silva, M.A., de Melo Pinheiro, M.A., Nadvorny, D., Costa Amador, V. and Maia, R.T. (2024) <italic>In</italic><italic>Silico</italic> and <italic>in</italic><italic>Vitro</italic> Assays Suggests Congo Red Dye Degradation by a <italic>Lentinus</italic> sp. Laccase Enzyme. <italic>Journal</italic><italic>of</italic><italic>Biomolecular</italic><italic>Structure</italic><italic>and</italic><italic>Dynamics</italic>, 42, 3802-3813. https://doi.org/10.1080/07391102.2023.2216282 <pub-id pub-id-type="doi">10.1080/07391102.2023.2216282</pub-id><pub-id pub-id-type="pmid">37254291</pub-id><ext-link ext-link-type="uri" xlink:href="https://doi.org/10.1080/07391102.2023.2216282">https://doi.org/10.1080/07391102.2023.2216282</ext-link></mixed-citation>
+          <element-citation publication-type="journal">
+            <person-group person-group-type="author">
+              <string-name>Coelho, G.D.</string-name>
+              <string-name>Silva, M.A.</string-name>
+              <string-name>Pinheiro, M.A.</string-name>
+              <string-name>Nadvorny, D.</string-name>
+              <string-name>Amador, V.</string-name>
+              <string-name>Maia, R.T.</string-name>
+            </person-group>
+            <year>2024</year>
+            <article-title>In Silico and in Vitro Assays Suggests Congo Red Dye Degradation by a Lentinus sp</article-title>
+            <source>Laccase Enzyme. Journal of Biomolecular Structure and Dynamics</source>
+            <volume>42</volume>
+            <pub-id pub-id-type="doi">10.1080/07391102.2023.2216282</pub-id>
+            <pub-id pub-id-type="pmid">37254291</pub-id>
+          </element-citation>
+        </citation-alternatives>
+      </ref>
+      <ref id="B11">
+        <label>11.</label>
+        <citation-alternatives>
+          <mixed-citation publication-type="journal">Venkatachalam, C.M., Jiang, X., Oldfield, T. and Waldman, M. (2003) LigandFit: A Novel Method for the Shape-Directed Rapid Docking of Ligands to Protein Active Sites. <italic>Journal</italic><italic>of</italic><italic>Molecular</italic><italic>Graphics</italic><italic>and</italic><italic>Modelling</italic>, 21, 289-307. https://doi.org/10.1016/s1093-3263(02)00164-x <pub-id pub-id-type="doi">10.1016/s1093-3263(02)00164-x</pub-id><pub-id pub-id-type="pmid">12479928</pub-id><ext-link ext-link-type="uri" xlink:href="https://doi.org/10.1016/s1093-3263(02)00164-x">https://doi.org/10.1016/s1093-3263(02)00164-x</ext-link></mixed-citation>
+          <element-citation publication-type="journal">
+            <person-group person-group-type="author">
+              <string-name>Venkatachalam, C.M.</string-name>
+              <string-name>Jiang, X.</string-name>
+              <string-name>Oldfield, T.</string-name>
+              <string-name>Waldman, M.</string-name>
+            </person-group>
+            <year>2003</year>
+            <article-title>LigandFit: A Novel Method for the Shape-Directed Rapid Docking of Ligands to Protein Active Sites</article-title>
+            <source>Journal of Molecular Graphics and Modelling</source>
+            <volume>3263</volume>
+            <issue>02</issue>
+            <pub-id pub-id-type="doi">10.1016/s1093-3263(02)00164-x</pub-id>
+            <pub-id pub-id-type="pmid">12479928</pub-id>
+          </element-citation>
+        </citation-alternatives>
+      </ref>
+      <ref id="B12">
+        <label>12.</label>
+        <citation-alternatives>
+          <mixed-citation publication-type="journal">Sarkar, S., Banerjee, A., Chakraborty, N., Soren, K., Chakraborty, P. and Bandopadhyay, R. (2020) Structural-Functional Analyses of Textile Dye Degrading Azoreductase, Laccase and Peroxidase: A Comparative <italic>in Silico</italic> Study. <italic>Electronic</italic><italic>Journal</italic><italic>of</italic><italic>Biotechnology</italic>, 43, 48-54. https://doi.org/10.1016/j.ejbt.2019.12.004 <pub-id pub-id-type="doi">10.1016/j.ejbt.2019.12.004</pub-id><ext-link ext-link-type="uri" xlink:href="https://doi.org/10.1016/j.ejbt.2019.12.004">https://doi.org/10.1016/j.ejbt.2019.12.004</ext-link></mixed-citation>
+          <element-citation publication-type="journal">
+            <person-group person-group-type="author">
+              <string-name>Sarkar, S.</string-name>
+              <string-name>Banerjee, A.</string-name>
+              <string-name>Chakraborty, N.</string-name>
+              <string-name>Soren, K.</string-name>
+              <string-name>Chakraborty, P.</string-name>
+              <string-name>Bandopadhyay, R.</string-name>
+              <string-name>Azoreductase, L</string-name>
+            </person-group>
+            <year>2020</year>
+            <article-title>Structural-Functional Analyses of Textile Dye Degrading Azoreductase, Laccase and Peroxidase: A Comparative in Silico Study</article-title>
+            <source>Electronic Journal of Biotechnology</source>
+            <volume>43</volume>
+            <pub-id pub-id-type="doi">10.1016/j.ejbt.2019.12.004</pub-id>
+          </element-citation>
+        </citation-alternatives>
+      </ref>
+      <ref id="B13">
+        <label>13.</label>
+        <citation-alternatives>
+          <mixed-citation publication-type="other">Srinivasan, S., Sadasivam, S.K., Gunalan, S., Shanmugam, G. and Kothandan, G. (2019) Application of Docking and Active Site Analysis for Enzyme Linked Biodegradation of Textile Dyes. <italic>Environmental</italic><italic>Pollution</italic>, 248, 599-608. https://doi.org/10.1016/j.envpol.2019.02.080 <pub-id pub-id-type="doi">10.1016/j.envpol.2019.02.080</pub-id><pub-id pub-id-type="pmid">30836241</pub-id><ext-link ext-link-type="uri" xlink:href="https://doi.org/10.1016/j.envpol.2019.02.080">https://doi.org/10.1016/j.envpol.2019.02.080</ext-link></mixed-citation>
+          <element-citation publication-type="other">
+            <person-group person-group-type="author">
+              <string-name>Srinivasan, S.</string-name>
+              <string-name>Sadasivam, S.K.</string-name>
+              <string-name>Gunalan, S.</string-name>
+              <string-name>Shanmugam, G.</string-name>
+              <string-name>Kothandan, G.</string-name>
+            </person-group>
+            <year>2019</year>
+            <article-title>Application of Docking and Active Site Analysis for Enzyme Linked Biodegradation of Textile Dyes</article-title>
+            <source>Environmental Pollution</source>
+            <volume>248</volume>
+            <pub-id pub-id-type="doi">10.1016/j.envpol.2019.02.080</pub-id>
+            <pub-id pub-id-type="pmid">30836241</pub-id>
+          </element-citation>
+        </citation-alternatives>
+      </ref>
+      <ref id="B14">
+        <label>14.</label>
+        <citation-alternatives>
+          <mixed-citation publication-type="journal">Pande, V., Joshi, T., Pandey, S.C., <italic>et al.</italic> (2022). Molecular Docking and Molecular Dynamics Simulation Approaches for Evaluation of Laccase-Mediated Biodegradation of Various Industrial Dyes. <italic>Journal of Biomolecular Structure and Dynamics</italic>, 40, 12461-12471. https://doi.org/10.1080/07391102.2021.1971564 <pub-id pub-id-type="doi">10.1080/07391102.2021.1971564</pub-id><pub-id pub-id-type="pmid">34459700</pub-id><ext-link ext-link-type="uri" xlink:href="https://doi.org/10.1080/07391102.2021.1971564">https://doi.org/10.1080/07391102.2021.1971564</ext-link></mixed-citation>
+          <element-citation publication-type="journal">
+            <person-group person-group-type="author">
+              <string-name>Pande, V.</string-name>
+              <string-name>Joshi, T.</string-name>
+              <string-name>Pandey, S.C.</string-name>
+            </person-group>
+            <year>2022</year>
+            <pub-id pub-id-type="doi">10.1080/07391102.2021.1971564</pub-id>
+            <pub-id pub-id-type="pmid">34459700</pub-id>
+          </element-citation>
+        </citation-alternatives>
+      </ref>
+      <ref id="B15">
+        <label>15.</label>
+        <citation-alternatives>
+          <mixed-citation publication-type="journal">Singh, A.K., Bilal, M., Iqbal, H.M.N. and Raj, A. (2021) Trends in Predictive Biodegradation for Sustainable Mitigation of Environmental Pollutants: Recent Progress and Future Outlook. <italic>Science</italic><italic>of</italic><italic>the</italic><italic>Total</italic><italic>Environment</italic>, 770, Article ID: 144561. https://doi.org/10.1016/j.scitotenv.2020.144561 <pub-id pub-id-type="doi">10.1016/j.scitotenv.2020.144561</pub-id><pub-id pub-id-type="pmid">33736422</pub-id><ext-link ext-link-type="uri" xlink:href="https://doi.org/10.1016/j.scitotenv.2020.144561">https://doi.org/10.1016/j.scitotenv.2020.144561</ext-link></mixed-citation>
+          <element-citation publication-type="journal">
+            <person-group person-group-type="author">
+              <string-name>Singh, A.K.</string-name>
+              <string-name>Bilal, M.</string-name>
+              <string-name>Iqbal, H.M.N.</string-name>
+              <string-name>Raj, A.</string-name>
+            </person-group>
+            <year>2021</year>
+            <article-title>Trends in Predictive Biodegradation for Sustainable Mitigation of Environmental Pollutants: Recent Progress and Future Outlook</article-title>
+            <source>Science of the Total Environment</source>
+            <volume>770</volume>
+            <fpage>144561</fpage>
+            <elocation-id>ID</elocation-id>
+            <pub-id pub-id-type="doi">10.1016/j.scitotenv.2020.144561</pub-id>
+            <pub-id pub-id-type="pmid">33736422</pub-id>
+          </element-citation>
+        </citation-alternatives>
+      </ref>
+      <ref id="B16">
+        <label>16.</label>
+        <citation-alternatives>
+          <mixed-citation publication-type="journal">Prasad, N.K., Vindal, V., Narayana, S.L., <italic>et al</italic>. (2012) <italic>In Silico</italic> Analysis of <italic>Pycnoporus cinnabarinus</italic> Laccase Active Site with Toxic Industrial Dyes. <italic>Journal</italic><italic>of</italic><italic>Molecular</italic><italic>Modeling</italic>, 18, 2013-2019. https://doi.org/10.1007/s00894-011-1215-0 <pub-id pub-id-type="doi">10.1007/s00894-011-1215-0</pub-id><pub-id pub-id-type="pmid">21877154</pub-id><ext-link ext-link-type="uri" xlink:href="https://doi.org/10.1007/s00894-011-1215-0">https://doi.org/10.1007/s00894-011-1215-0</ext-link></mixed-citation>
+          <element-citation publication-type="journal">
+            <person-group person-group-type="author">
+              <string-name>Prasad, N.K.</string-name>
+              <string-name>Vindal, V.</string-name>
+              <string-name>Narayana, S.L.</string-name>
+            </person-group>
+            <year>2012</year>
+            <article-title>In Silico Analysis of Pycnoporus cinnabarinus Laccase Active Site with Toxic Industrial Dyes</article-title>
+            <source>Journal of Molecular Modeling</source>
+            <volume>18</volume>
+            <pub-id pub-id-type="doi">10.1007/s00894-011-1215-0</pub-id>
+            <pub-id pub-id-type="pmid">21877154</pub-id>
+          </element-citation>
+        </citation-alternatives>
+      </ref>
+      <ref id="B17">
+        <label>17.</label>
+        <citation-alternatives>
+          <mixed-citation publication-type="other">de Ruyck, J., Brysbaert, G., Blossey, R. and Lensink, M. (2016) Molecular Docking as a Popular Tool in Drug Design, an <italic>in Silico</italic> Travel. <italic>Advances</italic><italic>and</italic><italic>Applications</italic><italic>in</italic><italic>Bioinformatics</italic><italic>and</italic><italic>Chemistry</italic>, 9, 1-11. https://doi.org/10.2147/aabc.s105289 <pub-id pub-id-type="doi">10.2147/aabc.s105289</pub-id><pub-id pub-id-type="pmid">27390530</pub-id><ext-link ext-link-type="uri" xlink:href="https://doi.org/10.2147/aabc.s105289">https://doi.org/10.2147/aabc.s105289</ext-link></mixed-citation>
+          <element-citation publication-type="other">
+            <person-group person-group-type="author">
+              <string-name>Ruyck, J.</string-name>
+              <string-name>Brysbaert, G.</string-name>
+              <string-name>Blossey, R.</string-name>
+              <string-name>Lensink, M.</string-name>
+            </person-group>
+            <year>2016</year>
+            <article-title>Molecular Docking as a Popular Tool in Drug Design, an in Silico Travel</article-title>
+            <source>Advances and Applications in Bioinformatics and Chemistry</source>
+            <volume>9</volume>
+            <pub-id pub-id-type="doi">10.2147/aabc.s105289</pub-id>
+            <pub-id pub-id-type="pmid">27390530</pub-id>
+          </element-citation>
+        </citation-alternatives>
+      </ref>
+      <ref id="B18">
+        <label>18.</label>
+        <citation-alternatives>
+          <mixed-citation publication-type="other">Coelho, G.D., Silva, K.K.S., Silva, D.P.D., Soares, J.K.N.C., Ballaminut, N. and Thomaz, D.V. (2020) Biodegradation of Synthetic Effluent Containing CI Direct Red 28 (Congo Red) by <italic>Lentinus</italic> sp. Laccase Leads to Low Ecotoxicity. <italic>Current</italic><italic>Biotechnology</italic>, 9, 127-133. https://doi.org/10.2174/2211550109999200720162021 <pub-id pub-id-type="doi">10.2174/2211550109999200720162021</pub-id><ext-link ext-link-type="uri" xlink:href="https://doi.org/10.2174/2211550109999200720162021">https://doi.org/10.2174/2211550109999200720162021</ext-link></mixed-citation>
+          <element-citation publication-type="other">
+            <person-group person-group-type="author">
+              <string-name>Coelho, G.D.</string-name>
+              <string-name>Silva, K.K.S.</string-name>
+              <string-name>Silva, D.P.D.</string-name>
+              <string-name>Soares, J.K.N.C.</string-name>
+              <string-name>Ballaminut, N.</string-name>
+              <string-name>Thomaz, D.V.</string-name>
+            </person-group>
+            <year>2020</year>
+            <article-title>Biodegradation of Synthetic Effluent Containing CI Direct Red 28 (Congo Red) by Lentinus sp</article-title>
+            <source>Laccase Leads to Low Ecotoxicity. Current Biotechnology</source>
+            <volume>9</volume>
+            <pub-id pub-id-type="doi">10.2174/2211550109999200720162021</pub-id>
+          </element-citation>
+        </citation-alternatives>
+      </ref>
+      <ref id="B19">
+        <label>19.</label>
+        <citation-alternatives>
+          <mixed-citation publication-type="other">Almeida, P.H., Oliveira, A.C.C.D., Souza, G.P.N.D., Friedrich, J.C., Linde, G.A., Colauto, N.B., <italic>et al</italic>. (2018) Decolorization of Remazol Brilliant Blue R with Laccase from <italic>Lentinus crinitus</italic> Grown in Agro-Industrial By-Products. <italic>Anais</italic><italic>da</italic><italic>Academia</italic><italic>Brasileira</italic><italic>de</italic><italic>Ciências</italic>, 90, 3463-3473. https://doi.org/10.1590/0001-3765201820170458 <pub-id pub-id-type="doi">10.1590/0001-3765201820170458</pub-id><pub-id pub-id-type="pmid">29947669</pub-id><ext-link ext-link-type="uri" xlink:href="https://doi.org/10.1590/0001-3765201820170458">https://doi.org/10.1590/0001-3765201820170458</ext-link></mixed-citation>
+          <element-citation publication-type="other">
+            <person-group person-group-type="author">
+              <string-name>Almeida, P.H.</string-name>
+              <string-name>Oliveira, A.C.C.D.</string-name>
+              <string-name>Souza, G.P.N.D.</string-name>
+              <string-name>Friedrich, J.C.</string-name>
+              <string-name>Linde, G.A.</string-name>
+              <string-name>Colauto, N.B.</string-name>
+            </person-group>
+            <year>2018</year>
+            <article-title>Decolorization of Remazol Brilliant Blue R with Laccase from Lentinus crinitus Grown in Agro-Industrial By-Products</article-title>
+            <source>Anais da Academia Brasileira de Ciências</source>
+            <volume>90</volume>
+            <pub-id pub-id-type="doi">10.1590/0001-3765201820170458</pub-id>
+            <pub-id pub-id-type="pmid">29947669</pub-id>
+          </element-citation>
+        </citation-alternatives>
+      </ref>
+      <ref id="B20">
+        <label>20.</label>
+        <citation-alternatives>
+          <mixed-citation publication-type="journal">Badyal, S.K., Joyce, M.G., Sharp, K.H., Seward, H.E., Mewies, M., Basran, J., <italic>et al</italic>. (2006) Conformational Mobility in the Active Site of a Heme Peroxidase. <italic>Journal</italic><italic>of</italic><italic>Biological</italic><italic>Chemistry</italic>, 281, 24512-24520. https://doi.org/10.1074/jbc.m602602200 <pub-id pub-id-type="doi">10.1074/jbc.m602602200</pub-id><pub-id pub-id-type="pmid">16762924</pub-id><ext-link ext-link-type="uri" xlink:href="https://doi.org/10.1074/jbc.m602602200">https://doi.org/10.1074/jbc.m602602200</ext-link></mixed-citation>
+          <element-citation publication-type="journal">
+            <person-group person-group-type="author">
+              <string-name>Badyal, S.K.</string-name>
+              <string-name>Joyce, M.G.</string-name>
+              <string-name>Sharp, K.H.</string-name>
+              <string-name>Seward, H.E.</string-name>
+              <string-name>Mewies, M.</string-name>
+              <string-name>Basran, J.</string-name>
+            </person-group>
+            <year>2006</year>
+            <article-title>Conformational Mobility in the Active Site of a Heme Peroxidase</article-title>
+            <source>Journal of Biological Chemistry</source>
+            <volume>281</volume>
+            <pub-id pub-id-type="doi">10.1074/jbc.m602602200</pub-id>
+            <pub-id pub-id-type="pmid">16762924</pub-id>
+          </element-citation>
+        </citation-alternatives>
+      </ref>
+      <ref id="B21">
+        <label>21.</label>
+        <citation-alternatives>
+          <mixed-citation publication-type="other">Dhankhar, P., Dalal, V., Singh, N., Gurjar, B.R., Sharma, A.K. and Kumar, P. (2020) Bioremediation of Synthetic Dyes: Dye Decolorizing Peroxidases (DyPs). In: <italic>Removal</italic><italic>of</italic><italic>Toxic</italic><italic>Pollutants</italic><italic>Through</italic><italic>Microbiological</italic><italic>and</italic><italic>Tertiary</italic><italic>Treatment</italic>, Elsevier, 453-486. https://doi.org/10.1016/b978-0-12-821014-7.00018-6 <pub-id pub-id-type="doi">10.1016/b978-0-12-821014-7.00018-6</pub-id><ext-link ext-link-type="uri" xlink:href="https://doi.org/10.1016/b978-0-12-821014-7.00018-6">https://doi.org/10.1016/b978-0-12-821014-7.00018-6</ext-link></mixed-citation>
+          <element-citation publication-type="other">
+            <person-group person-group-type="author">
+              <string-name>Dhankhar, P.</string-name>
+              <string-name>Dalal, V.</string-name>
+              <string-name>Singh, N.</string-name>
+              <string-name>Gurjar, B.R.</string-name>
+              <string-name>Sharma, A.K.</string-name>
+              <string-name>Kumar, P.</string-name>
+              <string-name>Treatment, E</string-name>
+            </person-group>
+            <year>2020</year>
+            <article-title>Bioremediation of Synthetic Dyes: Dye Decolorizing Peroxidases (DyPs)</article-title>
+            <source>In: Removal of Toxic Pollutants Through Microbiological and Tertiary Treatment</source>
+            <volume>453</volume>
+            <pub-id pub-id-type="doi">10.1016/b978-0-12-821014-7.00018-6</pub-id>
+          </element-citation>
+        </citation-alternatives>
+      </ref>
+      <ref id="B22">
+        <label>22.</label>
+        <citation-alternatives>
+          <mixed-citation publication-type="journal">Knapp, B., Frantal, S., Cibena, M., Schreiner, W. and Bauer, P. (2011) Is an Intuitive Convergence Definition of Molecular Dynamics Simulations Solely Based on the Root Mean Square Deviation Possible? <italic>Journal</italic><italic>of</italic><italic>Computational</italic><italic>Biology</italic>, 18, 997-1005. https://doi.org/10.1089/cmb.2010.0237 <pub-id pub-id-type="doi">10.1089/cmb.2010.0237</pub-id><pub-id pub-id-type="pmid">21702691</pub-id><ext-link ext-link-type="uri" xlink:href="https://doi.org/10.1089/cmb.2010.0237">https://doi.org/10.1089/cmb.2010.0237</ext-link></mixed-citation>
+          <element-citation publication-type="journal">
+            <person-group person-group-type="author">
+              <string-name>Knapp, B.</string-name>
+              <string-name>Frantal, S.</string-name>
+              <string-name>Cibena, M.</string-name>
+              <string-name>Schreiner, W.</string-name>
+              <string-name>Bauer, P.</string-name>
+            </person-group>
+            <year>2011</year>
+            <article-title>Is an Intuitive Convergence Definition of Molecular Dynamics Simulations Solely Based on the Root Mean Square Deviation Possible? Journal of Computational Biology, 18, 997-1005</article-title>
+            <pub-id pub-id-type="doi">10.1089/cmb.2010.0237</pub-id>
+            <pub-id pub-id-type="pmid">21702691</pub-id>
+          </element-citation>
+        </citation-alternatives>
+      </ref>
+      <ref id="B23">
+        <label>23.</label>
+        <citation-alternatives>
+          <mixed-citation publication-type="other">Ohm, R.A., Riley, R., Salamov, A., Min, B., Choi, I. and Grigoriev, I.V. (2014) Genomics of Wood-Degrading Fungi. <italic>Fungal</italic><italic>Genetics</italic><italic>and</italic><italic>Biology</italic>, 72, 82-90. https://doi.org/10.1016/j.fgb.2014.05.001 <pub-id pub-id-type="doi">10.1016/j.fgb.2014.05.001</pub-id><pub-id pub-id-type="pmid">24853079</pub-id><ext-link ext-link-type="uri" xlink:href="https://doi.org/10.1016/j.fgb.2014.05.001">https://doi.org/10.1016/j.fgb.2014.05.001</ext-link></mixed-citation>
+          <element-citation publication-type="other">
+            <person-group person-group-type="author">
+              <string-name>Ohm, R.A.</string-name>
+              <string-name>Riley, R.</string-name>
+              <string-name>Salamov, A.</string-name>
+              <string-name>Min, B.</string-name>
+              <string-name>Choi, I.</string-name>
+              <string-name>Grigoriev, I.V.</string-name>
+            </person-group>
+            <year>2014</year>
+            <article-title>Genomics of Wood-Degrading Fungi</article-title>
+            <source>Fungal Genetics and Biology</source>
+            <volume>72</volume>
+            <pub-id pub-id-type="doi">10.1016/j.fgb.2014.05.001</pub-id>
+            <pub-id pub-id-type="pmid">24853079</pub-id>
+          </element-citation>
+        </citation-alternatives>
+      </ref>
+      <ref id="B24">
+        <label>24.</label>
+        <citation-alternatives>
+          <mixed-citation publication-type="other">Fernández-Fueyo, E., Linde, D., Almendral, D., López-Lucendo, M.F., Ruiz-Dueñas, F.J. and Martínez, A.T. (2015) Description of the First Fungal Dye-Decolorizing Peroxidase Oxidizing Manganese(II). <italic>Applied</italic><italic>Microbiology</italic><italic>and</italic><italic>Biotechnology</italic>, 99, 8927-8942. https://doi.org/10.1007/s00253-015-6665-3 <pub-id pub-id-type="doi">10.1007/s00253-015-6665-3</pub-id><pub-id pub-id-type="pmid">25967658</pub-id><ext-link ext-link-type="uri" xlink:href="https://doi.org/10.1007/s00253-015-6665-3">https://doi.org/10.1007/s00253-015-6665-3</ext-link></mixed-citation>
+          <element-citation publication-type="other">
+            <person-group person-group-type="author">
+              <string-name>Fueyo, E.</string-name>
+              <string-name>Linde, D.</string-name>
+              <string-name>Almendral, D.</string-name>
+              <string-name>Lucendo, M.F.</string-name>
+            </person-group>
+            <year>2015</year>
+            <article-title>Description of the First Fungal Dye-Decolorizing Peroxidase Oxidizing Manganese(II)</article-title>
+            <source>Applied Microbiology and Biotechnology</source>
+            <volume>99</volume>
+            <pub-id pub-id-type="doi">10.1007/s00253-015-6665-3</pub-id>
+            <pub-id pub-id-type="pmid">25967658</pub-id>
+          </element-citation>
+        </citation-alternatives>
+      </ref>
+    </ref-list>
+  </back>
+</article>

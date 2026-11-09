@@ -1,0 +1,810 @@
+Advances in Microbiology, 2014, 4, 94-105
+Published Online January 2014 (http://www.scirp.org/journal/aim)
+http://dx.doi.org/10.4236/aim.2014.42014
+
+
+
+    Diagnosis and Control of Harpophora maydis, the Cause of
+                      Late Wilt in Maize
+                                                 Ofir Degani*, Gilad Cernica
+                  Tel-Hai College, Upper Galilee, Israel and Migal, Galilee Research Institute, Kiryat Shmona, Israel
+                                          Email: *d-ofir@bezeqint.net, *ofird@telhai.ac.il
+
+                         Received November 9, 2013; revised December 9, 2013; accepted December 16, 2013
+
+Copyright © 2014 Ofir Degani, Gilad Cernica. This is an open access article distributed under the Creative Commons Attribution
+License, which permits unrestricted use, distribution, and reproduction in any medium, provided the original work is properly cited.
+In accordance of the Creative Commons Attribution License all Copyrights © 2014 are reserved for SCIRP and the owner of the
+intellectual property Ofir Degani, Gilad Cernica. All Copyright © 2014 are guarded by law and by SCIRP as a guardian.
+
+
+ABSTRACT
+Late wilt, a severe vascular disease of maize caused by the fungus Harpophora maydis, is characterized by rela-
+tively rapid wilting of maize plants, before tasseling and until shortly before maturity. In Israel, the disease be-
+comes a major problem in recent years. The pathogen currently controlled using varieties of maize has reduced
+sensitivity. In earlier work, we modified a molecular method for use as a diagnostic tool to evaluate the disease
+progress in field infested plants. Several fungicides suppressed H. maydis in vitro and in a detached root patho-
+genicity assay. Seedling pathogenicity assay enables us to identified H. maydis DNA in the host root and stem
+tissues 18 days after sowing in both susceptible and tolerant maize plants. Although the infested plants exhi-
+bited no wilt symptoms, their roots were significantly shorter in length. This seedling assay was used to demon-
+strate the suppressive effect of the fungicide Flutriafol on H. maydis virulence. The method of assaying the pa-
+thogen in a series of trials starting in a plate assay, followed by a detached root and resulting in a seedlings pa-
+thogenicity assay, using molecular and morphological approaches could be generalized to other plant patho-
+gens.
+
+KEYWORDS
+Flutriafol; Fungus; Fungicide; Harpophora maydis; Late Wilt; Maize; Molecular Diagnosis
+
+1. Introduction                                                       185 cultivar). These lesions disappear as the cotton plants
+                                                                      mature and H. maydis has not been recovered from them
+Late wilt, or black bundle disease, is a vascular wilt dis-
+                                                                      [12]. H. maydis causes a significant damping-off and
+ease of corn caused by the soil-borne and seed-borne fun-
+                                                                      stunting of the widely cultivated Lupinus terminis in Eg-
+gus, Harpophora maydis [1,2] W. Gams [3] with syno-
+                                                                      ypt [13]. The fungus is considered as a distinct species
+nyms: Cephalosporium maydis Samra, Sabet, & Hingo-
+rani and Acremonium maydis [4]. This disease was first                within the Gaeumannomyces-Harpophora complex [14].
+reported as a vascular wilt disease of corn in Egypt in               The Egyptian, Indian and Hungarian isolates of H. may-
+1960 [5] and is now considered endemic throughout                     dis differ in morphology, pathogenicity and route of in-
+Egypt. Late wilt was also reported in India [6], Hungary              fection [15]. The four clonal lineages of Egyptian isolates
+[7], Israel [8,9], Spain and Portugal [10]. Serious econo-            of H. maydis show diversity in amplification fragment
+mic losses from late wilt have been reported in Egypt,                length polymorphism (AFLP), and differ in colonization
+where 100% infection occurs in some fields, and in India,             ability and virulence on maize [16-19]. Three of the li-
+with an incidence as high as 70% and economic losses up               neages are widely distributed throughout the country.
+to 51% [11]. Zea mays (corn, maize) and Lupinus (lupine)              The fourth lineage was the most virulent but least com-
+are the only known hosts of H. maydis, although localiz-              petitive on susceptible maize accessions when inoculated
+ed lesions occur on young cotton hypocotyls (Bahteem                  as a mixed inoculum of all four isolates [18].
+                                                                         Late wilt disease is characterized by relatively rapid
+*
+ Corresponding author.                                                wilting of maize plants, typically at the age of 70 to 80
+
+
+OPEN ACCESS                                                                                                                    AiM
+                                                 O. DEGANI, G. CERNICA                                                   95
+
+
+days, before tasseling and until shortly before maturity.      pine facilitates parasitic survival of the pathogen under at
+First symptoms appear approximately 60 days after sow-         least some field conditions [11,26]. H. maydis can sur-
+ing [20] and include the development of light green stripes    vive in seeds for 10 months at high temperatures and low
+on the leaves; the stripes become translucent, and the en-     humidity in India, but longer survival is predicted at low
+tire leaf rolls inward from the edges. Later, drying-out as-   temperatures [24]. Infected seeds can produce plants with
+cends upwards in the plant and includes leaf yellowing         late wilt symptoms, infest soil and result in subsequent
+and dehydration, color alteration of the vascular bundles      development of late wilt in healthy seeds grown in that
+to a yellow-brown hue and then the appearance of red-          soil.
+brown stripes on the lower internode, the symptoms ad-            The most effective control of late wilt is using resistant
+vancing to the fifth internode or further [12]. With disease   germplasm [19,27], although some cultural and chemical
+progression, the lower stem dries out (particularly at the     controls can reduce its impact on commercial production.
+internodes) and has a shrunken and hollow appearance,          The National Maize Program at the Agricultural Research
+with dark yellow to brownish macerated pith and brow-          Center in Giza, Egypt identified many sources of resis-
+nish-black vascular bundles. Late wilt is often associated     tance through their screening of thousands of local and
+with infection by secondary invaders such as H. acremo-        exotic germ lines since 1963. Their release of resistant
+nium, Sclerotium bataticola, Fusarium verticillioides and      varieties since 1980 has significantly reduced late wilt
+various bacterial rots to present a “stalk rot complex” [4,    losses in Egypt [27]. In Israel, a breeding program for
+21]. These saprobic organisms cause the stem symptoms          resistant germ lines has existed for about a decade (Israel
+to become more severe. Fewer ears are produced, and            Northern R & D, Migal-Galilee Research Institute, Kiry-
+kernels that form are poorly developed [9] and may be
+                                                               at Shmona, Israel, unpublished data).
+infected with the pathogen. Seed quantity is correlated
+                                                                  Various cultural measures such as soil solarization, ba-
+negatively to disease severity [22]. Payak et al. (1970)
+                                                               lanced soil fertility and flood fallowing can reduce dis-
+reported that the fungus caused seed rot and a low per-
+                                                               ease severity and losses. Inoculum survival is restricted
+centage of emergence, and plants that did emerge were
+                                                               to the top 20 cm of soil, and survival depends primarily
+delayed [6]. These researchers also reported that seeds
+                                                               on the persistence in infected crop residues [28]. Mois-
+taken from infected plants showed similar symptoms. In
+                                                               ture management and flood fallowing may be useful cul-
+severe cases, no cobs were formed.
+   Samra et al. [21,23] isolated the pathogen from maize       tural controls for late wilt where they are economically
+roots, stems and cobs, and identified it as Cephalospo-        practical [2,29]. Balanced fertility can reduce disease se-
+rium maydis. In 1971, based solely on the morphology of        verity, although it does not provide complete control.
+the culture, the pathogen was excluded from the confused       Low levels of nitrogen fertilization (60 kg/ha) increased
+genus Cephalosporium and was recognized as being re-           wilt [30] even though yields were increased overall; how-
+lated to Gaeumannomyces [3]. In 2000, Gams introduced          ever, higher nitrogen levels (120 kg N/ha) needed for op-
+the genus Harpophora and transferred the species to this       timal yield reduced late wilt [30]. A physiological suffi-
+genus. In 2004, the pathogen was confirmed as a distinct       ciency of potassium is also reported to reduce late wilt in
+species in the Gaeumannomyces-Harpophora species com-          low K fields of India [30], but not in the higher K soils of
+plex [14]. H. maydis reproduces asexually, and no perfect      Egypt [2]. Phosphorus, organic amendments (straw, cot-
+stage has been identified [19].                                ton cakes, and brodret) and micronutrients (Cu, Fe, Mn,
+   H. maydis survives as sclerotia on corn debris and in-      and Zn) also reduce disease severity [30].
+fects seedlings through the roots or mesocotyl. Optimum           Many attempts were made to control the pathogen us-
+temperature and moisture conditions for corn growth also       ing chemical and biological methods [31-36]. Some fun-
+are optimal for disease development [15]. Thus, late wilt      gicides that were tested worked well in pots but failed in
+develops rapidly at 20˚C - 32˚C, with optimum disease          field experiments [32], while others achieved promising
+development at 21˚C - 27˚C [24]. Growth of H. maydis           success [32]. Since H. maydis is a poor saprophytic com-
+in soil is sharply inhibited above 35˚C, but this fungal       petitor [20], various attempts at biological control by ino-
+pathogen can grow over a wide range of soil pH from 4.5        culating corn seed with competitive or antagonistic or-
+- 10, with an optimum at pH 6.5 [25]. Spread is primarily      ganisms (Macrophomina phaseolina, Trichurus spiralis,
+through movement of infested soil, crop residue, or seed-      Bacillus subtilis, Pseudomonas fluorescens, Verticillium
+borne inoculum. Spread within a field is often associated      tricorpus) have been evaluated [29,33,37,38]; however,
+with mechanical operations such as cultivation that moves      success on a field scale has not been demonstrated con-
+soil. H. maydis can persist on corn stubble for 12 - 15        sistently. Today, there is no available effective chemical
+months [20,25]. Sclerotia are produced under low humi-         or biological method for controlling late wilt in Israel.
+dity, which ensures long-term survival of H. maydis (up           Previously species-specific PCR primers capable of
+to 15 months) in no-till residues on the soil surface. Lu-     distinguishing H. maydis from other species in the Ga-
+
+OPEN ACCESS                                                                                                            AiM
+96                                              O. DEGANI, G. CERNICA
+
+
+eumannomyces-Harpophora complex were developed                 water and soaking them with stirring in a large of volume
+[14] and used as a diagnostic assay of disease progress in     of DDW for 16 hours. The seeds were surface sterilized
+an infested field in northern Israel [9]. Here, we conduct     by dipping them in 70% ethanol solution for 2 min fol-
+a controlled inspection of selected fungicides in an in vi-    lowed by several rinses in sterile water. They were sub-
+tro plate assay, in detached roots and in seedlings. By us-    sequently placed to germinate in 15 cm diameter sterile
+ing the DNA-sequence-based approach [9,14], we studi-          plastic petri dishes covered with wet (sterile DDW)
+ed the influence of these fungicides on the pathogenesis       Whatman 3MM filter paper or cotton-wool for two days
+of H. maydis in seedlings in a growth room.                    at room temperature (22˚C - 28˚C) and ordinary daylight.
+                                                               Healthy germinating seeds were selected, and each seed
+2. Materials and Methods                                       was sown individually in a plastic seedling nine pot tray
+                                                               about 5 cm beneath the surface. The soil mix (Shacham
+2.1. Fungal Isolates and Culture Conditions
+                                                               Givat Ada, Givat Ada, Israel) was commercial, nonsteri-
+Four isolates of H. maydis (called Hm-1, Hm-2, Hm-3,           lized, composed of 65% coco, 20% peat, 10% tuff (4 - 10
+Hm-4, three of them now deposited in the CBS-KNAW              mm volcanic stones) and 5% Multicote® (slow-release
+Fungal Biodiversity Center, Utrecht, the Netherlands,          fertilizers, Pt. Multigreen Indonesia, Jakarta, Indonesia),
+under the numbers CBS 133164, CBS 133165, CBS                  w/w. Watering was done by adding 500 ml DDW in two-
+133166) were used in this study. These H. maydis strains       day intervals to the plastic seedling pot tray. Each treat-
+were recovered from wilting maize plants (Zea mays L.,         ment was done in a separate tray. All the plants used for
+Jubilee cv., Syngenta, Fulbourn, Cambridge, UK) sam-           the detached roots experiment, the detached leaves pa-
+pled from a maize field in Sde Nehemia in the Hula Val-        thogenicity assay and the seedlings pathogenicity assay
+ley of Upper Galilee (northern Israel) in 2001. Pathoge-       were grown in a growth chamber under constant temper-
+nicity of the Israeli H. maydis isolates was confirmed by      ature of 30˚C ± 2˚C and photoperiod conditions of 12
+complying with Koch’s postulates, and the pathogen was         hours of light (from cool-white fluorescent tubes, Philips,
+characterized by its colony morphology and microscopic         Eindhoven, The Netherlands) and 12 hours of darkness.
+traits [9]. The morphological and microscopic characte-        Maize seedlings were 21 days old unless otherwise indi-
+ristics of the pathogen were identical to those of pre-        cated. Plants were used when the fourth leaf had emerged,
+viously described strains found in Egypt and India [6,23].     remained partly rolled, and was beginning to expand.
+Final confirmation was achieved by PCR-based DNA
+analysis [9]. All isolates were grown on potato dextrose
+                                                               2.3. Detached Leaves Pathogenicity Assay
+agar (PDA) (Difco, Detroit, MI, USA) at 28˚C in com-
+plete darkness. To prepare inocula, 10 colony agar disks       Detached leaves were used to determine the ability of the
+(6-mm-diameter each taken from the margins of a 5-             pathogen to penetrate the plant through the surface of
+day-old colony) were added to a 200-ml Erlenmeyer flask        healthy or wounded leaves. This technique was described
+containing 150 ml of autoclaved sterile potato dextrose        before [39] for Cochliobolus heterostrophus (C4 strain,
+broth (PDB). Cultures were grown at 28˚C in the dark on        MAT1-2 Tox1+ [ATCC 48331]) that was used here as
+a rotary shaker at 150 rpm for six days. The mycelium          positive control. C. heterostrophus was grown on a com-
+was harvested by filtrating it from the media, homoge-         plete medium (CM) [40] for about six days at room tem-
+nizing it using a polytron homogenizer (Kinematica AG,         perature in continuous light from cool-white fluorescent
+Luzern, Switzerland) at low speed for 3 sec and resus-         tubes (Philips, Eindhoven, The Netherlands). Plants were
+pending it in sterile double-distilled water (DDW) to a fi-    used 17 days after sowing when the third leaf had finish-
+nal concentration of 100 gr mycelia fragments/200 ml.          ed emerging and was fully expanded. Each detached first
+                                                               leaf, except for the negative control, was inoculated in
+2.2. Maize Plants Growth Conditions                            six locations across its upper surface, with 1-2-mm-di-
+Two representative maize cultivars were selected for the       ameter culture agar pieces cut from the margins of 4-6-
+pathogenicity tests: the susceptible cultivar of sweet corn    day-old H. maydis colonies. Additional treatment was
+Jubilee and the relatively resistant cultivar Royalty from     done using wounded leaves. The leaves were pierced with
+Pop Vriend Seeds B.V., Andijk, The Netherlands (both           a sterile wooden toothpick immediately before laying the
+supplied by Eden Seeds, Reut, Israel). These varieties         culture agar piece at the injured location. The leaves
+had been tested previously for susceptibility to late wilt     were then incubated in a moist petri dish (lined with
+(Israel Northern R & D, Migal—Galilee Research Insti-          DDW wetted Whatman 3 MM filter paper) for three days
+tute, Kiryat Shmona, Israel, unpublished data sited in [9]).   at 28˚C under continuous white light in a growth incuba-
+Maize seeds were washed thoroughly (to wash off any            tor. The severity of the disease progress was evaluated
+remains of insecticide coatings) by rinsing them with          qualitatively.
+
+
+OPEN ACCESS                                                                                                          AiM
+                                                 O. DEGANI, G. CERNICA                                                   97
+
+
+2.4. Adaptation of Molecular Diagnosis                         autoclaved PDA after it had cooled down to 55˚C.
+                                                                  Twenty milliliters of these PDA amended with differ-
+DNA was obtained with the Extract-N-amp plant PCR
+                                                               ent fungicide rates were poured into a 9 cm diameter
+kit (Sigma, Rehovot, Israel) according to the manufac-
+                                                               petri dish. Each plate, including the control (without fun-
+turer’s instructions from 7-day-old cultures grown under
+the above-described conditions. PCR was performed to           gicide), was inoculated on solidification in the middle
+amplify a specific H. maydis segment [9,14] with a Ra-         with a 6 mm (in diameter) culture agar disk cut from the
+pidcycler (Idaho Technology, Salt Lake City, UT, USA).         margins of 4-6-day-old H. maydis colonies. Labeled petri
+We modified an existing molecular assay [14] by choos-         dishes were placed in an incubator at 28˚C in the dark.
+ing a new set of primers (A200a and Am42/43) using a           All treatments (fungicide at different rates and the con-
+different reaction mixture and altering the cycling condi-     trol) were replicated six times. Radial mycelial growth
+tion as described below (adapted from [9] with modifica-       was taken five days (unless otherwise indicated) after
+tion in the primers selection). This new sequence is a         inoculation by measuring the diameter along two per-
+major part of a larger AFLP fragment that was proven           pendicular lines from the underside of the petri dishes.
+earlier to be species-specific [9,17,19]. The A200a pri-       Each experiment was repeated twice. Data collected were
+mer set—[A200a-for (forward primer): 5’-CCTAGTA-               subjected to statistical analysis using the student’s t-test.
+GTCCCGACTGTTAGG-3’, A200a-rev (reverse primer):
+   5’-TTGGTTCACCGTCTTTTGTAGG-3’] amplifies a                   2.6. Detached Root Pathogenicity Assay
+specific [14] H. maydis segment. The Am42/43 primer            An in vitro method was developed to determine the rela-
+set [Am42 (anti-sense primer):                                 tive pathogenicity of H. maydis isolates on maize de-
+   5’-CAACTACGAGCTTTTTAACTGC-3’, Am43                          tached roots. Plants were grown as described above. For
+(sense primer): 5’-CAAATTACCCAATCCCGACAC-3’]
+                                                               the selection of roots, care was taken to collect roots of
+amplifies eukaryotic ribosomal DNA (18S rRNA gene
+                                                               similar diameter and pigmentation. The longest inner
+product, rDNA, [41]) and was used for positive control.
+                                                               feeder roots were removed from potted 21-day-old maize
+Reaction mixtures were contained in a total volume of 50
+                                                               seedlings (Zea mays L., Jubilee cv.) and washed in tap
+µl: 1 µl of each primer (20 µM of each primer), 25 µl
+                                                               water to remove the soil. The roots were disinfected us-
+Red Load Taq Master (Larova, Teltow, Germany), 3 µl
+                                                               ing 70% ethanol solution and dried in a pre-sterilized
+DNA sample and 20 µl DDW. Cycling conditions for all
+                                                               fume hood. Each root was then placed individually in a
+primer pairs were 94˚C for 2 min, followed by 35 cycles
+                                                               sterile plastic petri dish lined with Whatman 3MM filter
+of 94˚C for 30 sec, 55˚C for 30 sec, 72˚C for 1 min, and a
+                                                               paper. Selected fungicide (10 mg/ml) or DDW (as posi-
+final step of 72˚C for 5 min. After PCR, a 200-bp ampli-
+                                                               tive control) was added separately to each plate. A
+fied DNA band was identified by electrophoresis on an
+                                                               6-mm-diameter culture agar disk taken from the growing
+Agarose gel. Ribosomal DNA (18S rDNA) [41] bands
+                                                               edge of a 4-6-day-old fungal colony (grown at 28˚C in
+were used as positive control for the molecular proce-
+                                                               the dark) was placed 2 cm away from the cut end of each
+dure.
+                                                               root. Negative control roots had a sterile agar disk placed
+                                                               near the cut ends. C. heterostrophus was not used in the
+2.5. Fungicide Efficiency Agar Plates Assay
+                                                               root pathogenicity assay as a comparison since it is dis-
+We carried out an in vitro evaluation of eight technical-      persed by wind and/or splashing rain [42], so it is incap-
+grade, commercial fungicides on the radial mycelial            able of penetrating the host plants through the roots. The
+growth of H. maydis (Table 1). Isolates were inspected         petri dishes were sealed with Parafilm (a plastic paraffin
+for fungicide sensitivity in growth assays on agar plates.     film) and incubated at 28˚C in the dark. Each treatment
+The fungicides were evaluated at three to four rates (0.1,     was done in triplicate. The lengths of the root infection
+0.5, 1 and 10 mg/L active ingredient, data presented only      threads (seen as dark filament within the root) were mea-
+for the high, 1 and 10 mg/L, rates). Since this is the first   sured six days after inoculation.
+time that these fungicides were inspected against the
+Israeli H. maydis isolates, a manufacturer’s recommen-         2.7. Seedlings Pathogenicity Assay
+dation rate was not available. The preparation of each
+fungicide stock solution was done by dissolving it in          This assay was developed in two stages: first, we tested
+ethanol or DDW according to the manufacturer’s in-             several infection methods in order to identify the most
+structions. The final concentration of the stocks was 100      effective inoculation method. Then, we used the selected
+mg/l. The stock solutions were filtered using a 0.2 µm         infection method to examine the ability of the pathogen
+syringe filter (Danyel Biotech, Rehovot, Israel). Media        to infect maize seedlings in the presence of the fungicide
+for the inhibition-response experiments were prepared by       Flutriafol (CAS no. 87676-93-5, 10 mg/ml, Hosen, Ma-
+adding the fungicides in the required concentration to an      khteshim Agan, Airport City, Israel), which was found
+
+
+OPEN ACCESS                                                                                                            AiM
+98                                                             O. DEGANI, G. CERNICA
+
+
+                                                    Table 1. Fungicides used in this study*.
+
+                                                                                                                             Active    Efectiviness
+                   Manufacturer,        Active Ingredient                             Chemical         Target Site of      Ingredient in Agar Plate
+     Fungicide                                                    Group Name
+                     Supplier           (common name)                                  Group              Action          Concentratio Assay (10
+                                                                                                                             n (g/l)     mg/L)**
+
+                                                                                                       MAP/histidine
+                 Agriphar (Ougrée,                                                                        kinases in
+     Rodion®      Belgium), CTS             Iprodione            Dicarboximides    Dicarboximides      osmotic signal         500              -
+                 (Tel Aviv, Israel)                                                                     transduction
+                                                                                                        (os-1, Daf1)
+
+                   Amvac (Los                                AH-fungicides
+                Angeles, CA USA),                              (aromatic                                    Lipid
+                                    Pintachloronitrobenzene                           Aromatic
+     Terraclor®    Luxembourg                                hydrocarbons)                              peroxidation          750             +
+                                            (PCNB)                                  hydrocarbons
+                  Industries Ltd.                           (chlorophenyls,                              (proposed)
+                 (Tel Aviv, Israel)                          nitroanilines)
+                                                                                                       MAP/histidine
+                 Syngenta (Basel,                                                                        kinase in
+                  Switzerland),                                  PP-fungicides                            osmotic
+      Celest®                              Fludioxonil                             Phenylpyrroles                             100             ++
+                 Merhav Agro Ltd.                               (PhenylPyrroles)                          signal t
+                 (Herzliah Israel)                                                                      ransduction
+                                                                                                       (os-2, HOG1)
+                       BASF                                                                                 C14-
+                  (Ludwigshafen,       Prochloraz present as     DMI-fungicides                        demethylation
+      Octave®    Germany), Merhav         the manganese          (demethylation      Imidazoles           in sterol           462            +++
+                 Agro Ltd. (Herzliah     chloride complex          inhibitors)                          biosynthesis
+                       Israel)                                                                         (erg11/cyp51)
+                                                                                                       Complex III:
+                    Syngenta                                                                         cytochrome bc1
+                     (Basel,                                                                             (ubiquinol
+                                                                  QoI-fungicides
+                  Switzerland),                                                                     oxidase) at Qo site
+     Amistar®                             Azoxystrobin           (quinone outside Methoxy-acrylates                           250            +++
+                 Makhteshim Agan                                                                        (cyt b gene)
+                                                                    inhibitors)
+                  (Airport City,                                                                       (inhibition of
+                      Israel)                                                                         mitochondrial
+                                                                                                        respiration)
+                                                                                                        Complex II:
+                                                                SDHI (Succinate                          Succinate
+                       BASF
+                                                                 dehydrogenase        Pyridine       -dehydro-genase
+                   (Ludwigshafen,                                                                                             267
+      Signum                             26.7% Boscalid,           inhibitors)     -carboxamides       Complex III:
+                     Germany),                                                                                                               +++
+      W.G.®                            6.7% Pyraclostrobin       QoI-fungicides       Methoxy         cytochrome bc1
+                   Agan (Ashdod,                                                                                               67
+                                                                (Quinone outside    -carbamates     (ubiquinol oxidase)
+                       Israel)
+                                                                   Inhibitors)                           at Qo site
+                                                                                                        (cyt b gene)
+                    Cheminova
+                                                                                                        Disrupt C14-
+                     (Lemvig,
+                                                                 DMI-fungicides                        demethylation
+                    Denmark),
+       Hosen                                Flutriafol           (demethylation       Triazoles           in sterol           125            +++
+                   Makhteshim
+                                                                   inhibitors)                          biosynthesis
+                   Agan (Airport
+                                                                                                       (erg11/cyp51)
+                    City, Israel)
+                 Merhav Agro Ltd.                                                                           C14-
+     Sportec/    (Herzliah Israel)/                              DMI-fungicides                        demethylation
+                                           Prochloraz/
+     Mirage 45   Makhteshim Agan                                 (demethylation      Imidazoles           in sterol           450            +++
+                                        Prochloraz zinci
+      ECNA        (Airport City,                                   inhibitors)                          biosynthesis
+                      Israel)                                                                          (erg11/cyp51)
+*
+ This information is based on the funguicides data sheet published by the manufactor and on the Fungicide resistance action committee (FRAC) Code List.
+**
+  Indicates the significant difference from the control (growth media without fingicide)-insignificant, + p < 0.05, ++ p < 0.005, +++ p < 1 × 10−5.
+
+
+to be effective in inhibiting the fungus colony radial                         under the above-mentioned conditions. Seedling inocula-
+growth in an agar plate assay (see above). Seedlings of                        tion was done with sowing, four days after germination.
+both the susceptible maize Jubilee cv. and the relatively                      The seedling inoculation inspection included two differ-
+resistant Royalty cv. were grown to the four-leaf stage                        ent infection methods: soil inoculation with mycelium
+(22 days after planting) in seedlings in plastic pot trays                     inocula, or colony agar (PDA) disks. For soil inoculation,
+
+OPEN ACCESS                                                                                                                                        AiM
+                                                 O. DEGANI, G. CERNICA                                                        99
+
+
+the fungi were grown in liquid medium as described              blocked with hyphae and a dark gum-like substance [20].
+above. The mycelium was harvested, and 10 ml of 0.5             Supporting that, a longitudinal section of diseased maize
+gr/ml mycelium suspension were added to each plant by           plants (Figure 1(b)) reveals a concentration of yellow-
+removing the ground near the seedling and adding the            brown hue in the internodes. The ascending of drying out
+mycelium suspension directly to the upper parts of the          upwards includes color alteration of the vascular bundles
+roots (2 - 5 cm beneath the ground surface). Alternatively,     to a yellow-brown hue (Figures 1(b) and (c)) and then
+we added three 6-mm-diameter agar disks from 6-day-             the appearance of red-brown stripes on the lower inter-
+old H. maydis colonies (grown on PDA at 28˚C in the             nodes [8]. Later, symptoms include parenchyma tissue
+dark as described above) to the upper parts of the roots (2     breakdown (Figure 1(c)) that may cause the plant to col-
+- 5 cm beneath the ground surface). The control plants          lapse.
+(non-inoculated plants) were grown under the same con-             Eventually, the lower stem dries out (particularly at the
+ditions. Each treatment included 10 independent replica-        internodes), shrinks and becomes hollow (Figure 1(c)
+tions. In order to identify the fungus in the host plant tis-   [12,21]). Vascular occlusion appears to be the principle
+sues, three representative plants (22 days old) from each       cause of late wilt symptom development. The kernels are
+treatment were sampled arbitrarily.                             infected by the systemic infection (Figure 1(d)). In se-
+   The whole plant samples (root, stem and leaves to-           vere cases, no cobs are formed. If seeds appear, they are
+gether) were sterilized separately with 70% ethanol and         shrunken and undeveloped [6]. Indeed, in a field experi-
+then washed with autoclaved DDW. The samples were               ment conducted on the Kibbutz Naot Mordechai maize
+ground separately in a mortar with pestle, and DNA was          field in the spring-summer of 2008 [9], Jubilee cobs were
+extracted immediately after harvesting and kept at –20˚C        poorly developed and more than two-thirds (73%) were
+for later analysis. All DNA samples (each treatment was         class B (cob weight less than 250 g) (Figure 1(e)). H. may-
+done in triplicate) were analyzed together as described         dis is a soil-borne vascular wilt pathogen. Unlike other
+above. Root length was determined as the average length
+                                                                 (a)                                           (e)
+of the longest root of each plant in 10 independent repli-
+cates of each cultivar. The experiment was repeated twice.
+   In a subsequent experiment, we used the seedling pa-
+thogenicity inspection method to evaluate the efficiency
+of the fungicide Flutriafol treatment in preventing disease
+progression. The fungicide (in a final concentration of 10
+mg/ml active ingredient) was added with the watering to
+a colony disk agar inoculating seedlings of the suscepti-        (b)                     (d)
+
+ble maize Jubilee cv. All other conditions were the same
+as described above. Each treatment included 10 replica-
+tions, three of which were selected arbitrarily for the
+DNA-based assay.
+                                                                 (c)
+3. Results
+3.1. Pathogenicity on Maize
+As previously reported [9], the fungus spreads slowly
+during the first five weeks after corn germination. In
+commercial fields, when growing susceptible maize cul-          Figure 1. Late wilt disease symptoms in Israel. (a) Late wilt
+tivars such as Jubilee, the first symptoms of late wilt dis-    diseased field symptoms: drying out ascends upwards in the
+ease usually appeared 50 - 60 d after sowing (Israel            plant, including leaf yellowing and dehydration, and color
+                                                                alteration of the lower stem and internode. Wilted Jubilee
+Northern R & D, Migal-Galilee Research Institute, Ki-
+                                                                cv. plants photographed in the southern area (No. 10) of a
+ryat Shmona, Israel, unpublished data [8]), shortly before      maize field in Kibbutz Naot Mordechai in the Hula Valley
+the tasseling stage. The disease progression symptoms           (Upper Galilee, northern Israel) 75 d after sowing (28/6/08,
+recorded by us match the data in the literature. By flo-        15 days after fertilization). (b) Color alteration of the vascu-
+wering (anthesis at 9 - 10 weeks), the disease is distri-       lar bundles to a yellow-brown hue seen in the longitudinal sec-
+buted throughout the stalk [20]. The first apparent symp-       tion of a stream from a late wilt diseased maize plant (left)
+tom is a moderately rapid wilting of affected plants [23]       and a healthy maize plant (right). (c) Cross-section of the same
+                                                                plants. (d) Late wilt infected maize cob leaves. Photograph was
+when the lower leaves turn a dull green then lose their         taken 17 days after fertilization (7/7/09, 77 days after sowing).
+color and become dry as if suffering from dehydration           (e) Late wilt diseased poorly developed maize cob. images
+(Figure 1(a)). Indeed, at this stage, many vessels are          were photographed by Ran Drori and Tsafrir Weinberg.
+
+
+OPEN ACCESS                                                                                                                 AiM
+100                                               O. DEGANI, G. CERNICA
+
+
+common maize pathogens such as C. heterostophus (used                                               140
+
+
+
+
+                                                                    Colony diameter (mm +/- S.D.)
+here as a positive control), the Israeli H. maydis isolates                                         120                                                                 ∗∗∗ P < 1x10-5
+                                                                                                    100
+are incapable of penetrating the maize seedlings through
+                                                                                                     80
+the leaves (Figure 2). This is in agreement with the Egyp-
+                                                                                                     60
+                                                                                                                         ***
+tians’ characterization report of isolates [20]. Injuring the                                        40
+leaves enhanced the ability of C. heterostophus to pene-                                             20                                     ***
+                                                                                                                                                             ***                 ***
+trate the host but didn’t enable H. maydis to attack the                                             0
+                                                                                                          Control   Azoxystrobin       Flutriafol 26.7% Boscalid,
+                                                                                                                                                        26.7%         Prochloraz
+host plant.                                                                                                                                       6.7% Pyraclostrobin
+                                                                                                                                                    6.7% Boscalid,
+                                                                                                                                                      Pyraclostrobin
+
+                                                                                                                    Fungicides (10 mg/L active ingredient)
+3.2. Fungicide Efficiency Agar Plate Assay
+We investigated whether H. maydis can grow efficiently
+on agar plates containing fungicide concentrations of 0.1
+mg/L and more, active ingredient. Using an in vitro fun-
+gicide sensitivity assay, we identified four fungicides that                                                                                       26.7% Boscalid,
+                                                                   Control                                Azoxystrobin         Flutriafol                                    Prochloraz
+at high dosages (10 mg/L active ingredient) significantly                                                                                         6.7% Pyraclostrobin
+
+
+(P < 1 × 10−5) inhibited mycelial growth compared to the        Figure 3. Fungicide efficiency agar plate assay. The fungi-
+control from five days after inoculation (Table 1, Figure 3).   cides were evaluated at a rate of 10 mg/L active ingredient.
+The inhibitory effect in agar plates of all four fungi-         Upper panel—inhibition of H. maydis mycelial growth by
+cides generally increased with an increase in concentra-        selected fungicides was evaluated by measuring the increase
+                                                                in colony diameter five days after incubation at 28˚C in the
+tion (data presented only for the 10 mg/L dosages active
+                                                                dark. Lower panel—photographs were taken on the same
+ingredient). Prochloraz and the mixture of 26.7% Bosca-         day. Control—potato dextrose agar plates without fungicide.
+lid and 6.7% Pyraclostrobin were the most effective             Values are means of six replications. The in vitro evalu-
+against H. maydis in comparison to Flutriafol and Azox-         ation included four technical-grade, commercial fungicides:
+ystrobin (Figure 3). A subsequent experiment carried out        Azoxystrobin (CAS no. 131860-33-8, Amistar®, 250 g/l, Ma-
+with these fungicides showed that at low concentrations         khteshim Agan, Airport City, Israel), Flutriafol (CAS no.
+                                                                87676-93-5, 10 mg/ml, Hosen, Makhteshim Agan, Airport
+(1 mg/L active ingredient instead of 10 mg/L), the Flu-         City, Israel), mixture of 26.7% Boscalid (CAS no. 188425-
+triafol compound is more efficient than the other fungi-        85-6) and 6.7% Pyraclostrobin (CAS No. 175013-18-0) (Sig-
+cides tested above (Figure 4). This experiment also in-         num W.G.®, 267 g/l and 67 g/l respectively, Agan, Ashdod,
+cluded the application of a mixture of two efficient fun-       Israel) and Prochloraz (CAS no. 68444-81-5, Sportec, 450
+gicides in order to identify synergistic effects (Figure 4).    g/l, Merhav Agro Ltd., Herzliah Israel).
+Although no such effect was observed, a potential anti-
+fungal compound comprised of two different control me-          3.3. Detached Root Pathogenicity Assay
+chanisms is important in preventing the fungicides’ re-         Assessing the fungicidal effect on the ability of H. may-
+sistance.                                                       dis to infect detached roots was performed to evaluate the
+                                                                inhibitory effect when the fungus grows on its natural
+                                                                food source. All inoculated roots (Figure 5) had dark
+       Control            H. maydis        C. heterostrophus    brown root infection threads (seen as dark filaments
+                                                                within the root) that were clearly distinguishable from
+                                                                the remaining healthy root. Control roots without fungi-
+                                                                cides (Figure 5) had more than double the length of in-
+                                                                fection threads at the apical cut ends after six days of in-
+                                                                cubation.
+
+                                                                3.4. Seedling Pathogenicity Assay
+Figure 2. Detached leaves pathogenicity assay. Inoculation      Inoculation experiments (soil and seed) were performed
+of intact leaves was done by placing Harpophora maydis 1-       in order to develop an effective way of infecting maize
+2-mm-diameter culture agar pieces on the surface of 17-         seedlings. This is important since a seedling pathogenic-
+day-old maize seedlings first leaves. Photographs were tak-
+                                                                ity assay may enable us to examine different fungicides
+en three days after incubation in a moist petri dish at 28˚C
+under continuous white light in a growth incubator. Control     and other treatments to locate resistant maize strains and
+—untreated leaves, UW—unwounded leaves, W—wounded               to study the penetration and establishment of pathogene-
+leaves, injured by immediately piercing them with a sterile     sis stages. After several preliminary experiments, an in-
+wooden toothpick before laying the culture agar piece at the    fection method based on colony agar disks or hyphae
+injured location.                                               inocula (see Materials and Methods) was selected. It was
+
+OPEN ACCESS                                                                                                                                                                              AiM
+                                                                                    O. DEGANI, G. CERNICA                                                    101
+
+                                        147 hours
+                                        hours 147     315 hours
+                                                      hours 315                                       Examining three-week-old infected seedlings reveals
+                                 90                                                                that only the roots of the plants were symptomatic
+
+
+
+
+ Colony diameter (mm +/- S.E.)
+                                 80
+                                                                                                   (Figure 6(a)), while no symptoms were observed in the
+                                 70
+                                                                                                   shoots. Average root length in the Jubilee cv. group was
+                                                                                                   decreased in both infection modes (colony agar disks,
+                                 60
+                                                                                                   and significantly in the hyphae inocula treatment) in
+                                 50
+                                                                                                   comparison to untreated control plants. In the relatively
+                                 40
+                                                                                                   resistant Royalty cv., the effect of fungal inoculation was
+                                 30                                                                less pronounced and observed only in the hyphae inocula
+                                 20                                                                treatment (Figure 6(a)).
+                                 10                                                                   The pathogen DNA was clearly identified in the in-
+                                  0                                                                fested seedlings (Figure 6(b)), in both infection methods.
+                                      Control   Pro      Bos/Pyr   Flu   Pro    Bos/Pyr   Flu
+                                                                         +Flu    +Pro   +Bos/Pyr   Since the pathogen DNA was more clearly pronounced
+                                                                                                   in the susceptible Jubilee cv. maize infested seedlings
+Figure 4. Colonies’ radial growth under the combined in-                                           (Figure 6(b)), this cultivar was chosen to demonstrate
+fluence of selected fungicides. The fungicides were evaluat-                                       the ability of antifungal agent to suppress the fungal de-
+ed at a rate of 1 mg/L active ingredient. In the synergism
+testing groups (combination of two different compounds),                                           velopment. Applying the fungicide Flutriafol to the seed-
+the final concentration of 1 mg/L was the sum of 0.5 mg/L                                          ling of the susceptible Jubilee cv. maize irrigation sus-
+of each of the two fungicides tested. Inhibition of H. maydis                                      pension caused a reduction in pathogen DNA in the host
+mycelial growth was evaluated by measuring the increase in                                         tissues beneath the detection threshold (Figure 6(c)).
+colony diameter 147 and 315 hours after incubation at 28˚C                                         This proved that the seedling pathogenicity assay is ca-
+in the dark. The colonies in the control treatment (potato                                         pable of identifying potential effective fungicides.
+dextrose agar plate without fungicide) reached the margins
+of the growth media plates before the second measurement
+and therefore the column is marked by an arrow pointing                                            4. Discussion
+upwards. Abbreviations: Pro—Prochloraz, Bos/Pyr—mix-                                               This work demonstrates the use of new methods for de-
+ture of 26.7% Boscalid and 6.7% Pyraclostrobin and Flu—
+                                                                                                   tecting and tracking H. maydis and its interactions with
+Flutriafol. Values represent the average of five replicates.
+                                                                                                   the maize host plant under control conditions. In particu-
+reported that plants become more resistant to infection as                                         lar, we use these methods for assessing the ability of se-
+they mature, and 50-day-old plants were not susceptible                                            lected fungicides to suppress the pathogen development
+                                                                                                   in vivo. The method of assaying the effect of fungicides
+to infection unless the roots were injured [20]; however,
+                                                                                                   on the pathogen in a series of trials starting in a petri dish
+screening for infection occurs routinely by passing those
+                                                                                                   plate assay, followed by detached root and resulting in a
+most likely resistant to natural infection by injecting H.
+                                                                                                   seedlings pathogenicity assay, using molecular and mor-
+maydis into the 1st or 2nd stem node of 50-60-day-old
+                                                                                                   phological approaches presented here should be address-
+plants [6,7,29]. Root injury predisposes plants to the dis-
+                                                                                                   ed in a critical manner but it has several advantages. In
+ease [6,29]. Our attempts to increase the effect of inocu-
+                                                                                                   the past, many attempts were made to eradicate the pa-
+lation in seedlings by injuring the roots (punching the                                            thogen using chemical and biological methods [31-36].
+root above the root cap once with a 30 × 0.6 mm needle)                                            Some fungicides tested worked well in pots but failed in
+or by injecting the pathogen spores suspension (0.2 ml                                             field experiments [32]. For example, it was found that
+sterile DDW containing 5×10−3 spores/ml) directly into                                             systemic fungicide Benomyl (methyl 1-(butylcarbamoyl)
+the lower part of the steam right above the ground did not                                         benzimidazol-2-ylcarbamate, CAS no. 17804-35-2) at
+result in any significant difference (data not shown).                                             2.5 to 100 ppm concentration completely inhibits late
+Early attempts at infecting the seedlings showed that at                                           wilting disease in pots (seed treatment is not effective),
+two weeks after inoculation (28 days after sowing), the                                            but the application of 10 kg Benomyl/4200 m2 in the
+pathogen was identified in the root and was more evident                                           field failed to prevent the disease [34]. In contrast, Abd-
+in the stem (data not shown). Extracting the DNA from                                              El-Rahim and colleagues (1982) found that the systemic
+the whole plant (root and shoot together, Figure 6(b)) in-                                         Benylate fungicide (benzyl benzoate, CAS no. 120-51-4)
+stead of from the root and stem separately enabled us to                                           applied four times at 15-day intervals (10 kg/4200 m2)
+improve the identification of the pathogen DNA. The                                                after sowing resulted in a 30% increase in crop yield
+DNA diagnosis identified the fungus in both the suscept-                                           [32].
+ible Jubilee cv. maize and the relatively resistant Royalty                                           Despite the inconsistency of the ability of in vitro plate
+cv. In the latter, the amount of pathogen DNA in the host                                          assays and even pot plant assays in predicting results in
+tissues was reduced (Figure 6(b)), as was previously ob-                                           the field, these preliminary steps are important in ruling
+served in naturally infected field plants [9].                                                     out ineffective treatments and choosing the ones that
+
+OPEN ACCESS                                                                                                                                                 AiM
+102                                                 O. DEGANI, G. CERNICA
+
+
+
+
+                           Negative      Positive    Azoxystobin   Flutriafol   26.7% Boscalid,   Prochloraz
+                            control      control                                     6.7%
+                                                                                 Pyraclostrobin
+
+Figure 5. Detached root pathogenicity assay. The longest inner feeder roots were removed from potted 21-day-old maize
+seedlings (Jubilee cv.) inoculated by placing a 6-mm-diameter culture agar disk taken from the growing edge of a 4-6-day-old
+fungal colony (grown at 28˚C in the dark) 2 cm away from its cut end. The inoculated roots were then incubated in moist
+petri dishes at 28˚C in the dark for six days. The progression of the pathogen infection thread inside the xylem tissue of each
+root (seen as a dark filament within the root) was evaluated qualitatively after six days of inoculation and marked in the
+photograph by a black line positioned at the left of each root. Negative control—root treated by placing a 6-mm-diameter
+growth media agar disk from a sterile noninoculated plate. Positive control—root inoculated with H. maydis without fungi-
+cides.
+
+
+
+
+Figure 6. Seedlings pathogenicity assay. Seedlings of both the susceptible maize Jubilee cv. and the relatively resistant Royal-
+ty cv. were grown to the four-leaf stage (22 days after planting) in plastic seedling pot trays. Seedling inoculation was done
+with the sowing four days after germination by adding three 6-mm-diameter agar disks from 6-day-old H. maydis (Colony
+agar disks) or 10 ml of 0.5 gr/ml mycelium suspension (Hypha) to the upper parts of the roots (2 - 5 cm beneath the ground
+surface). Each treatment included 10 independent replications. (a) Root length was determined as the average length of the
+longest root of each plant in 10 independent replicates of each cultivar. Untreated plants were used here as a control group.
+Asterisk represent significant (p = 0.03) difference from the control. Values represent the average of five replicates. (b) In
+order to identify the fungus in the host plant tissues, three plants (22 days old) from each treatment group were sampled ar-
+bitrarily and analyzed (root, stem and leaves together) for the presence of the pathogen using a PCR-based method. H. may-
+dis—amplified H. maydis-specific oligonucleotide, rDNA—amplified 18S eukaryotic ribosomal DNA. Controls: DDW—
+double-distilled water used as a template in the PCR mixture to ensure the absence of DNA contamination; and H. maydis
+DNA used as positive control. (c) Evaluation of the efficiency of the fungicide Flutriafol treatment in preventing disease pro-
+gression. The fungicide (in a final concentration of 10 mg/ml active ingredient) was added with the watering to colony disk
+agar inoculated seedlings of the susceptible maize Jubilee cv. (Disks + Flutriafol). All other conditions were the same as de-
+scribed above. Each treatment included 10 replications, three of which were selected arbitrarily for the DNA-based assay.
+
+
+OPEN ACCESS                                                                                                                AiM
+                                                 O. DEGANI, G. CERNICA                                                    103
+
+
+would most likely succeed. In addition, the root pathoge-      Northern R & D, Migal—Galilee Research Institute, Ki-
+nicity assay and use of the PCR-based approach to detect       ryat Shmona, Israel, unpublished data). According to the
+fungus in host tissues presented here are new methods          same logic, the need to identify new effective compounds
+that may enhance the prediction ability of preliminary         against the late wilt causing agent is urgent and requires
+trials before the application of fungicides in the field.      uninterrupted efforts.
+Continued development of these preliminary steps is ne-
+cessary. A scientific program aimed at developing dis-         5. Conclusion
+ease control cannot be based solely on field trials during
+                                                               In conclusion, this work reports on maize late wilt dis-
+the growing season due to the long waiting time until re-
+                                                               ease symptoms caused by the fungus H. maydis and the
+sults are received, the great efforts involved in such ex-
+                                                               subsequent severe economic loss incurred in Israel. A
+periments and the changing environmental conditions
+                                                               series of assay carried out under controlled conditions was
+causing inconsistency in the results. The seedlings patho-
+                                                               used to identify the pathogen spread in an in vitro plate
+genicity assay in a controlled environment is important in
+                                                               assay and in the host tissues (detached roots and seedl-
+order to study the early stages of the disease, to develop
+                                                               ings) under the control of selected fungicides. Four of the
+new resistance maize strains and to evaluate new ways of
+                                                               tested antifungal compounds proved to be efficient against
+controlling the disease.
+                                                               H. maydis under all conditions tested. The PCR-based as-
+   At present, the most economically effective manage-
+                                                               say exemplifies the ability of one of them, Flutriafol, to
+ment of late wilt is through the development of geneti-
+                                                               reduce the pathogen DNA in the host tissues. This ap-
+cally resistant corn lines [27]. However, little information
+                                                               proach of assaying the pathogen using molecular and mor-
+is available in the literature on the pathogen’s develop-
+                                                               phological methods could be generalized to other plant
+ment in apparently asymptomatic maize varieties. Zeller
+                                                               pathogens.
+et al. [19] identified four AFLP primer pairs that could
+be used as markers to determine the distribution of H.
+                                                               Acknowledgements
+maydis lineages and to identify new lineages in field po-
+pulations. Here, we used this H. maydis-unique nucleo-         We would like to thank Ran Drori (Migal – Galilee Re-
+tide sequence, which proved earlier to be species-specific     search Institute, Israel) and Tsafrir Weinberg (Galilee
+[17], as a diagnostic tool. As previously described [9],       Seeds, Research and Development, 1989, LTD, Israel)
+the pathogen spreads in moderately resistant Royalty cv.       for their helpful advices. We also like to thank Inbal
+plant tissues, roots, leaves and stalks in a similar way to    Mazal, Maayan Shair, and Meytal Kfir (Tel-Hai College,
+the pathogenesis in the sensitive maize Jubilee cv. How-       Israel) for their technical assistance. This work was sup-
+ever, the amount of fungal DNA detected in the tissues of      ported by a research grant from the Israel Plant Council,
+plants was lower than that detected in the susceptible         Ministry of Agriculture and a research grant from the
+plants. In addition, the spread of the fungus through          Jewish National Fund (Keren Kayemeth LeIsrael).
+Royalty cv. host tissues is apparently delayed in compar-
+ison to the sensitive maize Jubilee cv. Nevertheless, this
+                                                                                   REFERENCES
+variety displayed no disease symptoms and grew well,
+even in heavily infested soils [9]. The relatively lesser      [1]   S. H. Michail, M. S. Abou-Elseoud and M. S. Nour Eldin,
+amounts of pathogen DNA in Royalty imply that it does                “Seed Health Testing of Corn for Cephalosporium may-
+                                                                     dis,” Acta Phytopathologica et Entomologica Hungarica
+not become well established. Our seedling pathogenicity
+                                                                     Vol. 34, 1999, pp. 35-42.
+assay supports these observations (Figures 6(a) and (b)).
+                                                               [2]   A. S. Samra, K. A. Sabet and M. F. Abdel-Rahim, “Effect
+   It is unclear how the host has restricted the ability of
+                                                                     of Soil Conditions and Cultural Practices on Infection
+the pathogen to grow and induce disease symptoms. Since              with Stalk Rots,” U.A.R. Ministry of Agric. Government
+H. maydis is capable of undergoing pathogenic variations             Printing Offices, Cairo, 1966.
+[18,43], new virulent strains could develop and breeding       [3]   W. Gams, “Cephalosporium-Artige Schimmelpilze (Hy-
+for resistance will remain a continuous process. To ex-              phomycetes),” G. Fischer, Stuttgart, 1971.
+emplify this importance, a virulent lineage exists in Eg-            http://dx.doi.org/10.1002/jobm.19730130317
+ypt that is a threat to some resistant maize cultivars [18],   [4]   H. A. El-Shafey and L. E. Claflin, “Late Wilt,” APS Press,
+while in Israel the relatively resistant maize cultivar, Ro-         St. Paul, Mn, 1999.
+yalty, which has become the leading maize cultivar since       [5]   K. A. Sabet, A. S. Samra, M. K. Hingorani and I. M. Man-
+the late disease outburst, started to show wilting symp-             sour, “Stalk and Root Rots of Maize in the United Arab
+toms in the summer of 2010 and caused significant eco-               Republic,” FAO Plant Protection Bulletin, Vol. 9, 1961,
+nomic damage when a disease outburst caused its col-                 pp. 121-125.
+lapse in Beit She’an (Jezreel Valley, Lower Galilee re-        [6]   M. M. Payak, S. Lal, J. Lilaramani and B. L. Renfro, “Ce-
+gion in Israel) maize fields in the summer of 2013 (Israel           phalosporium maydis—A New Threat to Maize in India,”
+
+
+OPEN ACCESS                                                                                                              AiM
+104                                                 O. DEGANI, G. CERNICA
+
+
+      Indian Phytopathology, Vol. 23, 1970, pp. 562-569.           [19] K. A. Zeller, J. E. Jurgenson, E. M. El-Assiuty and J. F.
+[7]   S. Pecsi and L. Nemeth, “Appearance of Cephalosporium             Leslie, “Isozyme and Amplified Fragment Length Poly-
+      maydis Samra Sabet and Hingorani in Hungary,” Mede-               morphisms from Cephalosporium maydis in Egypt,” Phy-
+      delingen Faculteit Landbouwkundige en Toegepaste Bio-             toparasitica, Vol. 28, 2000, pp. 121-130.
+      logische Wetenschappen, Universiteit Gent, Vol. 63, 1998,         http://dx.doi.org/10.1007/BF02981741
+      pp. 873-877.                                                 [20] K. A. Sabet, A. M. Zaher, A. S. Samra and I. M. Mansour,
+[8]   R. Drori, “Involvement of Harpophora maydis in Late               “Pathogenic Behaviour of Cephalosporium maydis and C.
+      Wilt Disease of Sweet Corn: Characterization of the Dis-          acremonium,” Annals of Applied Biology, Vol. 66, 1970,
+      ease Cycle and Identifying Means of Control,” Ms.C.               pp. 257-263.
+                                                                        http://dx.doi.org/10.1111/j.1744-7348.1970.tb06432.x
+      Thesis, the Robert H. Smith Faculty of Agricultural, Food
+      and Enviromental Quality Sciences, Hebrew University         [21] A. S. Samra, K. A. Sabet and M. K. Hingorani, “A New
+      of Jerusalem, Rehovot, 2010.                                      Wilt Disease of Maize in Egypt,” Plant Disease Reporter,
+                                                                        Vol. 46, 1962, pp. 481-483.
+[9]   R. Drori, A. Sharon, D. Goldberg, O. Rabinovitz, M. Le-
+      vy and O. Degani, “Molecular Diagnosis for Harpophora        [22] A. H. Shehata, “Gene Action Involved in the Manifesta-
+      maydis, the Cause of Maize Late Wilt in Israel,” Phyto-           tion of Late Wilt (Cephalosporium maydis) of Maize,”
+      pathologia Mediterranea, Vol. 52, 2012, pp. 16-29.                Egyptian Journal of Genetics and Cytology, Vol. 5, No. 1,
+      http://www.fupress.net/index.php/pm/article/view/10824            1976, pp. 42-47.
+[10] M. L. Molinero-Ruiz, J. M. Melero-Vara and A. Mateos,         [23] A. S. Samra, K. A. Sabet and M. K. Hingorani, “Late Wilt
+     “Cephalosporium maydis, the Cause of Late Wilt in Ma-              Disease of Maize Caused by Cephalosporium maydis,”
+     ize, a Pathogen New to Portugal and Spain,” Plant Dis-             Phytopathology, Vol. 53, 1963, pp. 402-406.
+     ease, Vol. 94, 2011, pp. 379-379.                             [24] S. D. Singh and B. S. Siradhana, “Influence of Some En-
+     http://dx.doi.org/10.1094/PDIS-94-3-0379A                          vironmental Conditions on the Development of Late Wilt
+[11] L. Johal, D. M. Huber and R. Martyn, “Late Wilt of Corn            of Maize Induced by Cephalosporium maydis,” Indian
+     (Maize) Pathway Analysis: Intentional Introduction of Ce-          Journal of Mycology and Plant Pathology, Vol. 17, 1987,
+     phalosporium maydis,” Pathways Analysis for the Intro-             pp. 1-5.
+     duction to the US of Plant Pathogens of Economic Im-          [25] S. D. Singh and B. S. Siradhana, “Survival of Cephalos-
+     portance, United States Department of Agriculture, Ani-            porium maydis, Incitant of Late Wilt of Maize,” Indian
+     mal and Plant Health Inspection Service, Technical Re-             Journal of Mycology and Plant Pathology, Vol. 17, 1987,
+     port No. 503025, 2004.                                             pp. 83-85.
+[12] K. A. Sabet, A. S. Samra and N. A. Dawood, “Combined          [26] S. E. D. Botros, M. S. Mohamed, A. M. El-Shabrawy and
+     Infection with Stalk-Rot Fungi,” In: A. S. Samra and K. A.         A. Abd-Elrakik, “Effect of Intercropping Maize with Cer-
+     Sabet, Eds., Investigations on Stalk-Rot Disease of Maize          tain Legumes on the Incidence of Maize Root and Stalk
+     in U.A.R., Ministry of Agriculture, Government Printing            Rots,” ASSIUT Journal of Agricultural Sciences, Vol. 21,
+     Offices, Cairo, 1966, pp. 195-204.                                 1990, pp. 155-170.
+[13] A. F. Sahab, A. R. Osman, N. K. Soleman and M. S. Mi-         [27] H. A. El-Shafey, F. A. El-Shorbagy, I. I. Khalil and E. M.
+     khail, “Studies on Root-Rot of Lupin in Egypt and Its              El-Assiuty, “Additional Sources of Resistance to the
+     Control,” Egyptian Journal of Phytopathology, Vol. 17,             Late-Wilt Disease of Maize Caused by Cephalosporium
+     1985, pp. 23-35.                                                   maydis,” Agricultural Research Review, Vol. 66, 1988,
+[14] A. A. Saleh and J. F. Leslie, “Cephalosporium maydis Is            pp. 221-230.
+     a Distinct Species in the Gaeumannomyces-Harpophora           [28] K. A. Sabet, A. S. Samra and I. M. Mansour, “Saprophy-
+     Species Complex,” Mycologia, Vol. 96, 2004, pp. 1294-              tic Behaviour of Cephalosporium maydis and C. acremo-
+     1305. http://dx.doi.org/10.2307/3762146                            nium,” Annals of Applied Biology, Vol. 66, 1970, pp. 265-
+[15] H. L. Warren, “Potential Disease Problems: Late Wilt of            271.
+     Maize,” Phytopathology, Vol. 73, 1983, p. 782.                     http://dx.doi.org/10.1111/j.1744-7348.1970.tb06433.x
+[16] E. M. El-Assiuty, A. M. Ismael, K. A. Zeller and J. F. Le-    [29] S. D. Singh and B. S. Siradhana, “Date of Sowing in Re-
+     slie, “Relative Colonization Ability of Greenhouse-Grown           lation to Late Wilt Disease of Maize,” Indian Phytopa-
+     Maize by Four Lineages of Cephalosporium maydis from               thology, Vol. 41, 1988, pp. 489-491.
+     Egypt,” Phytopathology, Vol. 89, 1999, S. 23.                 [30] S. D. Singh and B. S. Siradhana, “Effect of Macro and
+                                                                        Micronutrients on the Development of Late Wilt of Maize
+[17] A. A. Saleh, K. A. Zeller, A. S. Ismael, Z. M. Fahmy, E. M.
+                                                                        Induced by Cephalosporium maydis,” Summa Phytopa-
+     El-Assiuty and J. F. Leslie, “Amplified Fragment Length
+                                                                        thology, Vol. 16, 1990, pp. 140-145.
+     Polymorphism Diversity in Cephalosporium maydis from
+     Egypt,” Phytopathology, Vol. 93, 2003, pp. 853-859.           [31] M. S. Abdel-Hamid, M. F. Abdel-Momeim, H. A. El-
+     http://dx.doi.org/10.1094/PHYTO.2003.93.7.853                      Shafey and S. T. El-Deeb, “Biological Control of Late-
+                                                                        Wilt Disease of Maize Caused by Cephalosporium may-
+[18] K. A. Zeller, M. I. Abou-Serie, E. M. El-Assuity, Z. M.
+                                                                        dis,” Agricultural Research Review, Vol. 59, 1981, pp.
+     Fahmy, F. M. Bekheet and J. F. Leslie, “Relative Compe-
+                                                                        253-260.
+     titiveness and Virulence of Four Clonal Lineages of Ce-
+     phalosporium maydis from Egypt toward Greenhouse-             [32] M. F. Abd-el-Rahim, K. A. Sabet, H. A. El-Shafey and E.
+     Grown Maize,” Plant Disease, Vol. 86, 2002, pp. 373-               M. El-Assiuty, “Chemical Control of the Late-Wilt Dis-
+     378. http://dx.doi.org/10.1094/PDIS.2002.86.4.373                  ease of Maize Caused by Cephalosporium maydis,” Ag-
+
+
+OPEN ACCESS                                                                                                                  AiM
+                                                   O. DEGANI, G. CERNICA                                                   105
+
+     ricultural Research Review, Vol. 60, 1982, pp. 31-49.            kawy, “Bacillus subtilis, Pseudomonas fluorescens and
+[33] A. A. El-Mehalowy, N. M. Hassanein, H. M. Khater, E.             Verticillium tricorpus as Biological Agents against Late-
+     A. Daram El-Din and Y. A. Youssef, “Influence of Maize           Wilt of Maize,” Egyptian Journal of Applied Sciences,
+     Root Colonization by Rhizosphere actinomycetes and Yeast         Vol. 6, 1991, pp. 824-829.
+     Fungi on Plant Growth and on the Biological Control of      [39] O. Degani, R. Maor, R. Hadar, A. Sharon and B. A. Hor-
+     Late Wilt Disease,” International Journal of Agriculture         witz, “Host Physiology and Pathogenic Variation of Co-
+     and Biology, Vol. 6, 2004, pp. 599-605.                          chliobolus heterostrophus Strains with Mutations in the G
+[34] K. A. Sabet, A. S. Samra and M. F. Abdel-Rahim, “Syste-          Protein Alpha Subunit, CGA1,” Applied and Environ-
+     mic Action of Benomyl against Late-Wilt Disease of Ma-           mental Microbiology, Vol. 70, No. 8, 2004, pp. 5005-
+     ize,” Annals of Applied Biology, Vol. 71, 1972, pp. 211-         5009.
+     218.                                                             http://dx.doi.org/10.1128/AEM.70.8.5005-5009.2004
+     http://dx.doi.org/10.1111/j.1744-7348.1972.tb05084.x        [40] J. Leach, B. R. Lang and O. C. Yoder, “Methods for Se-
+[35] E. Satyanarayana and H. Begum, “Relative Efficacy of             lection of Mutants and in Vitro Culture of Cochliobolus
+     Fungicides (Seed Dressers) and Irrigation Schedule for           heterostrophus,” Microbiology, Vol. 128, 1982, pp. 1719-
+     the Control of Late Wilt of Maize,” Current Research—            1729. http://dx.doi.org/10.1099/00221287-128-8-1719
+     University of Agricultural Sciences (Bangalore), Vol. 25,   [41] M. Fromont-Racine, B. Senger, C. Saveanu and F. Fasio-
+     1996, pp. 59-60.                                                 lo, “Ribosome Assembly in Eukaryotes,” Gene, Vol. 313,
+[36] S. D. Singh and B. S. Siradhana, “Chemical Control of            2003, pp. 17-42.
+     Late Wilt of Maize Induced by Cephalosporium maydis,”            http://dx.doi.org/10.1016/S0378-1119(03)00629-2
+     Indian Journal of Mycology and Plant Pathology, Vol. 19,    [42] D. Smith, A. Hooker and S. Lim, “Physiologic Races of
+     1989, pp. 121-122.                                               Helminthosporium maydis,” Plant Disease Reporter, Vol.
+[37] S. Muhammad and N. A. Amusa, “In Vitro Inhibition of             54, 1970, pp. 819-822.
+     Growth of Some Seedling Blight Inducing Pathogens by        [43] E. M. El-Assiuty, H. A. El-Shafey, A.-S. Ismael and Z. M.
+     Compost-Inhabiting Microbes,” African Journal of Biote-          Fahmy, “Pathogenic Variation in Cephalosporium may-
+     chnology, Vol. 2, 2003, pp. 161-164.                             dis,” Phytopathology, Vol. 88, 1988, S. 25.
+[38] E. M. El-Assiuty, A. A. El-Hamahmy and A. Y. El-Shar-
+
+
+
+
+OPEN ACCESS                                                                                                               AiM
+

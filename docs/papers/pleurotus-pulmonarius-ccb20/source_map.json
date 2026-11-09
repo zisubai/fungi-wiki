@@ -1,0 +1,40 @@
+{
+  "paper": {
+    "title": "Production of Enzymes and Biotransformation of Orange Waste by Oyster Mushroom, Pleurotus pulmonarius (Fr.) Quél.",
+    "title_zh": "平菇 Pleurotus pulmonarius 利用橙色废弃物产酶及其底物生物转化",
+    "doi": "10.4236/aim.2015.51001",
+    "journal": "Advances in Microbiology",
+    "year": 2015,
+    "pages": "1-8",
+    "source_url": "https://www.scirp.org/journal/paperinformation?paperid=52997",
+    "pdf_url": "https://www.scirp.net/pdf/aim_2015010816023269.pdf",
+    "xml_url": "https://www.scirp.org/xml/52997.xml",
+    "license": "CC BY 4.0"
+  },
+  "blocks": [
+    {"id":"S001","page":"1","type":"body","section":"Abstract","paper_md_anchor":"#S001","evidence":"果胶酶、漆酶、其他酶和底物变化概览"},
+    {"id":"S002","page":"1-2","type":"body","section":"1. Introduction","paper_md_anchor":"#S002","evidence":"橙色废弃物和白腐真菌背景"},
+    {"id":"S003","page":"2","type":"body","section":"1. Introduction","paper_md_anchor":"#S003","evidence":"研究目标"},
+    {"id":"S004","page":"2","type":"body","section":"2.1 Organism and Culture Conditions","paper_md_anchor":"#S004","evidence":"CCB20 来源、保藏和橙色废弃物处理"},
+    {"id":"S005","page":"2","type":"body","section":"2.1 Solid-State Culture","paper_md_anchor":"#S005","evidence":"4 g 底物、85% 含水量、28℃和 45 d 培养"},
+    {"id":"S006","page":"2-3","type":"body","section":"2.2-2.5 Analytical Methods","paper_md_anchor":"#S006","evidence":"水解酶、氧化酶、纤维和统计学"},
+    {"id":"S007","page":"3-4","type":"body","section":"3.1 Enzyme Production","paper_md_anchor":"#S007","evidence":"酶活性峰值和未检出 AAO"},
+    {"id":"F001","page":"3","type":"figure","caption":"Figure 1. Time course of extracellular enzymes production by Pleurotus pulmonarius grown in orange waste in solid state fermentation.","asset":"assets/fig1.png","paper_md_anchor":"#S007"},
+    {"id":"S008","page":"4-5","type":"body","section":"3.2 Substrate Biotransformation","paper_md_anchor":"#S008","evidence":"NDF、ADF、纤维素、木质素、蛋白质和抗氧化活性"},
+    {"id":"F002","page":"4","type":"figure","caption":"Figure 2. Total antioxidant activity and phenolic content of aqueous extracts of the cultivation of Pleurotus pulmonarius in orange waste.","asset":"assets/fig2.png","paper_md_anchor":"#S008"},
+    {"id":"S009","page":"4-7","type":"body","section":"4. Discussion","paper_md_anchor":"#S009","evidence":"产酶优势与未发生木质素降解的限制"},
+    {"id":"S010","page":"8","type":"body","section":"5. Conclusion","paper_md_anchor":"#S010","evidence":"橙色废弃物固态产酶和生物转化结论"}
+  ],
+  "assets": [
+    {"id":"F001","path":"assets/fig1.png","source":"https://html.scirp.org/file/1-2270480x6.png","page":"3"},
+    {"id":"F002","path":"assets/fig2.png","source":"https://html.scirp.org/file/1-2270480x10.png","page":"4"}
+  ],
+  "terminology": [
+    {"en":"solid-state fermentation","zh":"固态发酵"},
+    {"en":"pectinase","zh":"果胶酶"},
+    {"en":"laccase","zh":"漆酶"},
+    {"en":"manganese peroxidase","zh":"锰过氧化物酶"},
+    {"en":"protein enrichment","zh":"蛋白质富集"}
+  ],
+  "references": {"range":"R001-R040","note":"论文参考文献保留在原文 PDF/HTML；未将引用菌种自动加入本轮项目。"}
+}

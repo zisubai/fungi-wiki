@@ -1,0 +1,60 @@
+{
+  "source": {
+    "title": "Scab Disease Caused by Venturia inaequalis on Apple Trees in Kyrgyzstan and Biological Agents to Control This Disease",
+    "doi": "10.4236/aim.2017.76035",
+    "source_url": "https://www.scirp.org/pdf/aim_2017061509213186.pdf",
+    "article_url": "https://www.scirp.org/journal/paperinformation?paperid=76879",
+    "source_type": "publisher_pdf",
+    "journal": "Advances in Microbiology",
+    "publication_year": 2017,
+    "page_range": "450-466",
+    "publisher_license": "CC BY 4.0",
+    "page_anchors_available": true,
+    "visual_assets_provided": true
+  },
+  "blocks": [
+    {"id": "S001", "type": "prose", "pages": [450]},
+    {"id": "S002", "type": "prose", "pages": [450, 451]},
+    {"id": "S003", "type": "prose", "pages": [451, 452]},
+    {"id": "S004", "type": "prose", "pages": [452, 453]},
+    {"id": "S005", "type": "prose", "pages": [453]},
+    {"id": "S006", "type": "prose", "pages": [453, 454]},
+    {"id": "S007", "type": "prose", "pages": [453, 454]},
+    {"id": "S008", "type": "prose", "pages": [454, 455]},
+    {"id": "F001", "type": "figure", "pages": [455]},
+    {"id": "S009", "type": "prose", "pages": [455, 457]},
+    {"id": "T001", "type": "table", "pages": [457]},
+    {"id": "S010", "type": "prose", "pages": [457, 459]},
+    {"id": "F002", "type": "figure", "pages": [456]},
+    {"id": "S011", "type": "prose", "pages": [459, 460]},
+    {"id": "F003", "type": "figure", "pages": [459]},
+    {"id": "S012", "type": "prose", "pages": [460, 463]},
+    {"id": "F004", "type": "figure", "pages": [462, 463]}
+  ],
+  "page_index": [
+    {"page": 450, "blocks": ["S001", "S002"]},
+    {"page": 451, "blocks": ["S002", "S003"]},
+    {"page": 452, "blocks": ["S003", "S004"]},
+    {"page": 453, "blocks": ["S004", "S005", "S006", "S007"]},
+    {"page": 454, "blocks": ["S006", "S007", "S008"]},
+    {"page": 455, "blocks": ["S008", "F001", "S009"]},
+    {"page": 456, "blocks": ["S009", "F002"]},
+    {"page": 457, "blocks": ["S009", "T001", "S010"]},
+    {"page": 458, "blocks": ["S010"]},
+    {"page": 459, "blocks": ["S010", "S011", "F003"]},
+    {"page": 460, "blocks": ["S011", "S012"]},
+    {"page": 461, "blocks": ["S012"]},
+    {"page": 462, "blocks": ["S012"]},
+    {"page": 463, "blocks": ["S012", "F004"], "note": "讨论部分；参考文献从此页后开始。"},
+    {"page": 464, "blocks": [], "note": "讨论和参考文献区，未重复翻译。"},
+    {"page": 465, "blocks": [], "note": "参考文献区，未重复翻译。"},
+    {"page": 466, "blocks": [], "note": "参考文献区，未重复翻译。"}
+  ],
+  "assets": [
+    {"id": "F001", "path": "assets/fig2.png", "source_page": 455, "description": "Venturia inaequalis 在苹果琼脂、Czapek 和麦芽汁培养基上的培养特征"},
+    {"id": "F002", "path": "assets/fig3.png", "source_page": 456, "description": "Streptomyces 拮抗菌体外作用和超寄生现象"},
+    {"id": "F003", "path": "assets/fig8.png", "source_page": 459, "description": "Trichoderma viride 处理后的病原分生孢子产生量"},
+    {"id": "F004", "path": "assets/fig13.png", "source_page": 463, "description": "果园中病斑停止扩大和新病叶不再增加"},
+    {"id": "T001", "path": "assets/fig6.png", "source_page": 457, "description": "论文表 2 的拮抗菌活性数据"}
+  ]
+}

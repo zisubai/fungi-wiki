@@ -1,0 +1,1102 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE article PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Publishing DTD v1.4 20241031//EN" "JATS-journalpublishing1-4.dtd">
+<article xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xlink="http://www.w3.org/1999/xlink" article-type="research-article" dtd-version="1.4" xml:lang="en">
+  <front>
+    <journal-meta>
+      <journal-id journal-id-type="publisher-id">aim</journal-id>
+      <journal-title-group>
+        <journal-title>Advances in Microbiology</journal-title>
+      </journal-title-group>
+      <issn pub-type="epub">2165-3410</issn>
+      <issn pub-type="ppub">2165-3402</issn>
+      <publisher>
+        <publisher-name>Scientific Research Publishing</publisher-name>
+      </publisher>
+    </journal-meta>
+    <article-meta>
+      <article-id pub-id-type="doi">10.4236/aim.2026.168018</article-id>
+      <article-id pub-id-type="publisher-id">aim-153131</article-id>
+      <article-categories>
+        <subj-group>
+          <subject>Article</subject>
+        </subj-group>
+        <subj-group>
+          <subject>Biomedical</subject>
+          <subject>Life Sciences</subject>
+        </subj-group>
+      </article-categories>
+      <title-group>
+        <article-title>Phylogeny-Guided Chemical Investigation of the Reclassified Fungus Commelinaceomyces aneilematis Reveals Cytotoxic Secondary Metabolites</article-title>
+      </title-group>
+      <contrib-group>
+        <contrib contrib-type="author">
+          <name name-style="western">
+            <surname>Kondo</surname>
+            <given-names>Kotaro</given-names>
+          </name>
+          <xref ref-type="aff" rid="aff1">1</xref>
+        </contrib>
+        <contrib contrib-type="author">
+          <name name-style="western">
+            <surname>Wakana</surname>
+            <given-names>Daigo</given-names>
+          </name>
+          <xref ref-type="aff" rid="aff1">1</xref>
+        </contrib>
+        <contrib contrib-type="author">
+          <name name-style="western">
+            <surname>Doi</surname>
+            <given-names>Yuji</given-names>
+          </name>
+          <xref ref-type="aff" rid="aff1">1</xref>
+        </contrib>
+        <contrib contrib-type="author">
+          <contrib-id contrib-id-type="orcid">0000-0003-1186-8908</contrib-id>
+          <name name-style="western">
+            <surname>Takeda</surname>
+            <given-names>Hisashi</given-names>
+          </name>
+          <xref ref-type="aff" rid="aff1">1</xref>
+        </contrib>
+        <contrib contrib-type="author">
+          <contrib-id contrib-id-type="orcid">0000-0002-7012-0783</contrib-id>
+          <name name-style="western">
+            <surname>Kitaoka</surname>
+            <given-names>Satoshi</given-names>
+          </name>
+          <xref ref-type="aff" rid="aff2">2</xref>
+        </contrib>
+        <contrib contrib-type="author">
+          <contrib-id contrib-id-type="orcid">0000-0001-7951-2735</contrib-id>
+          <name name-style="western">
+            <surname>Sato</surname>
+            <given-names>Fumiaki</given-names>
+          </name>
+          <xref ref-type="aff" rid="aff3">3</xref>
+        </contrib>
+        <contrib contrib-type="author">
+          <contrib-id contrib-id-type="orcid">0000-0001-6991-2946</contrib-id>
+          <name name-style="western">
+            <surname>Ikarashi</surname>
+            <given-names>Nobutomo</given-names>
+          </name>
+          <xref ref-type="aff" rid="aff1">1</xref>
+        </contrib>
+        <contrib contrib-type="author">
+          <contrib-id contrib-id-type="orcid">0000-0003-4752-8825</contrib-id>
+          <name name-style="western">
+            <surname>Tanaka</surname>
+            <given-names>Eiji</given-names>
+          </name>
+          <xref ref-type="aff" rid="aff4">4</xref>
+        </contrib>
+        <contrib contrib-type="author" corresp="yes">
+          <contrib-id contrib-id-type="orcid">0000-0002-0877-6263</contrib-id>
+          <name name-style="western">
+            <surname>Hosoe</surname>
+            <given-names>Tomoo</given-names>
+          </name>
+          <xref ref-type="aff" rid="aff1">1</xref>
+        </contrib>
+      </contrib-group>
+      <aff id="aff1"><label>1</label> School of Pharmacy and Pharmaceutical Sciences, Hoshi University, Tokyo, Japan </aff>
+      <aff id="aff2"><label>2</label> Faculty of Pharmacy and Pharmaceutical Sciences, School of Pharmacy, Josai University, Saitama, Japan </aff>
+      <aff id="aff3"><label>3</label> Faculty of Pharmacy, Juntendo University, Chiba, Japan </aff>
+      <aff id="aff4"><label>4</label> Department of Environmental Science, Ishikawa Prefectural University, Nonoichi, Japan </aff>
+      <author-notes>
+        <fn fn-type="conflict" id="fn-conflict">
+          <p>The authors declare no conflicts of interest regarding the publication of this paper.</p>
+        </fn>
+      </author-notes>
+      <pub-date pub-type="epub">
+        <day>12</day>
+        <month>08</month>
+        <year>2026</year>
+      </pub-date>
+      <pub-date pub-type="collection">
+        <month>08</month>
+        <year>2026</year>
+      </pub-date>
+      <volume>16</volume>
+      <issue>08</issue>
+      <fpage>321</fpage>
+      <lpage>333</lpage>
+      <history>
+        <date date-type="received">
+          <day>02</day>
+          <month>07</month>
+          <year>2026</year>
+        </date>
+        <date date-type="accepted">
+          <day>09</day>
+          <month>08</month>
+          <year>2026</year>
+        </date>
+        <date date-type="published">
+          <day>12</day>
+          <month>08</month>
+          <year>2026</year>
+        </date>
+      </history>
+      <permissions>
+        <copyright-statement>© 2026 by the authors and Scientific Research Publishing Inc.</copyright-statement>
+        <copyright-year>2026</copyright-year>
+        <license license-type="open-access">
+          <license-p> This article is an open access article distributed under the terms and conditions of the Creative Commons Attribution (CC BY) license ( <ext-link ext-link-type="uri" xlink:href="https://creativecommons.org/licenses/by/4.0/">https://creativecommons.org/licenses/by/4.0/</ext-link> ). </license-p>
+        </license>
+      </permissions>
+      <self-uri content-type="doi" xlink:href="https://doi.org/10.4236/aim.2026.168018">https://doi.org/10.4236/aim.2026.168018</self-uri>
+      <abstract>
+        <p><italic>Commelinaceomyces</italic><italic>aneilematis</italic> (formerly <italic>Ustilago</italic><italic>aneilematis</italic>) is a recently reclassified ascomycete that infects <italic>Murdannia</italic><italic>keisak</italic> and is phylogenetically related to the mycotoxin-producing fungus <italic>Villosiclava</italic><italic>virens</italic> (= <italic>Ustilaginoidea</italic><italic>virens</italic>). Because of this close relationship, <italic>C.</italic><italic>aneilematis</italic> was hypothesized to produce cytotoxic secondary metabolites similar to those of <italic>V. virens</italic>. In this study, the cytotoxicity and secondary metabolites of <italic>C.</italic><italic>aneilem</italic><italic>atis</italic> were investigated. The MeOH extract obtained from rice cultures was fractionated by solvent partitioning, and the resulting fractions were evaluated using the WST-1 assay. The CH<sub>3</sub>CN fraction exhibited marked cytotoxicity against several human cancer cell lines, particularly HT-29 cells. Chemical investigation of this active fraction led to the isolation of two known cytotoxic metabolites, isochaetochromin B<sub>2</sub> (<bold>1</bold>) and ustilaginoidin D (<bold>2</bold>), together with a new isocoumarin glycoside (<bold>3</bold>). Compounds <bold>1</bold> and <bold>2</bold> showed cytotoxicity against PANC-1 and HT-29 cells, whereas <bold>3</bold> was inactive at concentrations up to 100 μM. These results indicate that <bold>1</bold> and <bold>2</bold> are the likely contributors to the cytotoxicity of the CH<sub>3</sub>CN extract. The isolation of ustilaginoidin D (<bold>2</bold>), a characteristic metabolite of <italic>V. virens</italic>, provides chemotaxonomic evidence supporting the recent phylogenetic reclassification of <italic>C.</italic><italic>aneilematis</italic>. Furthermore, because the host plant of <italic>C.</italic><italic>aneilematis</italic>, <italic>Murdannia</italic><italic>keisak</italic>, is a weed that can contaminate rice forage, the production of these cytotoxic metabolites suggests a potential toxicological risk to livestock. This study provides the first chemical and toxicological characterization of <italic>C.</italic><italic>aneilematis</italic>, demonstrating that this reclassified fungus is a previously unrecognized producer of biologically active secondary metabolites.</p>
+      </abstract>
+      <kwd-group kwd-group-type="author-generated" xml:lang="en">
+        <kwd>&lt;i&gt;Commelinaceomyces&lt;/i&gt; &lt;i&gt;aneilematis&lt;/i&gt;</kwd>
+        <kwd>Mycotoxins</kwd>
+        <kwd>Cytotoxicity</kwd>
+        <kwd>Isocoumarin Glycoside</kwd>
+        <kwd>Isochaetochromin B&lt;sub&gt;2&lt;/sub&gt;</kwd>
+        <kwd>Ustilaginoidin D</kwd>
+        <kwd>&lt;i&gt;Villosiclava&lt;/i&gt;&lt;i&gt; virens&lt;/i&gt;</kwd>
+      </kwd-group>
+    </article-meta>
+  </front>
+  <body>
+    <sec id="sec1">
+      <title>1. Introduction</title>
+      <p>Fungi are prolific producers of structurally diverse secondary metabolites, including mycotoxins, many of which exhibit biological activities such as cytotoxicity, phytotoxicity, and antimicrobial effects [<xref ref-type="bibr" rid="B1">1</xref>]. Some fungal secondary metabolites are of particular chemical and toxicological importance because they can enter the food chain through agricultural products or livestock feed, thereby posing potential risks to plants, animals, and humans [<xref ref-type="bibr" rid="B2">2</xref>]. </p>
+      <p><italic>Villosiclava</italic><italic>virens</italic> (= <italic>Ustilaginoidea</italic><italic>virens</italic>), the causal agent of rice false smut, is a well-known plant pathogenic fungus that infects rice and causes serious reductions in yield and grain quality [<xref ref-type="bibr" rid="B3">3</xref>]. This fungus produces several toxic secondary metabolites, including ustiloxins and ustilaginoidins. Ustilaginoidins are bis-naphtho-<italic>γ</italic>-pyrone derivatives and have been reported to exhibit various biological activities, including cytotoxicity and phytotoxicity [<xref ref-type="bibr" rid="B4">4</xref>]-[<xref ref-type="bibr" rid="B13">13</xref>]. Therefore, <italic>V. vir</italic><italic>ens</italic> is regarded as a mycotoxin-producing fungus that may pose potential risks to agriculture, the environment, and animal health.</p>
+      <p><italic>Commelinaceo</italic><italic>myces</italic><italic>aneilematis</italic> is a plant pathogenic fungus infecting <italic>Murdannia</italic><italic>keisak</italic>, a weed commonly found in rice paddy fields. This fungus was previously classified as <italic>Ustilago</italic><italic>aneilematis</italic> in Basidiomycota. However, recent molecular phylogenetic analysis demonstrated that it belongs to Ascomycota, Hypocreales, Clavicipitaceae, and is closely related to <italic>V. virens</italic>. Based on this finding, the genus <italic>Commelinaceomyces</italic> was established, and the fungus was reclassified as <italic>C.</italic><italic>aneilematis</italic> [<xref ref-type="bibr" rid="B14">14</xref>].</p>
+      <p>This taxonomic reclassification is important not only from a phylogenetic viewpoint but also from both chemical and toxicological perspectives. Because <italic>C.</italic><italic>aneilemati</italic><italic>s</italic> is closely related to the mycotoxin-producing fungus <italic>V. virens</italic>, it is reasonable to hypothesize that this fungus also produces cytotoxic secondary metabolites similar to those of <italic>V. virens</italic>. Moreover, the host plant of <italic>C.</italic><italic>aneilematis</italic>, <italic>Murdannia</italic><italic>keisak</italic>, is a common weed that can contaminate rice forage [<xref ref-type="bibr" rid="B15">15</xref>]. Therefore, if <italic>C.</italic><italic>aneilematis</italic>-infected plants are incorporated into livestock feed, cytotoxic secondary metabolites produced by this fungus may represent a potential toxicological risk to livestock health. Despite this potential importance, no chemical investigation of <italic>C.</italic><italic>aneilematis</italic> has been reported to date. Consequently, neither the secondary metabolite profile nor the toxicological properties of this reclassified fungus have been elucidated. </p>
+      <p>Therefore, the aim of this study was to investigate the secondary metabolites produced by <italic>C.</italic><italic>aneilematis</italic> and evaluate their cytotoxicity. In particular, this study focused on determining whether the reclassified fungus produces cytotoxic metabolites related to those of <italic>V. virens</italic>. We first evaluated the cytotoxicity of the crude extract and solvent fractions of <italic>C.</italic><italic>aneilematis</italic>, then isolated metabolites from the active fraction, examined the cytotoxicity of the isolated compounds, and finally elucidated the structure of a newly isolated compound. The findings provide the first chemical and toxicological characterization of <italic>C.</italic><italic>aneilematis</italic>, offering new insights into its chemotaxonomic relationship with <italic>V. virens</italic> and its potential implications for livestock health.</p>
+    </sec>
+    <sec id="sec2">
+      <title>2. Materials and Methods</title>
+      <sec id="sec2dot1">
+        <title>2.1. General Experimental Procedures</title>
+        <p>For column chromatography, Sephadex LH-20 (GE Healthcare, Chicago, IL, USA) was used. Middle pressure liquid chromatography (MPLC) for isolation of compounds, HPLC pump SSC-3160 (Senshu Science, Tokyo, Japan), RI-UV detector YRU-883 (Yamazen, Osaka, Japan), glass column Ultra pack ODS-S-50B (26 × 300 mm, Yamazen), and chromatographic conditions as follows: flow rate: 8 mL/min, detected by RI-UV detector. HPLC for isolation of compounds, HPLC pump LC-20AT (Shimadzu, Kyoto, Japan), UV detector SPD-20A (Shimadzu), column oven CO-965 (JASCO, Tokyo, Japan) and HPLC column Inertsustain C18 (5 μM, 10 × 250 mm), and chromatographic conditions as follows: flow rate: 2 mL/min, detected wavelength: 210 nm. NMR spectra were measured by ECAII 600 spectrometer (JEOL, Tokyo, Japan). The chemical shifts (<italic>δ</italic>) are given in ppm, and the coupling constants (<italic>J</italic>) in Hz. Optical rotation measured by DIP-10000 polarimeter (JASCO). Microplate reader was used as MPR-A100 (AS ONE, Osaka, Japan). ESI-MS were measured at negative mode on T-100LP mass spectrometer (JASCO).</p>
+      </sec>
+      <sec id="sec2dot2">
+        <title>2.2. Fungal Material</title>
+        <p>The strain <italic>Commelinaceomyces</italic><italic>aneilematis</italic> MAFF246963 isolated from <italic>Murdannia</italic><italic>ke</italic><italic>isak</italic> in Japan [<xref ref-type="bibr" rid="B14">14</xref>]. This fungus was identified based on morphology and a sequence analysis of the 28S, 18S, TEF, RPB1 and RPB2 regions (GenBank accession No. LC474620, LC474617, LC474623, LC474626 and LC474629). The fungus was maintained on potato dextrose agar medium before use.</p>
+      </sec>
+      <sec id="sec2dot3">
+        <title>2.3. Cell Lines and Cell Culture</title>
+        <p>Human hepatoma cells (HepG2) were obtained from the National Institutes of Bio-medical Innovation, Health, and Nutrition (Osaka, Japan). Human promyelocytic leukemia cells (HL60), human pancreatic carcinoma cells (PANC-1), and human glioblastoma multiforme tumor cells (T98G) were obtained from Riken BioResource Research Center (Ibaraki, Japan). Human colon adenocarcinoma cells (HT29) were obtained from KAC Co., Ltd. (Kyoto, Japan). Cells were cultured in Dulbecco’s modified Eagle medium (DMEM: Nacalai Tesque, Inc., Kyoto, Japan) or RPMI 1640 (Nacalai Tesque, Inc.) supplemented with 10% heat-inactivated fetal bovine serum (Merck, Darmstadt, Germany) and 1% Antibiotic-Antimycotic Mixed Stock Solution (Nacalai Tesque, Inc.) at 37˚C in a humid incubator containing ambient air supplemented with 5% CO<sub>2</sub>.</p>
+      </sec>
+      <sec id="sec2dot4">
+        <title>
+          2.4. Cultivation and Extraction of
+          <italic>Commelinaceomyces</italic>
+          <italic>aneilematis</italic>
+        </title>
+        <p><italic>C.</italic><italic>aneilematis</italic> was first cultivated on potato dextrose agar (PDA) medium at 25˚C for two weeks to prepare the inoculum. Rice medium (1800 g, with 150 g rice aliquoted into 12 Roux flasks) was pre-sterilized (120˚C, 20 min), and mycelial mats of the fungal inoculum were cut into 1 cm<sup>2</sup> squares with a sterile spatula, with about two pieces placed into each flask, and then statically cultured at 25˚C for three weeks. After cultivation, extraction with methanol was performed, yielding 40.3 g of methanol extract.</p>
+        <p>The obtained methanol extract was suspended in 300 mL of water and extracted three times with an equal volume of ethyl acetate. The resulting ethyl acetate extract was obtained by evaporation under vacuum, suspended in 300 mL of n-hexane, and extracted three times with an equal volume of acetonitrile (CH<sub>3</sub>CN), yielding 2.96 g of hexane extract and 2.33 g of CH<sub>3</sub>CN extract. Additionally, the H<sub>2</sub>O fraction was partitioned with 1-BuOH and H<sub>2</sub>O, yielding 12.50 g of 1-BuOH fraction and 28.56 g of H<sub>2</sub>O fraction. All cultivation and extraction were performed at once.</p>
+        <p>The obtained MeOH extract and solvent fractions were used for cytotoxicity screening.</p>
+      </sec>
+      <sec id="sec2dot5">
+        <title>2.5. Cytotoxicity Screening of Crude Extract and Fractions</title>
+        <p>The cytotoxicity of the crude MeOH extract and solvent fractions was initially evaluated against human pancreatic carcinoma PANC-1 cells using five independent biological experiments by the WST-1 assay. Data are presented as mean ± SD (n = 5). Each sample was tested at 50 and 100 μg/mL. For crude fraction cytotoxicity tests, cells (T98G 0.2 × 10<sup>4</sup> cell/well, PANC-1 2.0 × 10<sup>4</sup> cell/well, HT-29 2.0 × 10<sup>4</sup> cell/well, HL60 1.0 × 10<sup>4</sup> cell/well, HepG2 1.0 × 10<sup>4</sup> cell/well) were seeded at 100 µL per well into 96-well plates and incubated for 48 hours in a CO<sub>2</sub> incubator. For cells other than HL60, various test samples prepared at 50.0 µg/mL and 100 µg/mL were added by replacing the medium, and cells were cultured for 24 hours. For HL60, 5 µL of medium containing various test samples prepared at 1000 µg/mL and 2000 µg/mL were added, and cells were cultured for 24 hours. After 24 hours, 10 µL of Cell Proliferation Reagent WST-1 was added, and absorbance was measured after 4 hours (main wavelength: 450 nm, sub-wavelength: 660 nm) using a microplate reader. The number of samples was 5, and <italic>Dunnett</italic>’s multiple comparisons test was performed to determine statistical significance. 5-Fluorouracil (5-FU) was used as a positive control.</p>
+        <p>The CH<sub>3</sub>CN extract, which showed the strongest cytotoxicity against PANC-1 cells, was further evaluated against additional human cancer cell lines, including T98G, HT-29, HL-60, and HepG2 cells. This screening was performed to identify the active fraction containing cytotoxic metabolites.</p>
+      </sec>
+      <sec id="sec2dot6">
+        <title>2.6. Isolation of Secondary Metabolites from the Active Fraction</title>
+        <p>Because the CH<sub>3</sub>CN extract exhibited strong cytotoxicity, this extract was subjected to further chemical investigation. The CH<sub>3</sub>CN extract was separated by repeated chromatographic procedures, including Sephadex LH-20 column chromatography, ODS-MPLC, and preparative HPLC.</p>
+        <p>Component isolation from the cytotoxic CH<sub>3</sub>CN extract was performed using multi-stage chromatography. First, the CH<sub>3</sub>CN extract (2.33 g) was chromatographed on LH-20 column chromatography with the mobile phase using 200 mL of <italic>n</italic>-hexane-chloroform (1:4), 200 mL of chloroform-acetone (3:2), 200 mL of chloroform-acetone (1:4), 200 mL of acetone and 500 mL of methanol to obtain 13 fractions.</p>
+        <p>The ninth fraction (168 mg) obtained from LH20 column chromatography was purified by ODS-MPLC (mobile phase: 60% acetonitrile) and silicagel-HPLC (mobile phase: chloroform-methanol 20:1) to get <bold>3</bold> (12.0 mg). </p>
+        <p>For the isolation of isochaetochromin B<sub>2</sub> (<bold>1</bold>), Fr. 7, obtained from LH20 column chromatography, was separated by ODS-MPLC using 80% acetonitrile with 0.1% HCOOH as the mobile phase. Fr. 6 from this ODS-MPLC was then separated and purified by ODS-HPLC using 70% acetonitrile with 0.1% HCOOH as the mobile phase, yielding 9.7 mg of isochaetochromin B<sub>2</sub> (<bold>1</bold>) [<xref ref-type="bibr" rid="B16">16</xref>][<xref ref-type="bibr" rid="B17">17</xref>].</p>
+        <p>For the isolation of ustilaginoidin D (<bold>2</bold>), Fr. 6 obtained from LH20 column chromatography, was separated by ODS-MPLC using 60% acetonitrile as the mobile phase, followed by ODS-HPLC using 80% acetonitrile with 0.02% trifluoroacetic acid (TFA) as the mobile phase, yielding 4.2 mg of ustilaginoidin D (<bold>2</bold>) [<xref ref-type="bibr" rid="B16">16</xref>][<xref ref-type="bibr" rid="B18">18</xref>]. </p>
+      </sec>
+      <sec id="sec2dot7">
+        <title>2.7. Physicochemical Properties of 3</title>
+        <p>White powder: [<italic>α</italic>]<sup>D</sup> + 12.9˚ (c 0.485, MeOH). HR-ESI-MS (positive mode) m/z: 381.1212, calcd. 381.1186 for C<sub>1</sub><sub>8</sub>H<sub>2</sub><sub>1</sub>O<sub>9</sub>, [M+H]<sup>+</sup>. The <sup>1</sup>H- and <sup>13</sup>C-NMR data are shown in Section 3.4.</p>
+      </sec>
+      <sec id="sec2dot8">
+        <title>2.8. Cytotoxicity Assay of Isolated Compounds</title>
+        <p>The cytotoxicity of compounds <bold>1</bold> - <bold>3</bold> was evaluated against PANC-1 and HT-29 cells, because these cell lines were sensitive to the CH<sub>3</sub>CN extract. These cytotoxic assays were performed using four independent biological experiments by the WST-1 assay. Data are presented as mean ± SD (n = 4). The compounds were tested at several concentrations, and IC<sub>50</sub> values were calculated. Doxorubicin was used as a positive control.</p>
+        <p>For isolated compound cytotoxicity tests, PANC-1 5.0 × 10<sup>4</sup> cell/well and HT-29 5.0 × 10<sup>4</sup> cell/well were seeded at 100 µL per well into 96-well plates and incubated for 48 hours in a CO<sub>2</sub> incubator. After 48 hours, various compounds prepared at 3.125 µM, 12.50 µM, 25.00 µM, 50.00 µM, and 100 µM were added by replacing the medium, and cells were cultured for 24 hours. After 24 hours, the medium was replaced, and 10 µL of WST-1 reagent was added. Subsequently, absorbance was measured after 4 hours. Four independent biological experiments were performed. For each biological replicate, IC<sub>50</sub> values were independently estimated by linear regression analysis using the linear portion of the dose-response curve. The reported IC<sub>50</sub> values represent the mean ± standard deviation (SD) of four independent biological experiments.</p>
+      </sec>
+      <sec id="sec2dot9">
+        <title>2.9. Statistical Analysis</title>
+        <p>Statistical analysis was performed using GraphPad Prism version 7.0e (GraphPad Software, San Diego, CA, USA) and multcomp package in R, version 4.1.0 [<xref ref-type="bibr" rid="B19">19</xref>]. Comparisons with the respective negative controls were conducted using <italic>Dun</italic><italic>nett</italic>’s multiple comparisons test in GraphPad Prism. IC<sub>50</sub> values were independently estimated for each biological replicate by linear regression analysis using the linear portion of the dose-response curve and are presented as the mean ± SD. Values of <italic>p</italic> &lt; 0.05 were considered statistically significant.</p>
+      </sec>
+    </sec>
+    <sec id="sec3">
+      <title>3. Results</title>
+      <sec id="sec3dot1">
+        <title>
+          3.1. Cytotoxicity of the Extract and Fractions of
+          <italic>Commelinaceomyces</italic>
+          <italic>aneilematis</italic>
+        </title>
+        <p>To investigate whether <italic>Commelinaceomyces</italic><italic>aneilematis</italic> produces cytotoxic secondary metabolites, the MeOH extract obtained from rice cultures was partitioned into four solvent extractions (MeOH, Hexane, CH<sub>3</sub>CN and 1-BuOH extract) (<xref ref-type="fig" rid="fig1">Figure 1(a)</xref>), and each extract was evaluated for cytotoxicity against PANC-1 cells.</p>
+        <p>Among the extracts examined, the CH<sub>3</sub>CN extract exhibited the strongest cytotoxic activity, significantly reducing cell viability at 50 μg/mL (<xref ref-type="fig" rid="fig1">Figure 1(b)</xref>). Because this extract showed the highest activity, it was selected for further investigation.</p>
+        <p>The CH<sub>3</sub>CN extract was subsequently evaluated against additional human cancer cell lines (T98G, HT-29, HL-60, and HepG2). Cytotoxicity was observed against all tested cell lines, with particularly strong activity against HT-29 cells (<xref ref-type="fig" rid="fig1">Figure 1(c)</xref>). These results suggested that the CH<sub>3</sub>CN extract contained one or more cytotoxic metabolites responsible for the observed activity.</p>
+      </sec>
+      <sec id="sec3dot2">
+        <title>
+          3.2. Isolation of Secondary Metabolites from the Cytotoxic CH
+          <sub>3</sub>
+          CN Fraction
+        </title>
+        <p>To identify the constituents responsible for the cytotoxicity, the CH<sub>3</sub>CN extract was subjected to repeated chromatographic separation using silica gel column chromatography, Sephadex LH-20, MPLC, and preparative HPLC.</p>
+        <p>This procedure afforded a new isocoumarin glycoside (<bold>3</bold>), together with two </p>
+        <fig id="fig1">
+          <label>Figure 1</label>
+          <graphic xlink:href="https://html.scirp.org/file/2272291-rId22.jpeg?20260914110407" />
+        </fig>
+        <p><bold>Figure 1.</bold> Cytotoxic effect of crude extract of <italic>C.</italic><italic>aneilematis</italic> as assessed by WST assay. 5-FU was employed as positive control. Data are shown as means ± SD (n = 5). Comparisons to the negative control (fr.: 0 μg/mL, 5-FU: 0 μM) were performed by <italic>Dunnett</italic>’s multiple comparisons test. Conditions without an asterisk exhibited no significant difference. **<italic>p</italic>&lt; 0.01, ***<italic>p</italic>&lt; 0.001. (a) Culture and separation method. (b) Cytotoxicity against PANC-1 cells. (1) MeOH fr. (2) Hexane fr. (3) CH<sub>3</sub>CN fr. (4) 1-BuOH fr. (c) Cytotoxicity of CH<sub>3</sub>CN fr. against T98G, HT-29, HL-60 and HepG2 cells.</p>
+        <p>known fungal metabolites, isochaetochromin B<sub>2</sub> (<bold>1</bold>) and ustilaginoidin D (<bold>2</bold>) (<xref ref-type="fig" rid="fig2">Figure 2</xref>).</p>
+        <fig id="fig2">
+          <label>Figure 2</label>
+          <graphic xlink:href="https://html.scirp.org/file/2272291-rId23.jpeg?20260914110407" />
+        </fig>
+        <p><bold>Figure 2</bold><bold>.</bold>Structure of <bold>1</bold> - <bold>3</bold> isolated from <italic>C.</italic><italic>aneilematis</italic>.</p>
+      </sec>
+      <sec id="sec3dot3">
+        <title>3.3. Cytotoxicity of the Isolated Compounds</title>
+        <p>Compounds <bold>1</bold> - <bold>3</bold> were evaluated for cytotoxicity against PANC-1 and HT-29 cells.</p>
+        <p>Compound <bold>3</bold> did not exhibit cytotoxicity toward either cell line (IC<sub>50</sub> &gt; 100 μM). In contrast, isochaetochromin B<sub>2</sub> (<bold>1</bold>) and ustilaginoidin D (<bold>2</bold>) showed significant cytotoxicity. Compound <bold>1</bold> inhibited the growth of PANC-1 and HT-29 cells with IC<sub>50</sub> values of 26.0 ± 0.4 and 33.4 ± 2.2 μM, respectively, whereas <bold>2</bold> exhibited IC<sub>50</sub> values of 12.0 ± 0.7 and 30.4 ± 0.4 μM, respectively. These IC<sub>50</sub> values are comparable to or even stronger than those of the positive control, doxorubicin (PANC-1: 24.7 ± 1.3 µM, HT-29: 36.0 ± 19.2 µM). The results of the cytotoxicity tests for the isolated compounds are shown in <bold>Table 1</bold>. These results indicate that the cytotoxicity observed in the CH<sub>3</sub>CN fraction is likely attributable to isochaetochromin B<sub>2</sub> and ustilaginoidin D. Furthermore, the isolation of ustilaginoidin D, one of the characteristic metabolites of <italic>Villosiclava</italic><italic>virens</italic>, supports the close phylogenetic relationship between <italic>C.</italic><italic>aneilematis</italic> and <italic>V. virens</italic> from a chemotaxonomic perspective.</p>
+        <p><bold>Table 1.</bold> Cytotoxic effect of <bold>1</bold> - <bold>3</bold> as assessed by WST assay. Doxorubicin was employed as positive control. Data are shown as means ± SD (n = 4).</p>
+        <table-wrap id="tbl1">
+          <label>Table 1</label>
+          <table>
+            <tbody>
+              <tr>
+                <td colspan="5">
+                  <bold>IC</bold>
+                  <bold>
+                    <sub>50</sub>
+                  </bold>
+                  <bold>(</bold>
+                  <bold>μ</bold>
+                  <bold>M</bold>
+                  <bold>)</bold>
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  <bold>Cells</bold>
+                </td>
+                <td>
+                  <bold>Isochaeetochromin</bold>
+                  <bold>B</bold>
+                  <bold>
+                    <sub>2</sub>
+                  </bold>
+                  <bold>(</bold>
+                  <bold>1)</bold>
+                </td>
+                <td>
+                  <bold>Ustilaginoidin</bold>
+                  <bold>D</bold>
+                  <bold>(</bold>
+                  <bold>2)</bold>
+                </td>
+                <td>
+                  <bold>3</bold>
+                </td>
+                <td>
+                  <bold>Doxorubicin</bold>
+                </td>
+              </tr>
+              <tr>
+                <td>PANC-1</td>
+                <td>26.0 ± 0.4</td>
+                <td>12.0 ± 0.7</td>
+                <td>&gt;100</td>
+                <td>24.7 ± 1.3</td>
+              </tr>
+              <tr>
+                <td>HT-29</td>
+                <td>33.4 ± 2.2</td>
+                <td>30.4 ± 0.4</td>
+                <td>&gt;100</td>
+                <td>36.0 ± 19.2</td>
+              </tr>
+            </tbody>
+          </table>
+        </table-wrap>
+      </sec>
+      <sec id="sec3dot4">
+        <title>3.4. Structure Elucidation of Compound 3</title>
+        <p>Among the isolated metabolites, compound <bold>3</bold> was identified as a new natural product. Compound <bold>3</bold> was obtained as a white powder. Its molecular formula was determined to be C<sub>18</sub>H<sub>20</sub>O<sub>9</sub> [m/z: 381.1212, [M+H]<sup>+</sup>, calcd. 381.1186 for C<sub>18</sub>H<sub>21</sub>O<sub>9</sub>], by HRESIMS, indicating nine degrees of unsaturation. The <sup>1</sup>H and <sup>13</sup>C NMR spectra data as shown in <bold>Table 2</bold>, together with HSQC, COSY, and HMBC analyses, revealed the presence of an isocoumarin glycoside. The HMBC correlation from the anomeric proton (H-1’) to C-4 established the attachment of the sugar moiety to C-4 of the isocoumarin nucleus, and the planar structure of <bold>3</bold> was thus established (<xref ref-type="fig" rid="fig3">Figure 3</xref>).</p>
+        <fig id="fig3">
+          <label>Figure 3</label>
+          <graphic xlink:href="https://html.scirp.org/file/2272291-rId24.jpeg?20260914110407" />
+        </fig>
+        <p><bold>Figure 3.</bold>Structure elucidation of <bold>3</bold> by detailed analysis of 2D-NMR.</p>
+        <p>The sugar moiety was assigned as ribose based on the NMR spectroscopic data and comparison with literature values. Although the absolute configuration of the sugar was not determined experimentally, it was tentatively assigned as D-ribose because naturally occurring ribosylated secondary metabolites almost exclusively contain D-ribose [<xref ref-type="bibr" rid="B20">20</xref>]-[<xref ref-type="bibr" rid="B27">27</xref>]. The stereochemistry of the aglycone side chain could not be unambiguously determined because of insufficient spectroscopic evidence. Therefore, only the planar structure of <bold>3</bold> is proposed in the present study, and the absolute configuration of the aglycone remains to be elucidated by further investigation.</p>
+        <p><bold>Table 2.</bold><sup>1</sup><sup>3</sup>C- and <sup>1</sup>H-NMR spectral data of <bold>3</bold>. Measurement solvent: CD<sub>3</sub>OD. () indicates coupling constants.</p>
+        <table-wrap id="tbl2">
+          <label>Table 2</label>
+          <table>
+            <tbody>
+              <tr>
+                <td>
+                  <bold>No.</bold>
+                </td>
+                <td>
+                  <italic>
+                    <bold>δ</bold>
+                  </italic>
+                  <bold>c</bold>
+                </td>
+                <td>
+                  <italic>
+                    <bold>δ</bold>
+                  </italic>
+                  <bold>
+                    <sub>H</sub>
+                  </bold>
+                  <bold>(</bold>
+                  <italic>
+                    <bold>J</bold>
+                  </italic>
+                  <bold>in Hz)</bold>
+                </td>
+              </tr>
+              <tr>
+                <td>1</td>
+                <td>167.1</td>
+                <td>
+                </td>
+              </tr>
+              <tr>
+                <td>3</td>
+                <td>156.9</td>
+                <td>
+                </td>
+              </tr>
+              <tr>
+                <td>4</td>
+                <td>107</td>
+                <td>6.57 s</td>
+              </tr>
+              <tr>
+                <td>4a</td>
+                <td>140</td>
+                <td>
+                </td>
+              </tr>
+              <tr>
+                <td>5</td>
+                <td>105.2</td>
+                <td>6.73 s</td>
+              </tr>
+              <tr>
+                <td>6</td>
+                <td>166.1</td>
+                <td>
+                </td>
+              </tr>
+              <tr>
+                <td>7</td>
+                <td>104.4</td>
+                <td>6.70 s</td>
+              </tr>
+              <tr>
+                <td>8</td>
+                <td>164.4</td>
+                <td>
+                </td>
+              </tr>
+              <tr>
+                <td>8a</td>
+                <td>101.5</td>
+                <td>
+                </td>
+              </tr>
+              <tr>
+                <td>9</td>
+                <td>52.2</td>
+                <td>3.77 q (7.3)</td>
+              </tr>
+              <tr>
+                <td>10</td>
+                <td>207.5</td>
+                <td>
+                </td>
+              </tr>
+              <tr>
+                <td>11</td>
+                <td>28.3</td>
+                <td>2.23 s</td>
+              </tr>
+              <tr>
+                <td>12</td>
+                <td>14</td>
+                <td>1.41 d (7.3)</td>
+              </tr>
+              <tr>
+                <td>1′</td>
+                <td>101.7</td>
+                <td>5.75 d (2.8)</td>
+              </tr>
+              <tr>
+                <td>2′</td>
+                <td>73.5</td>
+                <td>4.23 t (5.1)</td>
+              </tr>
+              <tr>
+                <td>3′</td>
+                <td>71.1</td>
+                <td>4.11 m</td>
+              </tr>
+              <tr>
+                <td>4′</td>
+                <td>88.2</td>
+                <td>4.13 m</td>
+              </tr>
+              <tr>
+                <td>5′</td>
+                <td>63.1</td>
+                <td>3.65 d (11.9), 3.71 d (11.9)</td>
+              </tr>
+            </tbody>
+          </table>
+        </table-wrap>
+      </sec>
+    </sec>
+    <sec id="sec4">
+      <title>4. Discussion</title>
+      <p>The isolation of isochaetochromin B<sub>2</sub> (<bold>1</bold>) and ustilaginoidin D (<bold>2</bold>) from <italic>C.</italic><italic>aneilematis</italic> is an important finding. Since both compounds have previously been reported from <italic>Villosiclava</italic><italic>virens</italic>, these results demonstrate that the close phylogenetic relationship between <italic>C.</italic><italic>aneilematis</italic> and <italic>V. virens</italic> is reflected in their secondary metabolite profiles. Thus, the present chemical evidence strongly supports the recent molecular phylogenetic reclassification of <italic>C.</italic><italic>aneilematis</italic> from a chemotaxonomic perspective.</p>
+      <p>Isochaetochromin B<sub>2</sub> (<bold>1</bold>) exhibited significant cytotoxicity against PANC-1 and HT-29 cells, and, to the best of our knowledge, this is the first report describing its cytotoxic activity. Ustilaginoidin D (<bold>2</bold>) has previously been reported to exhibit cytotoxicity against KB cells [<xref ref-type="bibr" rid="B4">4</xref>]; however, its activity against PANC-1 and HT-29 cells is demonstrated here for the first time. Although the molecular targets of <bold>1</bold> and <bold>2</bold> remain unknown, structurally related bis-naphtho-<italic>γ</italic>-pyrones, including ustilaginoidin A and chaetochromin A, inhibit ATP synthase and mitochondrial respiration [<xref ref-type="bibr" rid="B5">5</xref>]. These observations suggest that isochaetochromin B<sub>2</sub> and ustilaginoidin D may share a similar mechanism of cytotoxic action.</p>
+      <p>Compound <bold>3</bold> was characterized as a new isocoumarin glycoside. Ribosylated fungal isocoumarins are relatively rare natural products, and the isolation of <bold>3</bold> expands the structural diversity of this compound class. Structurally related compounds, including daldinisides and orthosporin, have previously been reported [<xref ref-type="bibr" rid="B28">28</xref>][<xref ref-type="bibr" rid="B29">29</xref>]. Interestingly, glycosylated analogues generally exhibit weaker biological activities than their corresponding aglycones, suggesting that glycosylation reduces biological activity. This observation is consistent with the present results, in which <bold>3</bold> showed no cytotoxicity, whereas structurally related aglycones have been reported to possess various biological activities.</p>
+      <p>The recent elucidation of the ustilaginoidin biosynthetic pathway in <italic>V. vire</italic><italic>ns</italic> raises the possibility that <italic>C.</italic><italic>aneilematis</italic> possesses homologous biosynthetic genes [<xref ref-type="bibr" rid="B30">30</xref>]. Comparative genomic and biochemical studies will be valuable for clarifying whether these closely related fungi share conserved biosynthetic mechanisms for ustilaginoidin production. Ustilaginoidin D has been reported to exhibit hepatotoxicity and teratogenicity in zebrafish [<xref ref-type="bibr" rid="B7">7</xref>]. Because the host plant of <italic>C.</italic><italic>aneilematis</italic>, <italic>Mu</italic><italic>rdannia</italic><italic>keisak</italic>, is a common weed that can contaminate rice forage, the production of cytotoxic metabolites such as ustilaginoidin D and isochaetochromin B<sub>2</sub> suggests that this fungus may represent a potential toxicological risk to livestock. More broadly, the present study demonstrates that recently reclassified fungal taxa can represent previously unrecognized sources of biologically active secondary metabolites, highlighting the importance of integrating molecular phylogeny with natural product chemistry in the search for novel fungal metabolites.</p>
+    </sec>
+    <sec id="sec5">
+      <title>5. Conclusions</title>
+      <p>In this study, the secondary metabolites and cytotoxicity of the recently reclassified ascomycete <italic>Commelinaceomyces</italic><italic>aneilematis</italic> were investigated. Chemical investigation of the cytotoxic CH<sub>3</sub>CN extract led to the isolation of two known cytotoxic metabolites, isochaetochromin B<sub>2</sub> (<bold>1</bold>) and ustilaginoidin D (<bold>2</bold>), together with a new isocoumarin glycoside (<bold>3</bold>). </p>
+      <p>Isochaetochromin B<sub>2</sub> (<bold>1</bold>) and ustilaginoidin D (<bold>2</bold>) exhibited significant cytotoxicity against PANC-1 and HT-29 cells, whereas <bold>3</bold> showed no detectable cytotoxicity.</p>
+      <p>The isolation of ustilaginoidin D, a characteristic metabolite of <italic>Villosiclava</italic><italic>virens</italic>, together with isochaetochromin B<sub>2</sub>, provides chemotaxonomic evidence supporting the recent phylogenetic reclassification of <italic>C.</italic><italic>aneilematis</italic>. Furthermore, the cytotoxicity of isochaetochromin B<sub>2</sub> is reported here for the first time, and the activity of ustilaginoidin D against PANC-1 and HT-29 cells is newly demonstrated.</p>
+      <p>Because the host plant of <italic>C.</italic><italic>aneilematis</italic>, <italic>Murdannia</italic><italic>keisak</italic>, can contaminate rice forage, the production of cytotoxic metabolites by this fungus suggests a potential toxicological risk to livestock. However, further studies are required to evaluate their occurrence in contaminated forage and their relevance to livestock exposure.</p>
+      <p>More broadly, the present study demonstrates that recently reclassified fungal taxa represent promising targets for natural product discovery, as molecular phylogenetic reclassification can reveal previously unrecognized producers of biologically active secondary metabolites. These findings provide the first chemical and toxicological characterization of <italic>C.</italic><italic>aneilematis</italic> and contribute to a better understanding of the relationship between fungal taxonomy, secondary metabolism, and biological activity.</p>
+    </sec>
+    <sec id="sec6">
+      <title>Acknowledgements</title>
+      <p>We thank the Research Center for Fundamental Practice at Hoshi University of Pharmacy and Life Sciences for providing the cell culture experimental facilities.</p>
+    </sec>
+    <sec id="sec7">
+      <title>Author Contributions</title>
+      <p>Isolation of metabolites, K. Kondo, D. Wakana and Y. Doi; structure elucidation, K. Kondo, D. Wakana and T. Hosoe; cytotoxic assay, K. Kondo, S. Kitaoka, F. Sato, and N. Ikarashi; fungal identification, E. Tanaka; writing—original draft preparation, D. Wakana and T. Hosoe; writing—review and editing, D. Wakana, H. Takeda, S. Kitaoka, F. Sato and T. Hosoe; visualization, D. Wakana; supervision, T. Hosoe; project administration, T. Hosoe; funding acquisition, T. Hosoe. All authors have read and agreed to the published version of the manuscript.</p>
+    </sec>
+  </body>
+  <back>
+    <ref-list>
+      <title>References</title>
+      <ref id="B1">
+        <label>1.</label>
+        <citation-alternatives>
+          <mixed-citation publication-type="other">Bendejacq-Seychelles, A., Gibot-Leclerc, S., Guillemin, J., Mouille, G. and Steinberg, C. (2023) Phytotoxic Fungal Secondary Metabolites as Herbicides. <italic>Pest Management Science</italic>, 80, 92-102. https://doi.org/10.1002/ps.7813 <pub-id pub-id-type="doi">10.1002/ps.7813</pub-id><pub-id pub-id-type="pmid">37794581</pub-id><ext-link ext-link-type="uri" xlink:href="https://doi.org/10.1002/ps.7813">https://doi.org/10.1002/ps.7813</ext-link></mixed-citation>
+          <element-citation publication-type="other">
+            <person-group person-group-type="author">
+              <string-name>Bendejacq-Seychelles, A.</string-name>
+              <string-name>Gibot-Leclerc, S.</string-name>
+              <string-name>Guillemin, J.</string-name>
+              <string-name>Mouille, G.</string-name>
+              <string-name>Steinberg, C.</string-name>
+            </person-group>
+            <year>2023</year>
+            <article-title>Phytotoxic Fungal Secondary Metabolites as Herbicides</article-title>
+            <source>Pest Management Science</source>
+            <volume>80</volume>
+            <pub-id pub-id-type="doi">10.1002/ps.7813</pub-id>
+            <pub-id pub-id-type="pmid">37794581</pub-id>
+          </element-citation>
+        </citation-alternatives>
+      </ref>
+      <ref id="B2">
+        <label>2.</label>
+        <citation-alternatives>
+          <mixed-citation publication-type="other">Wadhwa, K., Kapoor, N., Kaur, H., Abu-Seer, E.A., Tariq, M., Siddiqui, S., <italic>et al</italic>. (2024) A Comprehensive Review of the Diversity of Fungal Secondary Metabolites and Their Emerging Applications in Healthcare and Environment. <italic>Mycobiology</italic>, 52, 335-387. https://doi.org/10.1080/12298093.2024.2416736 <pub-id pub-id-type="doi">10.1080/12298093.2024.2416736</pub-id><pub-id pub-id-type="pmid">39845176</pub-id><ext-link ext-link-type="uri" xlink:href="https://doi.org/10.1080/12298093.2024.2416736">https://doi.org/10.1080/12298093.2024.2416736</ext-link></mixed-citation>
+          <element-citation publication-type="other">
+            <person-group person-group-type="author">
+              <string-name>Wadhwa, K.</string-name>
+              <string-name>Kapoor, N.</string-name>
+              <string-name>Kaur, H.</string-name>
+              <string-name>Abu-Seer, E.A.</string-name>
+              <string-name>Tariq, M.</string-name>
+              <string-name>Siddiqui, S.</string-name>
+            </person-group>
+            <year>2024</year>
+            <article-title>A Comprehensive Review of the Diversity of Fungal Secondary Metabolites and Their Emerging Applications in Healthcare and Environment</article-title>
+            <source>Mycobiology</source>
+            <volume>52</volume>
+            <pub-id pub-id-type="doi">10.1080/12298093.2024.2416736</pub-id>
+            <pub-id pub-id-type="pmid">39845176</pub-id>
+          </element-citation>
+        </citation-alternatives>
+      </ref>
+      <ref id="B3">
+        <label>3.</label>
+        <citation-alternatives>
+          <mixed-citation publication-type="other">Zhang, F.M., Cao, Z.Z., Zheng, X., <italic>et al</italic>. (2024) Interaction between Ustilaginoidea Virens and Rice and Its Sustainable Control. <italic>Rice Science</italic>, 31, 269-284. https://doi.org/10.1016/j.rsci.2023.11.012 <pub-id pub-id-type="doi">10.1016/j.rsci.2023.11.012</pub-id><ext-link ext-link-type="uri" xlink:href="https://doi.org/10.1016/j.rsci.2023.11.012">https://doi.org/10.1016/j.rsci.2023.11.012</ext-link></mixed-citation>
+          <element-citation publication-type="other">
+            <person-group person-group-type="author">
+              <string-name>Zhang, F.M.</string-name>
+              <string-name>Cao, Z.Z.</string-name>
+              <string-name>Zheng, X.</string-name>
+            </person-group>
+            <year>2024</year>
+            <article-title>Interaction between Ustilaginoidea Virens and Rice and Its Sustainable Control</article-title>
+            <source>Rice Science</source>
+            <volume>31</volume>
+            <pub-id pub-id-type="doi">10.1016/j.rsci.2023.11.012</pub-id>
+          </element-citation>
+        </citation-alternatives>
+      </ref>
+      <ref id="B4">
+        <label>4.</label>
+        <citation-alternatives>
+          <mixed-citation publication-type="journal">Koyama, K., Ominato, K., Natori, S., Tashiro, T. and Tsuruo, T. (1988) Cytotoxicity and Antitumor Activities of Fungal Bis-(Naphtho- <italic>γ</italic>-Pyrone) Derivatives. <italic>Journal of</italic><italic>Pharm</italic><italic>acobio</italic>- <italic>Dynamics</italic>, 11, 630-635. https://doi.org/10.1248/bpb1978.11.630 <pub-id pub-id-type="doi">10.1248/bpb1978.11.630</pub-id><pub-id pub-id-type="pmid">2464052</pub-id><ext-link ext-link-type="uri" xlink:href="https://doi.org/10.1248/bpb1978.11.630">https://doi.org/10.1248/bpb1978.11.630</ext-link></mixed-citation>
+          <element-citation publication-type="journal">
+            <person-group person-group-type="author">
+              <string-name>Koyama, K.</string-name>
+              <string-name>Ominato, K.</string-name>
+              <string-name>Natori, S.</string-name>
+              <string-name>Tashiro, T.</string-name>
+              <string-name>Tsuruo, T.</string-name>
+            </person-group>
+            <year>1988</year>
+            <article-title>Cytotoxicity and Antitumor Activities of Fungal Bis-(Naphtho-γ-Pyrone) Derivatives</article-title>
+            <source>Journal of Pharmacobio-Dynamics</source>
+            <volume>11</volume>
+            <pub-id pub-id-type="doi">10.1248/bpb1978.11.630</pub-id>
+            <pub-id pub-id-type="pmid">2464052</pub-id>
+          </element-citation>
+        </citation-alternatives>
+      </ref>
+      <ref id="B5">
+        <label>5.</label>
+        <citation-alternatives>
+          <mixed-citation publication-type="other">Kawai, K., Hisada, K., Mori, S., Nozawa, Y., Koyama, K. and Natori, S. (1991) The Impairing Effect of Chaetochromin A and Related Mycotoxins on Mitochondrial Respiration. <italic>Mycotoxins</italic>, 33, 31-35. https://doi.org/10.2520/myco1975.1991.31 <pub-id pub-id-type="doi">10.2520/myco1975.1991.31</pub-id><ext-link ext-link-type="uri" xlink:href="https://doi.org/10.2520/myco1975.1991.31">https://doi.org/10.2520/myco1975.1991.31</ext-link></mixed-citation>
+          <element-citation publication-type="other">
+            <person-group person-group-type="author">
+              <string-name>Kawai, K.</string-name>
+              <string-name>Hisada, K.</string-name>
+              <string-name>Mori, S.</string-name>
+              <string-name>Nozawa, Y.</string-name>
+              <string-name>Koyama, K.</string-name>
+              <string-name>Natori, S.</string-name>
+            </person-group>
+            <year>1991</year>
+            <article-title>The Impairing Effect of Chaetochromin A and Related Mycotoxins on Mitochondrial Respiration</article-title>
+            <source>Mycotoxins</source>
+            <volume>33</volume>
+            <pub-id pub-id-type="doi">10.2520/myco1975.1991.31</pub-id>
+          </element-citation>
+        </citation-alternatives>
+      </ref>
+      <ref id="B6">
+        <label>6.</label>
+        <citation-alternatives>
+          <mixed-citation publication-type="other">Tsuchiya, T., Sekita, S., Koyama, K., Natori, S. and Takahashi, A. (1987) Effect of Chaetochromin A, Chaetochromin D and Ustilaginoidin A, Bis (Naphtho- <italic>γ</italic>-Pyrone) Derivatives, on the Mouse Embryo Limb Bud and Midbrain Cells in Culture. <italic>Congenital</italic><italic>Anomal</italic><italic>ies</italic>, 27, 245-250. https://doi.org/10.1111/j.1741-4520.1987.tb00707.x <pub-id pub-id-type="doi">10.1111/j.1741-4520.1987.tb00707.x</pub-id><ext-link ext-link-type="uri" xlink:href="https://doi.org/10.1111/j.1741-4520.1987.tb00707.x">https://doi.org/10.1111/j.1741-4520.1987.tb00707.x</ext-link></mixed-citation>
+          <element-citation publication-type="other">
+            <person-group person-group-type="author">
+              <string-name>Tsuchiya, T.</string-name>
+              <string-name>Sekita, S.</string-name>
+              <string-name>Koyama, K.</string-name>
+              <string-name>Natori, S.</string-name>
+              <string-name>Takahashi, A.</string-name>
+            </person-group>
+            <year>1987</year>
+            <article-title>Effect of Chaetochromin A, Chaetochromin D and Ustilaginoidin A, Bis (Naphtho-γ-Pyrone) Derivatives, on the Mouse Embryo Limb Bud and Midbrain Cells in Culture</article-title>
+            <source>Congenital Anomalies</source>
+            <volume>27</volume>
+            <pub-id pub-id-type="doi">10.1111/j.1741-4520.1987.tb00707.x</pub-id>
+          </element-citation>
+        </citation-alternatives>
+      </ref>
+      <ref id="B7">
+        <label>7.</label>
+        <citation-alternatives>
+          <mixed-citation publication-type="other">Wang, B., Liu, L., Li, Y., Zou, J., Li, D., Zhao, D., <italic>et al</italic>. (2021) Ustilaginoidin D Induces Hepatotoxicity and Behaviour Aberrations in Zebrafish Larvae. <italic>Toxicology</italic>, 456, Article 152786. https://doi.org/10.1016/j.tox.2021.152786 <pub-id pub-id-type="doi">10.1016/j.tox.2021.152786</pub-id><pub-id pub-id-type="pmid">33872729</pub-id><ext-link ext-link-type="uri" xlink:href="https://doi.org/10.1016/j.tox.2021.152786">https://doi.org/10.1016/j.tox.2021.152786</ext-link></mixed-citation>
+          <element-citation publication-type="other">
+            <person-group person-group-type="author">
+              <string-name>Wang, B.</string-name>
+              <string-name>Liu, L.</string-name>
+              <string-name>Li, Y.</string-name>
+              <string-name>Zou, J.</string-name>
+              <string-name>Li, D.</string-name>
+              <string-name>Zhao, D.</string-name>
+            </person-group>
+            <year>2021</year>
+            <article-title>Ustilaginoidin D Induces Hepatotoxicity and Behaviour Aberrations in Zebrafish Larvae</article-title>
+            <source>Toxicology</source>
+            <volume>456</volume>
+            <elocation-id>152786</elocation-id>
+            <pub-id pub-id-type="doi">10.1016/j.tox.2021.152786</pub-id>
+            <pub-id pub-id-type="pmid">33872729</pub-id>
+          </element-citation>
+        </citation-alternatives>
+      </ref>
+      <ref id="B8">
+        <label>8.</label>
+        <citation-alternatives>
+          <mixed-citation publication-type="journal">Koiso, Y., Li, Y., Iwasaki, S., Hanaka, K., Kobayashi, T., Sonoda, R., <italic>et al</italic>. (1994) Ustiloxins, Antimitotic Cydic Peptides from False Smut Balls on Rice Panicles Caused by Ustilaginoidea Virens. <italic>The</italic><italic>Journal of Antibiotics</italic>, 47, 765-773. https://doi.org/10.7164/antibiotics.47.765 <pub-id pub-id-type="doi">10.7164/antibiotics.47.765</pub-id><pub-id pub-id-type="pmid">8071121</pub-id><ext-link ext-link-type="uri" xlink:href="https://doi.org/10.7164/antibiotics.47.765">https://doi.org/10.7164/antibiotics.47.765</ext-link></mixed-citation>
+          <element-citation publication-type="journal">
+            <person-group person-group-type="author">
+              <string-name>Koiso, Y.</string-name>
+              <string-name>Li, Y.</string-name>
+              <string-name>Iwasaki, S.</string-name>
+              <string-name>Hanaka, K.</string-name>
+              <string-name>Kobayashi, T.</string-name>
+              <string-name>Sonoda, R.</string-name>
+              <string-name>Ustiloxins, A</string-name>
+            </person-group>
+            <year>1994</year>
+            <article-title>Ustiloxins, Antimitotic Cydic Peptides from False Smut Balls on Rice Panicles Caused by Ustilaginoidea Virens</article-title>
+            <source>The Journal of Antibiotics</source>
+            <volume>47</volume>
+            <pub-id pub-id-type="doi">10.7164/antibiotics.47.765</pub-id>
+            <pub-id pub-id-type="pmid">8071121</pub-id>
+          </element-citation>
+        </citation-alternatives>
+      </ref>
+      <ref id="B9">
+        <label>9.</label>
+        <citation-alternatives>
+          <mixed-citation publication-type="other">Nakamura, K., Izumiyama, N., Ohtsubo, K., Koiso, Y., Iwasaki, S., Sonoda, R., <italic>et al</italic>. (1992) Lupinosis in Mice Caused by Ustiloxin and a Crude Extract of Fungal Culture of Ustilaginoidea Virens. <italic>Mycotoxins</italic>, 35, 41-43. https://doi.org/10.2520/myco1975.1992.41 <pub-id pub-id-type="doi">10.2520/myco1975.1992.41</pub-id><ext-link ext-link-type="uri" xlink:href="https://doi.org/10.2520/myco1975.1992.41">https://doi.org/10.2520/myco1975.1992.41</ext-link></mixed-citation>
+          <element-citation publication-type="other">
+            <person-group person-group-type="author">
+              <string-name>Nakamura, K.</string-name>
+              <string-name>Izumiyama, N.</string-name>
+              <string-name>Ohtsubo, K.</string-name>
+              <string-name>Koiso, Y.</string-name>
+              <string-name>Iwasaki, S.</string-name>
+              <string-name>Sonoda, R.</string-name>
+            </person-group>
+            <year>1992</year>
+            <article-title>Lupinosis in Mice Caused by Ustiloxin and a Crude Extract of Fungal Culture of Ustilaginoidea Virens</article-title>
+            <source>Mycotoxins</source>
+            <volume>35</volume>
+            <pub-id pub-id-type="doi">10.2520/myco1975.1992.41</pub-id>
+          </element-citation>
+        </citation-alternatives>
+      </ref>
+      <ref id="B10">
+        <label>10.</label>
+        <citation-alternatives>
+          <mixed-citation publication-type="other">Han, J., Wang, G., Liu, X., Zhou, Y., Hu, J., Wu, Y., <italic>et al</italic>. (2025) Ustiloxin A Impairs Oocyte Quality by Disrupting Organelles Function. <italic>Environmental</italic><italic>Pollution</italic>, 368, Article 125733. https://doi.org/10.1016/j.envpol.2025.125733 <pub-id pub-id-type="doi">10.1016/j.envpol.2025.125733</pub-id><pub-id pub-id-type="pmid">39842495</pub-id><ext-link ext-link-type="uri" xlink:href="https://doi.org/10.1016/j.envpol.2025.125733">https://doi.org/10.1016/j.envpol.2025.125733</ext-link></mixed-citation>
+          <element-citation publication-type="other">
+            <person-group person-group-type="author">
+              <string-name>Han, J.</string-name>
+              <string-name>Wang, G.</string-name>
+              <string-name>Liu, X.</string-name>
+              <string-name>Zhou, Y.</string-name>
+              <string-name>Hu, J.</string-name>
+              <string-name>Wu, Y.</string-name>
+            </person-group>
+            <year>2025</year>
+            <article-title>Ustiloxin A Impairs Oocyte Quality by Disrupting Organelles Function</article-title>
+            <source>Environmental Pollution</source>
+            <volume>368</volume>
+            <elocation-id>125733</elocation-id>
+            <pub-id pub-id-type="doi">10.1016/j.envpol.2025.125733</pub-id>
+            <pub-id pub-id-type="pmid">39842495</pub-id>
+          </element-citation>
+        </citation-alternatives>
+      </ref>
+      <ref id="B11">
+        <label>11.</label>
+        <citation-alternatives>
+          <mixed-citation publication-type="other">Liu, H., Zhao, J.L., Yin, C.H. and Zhou, L.G. (2010) Research Progress of Ustiloxins. <italic>Chinese Agricultural Science Bulletin</italic>, 26, 265-268.</mixed-citation>
+          <element-citation publication-type="other">
+            <person-group person-group-type="author">
+              <string-name>Liu, H.</string-name>
+              <string-name>Zhao, J.L.</string-name>
+              <string-name>Yin, C.H.</string-name>
+              <string-name>Zhou, L.G.</string-name>
+            </person-group>
+            <year>2010</year>
+            <article-title>Research Progress of Ustiloxins</article-title>
+            <source>Chinese Agricultural Science Bulletin</source>
+            <volume>26</volume>
+          </element-citation>
+        </citation-alternatives>
+      </ref>
+      <ref id="B12">
+        <label>12.</label>
+        <citation-alternatives>
+          <mixed-citation publication-type="other">Meng, J., Sun, W., Mao, Z., Xu, D., Wang, X., Lu, S., <italic>et al</italic>. (2015) Main Ustilaginoidins and Their Distribution in Rice False Smut Balls. <italic>Toxins</italic>, 7, 4023-4034. https://doi.org/10.3390/toxins7104023 <pub-id pub-id-type="doi">10.3390/toxins7104023</pub-id><pub-id pub-id-type="pmid">26473920</pub-id><ext-link ext-link-type="uri" xlink:href="https://doi.org/10.3390/toxins7104023">https://doi.org/10.3390/toxins7104023</ext-link></mixed-citation>
+          <element-citation publication-type="other">
+            <person-group person-group-type="author">
+              <string-name>Meng, J.</string-name>
+              <string-name>Sun, W.</string-name>
+              <string-name>Mao, Z.</string-name>
+              <string-name>Xu, D.</string-name>
+              <string-name>Wang, X.</string-name>
+              <string-name>Lu, S.</string-name>
+            </person-group>
+            <year>2015</year>
+            <article-title>Main Ustilaginoidins and Their Distribution in Rice False Smut Balls</article-title>
+            <source>Toxins</source>
+            <volume>7</volume>
+            <pub-id pub-id-type="doi">10.3390/toxins7104023</pub-id>
+            <pub-id pub-id-type="pmid">26473920</pub-id>
+          </element-citation>
+        </citation-alternatives>
+      </ref>
+      <ref id="B13">
+        <label>13.</label>
+        <citation-alternatives>
+          <mixed-citation publication-type="journal">Shan, T., Sun, W., Liu, H., Gao, S., Lu, S., Wang, M., <italic>et al</italic>. (2012) Determination and Analysis of Ustiloxins a and B by LC-ESI-MS and HPLC in False Smut Balls of Rice. <italic>International Journal of Molecular Sciences</italic>, 13, 11275-11287. https://doi.org/10.3390/ijms130911275 <pub-id pub-id-type="doi">10.3390/ijms130911275</pub-id><pub-id pub-id-type="pmid">23109852</pub-id><ext-link ext-link-type="uri" xlink:href="https://doi.org/10.3390/ijms130911275">https://doi.org/10.3390/ijms130911275</ext-link></mixed-citation>
+          <element-citation publication-type="journal">
+            <person-group person-group-type="author">
+              <string-name>Shan, T.</string-name>
+              <string-name>Sun, W.</string-name>
+              <string-name>Liu, H.</string-name>
+              <string-name>Gao, S.</string-name>
+              <string-name>Lu, S.</string-name>
+              <string-name>Wang, M.</string-name>
+            </person-group>
+            <year>2012</year>
+            <article-title>Determination and Analysis of Ustiloxins a and B by LC-ESI-MS and HPLC in False Smut Balls of Rice</article-title>
+            <source>International Journal of Molecular Sciences</source>
+            <volume>13</volume>
+            <pub-id pub-id-type="doi">10.3390/ijms130911275</pub-id>
+            <pub-id pub-id-type="pmid">23109852</pub-id>
+          </element-citation>
+        </citation-alternatives>
+      </ref>
+      <ref id="B14">
+        <label>14.</label>
+        <citation-alternatives>
+          <mixed-citation publication-type="other">Tanaka, E., Shrestha, B. and Shivas, R.G. (2020) <italic>Commelinaceomyces</italic>, Gen. Nov., for Four Clavicipitaceous Species Misplaced in <italic>Ustilago</italic> That Infect Commelinaceae. <italic>Mycologia</italic>, 112, 649-660. https://doi.org/10.1080/00275514.2020.1745524 <pub-id pub-id-type="doi">10.1080/00275514.2020.1745524</pub-id><pub-id pub-id-type="pmid">32412345</pub-id><ext-link ext-link-type="uri" xlink:href="https://doi.org/10.1080/00275514.2020.1745524">https://doi.org/10.1080/00275514.2020.1745524</ext-link></mixed-citation>
+          <element-citation publication-type="other">
+            <person-group person-group-type="author">
+              <string-name>Tanaka, E.</string-name>
+              <string-name>Shrestha, B.</string-name>
+              <string-name>Shivas, R.G.</string-name>
+              <string-name>Commelinaceomyces, G</string-name>
+            </person-group>
+            <year>2020</year>
+            <article-title>Commelinaceomyces, Gen</article-title>
+            <source>Nov.</source>
+            <volume>112</volume>
+            <pub-id pub-id-type="doi">10.1080/00275514.2020.1745524</pub-id>
+            <pub-id pub-id-type="pmid">32412345</pub-id>
+          </element-citation>
+        </citation-alternatives>
+      </ref>
+      <ref id="B15">
+        <label>15.</label>
+        <citation-alternatives>
+          <mixed-citation publication-type="journal">Koarai, A. (2018) Study on Weed Management in Silage Rice Cultivation. <italic>Journal o</italic><italic>f Weed Science and Technology</italic>, 63, 25-32. (In Japanese)</mixed-citation>
+          <element-citation publication-type="journal">
+            <person-group person-group-type="author">
+              <string-name>Koarai, A.</string-name>
+            </person-group>
+            <year>2018</year>
+            <article-title>Study on Weed Management in Silage Rice Cultivation</article-title>
+            <source>Journal of Weed Science and Technology</source>
+            <volume>63</volume>
+          </element-citation>
+        </citation-alternatives>
+      </ref>
+      <ref id="B16">
+        <label>16.</label>
+        <citation-alternatives>
+          <mixed-citation publication-type="other">Koyama, K. and Natori, S. (1987) Chaetochromins B, C and D, Bis (Naphtho- <italic>γ</italic>-Pyrone) Derivatives from <italic>Chaetomium gracile</italic>. <italic>Chemical and Pharmaceutical Bulletin</italic>, 35, 578-584. https://doi.org/10.1248/cpb.35.578 <pub-id pub-id-type="doi">10.1248/cpb.35.578</pub-id><pub-id pub-id-type="pmid">3594673</pub-id><ext-link ext-link-type="uri" xlink:href="https://doi.org/10.1248/cpb.35.578">https://doi.org/10.1248/cpb.35.578</ext-link></mixed-citation>
+          <element-citation publication-type="other">
+            <person-group person-group-type="author">
+              <string-name>Koyama, K.</string-name>
+              <string-name>Natori, S.</string-name>
+            </person-group>
+            <year>1987</year>
+            <article-title>Chaetochromins B, C and D, Bis (Naphtho-γ-Pyrone) Derivatives from Chaetomium gracile</article-title>
+            <source>Chemical and Pharmaceutical Bulletin</source>
+            <volume>35</volume>
+            <pub-id pub-id-type="doi">10.1248/cpb.35.578</pub-id>
+            <pub-id pub-id-type="pmid">3594673</pub-id>
+          </element-citation>
+        </citation-alternatives>
+      </ref>
+      <ref id="B17">
+        <label>17.</label>
+        <citation-alternatives>
+          <mixed-citation publication-type="other">Singh, S.B., Zink, D.L., Bills, G.F., Teran, A., Silverman, K.C., Lingham, R.B., <italic>et al</italic>. (2003) Four Novel Bis-(Naphtho- <italic>γ</italic>-Pyrones) Isolated from Fusarium Species as Inhibitors of HIV-1 Integrase. <italic>Bioorganic</italic><italic>&amp;</italic><italic>Medicinal</italic><italic>Chemistry</italic><italic>Letters</italic>, 13, 713-717. https://doi.org/10.1016/s0960-894x(02)01057-0 <pub-id pub-id-type="doi">10.1016/s0960-894x(02)01057-0</pub-id><pub-id pub-id-type="pmid">12639565</pub-id><ext-link ext-link-type="uri" xlink:href="https://doi.org/10.1016/s0960-894x(02)01057-0">https://doi.org/10.1016/s0960-894x(02)01057-0</ext-link></mixed-citation>
+          <element-citation publication-type="other">
+            <person-group person-group-type="author">
+              <string-name>Singh, S.B.</string-name>
+              <string-name>Zink, D.L.</string-name>
+              <string-name>Bills, G.F.</string-name>
+              <string-name>Teran, A.</string-name>
+              <string-name>Silverman, K.C.</string-name>
+              <string-name>Lingham, R.B.</string-name>
+            </person-group>
+            <year>2003</year>
+            <article-title>Four Novel Bis-(Naphtho-γ-Pyrones) Isolated from Fusarium Species as Inhibitors of HIV-1 Integrase</article-title>
+            <source>Bioorganic &amp; Medicinal Chemistry Letters</source>
+            <volume>13</volume>
+            <pub-id pub-id-type="doi">10.1016/s0960-894x(02)01057-0</pub-id>
+            <pub-id pub-id-type="pmid">12639565</pub-id>
+          </element-citation>
+        </citation-alternatives>
+      </ref>
+      <ref id="B18">
+        <label>18.</label>
+        <citation-alternatives>
+          <mixed-citation publication-type="other">Koyama, K. and Natori, S. (1988) Further Characterization of Seven Bis (Naphtho- <italic>γ</italic>-Pyrone) Congeners of Ustilaginoidins, Coloring Matters of <italic>Claviceps virens</italic> ( <italic>Ustil</italic><italic>aginoidea</italic><italic>virens</italic>). <italic>Chemical</italic><italic>and</italic><italic>Pharmaceutical</italic><italic>Bulletin</italic>, 36, 146-152. https://doi.org/10.1248/cpb.36.146 <pub-id pub-id-type="doi">10.1248/cpb.36.146</pub-id><ext-link ext-link-type="uri" xlink:href="https://doi.org/10.1248/cpb.36.146">https://doi.org/10.1248/cpb.36.146</ext-link></mixed-citation>
+          <element-citation publication-type="other">
+            <person-group person-group-type="author">
+              <string-name>Koyama, K.</string-name>
+              <string-name>Natori, S.</string-name>
+              <string-name>Ustilaginoidins, C</string-name>
+            </person-group>
+            <year>1988</year>
+            <article-title>Further Characterization of Seven Bis (Naphtho-γ-Pyrone) Congeners of Ustilaginoidins, Coloring Matters of Claviceps virens (Ustilaginoidea virens)</article-title>
+            <source>Chemical and Pharmaceutical Bulletin</source>
+            <volume>36</volume>
+            <pub-id pub-id-type="doi">10.1248/cpb.36.146</pub-id>
+          </element-citation>
+        </citation-alternatives>
+      </ref>
+      <ref id="B19">
+        <label>19.</label>
+        <citation-alternatives>
+          <mixed-citation publication-type="web">R Core Team (2018) The R Project for Statistical Computing. https://www.R-project.org/</mixed-citation>
+          <element-citation publication-type="web">
+            <year>2018</year>
+            <article-title>The R Project for Statistical Computing</article-title>
+          </element-citation>
+        </citation-alternatives>
+      </ref>
+      <ref id="B20">
+        <label>20.</label>
+        <citation-alternatives>
+          <mixed-citation publication-type="other">Elsbaey, M., Sallam, A., El‐Metwally, M., Nagata, M., Tanaka, C., Shimizu, K., <italic>et al</italic>. (2019) Melanogenesis Inhibitors from the Endophytic Fungus <italic>Aspergillus</italic><italic>amstelod</italic><italic>ami</italic>. <italic>Chemistry</italic><italic>&amp;</italic><italic>Biodiversity</italic>, 16, e1900237. https://doi.org/10.1002/cbdv.201900237 <pub-id pub-id-type="doi">10.1002/cbdv.201900237</pub-id><pub-id pub-id-type="pmid">31241824</pub-id><ext-link ext-link-type="uri" xlink:href="https://doi.org/10.1002/cbdv.201900237">https://doi.org/10.1002/cbdv.201900237</ext-link></mixed-citation>
+          <element-citation publication-type="other">
+            <person-group person-group-type="author">
+              <string-name>Elsbaey, M.</string-name>
+              <string-name>Sallam, A.</string-name>
+              <string-name>Metwally, M.</string-name>
+              <string-name>Nagata, M.</string-name>
+              <string-name>Tanaka, C.</string-name>
+              <string-name>Shimizu, K.</string-name>
+            </person-group>
+            <year>2019</year>
+            <article-title>Melanogenesis Inhibitors from the Endophytic Fungus Aspergillus amstelodami</article-title>
+            <source>Chemistry &amp; Biodiversity</source>
+            <volume>16</volume>
+            <pub-id pub-id-type="doi">10.1002/cbdv.201900237</pub-id>
+            <pub-id pub-id-type="pmid">31241824</pub-id>
+          </element-citation>
+        </citation-alternatives>
+      </ref>
+      <ref id="B21">
+        <label>21.</label>
+        <citation-alternatives>
+          <mixed-citation publication-type="other">Wang, G.K., Li, Y., Liu, H.T., Su, J.L., <italic>et al</italic>. (2021) Aspergilfuranones A-D, Four Norlignanolides from the <italic>Peucedanum</italic><italic>praeruptorum</italic> Endophytic Fungus Aspergillus Udagawae. <italic>Tetrahedron</italic>, 82, Article 131951. https://doi.org/10.1016/j.tet.2021.131951 <pub-id pub-id-type="doi">10.1016/j.tet.2021.131951</pub-id><ext-link ext-link-type="uri" xlink:href="https://doi.org/10.1016/j.tet.2021.131951">https://doi.org/10.1016/j.tet.2021.131951</ext-link></mixed-citation>
+          <element-citation publication-type="other">
+            <person-group person-group-type="author">
+              <string-name>Wang, G.K.</string-name>
+              <string-name>Li, Y.</string-name>
+              <string-name>Liu, H.T.</string-name>
+              <string-name>Su, J.L.</string-name>
+              <string-name>A-D, F</string-name>
+            </person-group>
+            <year>2021</year>
+            <article-title>Aspergilfuranones A-D, Four Norlignanolides from the Peucedanum praeruptorum Endophytic Fungus Aspergillus Udagawae</article-title>
+            <source>Tetrahedron</source>
+            <volume>82</volume>
+            <elocation-id>131951</elocation-id>
+            <pub-id pub-id-type="doi">10.1016/j.tet.2021.131951</pub-id>
+          </element-citation>
+        </citation-alternatives>
+      </ref>
+      <ref id="B22">
+        <label>22.</label>
+        <citation-alternatives>
+          <mixed-citation publication-type="journal">Omana, B.V., Ramos, D.R., Vasquez, A.P., Martínez, A.L., <italic>et al</italic>. (2017) <italic>α</italic>-Glucosidase Inhibitors from <italic>Malbranchea</italic><italic>flavorosea</italic>. <italic>Journal</italic><italic>of</italic><italic>Natural</italic><italic>Products</italic>, 80, 190-195. https://doi.org/10.1021/acs.jnatprod.6b00977 <pub-id pub-id-type="doi">10.1021/acs.jnatprod.6b00977</pub-id><pub-id pub-id-type="pmid">28060505</pub-id><ext-link ext-link-type="uri" xlink:href="https://doi.org/10.1021/acs.jnatprod.6b00977">https://doi.org/10.1021/acs.jnatprod.6b00977</ext-link></mixed-citation>
+          <element-citation publication-type="journal">
+            <person-group person-group-type="author">
+              <string-name>Omana, B.V.</string-name>
+              <string-name>Ramos, D.R.</string-name>
+              <string-name>Vasquez, A.P.</string-name>
+            </person-group>
+            <year>2017</year>
+            <article-title>α-Glucosidase Inhibitors from Malbranchea flavorosea</article-title>
+            <source>Journal of Natural Products</source>
+            <volume>80</volume>
+            <pub-id pub-id-type="doi">10.1021/acs.jnatprod.6b00977</pub-id>
+            <pub-id pub-id-type="pmid">28060505</pub-id>
+          </element-citation>
+        </citation-alternatives>
+      </ref>
+      <ref id="B23">
+        <label>23.</label>
+        <citation-alternatives>
+          <mixed-citation publication-type="journal">Ramos, D.R., Ruvalcaba, M.L.M., Figueroa, M., Raja, H.A., Andrade, M.G. and Mata, R. (2018) Additional <italic>α</italic>-Glucosidase Inhibitors from <italic>Malbranchea</italic><italic>flavorosea</italic> (Leotiomycetes, Ascomycota). <italic>The</italic><italic>Journal</italic><italic>of</italic><italic>Antibiotics</italic>, 71, 862-871. https://doi.org/10.1038/s41429-018-0075-6 <pub-id pub-id-type="doi">10.1038/s41429-018-0075-6</pub-id><pub-id pub-id-type="pmid">30018423</pub-id><ext-link ext-link-type="uri" xlink:href="https://doi.org/10.1038/s41429-018-0075-6">https://doi.org/10.1038/s41429-018-0075-6</ext-link></mixed-citation>
+          <element-citation publication-type="journal">
+            <person-group person-group-type="author">
+              <string-name>Ramos, D.R.</string-name>
+              <string-name>Ruvalcaba, M.L.M.</string-name>
+              <string-name>Figueroa, M.</string-name>
+              <string-name>Raja, H.A.</string-name>
+              <string-name>Andrade, M.G.</string-name>
+              <string-name>Mata, R.</string-name>
+              <string-name>Leotiomycetes, A</string-name>
+            </person-group>
+            <year>2018</year>
+            <article-title>Additional α-Glucosidase Inhibitors from Malbranchea flavorosea (Leotiomycetes, Ascomycota)</article-title>
+            <source>The Journal of Antibiotics</source>
+            <volume>71</volume>
+            <pub-id pub-id-type="doi">10.1038/s41429-018-0075-6</pub-id>
+            <pub-id pub-id-type="pmid">30018423</pub-id>
+          </element-citation>
+        </citation-alternatives>
+      </ref>
+      <ref id="B24">
+        <label>24.</label>
+        <citation-alternatives>
+          <mixed-citation publication-type="journal">Grimaldo, M.R., Rubalcava, M.L.M., Andrade, M.G., Raja, H., Figueroa, M. and Mata, R. (2020) <italic>α</italic>-Glucosidase and Protein Tyrosine Phosphatase 1B Inhibitors from <italic>Malbranchea</italic><italic>circinate</italic>. <italic>Journal</italic><italic>of</italic><italic>Natural</italic><italic>Products</italic>, 83, 675-683. https://doi.org/10.1021/acs.jnatprod.9b01108 <pub-id pub-id-type="doi">10.1021/acs.jnatprod.9b01108</pub-id><pub-id pub-id-type="pmid">31898904</pub-id><ext-link ext-link-type="uri" xlink:href="https://doi.org/10.1021/acs.jnatprod.9b01108">https://doi.org/10.1021/acs.jnatprod.9b01108</ext-link></mixed-citation>
+          <element-citation publication-type="journal">
+            <person-group person-group-type="author">
+              <string-name>Grimaldo, M.R.</string-name>
+              <string-name>Rubalcava, M.L.M.</string-name>
+              <string-name>Andrade, M.G.</string-name>
+              <string-name>Raja, H.</string-name>
+              <string-name>Figueroa, M.</string-name>
+              <string-name>Mata, R.</string-name>
+            </person-group>
+            <year>2020</year>
+            <article-title>α-Glucosidase and Protein Tyrosine Phosphatase 1B Inhibitors from Malbranchea circinate</article-title>
+            <source>Journal of Natural Products</source>
+            <volume>83</volume>
+            <pub-id pub-id-type="doi">10.1021/acs.jnatprod.9b01108</pub-id>
+            <pub-id pub-id-type="pmid">31898904</pub-id>
+          </element-citation>
+        </citation-alternatives>
+      </ref>
+      <ref id="B25">
+        <label>25.</label>
+        <citation-alternatives>
+          <mixed-citation publication-type="journal">Li, W., Lee, C., Bang, S.H., Ma, J.Y., Kim, S., Koh, Y., <italic>et al</italic>. (2017) Isochromans and Related Constituents from the Endophytic Fungus <italic>Annulohypoxylon</italic><italic>truncatum</italic> of <italic>Zizania</italic><italic>c</italic><italic>aduciflora</italic> and Their Anti-Inflammatory Effects. <italic>Journal of Natural Pro</italic><italic>ducts</italic>, 80, 205-209. https://doi.org/10.1021/acs.jnatprod.6b00698 <pub-id pub-id-type="doi">10.1021/acs.jnatprod.6b00698</pub-id><pub-id pub-id-type="pmid">28009172</pub-id><ext-link ext-link-type="uri" xlink:href="https://doi.org/10.1021/acs.jnatprod.6b00698">https://doi.org/10.1021/acs.jnatprod.6b00698</ext-link></mixed-citation>
+          <element-citation publication-type="journal">
+            <person-group person-group-type="author">
+              <string-name>Li, W.</string-name>
+              <string-name>Lee, C.</string-name>
+              <string-name>Bang, S.H.</string-name>
+              <string-name>Ma, J.Y.</string-name>
+              <string-name>Kim, S.</string-name>
+              <string-name>Koh, Y.</string-name>
+            </person-group>
+            <year>2017</year>
+            <article-title>Isochromans and Related Constituents from the Endophytic Fungus Annulohypoxylon truncatum of Zizania caduciflora and Their Anti-Inflammatory Effects</article-title>
+            <source>Journal of Natural Products</source>
+            <volume>80</volume>
+            <pub-id pub-id-type="doi">10.1021/acs.jnatprod.6b00698</pub-id>
+            <pub-id pub-id-type="pmid">28009172</pub-id>
+          </element-citation>
+        </citation-alternatives>
+      </ref>
+      <ref id="B26">
+        <label>26.</label>
+        <citation-alternatives>
+          <mixed-citation publication-type="other">Dong, Y., Ding, W., Sun, C., Ji, X., Ling, C., <italic>et al</italic>. (2020) Julichrome Monomers from Marine Gastropod Mollusk-Associated <italic>Streptomyces</italic> and Stereochemical Revision of Julichromes Q <sub>3</sub><sub>·</sub><sub>5</sub> and Q <sub>3</sub><sub>·</sub><sub>3</sub>. <italic>Chemistry</italic><italic>&amp;</italic><italic>Biodiversity</italic>, 17, e2000057. https://doi.org/10.1002/cbdv.202000057 <pub-id pub-id-type="doi">10.1002/cbdv.202000057</pub-id><pub-id pub-id-type="pmid">32091654</pub-id><ext-link ext-link-type="uri" xlink:href="https://doi.org/10.1002/cbdv.202000057">https://doi.org/10.1002/cbdv.202000057</ext-link></mixed-citation>
+          <element-citation publication-type="other">
+            <person-group person-group-type="author">
+              <string-name>Dong, Y.</string-name>
+              <string-name>Ding, W.</string-name>
+              <string-name>Sun, C.</string-name>
+              <string-name>Ji, X.</string-name>
+              <string-name>Ling, C.</string-name>
+            </person-group>
+            <year>2020</year>
+            <article-title>Julichrome Monomers from Marine Gastropod Mollusk-Associated Streptomyces and Stereochemical Revision of Julichromes Q3·5 and Q3·3</article-title>
+            <source>Chemistry &amp; Biodiversity</source>
+            <volume>17</volume>
+            <pub-id pub-id-type="doi">10.1002/cbdv.202000057</pub-id>
+            <pub-id pub-id-type="pmid">32091654</pub-id>
+          </element-citation>
+        </citation-alternatives>
+      </ref>
+      <ref id="B27">
+        <label>27.</label>
+        <citation-alternatives>
+          <mixed-citation publication-type="other">Khan, R., Shawl, A.S., Tantray, M. and Alam, M.S. (2008) New Coumarin Glycosides from <italic>Rhododendron</italic><italic>lepidotum</italic>. <italic>Fitoterapia</italic>, 79, 232-233. https://doi.org/10.1016/j.fitote.2007.11.009 <pub-id pub-id-type="doi">10.1016/j.fitote.2007.11.009</pub-id><pub-id pub-id-type="pmid">18191028</pub-id><ext-link ext-link-type="uri" xlink:href="https://doi.org/10.1016/j.fitote.2007.11.009">https://doi.org/10.1016/j.fitote.2007.11.009</ext-link></mixed-citation>
+          <element-citation publication-type="other">
+            <person-group person-group-type="author">
+              <string-name>Khan, R.</string-name>
+              <string-name>Shawl, A.S.</string-name>
+              <string-name>Tantray, M.</string-name>
+              <string-name>Alam, M.S.</string-name>
+            </person-group>
+            <year>2008</year>
+            <article-title>New Coumarin Glycosides from Rhododendron lepidotum</article-title>
+            <source>Fitoterapia</source>
+            <volume>79</volume>
+            <pub-id pub-id-type="doi">10.1016/j.fitote.2007.11.009</pub-id>
+            <pub-id pub-id-type="pmid">18191028</pub-id>
+          </element-citation>
+        </citation-alternatives>
+      </ref>
+      <ref id="B28">
+        <label>28.</label>
+        <citation-alternatives>
+          <mixed-citation publication-type="other">Hu, Z., Xue, Y., Bi, X., Zhang, J., Luo, Z., Li, X., <italic>et al</italic>. (2014) Five New Secondary Metabolites Produced by a Marine-Associated Fungus, <italic>Daldinia</italic><italic>eschscholzii</italic>. <italic>Marine</italic><italic>Drugs</italic>, 12, 5563-5575. https://doi.org/10.3390/md12115563 <pub-id pub-id-type="doi">10.3390/md12115563</pub-id><pub-id pub-id-type="pmid">25419997</pub-id><ext-link ext-link-type="uri" xlink:href="https://doi.org/10.3390/md12115563">https://doi.org/10.3390/md12115563</ext-link></mixed-citation>
+          <element-citation publication-type="other">
+            <person-group person-group-type="author">
+              <string-name>Hu, Z.</string-name>
+              <string-name>Xue, Y.</string-name>
+              <string-name>Bi, X.</string-name>
+              <string-name>Zhang, J.</string-name>
+              <string-name>Luo, Z.</string-name>
+              <string-name>Li, X.</string-name>
+              <string-name>Fungus, D</string-name>
+            </person-group>
+            <year>2014</year>
+            <article-title>Five New Secondary Metabolites Produced by a Marine-Associated Fungus, Daldinia eschscholzii</article-title>
+            <source>Marine Drugs</source>
+            <volume>12</volume>
+            <pub-id pub-id-type="doi">10.3390/md12115563</pub-id>
+            <pub-id pub-id-type="pmid">25419997</pub-id>
+          </element-citation>
+        </citation-alternatives>
+      </ref>
+      <ref id="B29">
+        <label>29.</label>
+        <citation-alternatives>
+          <mixed-citation publication-type="other">Lee, I., Seok, S., Kim, W. and Yun, B. (2006) Diaporthin and Orthosporin from the Fruiting Body of <italic>Daldinia</italic><italic>concentrica</italic>. <italic>Mycobiology</italic>, 34, 38-40. https://doi.org/10.4489/myco.2006.34.1.038 <pub-id pub-id-type="doi">10.4489/myco.2006.34.1.038</pub-id><pub-id pub-id-type="pmid">24039468</pub-id><ext-link ext-link-type="uri" xlink:href="https://doi.org/10.4489/myco.2006.34.1.038">https://doi.org/10.4489/myco.2006.34.1.038</ext-link></mixed-citation>
+          <element-citation publication-type="other">
+            <person-group person-group-type="author">
+              <string-name>Lee, I.</string-name>
+              <string-name>Seok, S.</string-name>
+              <string-name>Kim, W.</string-name>
+              <string-name>Yun, B.</string-name>
+            </person-group>
+            <year>2006</year>
+            <article-title>Diaporthin and Orthosporin from the Fruiting Body of Daldinia concentrica</article-title>
+            <source>Mycobiology</source>
+            <volume>34</volume>
+            <pub-id pub-id-type="doi">10.4489/myco.2006.34.1.038</pub-id>
+            <pub-id pub-id-type="pmid">24039468</pub-id>
+          </element-citation>
+        </citation-alternatives>
+      </ref>
+      <ref id="B30">
+        <label>30.</label>
+        <citation-alternatives>
+          <mixed-citation publication-type="other">Xu, D., Yin, R., Zhou, Z., Gu, G., Zhao, S., Xu, J., <italic>et al</italic>. (2021) Elucidation of Ustilaginoidin Biosynthesis Reveals a Previously Unrecognised Class of Ene-Reductases. <italic>Chemical Science</italic>, 12, 14883-14892. https://doi.org/10.1039/d1sc02666f <pub-id pub-id-type="doi">10.1039/d1sc02666f</pub-id><pub-id pub-id-type="pmid">34820104</pub-id><ext-link ext-link-type="uri" xlink:href="https://doi.org/10.1039/d1sc02666f">https://doi.org/10.1039/d1sc02666f</ext-link></mixed-citation>
+          <element-citation publication-type="other">
+            <person-group person-group-type="author">
+              <string-name>Xu, D.</string-name>
+              <string-name>Yin, R.</string-name>
+              <string-name>Zhou, Z.</string-name>
+              <string-name>Gu, G.</string-name>
+              <string-name>Zhao, S.</string-name>
+              <string-name>Xu, J.</string-name>
+            </person-group>
+            <year>2021</year>
+            <article-title>Elucidation of Ustilaginoidin Biosynthesis Reveals a Previously Unrecognised Class of Ene-Reductases</article-title>
+            <source>Chemical Science</source>
+            <volume>12</volume>
+            <pub-id pub-id-type="doi">10.1039/d1sc02666f</pub-id>
+            <pub-id pub-id-type="pmid">34820104</pub-id>
+          </element-citation>
+        </citation-alternatives>
+      </ref>
+    </ref-list>
+  </back>
+</article>

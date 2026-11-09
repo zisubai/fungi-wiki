@@ -1,0 +1,863 @@
+                                                                                        Advances in Microbiology, 2017, 7, 450-466
+                                                                                                 http://www.scirp.org/journal/aim
+                                                                                                           ISSN Online: 2165-3410
+                                                                                                             ISSN Print: 2165-3402
+
+
+
+
+Scab Disease Caused by Venturia inaequalis on
+Apple Trees in Kyrgyzstan and Biological
+Agents to Control This Disease
+
+Tinatin Doolotkeldieva, Saykal Bobusheva
+
+Plant Protection Department, Faculty of Agriculture, Kyrgyz-Turkish Manas University, Bishkek, Kyrgyzstan
+
+
+
+
+How to cite this paper: Doolotkeldieva, T.      Abstract
+and Bobusheva, S. (2017) Scab Disease
+Caused by Venturia inaequalis on Apple          Among the most economically important fruit crops in South and North
+Trees in Kyrgyzstan and Biological Agents       Kyrgyzstan affected by scab disease are apples (Malus domestica). Natural
+to Control This Disease. Advances in Mi-
+                                                isolates of Venturia inaequalis were isolated from diseased parts of apple trees,
+crobiology, 7, 450-466.
+https://doi.org/10.4236/aim.2017.76035          selected from different regions, through sedimentation of air microflora on
+                                                the crowns of fruit trees. Two biocontrol agents as Trichoderma viride and
+Received: May 1, 2017                           Streptomyces sр. were tested for apple scab control in vitro and field condi-
+Accepted: June 12, 2017
+Published: June 15, 2017
+                                                tions. Two applications of Trichoderma viride within 35 days completely
+                                                stopped the scab disease in seedling leaves. Within 40 days, the seedlings were
+Copyright © 2017 by authors and                 recovered; the new leaves have blossomed on branches. The Streptomyces sp.
+Scientific Research Publishing Inc.
+                                                antagonists were inferior in effectiveness compared to Trichoderma viride;
+This work is licensed under the Creative
+Commons Attribution International               nevertheless, they prevented progression of the disease in the leaves. Seedlings
+License (CC BY 4.0).                            grew new shoots and leaves around 50 days after the second treatment. Or-
+http://creativecommons.org/licenses/by/4.0/     chard experiment results provide great hope that a biological product based
+                Open Access                     on Trichoderma viride could work as an effective agent to suppress the de-
+                                                velopment of the pathogen in the early spring, when leaves start to show scab
+                                                disease symptoms.
+
+                                                Keywords
+                                                Apple Scab, Venturia inaequalis, Trichoderma viride, Streptomyces sр.,
+                                                Biological Control
+
+
+
+                                              1. Introduction
+                                              Among the economically most important fruit crops in South and North Kyr-
+                                              gyzstan affected by scab disease are apples (Malus domestica). In 2015, 16,189
+                                              hectares of gardens in Kyrgyzstan were surveyed, of which 4643 hectares were
+                                              infected by scab disease. During the most intensive development period, this
+
+DOI: 10.4236/aim.2017.76035        June 15, 2017
+                                                      T. Doolotkeldieva, S. Bobusheva
+
+
+disease affected 5% - 55% of trees and 1% - 56% of their fruits; 1267 hectares
+of garden were treated by chemical fungicides [1]. According to some data, up
+to 20 fungicide treatments are applied per season to control the disease [2]
+[3].
+   Venturia inaequalis (Cooke Wint) is the causal agent, affecting the leaves and
+fruit tissue of trees. The pathogen was placed into the genus Venturia by Winter
+in 1880. These historical accounts and the genus’ taxonomy have been reviewed
+by MacHardy [4]. V. inaequalis is a heterothallic fungus and contains seven
+haploid chromosomes [5]. It leads both a saprophytic (marsupial stage Venturia
+inaequalis (Cke)) and parasitic (imperfect stage Fusicladium dendriticum (Wallr)
+Fuck) lifestyle. The causal agent overwinters in infected fallen leaves. In the
+spring, it enters a marsupial stage in the form of small black tubercles-pseudo-
+thecium (typical fruiting bodies), within which ascospores mature [6] [7] two
+unequal-sized cells, with a thin, brittle outer wall and a thick, elastic inner wall
+which assists the persistence of the pathogen during winter [4].
+  In the presence of moisture, the pathogen ascospores germinated on the
+leaves, breaking the thin surface epithelium of young leaves. Upon contact with a
+cuticle, the germ tube is differentiated into an appressorium and produces adhe-
+sive mucilaginous substances, assumed to be used to facilitate attachment to the
+host surface [8]. The mucilaginous substances are composed of proteins and
+carbohydrates such as β-galactose and N-acetylglucosaminyl residues [9]. Once
+infected, a fungal mycelium develops between epithelium and leaf epidermis.
+Furthermore, there is a rupture of the epithelium under pressure from the de-
+veloped mycelium and numerous conidiophores on short conidiophores (im-
+perfect stage) that are formed. At this time, outward signs of the disease are usu-
+ally detected. Diseased leaves first appear translucent, like oil, before greying
+spots appear, with a characteristic greenish brown (dark olive), velvety trace of
+conidial sporulation of fungus [10]. This completes the first cycle of infection,
+which lasts an average of about two weeks.
+  Then, an intermittent cycle of secondary infections can begin, through newly
+developing conidiophores. As a rule, after secondary and third infections, scab
+disease reaches maximum intensity. Further development of the disease depends
+on atmospheric humidity. Summer drought suppresses the development of scab
+disease; conidiophores quickly lose their ability to germinate and infect the
+leaves. Full development of the parasitic phase scab pathogen ends with the ces-
+sation of growth of the apple trees, when the leaves are falling and the fungus
+again enters a saprophytic way of life. Weather conditions-temperature and hu-
+midity in particular-are important for the development of apple scab disease,
+especially in the first half of the growing season [5]. After the germination pe-
+riod, V. inaequalis infects the leaf by penetrating the cuticle and establishing a
+primary stroma between the cuticle and the epidermis of the leaf.
+  Once an infection is established, curative preparations are required to stop
+further development of the mycelium. In organic apple-growing, scab disease
+control is focused on the protective use of sulphur, lime sulphur and copper.
+
+
+                                                                                 451
+T. Doolotkeldieva, S. Bobusheva
+
+
+                                  Additional sprays of lime sulphur during the germination period of the scab
+                                  fungus are applied during severe infection periods. These specific applications
+                                  are difficult to schedule, as the time period for the application is often short and
+                                  in most cases these sprays have to be performed during rainfall and at night [11].
+                                  The control of scab infections on apple leaves and fruits is usually done by the
+                                  conventional use of synthetic fungicides. Different compounds based on car-
+                                  bonates have been tested for apple scab control during previous years, resulting
+                                  in variable efficacies [12] [13] [14]. This can be explained by the influence of
+                                  different formulations used, different weather conditions or by the timing of the
+                                  application, which has a considerable impact on the efficacy. Alternative ap-
+                                  proaches to chemical use are highly appreciated due to the increasing impor-
+                                  tance of integrated management strategies relying on biocontrol, possibly com-
+                                  bined with selective application of fungicides [15]. The above strategies must
+                                  meet two requirements: effectiveness and environmental safety. Regarding the
+                                  group of interesting biocontrol agents that can be involved in integrated man-
+                                  agement strategies; the antagonistic fungi are considered the most promising
+                                  agents, currently being developed as a novel approach for the control of many
+                                  plant diseases [16].
+                                    Pseudomonas syringae (isolate 508) prevented spore germination and effec-
+                                  tively suppressed scab disease to a level comparable to that provided by the fun-
+                                  gicide, captan. This isolate provided greater suppression of apple scab disease
+                                  than did other pathogenic isolates of P. syringae, isolated from various crops
+                                  [17].
+                                    Objectives of our study were 1) to study the biology and spread of V. in-
+                                  aequalis on apple trees, 2) to select possible antagonists to suppress sporulation
+                                  of the pathogen, 3) to test selected antagonists under field conditions.
+
+                                  2. Methods and Materials
+                                  2.1. Sampling for the Isolation of the Pathogen
+                                  The diseased organs (leaves, shoots, buds and fruits) of different varieties of ap-
+                                  ple (Malus domestica M.) were selected in the orchards and fruit farms of the
+                                  Chui and Issyk-Kul provinces (Table 1) to isolate a pure culture of scab disease
+
+                                  Table 1. Samples taken from diseased plants.
+
+                                          Time of sampling      Sampling place       Species of plants        Plant organs
+
+                                                                Botanical garden
+                                     The end of April and                            Different varieties   Young buds; leaves
+                                                              named after Gareev,
+                                     May, 2014 and 2015                                   of apples         with symptoms
+                                                               the city of Bishkek
+
+                                                                  Orchards of
+                                   The end of May, 2014 and                          Different varieties   Young buds; leaves
+                                                                   Issyk-Kul
+                                             2015                                         of apples         with symptoms
+                                                                   province
+
+                                                                  Orchards of         Young nursery
+                                                                                                           Affected shoots and
+                                   September-October, 2015    Issyk-Kul and Chy            stock
+                                                                                                                  leaves
+                                                                   provinces         of apple varieties
+
+
+
+452
+                                                     T. Doolotkeldieva, S. Bobusheva
+
+
+pathogen (Venturia inaequalis (Cooke) Wint).
+  A sample consisted of different plant parts selected from one tree. Each sam-
+ple contained at least five copies of plant parts with disease symptoms (the af-
+fected leaves, ovary, young shoots, the slices of damaged tissue branches and
+trunks), which were placed in a safe package with a label with the name of the
+culture, varieties, age, place, time of collection and an indication of the type of
+lesion.
+
+2.2. Extraction of Pathogen Cells by Shaking in a Buffer
+Samples were placed in a 150 ml container with a lid, before a 30 ml phosphate
+buffer or phosphate-buffered saline was added. The container was placed on a
+rotary shaker and then incubated at 200 rev/min from 1.0 to 1.5 hours. For sam-
+ples with symptoms, the appropriate amount of macerate was selected for quali-
+fying analysis. For asymptomatic samples, a suspension concentrated by cen-
+trifugation was used. The sample was also frozen at −18˚C. Macerate was care-
+fully poured directly into a 50 ml centrifuge tube, leaving the pulp in a container
+or pre-filtered through filter paper, then centrifuged for 10 minutes at 8000 g
+and for 15 minutes at an acceleration of 7000 g, at a temperature below 10˚C.
+The supernatant was discarded without damaging the sediment. The pellet was
+resuspended in 1 ml of phosphate buffer and transferred to a sterile microtube.
+
+2.3. Isolation of a Pure Venturia inaequalis Culture
+The following culture media were used for the primary isolation of scab patho-
+gens:
+  1) Potato agar (g/distilled water): potatoes—200 g; Agar—15 g; water—1 L;
+pH—6.2;
+  2) Apple agar: chopped apple fruit weight—200 g; Agar—15.0; water—1 L;
+pH—6.5;
+  3) Czapek’s medium; pH—6.2;
+  4) Wort agar: wort—50 ml; agar—20 g; water—1.0 L; pH—6.5.
+  A special technique was used to determine the morphological features of
+Venturia inaequalis proposed by [18] [19] for other fungi. This technique is
+simple, cheap and does not require much time. It analyses the following mor-
+phological features: the size of spores, the diameter of the hyphae and culture
+function; the growth of the colonies and the colour of the pathogen colonies
+were studied accurately.
+
+2.4. Sources of Antagonists
+Biocontrol antagonistic microorganisms (Streptomyces and Trichoderma) from
+our laboratory collection were used in this study.
+
+2.5. In Vitro Determination of Antibiotic Activity of Antagonistic
+     Microorganisms against Scab Disease Pathogens
+N.S. Egorov’s [20] perpendicular stroke method was used. The antagonist cul-
+
+
+                                                                                453
+T. Doolotkeldieva, S. Bobusheva
+
+
+                                  ture was plated on the diameter of Petri dishes and after four to five days, test
+                                  cultures (Venturia inaequalis) were plated.
+                                    Also, the agar blocks method was used. Biocontrol antagonistic microorgan-
+                                  isms (Streptomyces and Trichoderma) were plated onto the surface of the agar
+                                  medium, formed during the growth of a continuous lawn in a Petri dish. Cul-
+                                  tures are incubated at a suitable temperature for four to five days. Then, a sterile
+                                  cork drill (6 - 8 mm diameter) was cut from the layer agar blocks and transferred
+                                  to the surface of the agar medium, inoculated only that the test organism (Ven-
+                                  turia inaequalis). Agar blocks were placed in increasing (lawn) up at an equal
+                                  distance from each other and from the edge of the cup, connected tightly to the
+                                  agar plate.
+
+                                  2.6. Screening the Antibiotic Activity of Antagonistic
+                                       Microorganisms against Scab Pathogens on Apple Seedlings
+                                  The potential of candidate antagonists to suppress the conidia production of
+                                  Venturia inaequalis on infected leaves was tested on the local “Aychurok” variety
+                                  of apple seedlings, highly susceptible to scab disease. Seedlings were sprayed
+                                  with conidial suspensions of Venturia inaequalis (1 × 105 ml−1) until runoff and
+                                  placed in a moist chamber consisting of a plastic tray enclosed by a transparent
+                                  plastic top. After two days of incubation at 15˚C with diffuse light, the tops were
+                                  removed from the trays and seedlings were further incubated for five days at
+                                  85% RH, 15˚C and with 16 hrs light per day. Thereafter, V. inaequalis-inocu-
+                                  lated seedlings were sprayed with antagonist suspensions (containing 1 × 106
+                                  spores or cells ml−1) or water (containing 0.01% Tween 80) as control. Two seed-
+                                  lings were used for each replicate of each treatment. Touching of leaves of
+                                  neighbouring plants or the polyethylene was avoided. Seedlings were grown for
+                                  nine to 12 days at 15˚C, with 16 hrs light per day at 138 µE·s−1·m−2. From both
+                                  seedlings of each replicate, the youngest five true leaves were carefully removed
+                                  and put into Duran bottles (100 ml) containing 35 ml of tap water with 0.01%
+                                  Tween 80. Bottles were shaken with a flask shaker and the concentration of co-
+                                  nidia of V. inaequalis was determined for each suspension with the aid of a
+                                  haemocytometer [21].
+
+                                  2.7. Orchard Experiments
+                                  Two rows of three-year-old apple trees of the Aychurok variety were used to test
+                                  the antagonists in the Plant Research field at the Agriculture Faculty, KTU Ma-
+                                  nas, and Bishkek. For each experiment, two to four trees in two replicates were
+                                  used. Within each replicate, two treatments were carried out.
+
+                                  2.8. Statistical Analysis
+                                  Data were analysed following the GLIM program of the Royal Society of London
+                                  [22]. Significant differences between the two mean values, due to different
+                                  treatments or varieties and their interaction at a crop growth stage were com-
+                                  puted by comparing their significant levels at P < 0.05.
+
+
+454
+                                                          T. Doolotkeldieva, S. Bobusheva
+
+
+3. Results and Discussion
+The scab pathogen infection cycle begins in spring, when appropriate tempera-
+ture and humidity promote the release of ascospores. These spores are released
+into the air, on the ground and onto the surface of the sensitive tree, where they
+germinate and form a germ tube that can directly penetrate the waxy cuticle of
+the plant. Natural isolates of Venturia inaequalis were isolated by sedimentation
+of air microflora on the crown of fruit trees in April.
+  The cultural and physiological characteristics of the selected natural isolates
+were studied on the Czapek’s agar, the apple agar and wort agar mediums and
+incubated at a temperature of 18˚C - 28˚C. A rapid growth of pathogen colonies
+on the first day was observed in apple agar. Young colonies were fluffy, light
+brown in colour, growing on the radial radiant. With maturation, the colony
+colour changed to milky brown and the texture also changed; it became more
+homogeneous and dense. The microscopy has shown that the colonies growing
+on apple fruits are thin, with a pale yellow septate mycelium and oval/round co-
+nidia, transparent and pale yellow in colour. The conidiophores had interwoven
+to form clusters. This is the pathogen’s asexual reproduction stage, i.e., conidia
+generation continues throughout the summer, until the fall of the tree leaves and
+fruits at the beginning of winter. This cycle is called a secondary infection
+(Figure 1(a)).
+  On the second day after planting on the Czapek’s medium, isolates of Ven-
+turia inaequalis began to grow at high speed. Young colonies were dense, with a
+cotton-like texture and white in colour, while mature colonies became a darker
+colour and smoother. Microscopy of the colonies growing on the Czapek’s
+
+
+
+
+Figure 1. Cultural characteristics of Venturia inaequalis originally obtained from apple
+fruit: (a), on apple agar after 24 hours of incubation; (b), on Czapek’s medium agar after
+48 hours of incubation; (c) on wort medium after 72 hours of incubation.
+
+
+                                                                                      455
+T. Doolotkeldieva, S. Bobusheva
+
+
+                                  medium for three days identified longitudinally extending colourless conidio-
+                                  phores; conidia were dark in colour and oblong-circular in shape (Figure 1(b)).
+                                    Venturia inaequalis isolates formed soft, fluffy and thick white colonies on the
+                                  wort medium. However, compared with the growth on the Czapek’s and apple
+                                  fruit mediums, the wort medium pathogen showed weak growth, although the
+                                  growth did not stop. Under the microscope, multicellular, thin and colourless
+                                  mycelium was observed (Figure 1(c)).
+
+                                  3.1. Biochemical Characteristics of Venturia inaequalis Isolates
+                                  To study the phenotypic characteristics of Venturia inaequalis isolates disaccha-
+                                  rides as carbon sources, glucose, cellulose, mannitol and sorbitol were used.
+                                  Natural isolates of Venturia inaequalis were able to utilize the glucose and cellu-
+                                  lose, changing the colour of the liquid medium (with indicator) to red and the
+                                  mannitol and sorbitol to yellow.
+
+                                  3.2. Evaluation of the Antagonistic Activity of Actinomycetes
+                                       Streptomyces and Trichoderma virida against
+                                       Venturia inaequalis in Vitro
+                                  For the development of environmentally friendly local control measures against
+                                  scab pathogen of fruit trees, the biotests were conducted using soil actinomy-
+                                  cetes and Trichoderma virida against Venturia inaequalis. The following actin-
+                                  omycetes strains were used as antagonists: Streptomyces sр. С1-4; Streptomyces
+                                  sр. Pr-3; Streptomyces sр. KK-4; Streptomyces sр. K-4; Streptomyces sр. K-7;
+                                  Streptomyces sр. SK-3.3, Streptomyces sр. PАТ-3. Antagonist activity is meas-
+                                  ured by size of the lysis zones of the test object in mm (Figure 2).
+                                     As the results have shown, the antagonistic activity of Streptomyces strains
+                                  against Venturia inaequalis was different. The C1-4 strain showed a strong anti-
+                                  fungal effect against the phytopathogens; a lysis zone was 10.0 mm after 96
+                                  hours.
+
+
+
+
+                                  Figure 2. (a) Inhibition of growth of Venturia inaequalis colonies under the antagonistic
+                                  activity of Streptomyces sр. C1-4; (b) Hyper-parasitism activity of Streptomyces sр. PАТ-
+                                  3 on Venturia inaequalis. Yellow arrows indicate the colonies of Streptomyces sр., while
+                                  red arrows indicate Venturia inaequalis colonies.
+
+
+456
+                                                                T. Doolotkeldieva, S. Bobusheva
+
+
+  The Streptomyces strains, such as PAT-3 and Pr-3, inhibited the growth of the
+pathogen culture, using its colonies as a source of nutrients. Other strains, such
+as Streptomyces KK-4, K-4 and SK-3.3 were not active against Venturia in-
+aequalis (Table 2).
+  Two strains (Streptomyces sp. C1-4 and Streptomyces sp. PAT-3) with strong
+antagonistic and hyper-parasitic effects were selected for the experiment in a
+liquid medium. A liquid culture of these antagonists was cultivated with Ven-
+turia inaequalis for 48 hours.
+  The microscopy study of a liquid culture showed a clear picture of the de-
+struction of plant pathogenic conidia and conidiophores, as well as, attached to
+them, the branched mycelium and spores of antagonists-Streptomyces. The hy-
+per-parasitism mechanism is accurately tracked through these micro-pictures
+(Figure 3).
+
+3.3. Screening of Antagonistic Microorganisms on Seedlings
+Five days after artificial infection of highly susceptible apple seedlings of the lo-
+cal “Aychurok” variety, the first symptoms of the disease emerged on the youngest
+leaves: oil spots on the leaves’ surfaces. After seven days, necrotic or chlorotic le-
+sions were noted on the edges of the leaves (Figure 4).
+
+Table 2. Antagonistic activity of Streptomyces and Trichoderma strains against Venturia
+inaequalis.
+     The                                       Activity, lysis zone, mm
+ antagonistic
+   strains                24 h              48 h                72 h              96 h
+
+ Streptomyces sр.
+                        0.3 ± 0.01        0.5 ± 0.02         0.8 ± 0.02        10.0 ± 0.02
+       C1-4
+
+ Streptomyces sр.
+                       0.1 ± 0.01         0.1 ± 0.01         0.3 ± 0.01     Hyper-parasitism
+       Pr-3
+
+                    The force between The force between The force between
+ Streptomyces sр.                                                         The force between two
+                     two cultures is   two cultures is   two cultures is
+       KK-4                                                                 cultures is equal
+                          equal             equal             equal
+
+  Streptomyces
+                    Shows no activity Shows no activity Shows no activity   Shows no activity
+     sр. K-4
+
+                                                        The force between
+ Streptomyces sр.                                                         The force between two
+                        0.1 ± 0.01        0.3 ± 0.01     two cultures is
+       K-7                                                                  cultures is equal
+                                                              equal
+
+                    The force between
+ Streptomyces sр.
+                     two cultures is Shows no activity Shows no activity    Shows no activity
+      SK-3.3
+                          equal
+
+ Streptomyces sр.
+                     Strong activity       0.2 mm             0.4 mm        Hyper-parasitism
+      PAT-3
+
+  Trichoderma
+                     Strong activity   Hyper-parasitism Hyper-parasitism    Hyper-parasitism
+      virida
+
+
+
+                                                                                             457
+T. Doolotkeldieva, S. Bobusheva
+
+
+
+
+                                  Figure 3. The destruction of the cell wall structure of hyphal bodies and mycelia of the
+                                  pathogen Venturia inaequalis, when co-cultured with the culture of Streptomyces sр.
+                                  C1-4 and Streptomyces sp. PAT-3.
+
+
+
+
+                                                Figure 4. The apple seedlings with disease symptoms on the
+                                                leaves after spraying with Venturia inaequalis (1 × 105 ml−1) on
+                                                day seven.
+
+
+                                    Five leaves from each tree were stripped and placed in 100 ml of sterile water.
+                                  After shaking for one hour, 1 ml of suspension was planted on the nutrient me-
+                                  dia. Direct microscopy (1000×) of the diseased leaves and the colonies growing
+                                  on the medium has found mycelium, conidia and conidiophores of the pathogen
+                                  (Figure 5).
+                                    After the appearance of visible signs of the disease, seven days after infection,
+                                  the seedlings’ leaves were abundantly treated with antagonist cultures. Ten days
+                                  after the first treatment with antagonist cultures, five leaves of the apple seedling
+                                  were removed for microscopy and planting on the relevant mediums. Pathogen
+                                  colonies on a single leaf were counted and the average number of colonies was
+                                  calculated (Figure 6).
+                                    As Figure 6 shows, conidia production of V. inaequalis on apple leaves has
+                                  been reduced by up to 50% five days after treatment with Streptomyces sp. C1-4.
+                                  After 10 days, it had been reduced by up to 60% in comparison with the control
+                                  trees. After 15 days, a second treatment was carried out. On the 25th and 35th
+                                  days after the second treatment, the number of conidia of the pathogen had been
+                                  reduced by up to 35%.
+
+
+458
+                                                        T. Doolotkeldieva, S. Bobusheva
+
+
+
+
+Figure 5. Direct microscopy (1000×) of leaves: (a) Healthy leaf tissue and (b) Diseased
+leaf tissue with penetrating mycelium of the pathogen.
+
+     250
+
+
+     200
+
+
+     150
+
+
+     100 100
+
+
+       50             50
+                               40        40        35        35
+
+        0    1         2         3         4        5         6         0
+
+
+
+Figure 6. Conidia production of V. inaequalis on apple leaves treated twice with Strep-
+tomyces sp. C1-4 (1 × 106 spores or cells ml−1).
+
+
+  On the leaves of seedlings which had been sprayed with Trichoderma virida
+suspension (1 × 106 conidia ml−1), conidia production of the pathogen decreased
+sharply, up to 30% after five days, reducing by up to 80% after 10 days in com-
+parison with control seedlings. After 15 days. a second treatment was carried
+out. 25 and 35 days after the second treatment the number of pathogen conidia
+had reduced by up to 90% and 95% respectively (Figure 7).
+  There has been a pattern of preventing the progression of the disease caused
+by V. inaequalis. Before the use of antagonists, the diseased seedlings had an av-
+erage of three to four infected leaves, with either a single necrotic lesion or sev-
+eral lesions scattered over the leaf’s surface. After the first and second treatments
+with Trichoderma virida, the number of infected leaves had not increased and
+progression of the disease had completely stopped.
+  When Streptomyces sp. C1-4 was used in some leaves, there was still some
+
+
+                                                                                   459
+T. Doolotkeldieva, S. Bobusheva
+
+
+                                          250
+
+                                          200           0
+                                                        100
+
+                                          150
+
+                                          100           100
+
+                                           50                      0
+                                                                   30
+                                                                   30        0
+                                                                             20        0
+                                                                                       15
+                                                                             20        15         0
+                                                                                                  10
+                                                                                                  10        0
+                                                                                                            5
+                                            0                                                               5        0
+                                                    1          2         3         4          5         6
+
+
+
+
+                                  Figure 7. Conidia production of V. inaequalis on apple leaves treated twice with Tricho-
+                                  derma virida (1 × 106 spores or cells ml−1).
+
+
+                                  disease progression. So, while tested Streptomyces sр. C1-4 strains have statisti-
+                                  cally significantly reduced conidia of V. inaequalis, their efficiency was lower
+                                  than that of Trichoderma virida. Streptomyces sр. С1 strain has caused a sig-
+                                  nificant reduction of V. inaequalis on leaves, which could be repeated in subse-
+                                  quent independent experiments.
+                                    To determine the shelf life of antagonist spores on the leaf surfaces of seed-
+                                  lings after treatment, the treated leaves of seedlings were removed and relocated
+                                  to the surface of culture media with outer and inner surfaces. The leaves were
+                                  treated with Streptomyces sp. C1-4 and planted on an ammonium starch me-
+                                  dium (for actinomycetes), while the leaves treated with Trichoderma virida were
+                                  planted on a Czapek’s medium.
+                                    The intensity and density of antagonist colonies growing around the leaves in
+                                  the mediums showed their persistence on leaf surfaces after treatment. The
+                                  longer they remained on the surface of diseased leaves, the greater their prob-
+                                  ability of being able to suppress the development of the pathogen.
+                                    Results have showed that the conidia of Trichoderma virida were obtained
+                                  between 10 and 50 days after the second treatment, encouraging intensive
+                                  growth around the leaves planted on the Czapek’s medium (Figure 8). In some
+                                  dishes, the growth of one to two colonies of the Venturia inaequalis pathogen
+                                  within the colonies of Trichoderma virida was observed; after a short time, the
+                                  pathogen colonies were fully covered by colonies of the antagonist (Figure 9).
+                                  This suggests that the Trichoderma virida has a double effect: as an antagonist
+                                  and as a hyper-parasite. It could therefore suppress the development of pathogen
+                                  mycelium on diseased leaves and use them as a nutrient source, producing
+                                  chitinase and other enzymes that degrade the cell wall of the pathogen mycelium
+                                  [23].
+                                    Due to this effect, two applications of Trichoderma virida within 35 days
+                                  completely stopped the disease in seedling leaves. After 40 days, the seedlings
+                                  had recovered, with new leaves and some damaged leaves which remained on
+                                  the crown continuing to function normally (Figure 10(a)). The Streptomyces sp.
+                                  antagonists were shown to be inferior in effectiveness compared to Trichoderma
+
+
+460
+                                                                 T. Doolotkeldieva, S. Bobusheva
+
+
+                               90
+                               80                           40
+
+
+
+
+ The days after treatment by
+                               70
+                               60                      30
+                               50
+
+
+
+
+     Trichoderma virida
+                               40                 20        40
+                                             18
+                               30                      30
+                               20       10   18   20
+                                    7
+                               10       10
+                                    7
+                                0                                     0       0       0
+
+
+Figure 8. The shelf life of the Trichoderma viride antagonist’s conidia on leaf surfaces of
+seedlings, 40 - 50 days after second treatment.
+
+
+
+
+Figure 9. The leaf pieces taken from seedlings are shown by red arrows, around which the
+overgrown by colonies Trichoderma virida on the medium (the left) and by colonies
+Streptomyces sp. C1-4 on the medium (the right).
+
+
+virida; nevertheless, it prevented the progression of the disease on the leaves.
+Seedlings continued to grow new shoots and leaves 50 days after the second
+treatment (Figure 10(b)).
+      In the case of applying a biological product based on Streptomyces sp. C1-4;
+after the second treatment, Streptomyces sp. C1-4 spores remained on the leaf
+surfaces of seedlings for between 10 and 25 days. During this period, the spores
+of the antagonist agent grew slowly, but this encouraged dense actinomycetes
+growth around the leaves planted on the medium (Figure 11). Streptomyces sp.
+also produces the enzyme chitinase and a number of antibiotic substances, de-
+stroying the structure of the phytopathogens mycelium [24] [25] [26] [27].
+
+3.4. Orchard Experiments
+Two rows of three-year-old Aychurok apple trees were used to test the antago-
+
+
+                                                                                            461
+T. Doolotkeldieva, S. Bobusheva
+
+
+
+
+                                                                            (a)                                        (b)
+
+                                  Figure 10. (a) The halted disease and recovered seedling leaves 40 days after the second
+                                  treatment with Trichoderma virida (1 × 106 spores or cells ml−1); (b) The halted disease
+                                  and recovered seedling leaves 50 days after second treatment with Streptomyces sp. C1-4.
+
+                                                                 60
+
+                                                                 50                                          25
+                                                                                                              0
+
+
+
+                                   The days after treatment by
+                                                                 40                                20
+
+                                                                 30                       15
+                                                                                           0
+
+
+
+                                       Streptomyces C1-4
+                                                                                                             25
+                                                                 20               10               20
+                                                                                          15
+                                                                 10    0
+                                                                       5          10
+                                                                       5
+                                                                  0                                                    0     0
+                                                                      Persistant of antaganist on the treated leaves
+
+                                  Figure 11. The shelf life of Streptomyces sp. C1-4 spores 25 days after the second treat-
+                                  ment.
+
+
+                                  nists in the field. For each experiment, three trees were used (replicates). In the
+                                  experimental and control plots, the trees were sprayed with a conidia suspension
+                                  of the pathogen V. inaequalis (1 × 107 conidia / ml) after the complete opening
+                                  of the leaves and before flowering. After seven days, disease symptoms started to
+                                  appear on the leaves of the apple trees (Figure 12).
+                                        Immediately after the appearance of these symptoms, the diseased leaves of
+                                  trees in experimental plots were sprayed with a conidia suspension of Tricho-
+                                  derma virida (1 × 107 conidia/ml) and a spore suspension of Streptomyces sp.
+                                  C1-4 (1 × 108 spor/ml) until runoff at the bottom and upper side of the leaves.
+                                  Treatment was carried out on a bright day after 17 hours; the air temperature
+
+
+462
+                                                         T. Doolotkeldieva, S. Bobusheva
+
+
+was 18˚C - 20˚C. The disease development was monitored until 40 days after ar-
+tificial infection was conducted. The damaged leaves and appearance of new
+leaves with disease symptoms were monitored. The development of the disease
+on leaves stopped 35 - 37 days after first treatment with the Trichoderma virida
+antagonist suspension, so that the damaged sections on the leaves did not change
+size further and the number of new leaves with diseased symptoms did not in-
+crease (Figure 13).
+
+4. Discussion
+Young leaves were quickly exposed to the pathogen, which penetrated their thin
+cell walls. The matured apple leaves demonstrated ontogenic resistance, because
+the pathogen growth was suppressed immediately after cuticle penetration and
+appearance of the disease’s symptoms was delayed [4]. The strengthened cell
+wall and cuticular membrane, along with the sub-cuticular pH of such leaves, are
+speculated to play a role in governing such resistance.
+
+
+
+
+Figure 12. The appearance of necrotic lesions on the leaves of apple trees in the experi-
+mental plots after infection with the pathogen culture after seven days.
+
+
+
+
+Figure 13. The damaged sections of the leaves did not change sizes and the number of
+new leaves with disease symptoms did not increase 35 - 37 days after first treatment with
+Trichoderma virida.
+
+
+                                                                                     463
+T. Doolotkeldieva, S. Bobusheva
+
+
+                                    Biological agents seem to contribute to the strengthening of protective re-
+                                  sponses and triggered a cascade of antipathogenic mechanisms on the part of the
+                                  plant body. During the spring, observation of trees treated with Trichoderma
+                                  viride revealed a sharp decrease in scab disease symptoms. According to Hinze
+                                  and Kunz [11], the efficiency of the antagonistic fungi strongly depended on the
+                                  timing of the application during the infection process. When these experimental
+                                  tests were carried out, the climatic conditions were favourable for the develop-
+                                  ment of both the pathogen and the antagonist. In mid-April, when the pathogen
+                                  was used for artificial infection, humidity was 70% - 80% and the air tempera-
+                                  ture reached 15 - 18 degrees; climatic factors were suitable for pathogen devel-
+                                  opment on the leaves of apple trees.
+                                    After seven days, scab symptoms appeared on the leaves of trees in laboratory
+                                  pots. After 10 days of infection, when the disease’s symptoms had sufficiently
+                                  developed, apple trees were sprayed with the culture of the antagonists. The cli-
+                                  matic conditions were suitable for Trichoderma viride as fungus-antagonist
+                                  (humidity, 70% - 80%, temperature, 18˚C - 20˚C). When using Trichoderma
+                                  viride, the disease’s progression stopped for 20 days after the first treatment.
+                                  Necrotic lesions on leaves decreased; some of them started to show visible re-
+                                  covery and resumption of normal function. Trichoderma conidia remained on
+                                  the surface of the leaves after a single application for 20 - 25 days. If the weather
+                                  in spring had been dry, different results would have been obtained. Nevertheless,
+                                  these results provide great hope that a biological product based on Trichoderma
+                                  viride could work as an effective agent to suppress the development of the
+                                  pathogen in the early spring, when leaves start to show scab disease symptoms.
+                                    There was no sufficiently favourable condition for the development of the
+                                  second antagonist agent, Streptomyces, as it prefers dry weather rather than wet.
+                                    Efficiency of Streptomyces sp. C1-4 was not high in field conditions, although
+                                  the disease progressed more slowly than in the controls. Self-sustained survival
+                                  of spores on the surface of the leaves was short; after 12 days, the spores were not
+                                  detected. They were been superseded by other microorganisms and by patho-
+                                  genic fungi in the epiphytic microflora of leaves. However, in dry years, the re-
+                                  peated use of this agent could be used to provide a biocontrol against scab di-
+                                  sease.
+                                    The general conclusion of this study is that Trichoderma viride, used multiple
+                                  times, could replace copper and other treatments and could be developed as an
+                                  alternative strategy of treatment in organic orchards.
+
+                                  References
+                                  [1]   An Overview of the Emergence and Spread of Major Pests and Diseases of Crops in
+                                        the Kyrgyz Republic in 2015 and the Forecast of Their Appearance in 2016. Bishkek.
+                                  [2]   Jamar, L., Lefrancq, B. and Lateur, M. (2007) Control of Apple Scab (Venturia in-
+                                        aequalis) with Bicarbonate Salts under Controlled Environment. Plant Disease and
+                                        Protection, 114, 221-227. https://doi.org/10.1007/BF03356221
+                                  [3]   Kollar, A. (1997) Aktuelle Forschung an dem bedeutendsten Erreger im Apfelan-
+                                        bau, dem Apfelschorfpilz Venturia inaequalis. Nachrichtenbl Deut Pflanzenschutzd,
+
+
+464
+                                                            T. Doolotkeldieva, S. Bobusheva
+
+
+      49, 131-136.
+[4]   MacHardy, W.E. (1996) Apple Scab, Biology, Epidemiology, and Management. St.
+      Paul, Minn, USA, APS.
+[5]   Day, P.R., Boone, D.M. and Keitt, G.W. (1956) Venturia inaequalis (Cke.) Wint. XI.
+      The Chromosome Number. American Journal of Botany, 43, 835-838.
+      https://doi.org/10.2307/2438999
+[6]   Giraud, T., Gladieux, P. and Gavrilets, S. (2010) Linking the Emergence of Fungal
+      Plant Diseases with Ecological Speciation. Trends in Ecology and Evolution, 25, 87-
+      395. https://doi.org/10.1016/j.tree.2010.03.006
+[7]   Gladieux, P., Guérin, F., Giraud, T., Caffier, V., Parisi, L., Didelot, F. and Lemaire,
+      C. (2011) Emergence of Novel Fungal Pathogens by Ecological Speciation: Impor-
+      tance of the Reduced Viability of Immigrants. Molecular Ecology, 20, 4521-4532.
+      https://doi.org/10.1111/j.1365-294X.2011.05288.x
+[8]   Smereka, K.J., MacHardy, W.E. and Kausch, A.P. (1987) Cellular Differentiation in
+      Venturia inaequalis Ascospores during Germination and Penetration of Apple
+      Leaves. Canadian Journal of Botany, 65, 2549-2561. https://doi.org/10.1139/b87-346
+[9]   Schumacher, C.F.A., Steiner, U., Dehne, H.W. and Oerke, E.C. (2008) Localized
+      Adhesion of Nongerminated Venturia inaequalis Conidia to Leaves and Artificial
+      Surfaces. Phytopathology, 98, 760-768. https://doi.org/10.1094/PHYTO-98-7-0760
+[10] Vaillancourt, L.J. and Hartman, J.R. (2000) Apple Scab. The Plant Health Instruc-
+     tor. https://doi.org/10.1094/PHI-I-2000-1005-01
+[11] Hinze, M. and Kunz, S. (2010) Screening of Biocontrol Agents for Their Efficacy
+     against Apple Scab. ResearchGate Online.
+     http://www.researchgate.net/publication/266041890
+[12] Kelderer, M., Casera, C. and Lardschneider, E. (2000) Zwei Jahre Erfahrungen mit
+     der gezielten Schorfbekämpfung durch Oberkronenberegnung. In: Boos, M. and
+     Betz, E., Eds., 9. Internationaler Erfahrungsaustausch über Forschungsergebnisse
+     zum Ökologischen Obstbau, Weinsberg, FÖKO e.V., 5-11.
+[13] Pfeiffer, B. (2008) Results from Scab Trials with Armicarb in the Years 2006 and
+     2007. 13th International Conference on Cultivation Technique and Phytopa-
+     thological Problems in Organic Fruit-Growing, FÖKO e.V., ed. Weinsberg, FÖKO
+     e.V., 41-46.
+[14] Tamm, L., Amsler, T., Schärer, H. and Refardt, M. (2006) Efficacy of Armicarb
+     (Potassium Bicarbonate) against Scab and Sooty Blotch on Apples. 12th Interna-
+      tional Conference on Cultivation Technique and Phytopathological Problems in
+      Organic Fruit-Growing, Weinsberg, FÖKO e.
+[15] Trapman, M. (2008) Practical Experience with the Use of Baking Powder (Potas-
+     sium Bicarbonate) for the Control of Apple Scab (Venturia Inaequalis). 13th Inter-
+      national Conference on Cultivation Technique and Phytopathological Problems in
+      Organic Fruit-Growing, FÖKO e.V., ed. Weinsberg, FÖKO e.V. 68-75.
+[16] Tripathi, P. and Dubey, N.K. (2004) Exploitation of Natural Products as an Alterna-
+     tive Strategy to Control Postharvest Fungal Rotting of Fruit and Vegetables. Post-
+     harvest Biology and Technology, 32, 235-245.
+     https://doi.org/10.1016/j.postharvbio.2003.11.005
+[17] Butt, T.M., Jackson, C.W. and Magan, N. (2001) Fungi as Biocontrol Agents: Pro-
+     gress, Problems and Potential. CABI Publishing, UK, 384.
+     https://doi.org/10.1079/9780851993560.0000
+[18] Burr, T.J., Matteson, M.C., Smith, C.A., Corral-Garcia, M.R. and Huang, T.C.
+     (1996) Effectiveness of Bacteria and Yeasts from Apple Orchards as Biological Con-
+
+
+                                                                                         465
+T. Doolotkeldieva, S. Bobusheva
+
+
+                                       trol Agents of Apple Scab. Biological Control, 6, 151-157.
+                                       https://doi.org/10.1006/bcon.1996.0019
+                                  [19] van Leeuwen, G. and van Kesteren, H.A. (1998) Delineation of the Three Brown Rot
+                                       Fungi of Fruit Crops (Monilinia spp.) on the Basis of Quantitative Characteristics.
+                                       Canadian Journal of Botany, 76, 2042-2050.
+                                  [20] Mordue, J.E.M. (1979) Sclerotinia fructigena. CMI Descriptions of Pathogenic
+                                       Fungi and Bacteria, 617, 1-2.
+                                  [21] Egorov, N.S. (1985) Antibiotics, a Scientific Approach. Mir Publishers, Moscow.
+                                  [22] Kohl, J., Molhoek, W., Groenenboorn-de Haas, L., Goosen-van de Geijn, H. and
+                                       Eiben, U. (2012) New Approaches in Biological Control of Apple Scab.
+                                       http://orgprints.org/
+                                  [23] Crawley, M.J. (1995) Methods in Ecology: GLIM for Ecologists. Oxford Blackwell
+                                       Scientific Publications, London.
+                                  [24] Bolar, J.P., Norelli, J.L., Wong, K.W., Hayes, C.K., Harman, G.E. and Aldwinckle,
+                                       H.S. (2000) Expression of Endochitinase from Trichoderma harzianum in Trans-
+                                       genic Apple Increase Resistance to Apple Scab and Reduced Vigor. Phytopatholy,
+                                       90, 72-77. https://doi.org/10.1094/PHYTO.2000.90.1.72
+                                  [25] Narayana Kolla, J.P. and Vijayalakshmi, M. (2009) Chitinase Production by Strep-
+                                       tomyces sp. ANU 6277. Brazilian Journal of Microbiology, 40.
+                                  [26] Gupta, R., Saxena, R.K., Chaturvedi, P. and Viridi, J.S. (1995) Chitinase Production
+                                       by Streptomyces viridificans: Its Potential in Fungal Cell Wall Lysis. Journal of Ap-
+                                       plied Bacteriology, 78, 378-383.
+                                  [27] Dahiya, N., Tewari, R. and Hoondal, G.S. (2006) Biotechnological Aspects of Chiti-
+                                       nolytic Enzymes: A Review. Applied Microbiology and Biotechnology, 71, 773-782.
+                                       https://doi.org/10.1007/s00253-005-0183-7
+
+
+
+
+                                  Submit or recommend next manuscript to SCIRP and we will provide best
+                                  service for you:
+                                  Accepting pre-submission inquiries through Email, Facebook, LinkedIn, Twitter, etc.
+                                  A wide selection of journals (inclusive of 9 subjects, more than 200 journals)
+                                  Providing 24-hour high-quality service
+                                  User-friendly online submission system
+                                  Fair and swift peer-review system
+                                  Efficient typesetting and proofreading procedure
+                                  Display of the result of downloads and visits, as well as the number of cited articles
+                                  Maximum dissemination of your research work
+                                  Submit your manuscript at: http://papersubmission.scirp.org/
+                                  Or contact aim@scirp.org
+
+
+466
+

@@ -1,0 +1,62 @@
+{
+  "source": {
+    "title": "Diagnosis and Control of Harpophora maydis, the Cause of Late Wilt in Maize",
+    "doi": "10.4236/aim.2014.42014",
+    "source_url": "https://www.scirp.org/pdf/aim_2014012111204508.pdf",
+    "article_url": "https://www.scirp.org/journal/paperinformation?paperid=42212",
+    "source_type": "publisher_pdf",
+    "journal": "Advances in Microbiology",
+    "publication_year": 2014,
+    "page_range": "94-105",
+    "publisher_license": "CC BY 4.0",
+    "page_anchors_available": true,
+    "visual_assets_provided": true
+  },
+  "blocks": [
+    {"id": "S001", "type": "prose", "pages": [94]},
+    {"id": "S002", "type": "prose", "pages": [94, 95]},
+    {"id": "S003", "type": "prose", "pages": [95]},
+    {"id": "S004", "type": "prose", "pages": [96]},
+    {"id": "S005", "type": "prose", "pages": [96]},
+    {"id": "S006", "type": "prose", "pages": [96]},
+    {"id": "S007", "type": "prose", "pages": [96, 97]},
+    {"id": "S008", "type": "prose", "pages": [97, 98, 99]},
+    {"id": "S009", "type": "prose", "pages": [99]},
+    {"id": "F001", "type": "figure", "pages": [99]},
+    {"id": "S010", "type": "prose", "pages": [100, 101]},
+    {"id": "F002", "type": "figure", "pages": [100]},
+    {"id": "F003", "type": "figure", "pages": [100]},
+    {"id": "S011", "type": "prose", "pages": [100]},
+    {"id": "F004", "type": "figure", "pages": [101]},
+    {"id": "S012", "type": "prose", "pages": [101, 102]},
+    {"id": "F005", "type": "figure", "pages": [102]},
+    {"id": "F006", "type": "figure", "pages": [102]},
+    {"id": "S013", "type": "prose", "pages": [102, 103]},
+    {"id": "S014", "type": "prose", "pages": [103, 104]},
+    {"id": "S015", "type": "prose", "pages": [105]}
+  ],
+  "page_index": [
+    {"page": 94, "blocks": ["S001", "S002"]},
+    {"page": 95, "blocks": ["S002", "S003"]},
+    {"page": 96, "blocks": ["S004", "S005", "S006", "S007"]},
+    {"page": 97, "blocks": ["S007", "S008"]},
+    {"page": 98, "blocks": ["S008"]},
+    {"page": 99, "blocks": ["S009", "F001"]},
+    {"page": 100, "blocks": ["S010", "F002", "F003", "S011"]},
+    {"page": 101, "blocks": ["S010", "F004", "S012"]},
+    {"page": 102, "blocks": ["S012", "F005", "F006"]},
+    {"page": 103, "blocks": ["S013", "S014"]},
+    {"page": 104, "blocks": ["S014"]},
+    {"page": 105, "blocks": ["S015"], "note": "结论和致谢；参考文献区未重复翻译。"}
+  ],
+  "assets": [
+    {"id": "F001", "path": "assets/fig3.jpg", "source_page": 99, "description": "以色列玉米晚枯病田间和果穗症状"},
+    {"id": "F002", "path": "assets/fig4.jpg", "source_page": 100, "description": "离体叶片致病性试验"},
+    {"id": "F003", "path": "assets/fig5.jpg", "source_page": 100, "description": "10 mg/L 杀菌剂平板抑制试验"},
+    {"id": "F004", "path": "assets/fig6.jpg", "source_page": 101, "description": "1 mg/L 杀菌剂组合对菌落径向生长的影响"},
+    {"id": "F005", "path": "assets/fig7.jpg", "source_page": 102, "description": "离体根感染丝和杀菌剂处理"},
+    {"id": "F006", "path": "assets/fig8.jpg", "source_page": 102, "description": "玉米幼苗根长和病原 DNA PCR 检测"},
+    {"id": "T001", "path": "assets/fig1.jpg", "source_page": 98, "description": "论文 Table 1 的后半部分：杀菌剂信息"},
+    {"id": "T002", "path": "assets/fig2.jpg", "source_page": 98, "description": "论文 Table 1 的前半部分：杀菌剂信息"}
+  ]
+}
