@@ -1,0 +1,39 @@
+{
+  "paper": {
+    "title": "First Evidence of Fungal Strains Isolated and Identified from Naphtha Storage Tanks and Transporting Pipelines in Venezuelan Oil Facilities",
+    "title_zh": "委内瑞拉石油设施石脑油储罐和输送管线中真菌菌株的分离与鉴定：首次证据",
+    "doi": "10.4236/aim.2015.52014",
+    "journal": "Advances in Microbiology",
+    "year": 2015,
+    "pages": "143-154",
+    "source_url": "https://www.scirp.org/journal/paperinformation?paperid=53999",
+    "pdf_url": "https://www.scirp.net/pdf/aim_2015021214311748.pdf",
+    "xml_url": "https://www.scirp.net/xml/53999.xml",
+    "license": "CC BY 4.0",
+    "strain": "BM-105",
+    "identification_level": "genus-level by 28S rRNA similarity and phylogenetic interpretation"
+  },
+  "blocks": [
+    {"id":"S001","page":"143-144","type":"body","section":"Abstract","paper_md_anchor":"#S001","evidence":"四个真菌菌株的分离与 BM-105 的研究范围"},
+    {"id":"S002","page":"143-145","type":"body","section":"Introduction and sampling system","paper_md_anchor":"#S002","evidence":"石脑油系统、生物腐蚀背景和采样点"},
+    {"id":"S003","page":"145-146","type":"body","section":"2.1 Isolation of fungal strains","paper_md_anchor":"#S003","evidence":"Power 培养基、抗生素和 BM 菌株保藏"},
+    {"id":"S004","page":"146-148","type":"body/table","section":"2.2-3.1 Molecular identification","paper_md_anchor":"#S004","evidence":"28S rRNA 鉴定、KF611804.1 和四株菌比较表"},
+    {"id":"S005","page":"148-150","type":"body","section":"3.1 Phylogenetic placement","paper_md_anchor":"#S005","evidence":"Wickerhamia 属级判断和排除具体种名"},
+    {"id":"S006","page":"150-152","type":"body","section":"3.3 Spatial distribution and morphology boundary","paper_md_anchor":"#S006","evidence":"BM-105 的空间分布和形态信息边界"},
+    {"id":"S007","page":"152-154","type":"body","section":"4. Conclusion","paper_md_anchor":"#S007","evidence":"监测应用和数据边界"}
+  ],
+  "assets": [
+    {"id":"F001","path":"assets/figure-1.png","source":"https://html.scirp.org/file/6-2270339x5.png","page":"145","caption":"Figure 1. The naphtha distribution system studied."},
+    {"id":"F002","path":"assets/figure-2.png","source":"https://html.scirp.org/file/6-2270339x6.png","page":"146","caption":"Figure 2. Isolation of yeast and filamentous fungi from the studied naphtha system."},
+    {"id":"F003","path":"assets/figure-3.png","source":"https://html.scirp.org/file/6-2270339x7.png","page":"148","caption":"Figure 3. Evolutionary relationships of fungal strains isolated."},
+    {"id":"F004","path":"assets/figure-4.png","source":"https://html.scirp.org/file/6-2270339x9.png","page":"152","caption":"Figure 5. Spatial distribution of yeast and filamentous fungi isolated from the naphtha system."}
+  ],
+  "terminology": [
+    {"en":"naphtha","zh":"石脑油"},
+    {"en":"biocorrosion","zh":"生物腐蚀"},
+    {"en":"fungal influenced corrosion","zh":"真菌影响腐蚀"},
+    {"en":"biodeterioration","zh":"生物劣化"},
+    {"en":"28S rRNA sequencing","zh":"28S rRNA 测序"},
+    {"en":"genus-level identification","zh":"属级鉴定"}
+  ]
+}
