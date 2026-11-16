@@ -1,0 +1,47 @@
+{
+  "paper": {
+    "title": "Bacterial Biofilm Degradation Using Extracellular Enzymes Produced by Penicillium janthinellum EU2D-21 under Submerged Fermentation",
+    "title_zh": "液体发酵条件下 Penicillium janthinellum EU2D-21 产生的胞外酶对细菌生物膜的降解",
+    "doi": "10.4236/aim.2018.89046",
+    "journal": "Advances in Microbiology",
+    "year": 2018,
+    "pages": "687-698",
+    "source_url": "https://www.scirp.org/journal/paperinformation?paperid=87339",
+    "pdf_url": "https://www.scirp.net/pdf/aim_2018091415452538.pdf",
+    "xml_url": "https://www.scirp.net/xml/87339.xml",
+    "license": "CC BY 4.0",
+    "strain": "EU2D-21; NCIM 1368"
+  },
+  "blocks": [
+    {"id":"S001","page":"687","type":"body","section":"Abstract","paper_md_anchor":"#S001","evidence":"菌株产酶种类、摘要酶活和四种生物膜去除率"},
+    {"id":"S002","page":"687-688","type":"body","section":"1. Introduction","paper_md_anchor":"#S002","evidence":"生物膜基质背景、实验室细菌标准株和研究边界"},
+    {"id":"S003","page":"688","type":"body","section":"2.1 Fungal Microbial Strain and Enzymes Production","paper_md_anchor":"#S003","evidence":"NCIM 1368、液体发酵培养基和培养参数"},
+    {"id":"S004","page":"688-690","type":"body","section":"2.2-2.4 Enzyme Assays and Biofilm Treatment","paper_md_anchor":"#S004","evidence":"酶活测定、粗酶处理、结晶紫法和扫描电镜"},
+    {"id":"S005","page":"690-692","type":"table","section":"3.1 Determination of Enzyme Activity","paper_md_anchor":"#S005","asset":"assets/table-1.html","evidence":"粗酶液纤维素酶、α-淀粉酶和蛋白酶比活及数值差异"},
+    {"id":"S006","page":"690-694","type":"body","section":"3.2 Evaluation of Enzyme Efficacy","paper_md_anchor":"#S006","evidence":"四种细菌生物膜去除率和扫描电镜观察"},
+    {"id":"S007","page":"692-694","type":"table","section":"3.3-3.4 pH, Temperature and Biofilm Composition","paper_md_anchor":"#S007","asset":"assets/table-2.html","evidence":"pH/温度筛选及生物膜碳水化合物、蛋白质含量变化"},
+    {"id":"S008","page":"694-695","type":"body","section":"5. Conclusion","paper_md_anchor":"#S008","evidence":"粗酶组成、体外降解结论和临床分离株后续需求"}
+  ],
+  "assets": [
+    {"id":"T001","path":"assets/table-1.html","source":"https://html.scirp.org/file/_1-2271172_1.htm","page":"691","caption":"Table 1. Enzyme activities of crude broth from P. janthinellum EU2D-21."},
+    {"id":"F001","path":"assets/figure-1a.png","source":"https://html.scirp.org/file/1-2271172x2.png","page":"692","caption":"Figure 1(a). Quantitative biofilm reduction."},
+    {"id":"F002","path":"assets/figure-1b.png","source":"https://html.scirp.org/file/1-2271172x3.png","page":"692","caption":"Figure 1(b). Crystal-violet staining wells."},
+    {"id":"F003","path":"assets/figure-2.png","source":"https://html.scirp.org/file/1-2271172x4.png","page":"692","caption":"Figure 2. Visualization of enzyme effect on bacterial biofilms."},
+    {"id":"F004","path":"assets/figure-3.png","source":"https://html.scirp.org/file/1-2271172x5.png","page":"693","caption":"Figure 3. Effect of pH on biofilm reduction."},
+    {"id":"F005","path":"assets/figure-4a.png","source":"https://html.scirp.org/file/1-2271172x6.png","page":"693","caption":"Figure 4(a). Effect of temperature on biofilm reduction."},
+    {"id":"F006","path":"assets/figure-4b.png","source":"https://html.scirp.org/file/1-2271172x7.png","page":"693","caption":"Figure 4(b). Crystal-violet staining at different temperatures."},
+    {"id":"T002","path":"assets/table-2.html","source":"https://html.scirp.org/file/_1-2271172_2.htm","page":"694","caption":"Table 2. Carbohydrate and protein content of untreated and enzyme-treated biofilms."}
+  ],
+  "terminology": [
+    {"en":"submerged fermentation (SmF)","zh":"液体/深层液体发酵"},
+    {"en":"extracellular enzyme complex","zh":"胞外复合酶"},
+    {"en":"biofilm","zh":"生物膜"},
+    {"en":"extracellular polymeric substances (EPS)","zh":"胞外聚合物"},
+    {"en":"crystal violet assay","zh":"结晶紫法"},
+    {"en":"specific activity","zh":"比活"}
+  ],
+  "references": {
+    "range": "R001-R030",
+    "note": "论文参考文献保留在原文 PDF/HTML；本轮只将 EU2D-21/NCIM 1368 的产酶和体外生物膜去除数据写入项目。"
+  }
+}

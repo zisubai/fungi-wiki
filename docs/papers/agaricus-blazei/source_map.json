@@ -1,0 +1,47 @@
+{
+  "paper": {
+    "title": "Study on the Cultivation of Agaricus blazei (Almond Mushroom) Grown on Compost Mixed with Selected Agro-Residues",
+    "title_zh": "在堆肥与选定农业副产物混合基质上栽培 Agaricus blazei（姬松茸）的研究",
+    "doi": "10.4236/aim.2018.810051",
+    "journal": "Advances in Microbiology",
+    "year": 2018,
+    "pages": "778-789",
+    "source_url": "https://www.scirp.org/journal/paperinformation?paperid=87750",
+    "pdf_url": "https://www.scirp.net/pdf/aim_2018101014452639.pdf",
+    "xml_url": "https://www.scirp.net/xml/87750.xml",
+    "license": "CC BY 4.0",
+    "strain": "KUMB 1221",
+    "paper_name": "Agaricus blazei",
+    "taxonomic_correspondence": "Agaricus subrufescens"
+  },
+  "blocks": [
+    {"id":"S001","page":"778","type":"body","section":"Abstract","paper_md_anchor":"#S001","evidence":"菌株、农业副产物比例、走菌时间和较优产量处理"},
+    {"id":"S002","page":"778-779","type":"body","section":"1. Introduction","paper_md_anchor":"#S002","evidence":"姬松茸培养背景和研究目标"},
+    {"id":"S003","page":"779-780","type":"body","section":"2.1-2.2 Strain and Compost","paper_md_anchor":"#S003","evidence":"KUMB 1221、PDA、马粪堆肥和农业副产物基质"},
+    {"id":"S004","page":"779-781","type":"body","section":"2.3-2.4 Substrate and Fruiting Conditions","paper_md_anchor":"#S004","evidence":"含水量、接种量、走菌环境、覆土和出菇环境"},
+    {"id":"S005","page":"781-783","type":"table","section":"3.1 Vegetative Growth","paper_md_anchor":"#S005","asset":"assets/table-1.html","evidence":"菌落直径、菌丝密度和白度"},
+    {"id":"S006","page":"782-783","type":"table","section":"3.2 Spawn Run and Fruiting","paper_md_anchor":"#S006","asset":"assets/table-2.html","evidence":"走菌、原基形成、子实体发育和第一潮时间"},
+    {"id":"S007","page":"784-785","type":"table","section":"3.3 Yield","paper_md_anchor":"#S007","asset":"assets/table-3.html","evidence":"总鲜重、BE、MP 和单菇规格"},
+    {"id":"S008","page":"781,785-789","type":"body","section":"2.4.6, 4. Discussion, 5. Conclusion","paper_md_anchor":"#S008","evidence":"统计设计、商业化边界和后续优化因素"}
+  ],
+  "assets": [
+    {"id":"F001","path":"assets/figure-1.png","source":"https://html.scirp.org/file/2-2271175x2.png","page":"783","caption":"Figure 1. Comparison of mycelial growth on different agro-residue concentrations with compost."},
+    {"id":"F002","path":"assets/figure-2.png","source":"https://html.scirp.org/file/2-2271175x3.png","page":"783","caption":"Figure 2. Primordial formation and fruit body development of almond mushroom."},
+    {"id":"T001","path":"assets/table-1.html","source":"https://html.scirp.org/file/_2-2271175_1.htm","page":"782","caption":"Table 1. Mycelial growth, mycelial density and whiteness percentage."},
+    {"id":"T002","path":"assets/table-2.html","source":"https://html.scirp.org/file/_2-2271175_2.htm","page":"782","caption":"Table 2. Spawn run, primordial formation and fruit body development."},
+    {"id":"T003","path":"assets/table-3.html","source":"https://html.scirp.org/file/_2-2271175_3.htm","page":"784","caption":"Table 3. Fresh weight, biological efficiency, mushroom production and size."}
+  ],
+  "terminology": [
+    {"en":"spawn run","zh":"走菌/菌丝定殖"},
+    {"en":"primordial formation","zh":"原基形成"},
+    {"en":"fruit body development","zh":"子实体发育"},
+    {"en":"biological efficiency (BE)","zh":"生物学效率"},
+    {"en":"mushroom production (MP)","zh":"蘑菇生产率"},
+    {"en":"casing soil","zh":"覆土"},
+    {"en":"ruffling","zh":"轻耙覆土"}
+  ],
+  "references": {
+    "range": "R001-R024",
+    "note": "论文参考文献保留在原文 PDF/HTML；本轮只将 KUMB 1221 的培养与产量数据写入项目。"
+  }
+}

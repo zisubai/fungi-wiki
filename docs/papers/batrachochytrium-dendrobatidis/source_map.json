@@ -1,0 +1,48 @@
+{
+  "paper": {
+    "title": "Molecular Identification of a Fungal Pathogen Batrachochytrium dendrobatidis and Its Impact on Urbanized New Jersey",
+    "title_zh": "蛙壶菌的分子鉴定及其对新泽西城市化两栖动物的影响",
+    "doi": "10.4236/aim.2014.416126",
+    "journal": "Advances in Microbiology",
+    "year": 2014,
+    "pages": "1164-1173",
+    "source_url": "https://www.scirp.org/journal/paperinformation?paperid=52040",
+    "pdf_url": "https://www.scirp.org/pdf/aim_2014120314420627.pdf",
+    "xml_url": "https://www.scirp.org/xml/52040.xml",
+    "license": "CC BY 4.0"
+  },
+  "blocks": [
+    {"id":"S001","page":"1164","type":"body","section":"Abstract","paper_md_anchor":"#S001","evidence":"Bd 调查规模、两栖动物皮肤拭子阳性率和环境样本阴性"},
+    {"id":"S002","page":"1165-1167","type":"body","section":"1. Introduction","paper_md_anchor":"#S002","evidence":"两栖动物栖息地破碎化与 Bd 病原背景"},
+    {"id":"S003","page":"1167","type":"body","section":"1. Introduction","paper_md_anchor":"#S003","evidence":"研究目标"},
+    {"id":"S004","page":"1165-1166","type":"body","section":"2.1-2.2 Sampling Site","paper_md_anchor":"#S004","evidence":"新泽西调查地点、185 m 样线和 24 个陷阱"},
+    {"id":"S005","page":"1166-1167","type":"body","section":"2.3-2.4 Samples","paper_md_anchor":"#S005","evidence":"宿主皮肤拭子、土壤和水样采集"},
+    {"id":"S006","page":"1167-1168","type":"body","section":"2.5-2.6 Molecular Assays","paper_md_anchor":"#S006","evidence":"Bd 培养物、Chelex 提取、Bd1aF/Bd2aR PCR、测序和 BLAST"},
+    {"id":"S007","page":"1168-1169","type":"body","section":"3.1 Results","paper_md_anchor":"#S007","evidence":"687 个两栖动物个体及 7 个物种记录"},
+    {"id":"T001","page":"1168","type":"table","section":"3.1 Results","paper_md_anchor":"#S007","asset":"assets/table1.html","evidence":"7 个两栖动物物种的捕获数量"},
+    {"id":"S008","page":"1169-1170","type":"body","section":"3.2 Results","paper_md_anchor":"#S008","evidence":"53 份皮肤拭子中 39 份 Bd 阳性和环境样本阴性"},
+    {"id":"T002","page":"1170","type":"table","section":"3.2 Results","paper_md_anchor":"#S008","asset":"assets/table2.html","evidence":"4 个两栖动物物种的 PCR 阳性结果"},
+    {"id":"S009","page":"1169-1171","type":"body","section":"3.2-4. Conclusions","paper_md_anchor":"#S009","evidence":"PCR 片段大小、97%–100% 相似度和 qPCR 局限"},
+    {"id":"S010","page":"1170-1171","type":"body","section":"4. Conclusions","paper_md_anchor":"#S010","evidence":"Bd 与城市化两栖动物种群风险的结论"}
+  ],
+  "assets": [
+    {"id":"F001","path":"assets/fig1.png","source":"https://html.scirp.org/file/2-2270465x5.png","page":"1166","caption":"Figure 1. Aerial view of the study site and sampling locations."},
+    {"id":"F002","path":"assets/fig2.png","source":"https://html.scirp.org/file/2-2270465x6.png","page":"1169","caption":"Figure 2. Bd PCR products for American Toads."},
+    {"id":"F003","path":"assets/fig3.png","source":"https://html.scirp.org/file/2-2270465x7.png","page":"1169","caption":"Figure 3. Bd PCR products for Spring Peepers."},
+    {"id":"F004","path":"assets/fig4.png","source":"https://html.scirp.org/file/2-2270465x8.png","page":"1169","caption":"Figure 4. Bd PCR products for Green Frogs and Northern Grey Tree Frogs."},
+    {"id":"F005","path":"assets/fig5.png","source":"https://html.scirp.org/file/2-2270465x9.png","page":"1170","caption":"Potential mortality formula image from the article."},
+    {"id":"T001","path":"assets/table1.html","source":"https://html.scirp.org/file/_2-2270465_1.htm","page":"1168","caption":"Table 1. Amphibian species captured during the study."},
+    {"id":"T002","path":"assets/table2.html","source":"https://html.scirp.org/file/_2-2270465_2.htm","page":"1170","caption":"Table 2. PCR results from 53 amphibians in 4 species."}
+  ],
+  "terminology": [
+    {"en":"chytrid fungus","zh":"壶菌"},
+    {"en":"chytridiomycosis","zh":"壶菌病"},
+    {"en":"skin swab","zh":"皮肤拭子"},
+    {"en":"ITS1/ITS2","zh":"内转录间隔区 1/2"},
+    {"en":"infection rate","zh":"感染阳性率"}
+  ],
+  "references": {
+    "range": "R001-R032",
+    "note": "论文参考文献保留在原文 PDF/HTML；未将两栖动物宿主、细菌和其他病原自动加入本轮项目。"
+  }
+}

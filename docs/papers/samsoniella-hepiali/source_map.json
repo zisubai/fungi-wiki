@@ -1,0 +1,51 @@
+{
+  "paper": {
+    "title": "A Comparative Study on Chemical Composition and Pharmacological Effects of Paecilomyces hepiali and Wild Ophiocordyceps sinensis",
+    "title_zh": "蝙蝠蛾拟青霉与野生冬虫夏草的化学成分及药理作用比较研究",
+    "doi": "10.4236/aim.2014.412093",
+    "journal": "Advances in Microbiology",
+    "year": 2014,
+    "pages": "839-848",
+    "source_url": "https://www.scirp.org/journal/paperinformation?paperid=50113",
+    "pdf_url": "https://www.scirp.net/pdf/aim_2014092609431176.pdf",
+    "license": "CC BY 4.0",
+    "paper_name": "Paecilomyces hepiali",
+    "current_name": "Samsoniella hepiali",
+    "strain": "KUMB108"
+  },
+  "blocks": [
+    {"id":"S001","page":"839","type":"body","section":"Abstract","paper_md_anchor":"#S001","evidence":"研究目的、氨基酸和膳食元素总量、热水提取物活性与结果边界"},
+    {"id":"S002","page":"839-840","type":"body","section":"1. Introduction","paper_md_anchor":"#S002","evidence":"野生 O. sinensis 稀缺、P. hepiali 的文献背景和菌株差异提示"},
+    {"id":"S003","page":"840","type":"body","section":"2.1 Fungal Material and Preparation of Samples","paper_md_anchor":"#S003","evidence":"KUMB108、培养基质、培养子实体和 16 目粉末"},
+    {"id":"S004","page":"840-841","type":"body","section":"2.1-2.2 Sample Extraction and Chemical Analysis","paper_md_anchor":"#S004","evidence":"80℃热水提取、提取比例和成分分析方法"},
+    {"id":"S005","page":"842","type":"table","section":"3.1 Comparison of Chemical Components","paper_md_anchor":"#S005","asset":"assets/table-1.html","evidence":"18 种氨基酸含量及分析方法"},
+    {"id":"S006","page":"842-843","type":"table","section":"3.1 Comparison of Chemical Components","paper_md_anchor":"#S006","asset":"assets/table-2.html","evidence":"蛋白质、脂质、灰分、碳水化合物、β-葡聚糖、麦角固醇、甘露醇、元素和维生素"},
+    {"id":"S007","page":"843-844","type":"body","section":"3.2-3.3 Pharmacological Effects","paper_md_anchor":"#S007","evidence":"血小板聚集和 TNF-α 诱导的 IL-8 基因表达抑制"},
+    {"id":"S008","page":"844-846","type":"body","section":"3.4-3.5 Pharmacological Effects","paper_md_anchor":"#S008","evidence":"TA98/IQ 抗诱变和 B16 黑色素生成抑制"},
+    {"id":"S009","page":"846","type":"body","section":"3.6-2.8 Skin Texture and Statistics","paper_md_anchor":"#S009","evidence":"皮肤复制法、处理方案、重复数和统计方法"},
+    {"id":"S010","page":"846-847","type":"body","section":"4. Conclusion","paper_md_anchor":"#S010","evidence":"作者结论和项目级应用边界"}
+  ],
+  "assets": [
+    {"id":"F001","path":"assets/figure-1.png","source":"https://html.scirp.org/file/13-2270412x5.png","page":"840","caption":"Figure 1. Wild Ophiocordyceps sinensis and cultured Paecilomyces hepiali."},
+    {"id":"F002","path":"assets/figure-2.png","source":"https://html.scirp.org/file/13-2270412x6.png","page":"843","caption":"Figure 2. Anti-platelet aggregation test on human platelet."},
+    {"id":"F003","path":"assets/figure-3.png","source":"https://html.scirp.org/file/13-2270412x7.png","page":"844","caption":"Figure 3. Inhibition of TNF-alpha-stimulated IL-8 gene expression."},
+    {"id":"F004","path":"assets/figure-4.png","source":"https://html.scirp.org/file/13-2270412x8.png","page":"845","caption":"Figure 4. Inhibition of the mutagen IQ."},
+    {"id":"F005","path":"assets/figure-5.png","source":"https://html.scirp.org/file/13-2270412x9.png","page":"846","caption":"Figure 5. Effect of P. hepiali extract on melanin content in B16 cells."},
+    {"id":"F006","path":"assets/figure-6.png","source":"https://html.scirp.org/file/13-2270412x10.png","page":"846","caption":"Figure 6. Improvement effect on human skin roughness."},
+    {"id":"T001","path":"assets/table-1.html","source":"https://html.scirp.org/file/_13-2270412_1.htm","page":"842","caption":"Table 1. Amino acids content in wild O. sinensis and P. hepiali."},
+    {"id":"T002","path":"assets/table-2.html","source":"https://html.scirp.org/file/_13-2270412_2.htm","page":"842-843","caption":"Table 2. Comparison of various chemical components."}
+  ],
+  "terminology": [
+    {"en":"cultured fruit bodies","zh":"培养子实体"},
+    {"en":"hot-water extract","zh":"热水提取物"},
+    {"en":"platelet aggregation","zh":"血小板聚集"},
+    {"en":"IL-8 gene expression","zh":"IL-8 基因表达"},
+    {"en":"anti-mutagenic activity","zh":"抗诱变活性"},
+    {"en":"melanin production","zh":"黑色素生成"},
+    {"en":"skin replica method","zh":"皮肤复制法"}
+  ],
+  "references": {
+    "range": "R001-R028",
+    "note": "论文参考文献保留在原文 PDF/HTML；仅将 KUMB108 的 P. hepiali/S. hepiali 数据写入本轮项目。"
+  }
+}

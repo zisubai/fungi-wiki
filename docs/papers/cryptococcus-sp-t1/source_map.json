@@ -1,0 +1,46 @@
+{
+  "paper": {
+    "title": "Effect of Acid Species on Cryptococcus sp. T1 and Construction of Its Bioreactor System for Continuous Neutralization of Acidic Media",
+    "title_zh": "不同酸种类对 Cryptococcus sp. T1 的影响及其连续中和酸性介质生物反应器的构建",
+    "doi": "10.4236/aim.2019.91006",
+    "journal": "Advances in Microbiology",
+    "year": 2019,
+    "pages": "74-86",
+    "source_url": "https://www.scirp.org/journal/paperinformation?paperid=89934",
+    "pdf_url": "https://www.scirp.net/pdf/aim_2019011515432161.pdf",
+    "xml_url": "https://www.scirp.net/xml/89934.xml",
+    "license": "CC BY 4.0",
+    "strain": "T1",
+    "identification_level": "genus-level"
+  },
+  "blocks": [
+    {"id":"S001","page":"74","type":"body","section":"Abstract","paper_md_anchor":"#S001","evidence":"T1 的酸中和范围、固定化反应器和沸石协同处理"},
+    {"id":"S002","page":"74-75","type":"body","section":"1. Introduction","paper_md_anchor":"#S002","evidence":"田泽湖酸化背景、T1 来源、耐酸性与 NH4+ 机制"},
+    {"id":"S003","page":"75-76","type":"body","section":"2.1-2.2 Medium Culture and Neutralization Test","paper_md_anchor":"#S003","evidence":"R2A 配方、酸中和实验和培养参数"},
+    {"id":"S004","page":"76-77","type":"body","section":"2.3 Bioreactor Construction","paper_md_anchor":"#S004","evidence":"海藻酸钙固定化珠、柱式反应器、流速和沸石布局"},
+    {"id":"S005","page":"77-79","type":"body","section":"3.1 Neutralization of Artificial Acidic Media","paper_md_anchor":"#S005","evidence":"无机酸和有机酸不同 pH 条件的中和结果"},
+    {"id":"S006","page":"79-80","type":"body","section":"3.2 Ammonium Elimination","paper_md_anchor":"#S006","evidence":"反应器出水 pH、NH4+ 浓度和下游沸石去除效果"},
+    {"id":"S007","page":"80-83","type":"body","section":"3.2 Aluminum Ion Test","paper_md_anchor":"#S007","evidence":"16 g/45 g 上游沸石对含铝酸性水的影响"},
+    {"id":"S008","page":"82-83","type":"body","section":"5. Conclusion","paper_md_anchor":"#S008","evidence":"酸中和结论和项目级应用边界"}
+  ],
+  "assets": [
+    {"id":"F001","path":"assets/figure-1.png","source":"https://html.scirp.org/file/6-2271254x12.png","page":"77","caption":"Figure 1. Bioreactor with T1-immobilized alginate beads and zeolite reactor."},
+    {"id":"F002","path":"assets/figure-2.png","source":"https://html.scirp.org/file/6-2271254x13.png","page":"77","caption":"Figure 2. Neutralization of inorganic-acid artificial acidic water."},
+    {"id":"F003","path":"assets/figure-3.png","source":"https://html.scirp.org/file/6-2271254x14.png","page":"78","caption":"Figure 3. pH changes of organic-acid artificial acidic water."},
+    {"id":"F004","path":"assets/figure-4.png","source":"https://html.scirp.org/file/6-2271254x20.png","page":"79","caption":"Figure 4. Artificial acidic water neutralization with or without zeolite."},
+    {"id":"F005","path":"assets/figure-5.png","source":"https://html.scirp.org/file/6-2271254x21.png","page":"79","caption":"Figure 5. Ammonium concentration in bioreactor eluate."},
+    {"id":"F006","path":"assets/figure-6.png","source":"https://html.scirp.org/file/6-2271254x22.png","page":"80","caption":"Figure 6. Neutralization of aluminum-containing acidic water."}
+  ],
+  "terminology": [
+    {"en":"acid-neutralizing yeast","zh":"酸中和酵母"},
+    {"en":"acid-tolerant yeast","zh":"耐酸酵母"},
+    {"en":"immobilized alginate beads","zh":"固定化海藻酸钙珠"},
+    {"en":"bioreactor column","zh":"生物反应器柱"},
+    {"en":"zeolite reactor","zh":"沸石反应器"},
+    {"en":"eluate","zh":"出水/洗脱液"}
+  ],
+  "references": {
+    "range": "R001-R025",
+    "note": "论文参考文献保留在原文 PDF/HTML；本轮只将 Cryptococcus sp. T1 的属级菌株和人工酸性水反应器数据写入项目。"
+  }
+}
