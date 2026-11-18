@@ -1,0 +1,37 @@
+{
+  "paper": {
+    "title": "Molecular Phylogeny and Phenotypic Characterization of Yeasts with a Broad Range of pH Tolerance Isolated from Natural Aquatic Environments",
+    "title_zh": "从自然水生环境分离的宽范围 pH 耐受酵母的分子系统发育与表型特征",
+    "doi": "10.4236/aim.2019.91005",
+    "journal": "Advances in Microbiology",
+    "year": 2019,
+    "pages": "56-73",
+    "source_url": "https://www.scirp.org/journal/paperinformation?paperid=89932",
+    "pdf_url": "https://www.scirp.org/pdf/aim_2019011515211628.pdf",
+    "license": "CC BY 4.0",
+    "strain": "S4",
+    "paper_name": "Candida intermedia",
+    "sequence_record_name": "Sungouiella intermedia",
+    "ncbi_taxid": "45354",
+    "accession": "LC438641"
+  },
+  "blocks": [
+    {"id":"S001","page":"56-57,61-67","type":"body/table","section":"Abstract, Table 2-4, Figure 2","paper_md_anchor":"#S001","evidence":"S4 的论文名称、NCBI 当前名称、序列登录号和分类边界"},
+    {"id":"S002","page":"58-61","type":"body/table","section":"Materials and Methods, 3.1, Table 1-2","paper_md_anchor":"#S002","evidence":"Station #4、采样环境、筛选流程和环境参数"},
+    {"id":"S003","page":"58-60","type":"body","section":"2.2-2.7 Materials and Methods","paper_md_anchor":"#S003","evidence":"YPD 组成、氯霉素、25°C、72 h 生长测试和 3 d 终点 pH"},
+    {"id":"S004","page":"60-62","type":"body/table","section":"Table 2-3","paper_md_anchor":"#S004","evidence":"28S rRNA 100% 一致性、LC438641 和 S4 发酵阳性"},
+    {"id":"S005","page":"63-64","type":"body/figure","section":"3.3 Effect of pH in the Media on the Growth of Alkali-Tolerant Yeasts, Figure 2","paper_md_anchor":"#S005","evidence":"S4 在初始 pH 3-10 下的 72 h 生长曲线","assets":["F001"]},
+    {"id":"S006","page":"65","type":"table","section":"Table 4","paper_md_anchor":"#S006","evidence":"S4 在初始 pH 3-10 条件下培养 3 d 后的完整终点 pH"},
+    {"id":"S007","page":"64-66","type":"body","section":"3.3-3.4 Discussion","paper_md_anchor":"#S007","evidence":"S4 的生物乙醇候选定位及其性能证据边界"},
+    {"id":"S008","page":"61-65","type":"body/table/figure/database","section":"Table 1-4, Figure 2, NCBI LC438641","paper_md_anchor":"#S008","evidence":"项目录入名称、发酵和 pH 中和标签、证据分数及安全边界"}
+  ],
+  "assets": [
+    {"id":"F001","path":"assets/figure-2.png","source":"https://html.scirp.org/file/5-2271255x02.png","page":"63","caption":"Figure 2. The growth of Candida intermedia S4 in YPD medium at initial pH values ranging from 3.0 to 10.0."}
+  ],
+  "terminology": [
+    {"en":"fermentation activity","zh":"发酵活性"},
+    {"en":"broad range of pH tolerance","zh":"宽范围 pH 耐受性"},
+    {"en":"final pH","zh":"终点 pH"},
+    {"en":"bioethanol candidate","zh":"生物乙醇候选菌株"}
+  ]
+}

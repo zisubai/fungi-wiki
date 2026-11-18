@@ -1,0 +1,38 @@
+{
+  "paper": {
+    "title": "Molecular Phylogeny and Phenotypic Characterization of Yeasts with a Broad Range of pH Tolerance Isolated from Natural Aquatic Environments",
+    "title_zh": "从自然水生环境分离的宽范围 pH 耐受酵母的分子系统发育与表型特征",
+    "doi": "10.4236/aim.2019.91005",
+    "journal": "Advances in Microbiology",
+    "year": 2019,
+    "pages": "56-73",
+    "source_url": "https://www.scirp.org/journal/paperinformation?paperid=89932",
+    "pdf_url": "https://www.scirp.org/pdf/aim_2019011515211628.pdf",
+    "license": "CC BY 4.0",
+    "strain": "K2",
+    "paper_name": "Cryptococcus liquefaciens",
+    "paper_figure_name": "Cryptococcus liquefacience",
+    "sequence_record_name": "Naganishia liquefaciens",
+    "ncbi_taxid": "104408",
+    "accession": "LC438616"
+  },
+  "blocks": [
+    {"id":"S001","page":"56-57,61-67","type":"body/table","section":"Abstract, Table 2-4, Figure 8","paper_md_anchor":"#S001","evidence":"K2 的论文名称、NCBI 当前名称、序列登录号和分类边界"},
+    {"id":"S002","page":"58-61","type":"body/table","section":"Materials and Methods, 3.1, Table 1-2","paper_md_anchor":"#S002","evidence":"Station #2、样品处理、pH 8/9 筛选和 K2 来源"},
+    {"id":"S003","page":"58-60","type":"body","section":"2.2-2.7 Materials and Methods","paper_md_anchor":"#S003","evidence":"YPD 组成、氯霉素、25°C、72 h 生长测试和 3 d 终点 pH"},
+    {"id":"S004","page":"60-62","type":"body/table","section":"Table 2-3","paper_md_anchor":"#S004","evidence":"28S rRNA 100% 一致性、LC438616 和 K2 发酵阴性"},
+    {"id":"S005","page":"64","type":"body/figure","section":"3.3 Effect of pH in the Media on the Growth of Alkali-Tolerant Yeasts, Figure 8","paper_md_anchor":"#S005","evidence":"K2 在初始 pH 4-8 下较高生长和 72 h 生长曲线","assets":["F001"]},
+    {"id":"S006","page":"65","type":"table","section":"Table 4","paper_md_anchor":"#S006","evidence":"K2 在初始 pH 3-10 条件下培养 3 d 后的完整终点 pH"},
+    {"id":"S007","page":"66-71","type":"body","section":"3.4-4. Discussion and Conclusion","paper_md_anchor":"#S007","evidence":"宽 pH 生长、培养体系 pH 提升及不能外推到真实水处理的边界"},
+    {"id":"S008","page":"61-65","type":"body/table/figure/database","section":"Table 2-4, Figure 8, NCBI LC438616","paper_md_anchor":"#S008","evidence":"项目录入名称、功能标签、证据分数和安全边界"}
+  ],
+  "assets": [
+    {"id":"F001","path":"assets/figure-8.png","source":"https://html.scirp.org/file/5-2271255x10.png","page":"64","caption":"Figure 8. The growth of Cryptococcus liquefacience K2 in YPD medium at initial pH values ranging from 3.0 to 10.0."}
+  ],
+  "terminology": [
+    {"en":"broad range of pH tolerance","zh":"宽范围 pH 耐受性"},
+    {"en":"final pH","zh":"终点 pH"},
+    {"en":"fermentation negative","zh":"发酵阴性"},
+    {"en":"synonym","zh":"同物异名"}
+  ]
+}
