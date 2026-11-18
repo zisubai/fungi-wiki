@@ -1,0 +1,39 @@
+{
+  "paper": {
+    "title": "Molecular Phylogeny and Phenotypic Characterization of Yeasts with a Broad Range of pH Tolerance Isolated from Natural Aquatic Environments",
+    "title_zh": "从自然水生环境分离的宽范围 pH 耐受酵母的分子系统发育与表型特征",
+    "doi": "10.4236/aim.2019.91005",
+    "journal": "Advances in Microbiology",
+    "year": 2019,
+    "pages": "56-73",
+    "source_url": "https://www.scirp.org/journal/paperinformation?paperid=89932",
+    "pdf_url": "https://content.scirp.org/pdf/aim_2019011515211628.pdf",
+    "license": "CC BY 4.0",
+    "strain": "N8",
+    "paper_name": "Scheffersomyces spartinae",
+    "current_ncbi_name": "Lizanozyma spartinae",
+    "ncbi_taxid": "45513",
+    "accession": "LC438635"
+  },
+  "blocks": [
+    {"id":"S001","page":"56-57","type":"body","section":"Abstract","paper_md_anchor":"#S001","evidence":"N8 的物种鉴定、pH 3–9 生长和酸中和研究背景"},
+    {"id":"S002","page":"59-60","type":"body/table","section":"3.1 Isolation and Identification of Alkali-Tolerant Yeasts","paper_md_anchor":"#S002","evidence":"Station #3 的环境参数、采样编号和 pH 筛选流程"},
+    {"id":"S003","page":"59-61","type":"body","section":"2. Materials and Methods","paper_md_anchor":"#S003","evidence":"YPD 培养基组成、氯霉素、过滤/稀释和培养温度"},
+    {"id":"S004","page":"61-62","type":"body/table","section":"Molecular identification and Table 2","paper_md_anchor":"#S004","evidence":"28S rRNA D1/D2、100% 一致性、LC438635 和名称边界"},
+    {"id":"S005","page":"62-63","type":"body/table","section":"3.2 Fermentation activities and Table 3","paper_md_anchor":"#S005","evidence":"N8 的 Durham 管发酵阳性和生物乙醇候选边界"},
+    {"id":"S006","page":"63-64","type":"body/figure","section":"3.3 Effect of pH on growth and Figure 4","paper_md_anchor":"#S006","evidence":"N8 在初始 pH 3–10 条件下的生长曲线和 pH 3–9 高生长范围"},
+    {"id":"S007","page":"64-65","type":"body/table","section":"3.4 Changes in pH values and Table 4","paper_md_anchor":"#S007","evidence":"初始 pH 5.0、培养 3 天后 N8 终点 pH >7.0"},
+    {"id":"S008","page":"66-67,70-71","type":"body/figure","section":"3.5 Phylogenetic tree and Conclusion","paper_md_anchor":"#S008","evidence":"28S rRNA 最大似然树和论文结论"}
+  ],
+  "assets": [
+    {"id":"F001","path":"assets/figure-4.png","source":"https://html.scirp.org/file/5-2271255x6.png","page":"64","caption":"Figure 4. The growth of Scheffersomyces spartinae N8 in YPD medium at initial pH values ranging from 3.0 to 10.0."},
+    {"id":"F002","path":"assets/figure-10.png","source":"https://html.scirp.org/file/5-2271255x12.png","page":"67","caption":"Figure 10. The phylogenetic tree of acid-tolerant yeasts and alkali-tolerant yeasts."}
+  ],
+  "terminology": [
+    {"en":"broad range of pH tolerance","zh":"宽范围 pH 耐受性"},
+    {"en":"fermentation activity","zh":"发酵活性"},
+    {"en":"neutralizing activity","zh":"中和活性"},
+    {"en":"D1/D2 domain","zh":"D1/D2 区域"},
+    {"en":"Lizanozyma spartinae","zh":"当前 NCBI 分类名称；论文名为 Scheffersomyces spartinae"}
+  ]
+}

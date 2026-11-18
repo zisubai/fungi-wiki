@@ -1,0 +1,38 @@
+{
+  "paper": {
+    "title": "First Evidence of Fungal Strains Isolated and Identified from Naphtha Storage Tanks and Transporting Pipelines in Venezuelan Oil Facilities",
+    "title_zh": "委内瑞拉石油设施石脑油储罐和输送管线中真菌菌株的分离与鉴定：首次证据",
+    "doi": "10.4236/aim.2015.52014",
+    "journal": "Advances in Microbiology",
+    "year": 2015,
+    "pages": "143-154",
+    "source_url": "https://www.scirp.org/journal/paperinformation?paperid=53999",
+    "pdf_url": "https://www.scirp.net/pdf/aim_2015021214311748.pdf",
+    "xml_url": "https://www.scirp.net/xml/53999.xml",
+    "license": "CC BY 4.0",
+    "strain": "BM-103",
+    "identification_level": "phylum-level only; uncultured and unclassified"
+  },
+  "blocks": [
+    {"id":"S001","page":"143-144","type":"body","section":"Abstract","paper_md_anchor":"#S001","evidence":"四个真菌菌株的分离与 BM-103 的未培养状态"},
+    {"id":"S002","page":"143-145","type":"body","section":"Introduction and sampling system","paper_md_anchor":"#S002","evidence":"石脑油系统、生物腐蚀背景和采样点"},
+    {"id":"S003","page":"145-146","type":"body","section":"2.1 Isolation of fungal strains","paper_md_anchor":"#S003","evidence":"Power 培养基、抗生素和 BM-103 保藏/失活边界"},
+    {"id":"S004","page":"146-148","type":"body/table","section":"2.2-3.1 Molecular identification","paper_md_anchor":"#S004","evidence":"BM-103 的 28S rRNA 相似性和 KF611805.1"},
+    {"id":"S005","page":"148-150","type":"body","section":"3.1 Phylogenetic placement","paper_md_anchor":"#S005","evidence":"独立系统发育分支、失活和未完成分类"},
+    {"id":"S006","page":"150-152","type":"body","section":"3.3 Spatial distribution and application boundary","paper_md_anchor":"#S006","evidence":"储罐内部空间分布和未知真菌监测边界"},
+    {"id":"S007","page":"152-154","type":"body","section":"4. Conclusion","paper_md_anchor":"#S007","evidence":"项目级数据提取和安全边界"}
+  ],
+  "assets": [
+    {"id":"F001","path":"assets/figure-1.png","source":"https://html.scirp.org/file/6-2270339x5.png","page":"145","caption":"Figure 1. The naphtha distribution system studied."},
+    {"id":"F002","path":"assets/figure-2.png","source":"https://html.scirp.org/file/6-2270339x6.png","page":"146","caption":"Figure 2. Isolation of yeast and filamentous fungi from the studied naphtha system."},
+    {"id":"F003","path":"assets/figure-3.png","source":"https://html.scirp.org/file/6-2270339x7.png","page":"148","caption":"Figure 3. Evolutionary relationships of fungal strains isolated."},
+    {"id":"F004","path":"assets/figure-4.png","source":"https://html.scirp.org/file/6-2270339x9.png","page":"152","caption":"Figure 5. Spatial distribution of yeast and filamentous fungi isolated from the naphtha system."}
+  ],
+  "terminology": [
+    {"en":"uncultured fungus","zh":"未培养真菌"},
+    {"en":"Ascomycota","zh":"子囊菌门"},
+    {"en":"sequence similarity","zh":"序列相似性"},
+    {"en":"Neighbor-Joining tree","zh":"Neighbor-Joining 系统发育树"},
+    {"en":"biodeterioration","zh":"生物劣化"}
+  ]
+}
