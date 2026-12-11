@@ -1,0 +1,6 @@
+{
+  "source": {"title":"Inhibition of Magnaporthe oryzae by Culture Filtrates of Fungi Isolated from Wild Mushrooms","doi":"10.4236/aim.2015.510071","source_url":"https://www.scirp.org/pdf/AiM_2015090914393440.pdf","article_url":"https://www.scirp.org/journal/paperinformation?paperid=59485","source_type":"publisher_pdf","journal":"Advances in Microbiology","publication_year":2015,"page_range":"686-692","publisher_license":"CC BY 4.0","page_anchors_available":true,"visual_assets_provided":false},
+  "blocks":[{"id":"S001","type":"prose","pages":[686,687]},{"id":"S002","type":"table","pages":[687,688]},{"id":"S003","type":"prose","pages":[687]}],
+  "page_index":[{"page":686,"blocks":["S001"]},{"page":687,"blocks":["S001","S002","S003"]},{"page":688,"blocks":["S002"]}],
+  "assets":[]
+}

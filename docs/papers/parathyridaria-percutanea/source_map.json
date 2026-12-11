@@ -1,0 +1,6 @@
+{
+  "source": {"title":"Parathyridaria percutanea, Subramaniula asteroides, and Albifimbria verrucaria as Uncommon Causes of Keratitis in Mexican Patients: A Challenge in Their Identification and Treatment","doi":"10.4236/aim.2026.168020","source_url":"https://www.scirp.org/pdf/aim_2272297.pdf","article_url":"https://www.scirp.org/journal/paperinformation?paperid=153523","source_type":"publisher_pdf","journal":"Advances in Microbiology","publication_year":2026,"page_range":"358-370","publisher_license":"CC BY 4.0","page_anchors_available":true,"visual_assets_provided":true},
+  "blocks":[{"id":"S001","type":"prose","pages":[358]},{"id":"S002","type":"prose","pages":[359]},{"id":"S003","type":"prose","pages":[362,363]},{"id":"S004","type":"prose","pages":[363]},{"id":"S005","type":"prose","pages":[363,364]},{"id":"S006","type":"prose","pages":[363,364]},{"id":"F001","type":"figure","pages":[359]}],
+  "page_index":[{"page":358,"blocks":["S001"]},{"page":359,"blocks":["S002","F001"]},{"page":362,"blocks":["S003"]},{"page":363,"blocks":["S003","S004","S005","S006"]},{"page":364,"blocks":["S005"]}],
+  "assets":[{"id":"F001","path":"assets/figure-1.png","source_page":359,"description":"P. percutanea 角膜病例和培养形态；包括培养皿、分生孢子器和组织图像"}]
+}

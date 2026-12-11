@@ -1,0 +1,46 @@
+{
+  "source": {
+    "title": "Fungi Associated with Sand and Plants from Marine Coastlines: Potential Relevance for Human Health",
+    "doi": "10.4236/aim.2024.146022",
+    "source_url": "https://content.scirp.org/pdf/aim_2024053116203518.pdf",
+    "article_url": "https://scirp.org/journal/paperinformation?paperid=133768",
+    "source_type": "publisher_pdf",
+    "journal": "Advances in Microbiology",
+    "publication_year": 2024,
+    "page_anchors_available": true,
+    "visual_assets_provided": false
+  },
+  "blocks": [
+    {
+      "id": "S001",
+      "type": "prose",
+      "pages": [
+        303,
+        304,
+        305,
+        306
+      ]
+    },
+    {
+      "id": "S002",
+      "type": "table",
+      "pages": [
+        309,
+        310,
+        311,
+        312
+      ]
+    },
+    {
+      "id": "S003",
+      "type": "prose",
+      "pages": [
+        312,
+        313,
+        314
+      ]
+    }
+  ],
+  "assets": []
+}
+

@@ -1,0 +1,6 @@
+{
+  "source": {"title":"Reexamining the Effects of Media and Selective Pressures in Saccharomyces cerevisiae Isolation from Floral Samples","doi":"10.4236/aim.2025.155019","source_url":"https://file.scirp.org/pdf/aim_2272165.pdf","article_url":"https://www.scirp.org/journal/paperinformation?paperid=142712","source_type":"publisher_pdf","journal":"Advances in Microbiology","publication_year":2025,"page_range":"268-283","publisher_license":"CC BY 4.0","page_anchors_available":true,"visual_assets_provided":true},
+  "blocks":[{"id":"S001","type":"prose","pages":[268]},{"id":"S002","type":"prose","pages":[270,271]},{"id":"S003","type":"prose","pages":[271,272]},{"id":"S004","type":"prose","pages":[272,274]},{"id":"S005","type":"prose","pages":[274,275]},{"id":"S006","type":"table","pages":[276,277]},{"id":"F001","type":"figure","pages":[270]}],
+  "page_index":[{"page":268,"blocks":["S001"]},{"page":270,"blocks":["S002","F001"]},{"page":271,"blocks":["S002","S003"]},{"page":272,"blocks":["S003","S004"]},{"page":274,"blocks":["S004","S005"]},{"page":276,"blocks":["S006"]},{"page":277,"blocks":["S006"]}],
+  "assets":[{"id":"F001","path":"assets/figure-1.png","source_page":270,"description":"花瓣样品富集、分离和 ITS 鉴定流程"}]
+}

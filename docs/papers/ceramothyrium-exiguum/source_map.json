@@ -1,0 +1,39 @@
+{
+  "source": {
+    "title": "Three New Anamorph of Ceramothyrium from Fallen Leaves in Vietnam",
+    "doi": "10.4236/aim.2018.84021",
+    "source_url": "https://www.scirp.org/pdf/aim_2018050315081515.pdf",
+    "article_url": "https://www.scirp.org/journal/paperinformation?paperid=84341",
+    "source_type": "publisher_pdf",
+    "journal": "Advances in Microbiology",
+    "publication_year": 2018,
+    "page_range": "314-323",
+    "publisher_license": "CC BY 4.0",
+    "page_anchors_available": true,
+    "visual_assets_provided": true
+  },
+  "blocks": [
+    {"id":"S001","type":"prose","pages":[314]},
+    {"id":"S002","type":"prose","pages":[314,315]},
+    {"id":"S003","type":"prose","pages":[315]},
+    {"id":"S004","type":"prose","pages":[315]},
+    {"id":"S005","type":"prose","pages":[315]},
+    {"id":"S006","type":"prose","pages":[315,316]},
+    {"id":"S007","type":"prose","pages":[316,317]},
+    {"id":"S008","type":"prose","pages":[317,318]},
+    {"id":"F001","type":"figure","pages":[318]},
+    {"id":"F002","type":"figure","pages":[318]}
+  ],
+  "page_index": [
+    {"page":314,"blocks":["S001","S002"]},
+    {"page":315,"blocks":["S002","S003","S004","S005","S006"]},
+    {"page":316,"blocks":["S006","S007"]},
+    {"page":317,"blocks":["S007","S008"]},
+    {"page":318,"blocks":["S008","F001","F002"]},
+    {"page":319,"blocks":[],"note":"同文另两株新无性型的详细描述，未重复翻译。"}
+  ],
+  "assets": [
+    {"id":"F001","path":"assets/figure-3.png","source_page":318,"description":"三辐射状分生孢子形态；图中包含 C. exiguum 的比较形态"},
+    {"id":"F002","path":"assets/figure-4.png","source_page":318,"description":"分生孢子形成过程"}
+  ]
+}

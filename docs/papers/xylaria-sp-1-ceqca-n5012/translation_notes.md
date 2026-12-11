@@ -1,0 +1,2 @@
+- 本条目按论文的 established ID “Xylaria sp. 1”记录；“Xylaria adscendens”只作为 BLAST 最接近名称保存。
+- IR/GC 百分比均为论文表 3 的 30 d 体外培养结果，不外推为现场石油污染修复效果。

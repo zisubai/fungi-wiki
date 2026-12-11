@@ -1,0 +1,37 @@
+{
+  "source": {
+    "title": "Phylogenetic Identification of Pathogenic Fungi from Apple in Batu City, Malang, Indonesia",
+    "doi": "10.4236/aim.2013.31011",
+    "source_url": "https://www.scirp.org/pdf/aim_2013032815155740.pdf",
+    "article_url": "https://www.scirp.org/journal/paperinformation?paperid=29203",
+    "source_type": "publisher_pdf",
+    "journal": "Advances in Microbiology",
+    "publication_year": 2013,
+    "page_range": "69-75",
+    "publisher_license": "CC BY 4.0",
+    "page_anchors_available": true,
+    "visual_assets_provided": true
+  },
+  "blocks": [
+    {"id":"S001","type":"prose","pages":[69]},
+    {"id":"S002","type":"prose","pages":[69,70]},
+    {"id":"S003","type":"prose","pages":[70]},
+    {"id":"S004","type":"prose","pages":[70]},
+    {"id":"S005","type":"prose","pages":[70,71]},
+    {"id":"S006","type":"prose","pages":[71]},
+    {"id":"S007","type":"prose","pages":[71,72]},
+    {"id":"S008","type":"prose","pages":[72]},
+    {"id":"F001","type":"figure","pages":[72]},
+    {"id":"F002","type":"figure","pages":[72]}
+  ],
+  "page_index": [
+    {"page":69,"blocks":["S001","S002"]},
+    {"page":70,"blocks":["S002","S003","S004","S005"]},
+    {"page":71,"blocks":["S005","S006","S007"]},
+    {"page":72,"blocks":["S007","S008","F001","F002"]}
+  ],
+  "assets": [
+    {"id":"F001","path":"assets/figure-2.png","source_page":72,"description":"ITS 系统发育树或分离株与 Pythium splendens 的聚类关系"},
+    {"id":"F002","path":"assets/figure-4.png","source_page":72,"description":"M1、M4、MB1 与 Pythium splendens 的非乳突状孢子囊形态比较"}
+  ]
+}

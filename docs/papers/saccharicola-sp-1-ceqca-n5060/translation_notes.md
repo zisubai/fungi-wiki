@@ -1,0 +1,2 @@
+- CEQCA-N5060 按论文 established ID 记录为 Saccharicola sp. 1。
+- 论文只报告该菌株的 IR 去除率，未补写 GC 数据。

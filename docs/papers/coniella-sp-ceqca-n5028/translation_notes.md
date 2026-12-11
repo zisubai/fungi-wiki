@@ -1,0 +1,2 @@
+- CEQCA-N5028 的 established ID 和 BLAST 结果均为 Coniella sp.。
+- 本菌株没有报告 IR/GC 定量百分比，只保存 10 d 中度部分澄清的定性数据。

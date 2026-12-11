@@ -1,0 +1,2 @@
+- CEQCA-N5118 按论文 established ID 记录为 Polyporus sp.，Polyporus tricholoma 仅作为 BLAST 最接近名称保存。
+- 本菌株没有报告 IR/GC 定量百分比，只保存 10 d 中度部分澄清的定性数据。

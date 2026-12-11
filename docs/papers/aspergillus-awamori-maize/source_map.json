@@ -1,0 +1,55 @@
+{
+  "source": {
+    "title": "Biodiversity and Distribution of Aspergillus and Their Toxins in Maize from Western and Eastern Regions of South Africa",
+    "doi": "10.4236/aim.2022.123011",
+    "source_url": "https://content.scirp.org/pdf/aim_2022032415214985.pdf",
+    "article_url": "https://doi.org/10.4236/aim.2022.123011",
+    "source_type": "publisher_pdf",
+    "journal": "Advances in Microbiology",
+    "publication_year": 2022,
+    "page_anchors_available": true,
+    "visual_assets_provided": false
+  },
+  "blocks": [
+    {
+      "id": "S001",
+      "type": "prose",
+      "pages": [
+        123,
+        124,
+        125,
+        126,
+        127,
+        128,
+        129,
+        130
+      ]
+    },
+    {
+      "id": "S002",
+      "type": "table",
+      "pages": [
+        130,
+        131,
+        132
+      ]
+    },
+    {
+      "id": "S003",
+      "type": "prose",
+      "pages": [
+        132,
+        133,
+        134,
+        135,
+        136,
+        137,
+        138,
+        139,
+        140
+      ]
+    }
+  ],
+  "assets": []
+}
+

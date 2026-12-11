@@ -1,0 +1,43 @@
+{
+  "source": {
+    "title": "Potential Pathogens among Fungi Identified as Nonsporulating Molds from Blood Cultures",
+    "doi": "10.4236/jbm.2015.310005",
+    "source_url": "https://content.scirp.org/pdf/jbm_2015101210583155.pdf",
+    "article_url": "https://www.scirp.org/journal/paperinformation?paperid=60198",
+    "source_type": "publisher_pdf",
+    "journal": "Journal of Biosciences and Medicines",
+    "publication_year": 2015,
+    "page_anchors_available": true,
+    "visual_assets_provided": false
+  },
+  "blocks": [
+    {
+      "id": "S001",
+      "type": "prose",
+      "pages": [
+        39,
+        40,
+        41
+      ]
+    },
+    {
+      "id": "S002",
+      "type": "table",
+      "pages": [
+        41,
+        42
+      ]
+    },
+    {
+      "id": "S003",
+      "type": "prose",
+      "pages": [
+        42,
+        43,
+        44
+      ]
+    }
+  ],
+  "assets": []
+}
+

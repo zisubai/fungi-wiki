@@ -1,0 +1,2 @@
+- CEQCA-N5088 按论文 established ID 记录为 Mycosphaerellaceae sp.，Cercospora sp. 作为 BLAST 结果保存。
+- 本菌株没有报告 IR/GC 定量百分比，只保存 10 d 中度部分澄清的定性数据。

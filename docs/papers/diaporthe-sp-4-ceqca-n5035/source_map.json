@@ -1,0 +1,6 @@
+{
+  "source": {"title":"Total Petroleum Hydrocarbon Degradation by Endophytic Fungi from the Ecuadorian Amazon","doi":"10.4236/aim.2018.812070","source_url":"https://content.scirp.org/pdf/aim_2018122814002751.pdf","article_url":"https://scirp.org/journal/paperinformation?paperid=89597","source_type":"publisher_pdf","journal":"Advances in Microbiology","publication_year":2018,"page_range":"1029-1053","publisher_license":"CC BY 4.0","page_anchors_available":true,"visual_assets_provided":false},
+  "blocks":[{"id":"S001","type":"prose","pages":[1032,1033,1034]},{"id":"S002","type":"table","pages":[1037]},{"id":"S003","type":"table","pages":[1041]}],
+  "page_index":[{"page":1032,"blocks":["S001"]},{"page":1033,"blocks":["S001"]},{"page":1034,"blocks":["S001"]},{"page":1037,"blocks":["S002"]},{"page":1041,"blocks":["S003"]}],
+  "assets":[]
+}

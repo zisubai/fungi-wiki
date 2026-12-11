@@ -1,0 +1,2 @@
+- 论文建立分类为 Pestalotiopsis sp. 2，Neopestalotiopsis protearum 仅作为 BLAST 最接近名称保存。
+- 本菌株没有报告 IR/GC 定量百分比，只保存 10 d 部分澄清的定性数据。

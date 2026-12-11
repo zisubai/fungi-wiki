@@ -1,0 +1,2 @@
+- 本条目按论文的 established ID “Colletotrichum sp. 1”记录；不把 BLAST 的属级结果扩写成具体物种。
+- 项目已有 C. gloeosporioides，本菌株因分类层级和菌株码不同而单独入库。

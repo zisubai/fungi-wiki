@@ -1,0 +1,2 @@
+- CEQCA-N5043 按论文 established ID 记录为 Colletotrichum sp. 3。
+- C. kahawae 仅为 BLAST 最接近名称，不作为已确认种写入。

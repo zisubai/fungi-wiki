@@ -1,0 +1,2 @@
+- CEQCA-N5005 按论文 established ID 记录为 Valsaceae sp. 1，Cytospora sp. 作为 BLAST 结果保存。
+- 本菌株没有报告 IR/GC 定量百分比，只保存 10 d 部分澄清的定性数据。

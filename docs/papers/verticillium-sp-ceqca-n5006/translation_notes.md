@@ -1,0 +1,2 @@
+- 论文给出的是 Verticillium sp. 操作分类单元；项目已有 Verticillium dahliae，本条目按菌株代码单独保存。
+- IR/GC 结果存在差异，均按原文保留并标注检测方法。

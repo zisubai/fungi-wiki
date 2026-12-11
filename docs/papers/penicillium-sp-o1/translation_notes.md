@@ -1,0 +1,2 @@
+- O1 按论文 ITS 结果记录为 Penicillium sp.，不补写具体物种。
+- 项目已有 P. chrysogenum 和 P. janthinellum，本菌株以 O1 单独保存，避免丢失原始培养滤液数据。

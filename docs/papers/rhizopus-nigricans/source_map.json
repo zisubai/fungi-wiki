@@ -1,0 +1,42 @@
+{
+  "source": {
+    "title": "Studies on Fungi Responsible for the Spoilage/Deterioration of Some Edible Fruits and Vegetables",
+    "doi": "10.4236/aim.2015.54027",
+    "source_url": "https://content.scirp.org/pdf/aim_2015041611422671.pdf",
+    "article_url": "https://scirp.org/journal/paperinformation?paperid=55947",
+    "source_type": "publisher_pdf",
+    "journal": "Advances in Microbiology",
+    "publication_year": 2015,
+    "page_anchors_available": true,
+    "visual_assets_provided": false
+  },
+  "blocks": [
+    {
+      "id": "S001",
+      "type": "prose",
+      "pages": [
+        285,
+        286,
+        287
+      ]
+    },
+    {
+      "id": "S002",
+      "type": "table",
+      "pages": [
+        287,
+        288,
+        289
+      ]
+    },
+    {
+      "id": "S003",
+      "type": "prose",
+      "pages": [
+        289
+      ]
+    }
+  ],
+  "assets": []
+}
+

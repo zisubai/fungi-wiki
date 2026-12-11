@@ -1,0 +1,6 @@
+{
+  "source": {"title":"Post-Harvest Fungi Associated with Cowpea (Vigna unguiculata L. Walp.) Seeds Produced in Burkina Faso","doi":"10.4236/aim.2023.133009","source_url":"https://content.scirp.org/pdf/aim_2023033013520045.pdf","article_url":"https://www.scirp.org/journal/paperinformation?paperid=124030","source_type":"publisher_pdf","journal":"Advances in Microbiology","publication_year":2023,"page_range":"148-163","publisher_license":"CC BY 4.0","page_anchors_available":true,"visual_assets_provided":true},
+  "blocks":[{"id":"S001","type":"prose","pages":[148]},{"id":"S002","type":"prose","pages":[149,150]},{"id":"S003","type":"prose","pages":[150]},{"id":"S004","type":"table","pages":[151,152]},{"id":"S005","type":"prose","pages":[152,153]},{"id":"S006","type":"prose","pages":[153,156]},{"id":"F001","type":"figure","pages":[156]}],
+  "page_index":[{"page":148,"blocks":["S001"]},{"page":149,"blocks":["S002"]},{"page":150,"blocks":["S002","S003"]},{"page":151,"blocks":["S004"]},{"page":152,"blocks":["S004","S005"]},{"page":153,"blocks":["S005","S006"]},{"page":156,"blocks":["S006","F001"]}],
+  "assets":[{"id":"F001","path":"assets/figure-7.png","source_page":156,"description":"E. nidulans（现名 A. nidulans）在 PDA/CZA/MEA 上的菌落和显微形态"}]
+}

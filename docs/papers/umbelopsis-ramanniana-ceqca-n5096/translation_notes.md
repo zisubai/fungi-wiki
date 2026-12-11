@@ -1,0 +1,2 @@
+- 论文建立分类写为 Mucoraceae sp.，BLAST 最接近 Umbelopsis ramanniana；项目同时保留两层信息。
+- 本菌株没有报告 IR/GC 定量百分比，只保存 7 d 完全澄清的定性数据。

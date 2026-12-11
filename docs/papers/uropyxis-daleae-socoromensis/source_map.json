@@ -1,0 +1,41 @@
+{
+  "paper": {
+    "title": "A New Report of Uropyxis daleae in the Andes Range Mountains of Atacama Desert, Chile",
+    "title_zh": "智利阿塔卡马沙漠安第斯山脉的 Uropyxis daleae 新记录",
+    "doi": "10.4236/aim.2021.116025",
+    "journal": "Advances in Microbiology",
+    "year": 2021,
+    "pages": "327-334",
+    "source_url": "https://www.scirp.org/journal/paperinformation?paperid=110196",
+    "pdf_url": "https://www.scirp.org/pdf/aim_2021062814281135.pdf",
+    "license": "CC BY 4.0",
+    "strain": null,
+    "paper_name": "Uropyxis daleae var. socoromensis",
+    "sequence_record_name": "Uropyxis daleae",
+    "ncbi_taxid": "2094546",
+    "accessions": ["MG969964", "MN337263", "MN337264"],
+    "host": "Dalea pennellii var. chilensis"
+  },
+  "blocks": [
+    {"id":"S001","page":"327-334","type":"body","section":"Abstract, 3.1-4. Discussion","paper_md_anchor":"#S001","evidence":"新变种提出、宿主相关植物病原定位和项目功能边界"},
+    {"id":"S002","page":"328","type":"body/figure","section":"2.1 Sample Collection, Figure 1","paper_md_anchor":"#S002","evidence":"Socoroma 采样地点、海拔、坐标、宿主和采样时间","assets":["F001"]},
+    {"id":"S003","page":"328-329","type":"body","section":"2.2 Morphological Studies","paper_md_anchor":"#S003","evidence":"30 个夏孢子、30 个冬孢子测量，光镜、染色和 SEM 方法"},
+    {"id":"S004","page":"329-332","type":"body/database/figure","section":"2.3 Molecular and Phylogenetic Analysis, Figure 4","paper_md_anchor":"#S004","evidence":"LSU rDNA 三条序列、GenBank 登录号、BLAST 相似度和系统发育位置","assets":["F003"]},
+    {"id":"S005","page":"330-331","type":"body/table","section":"3.1 Taxonomy, 3.2 Description, Table 1","paper_md_anchor":"#S005","evidence":"变种名称、模式标本和分类描述"},
+    {"id":"S006","page":"330-332","type":"body/figure","section":"3.2-3.3, Figure 2-3, Table 1","paper_md_anchor":"#S006","evidence":"叶片/茎部锈斑、夏孢子/冬孢子形态和尺寸","assets":["F001","F002"]},
+    {"id":"S007","page":"332-333","type":"body","section":"4. Discussion","paper_md_anchor":"#S007","evidence":"专性寄生、宿主专一性和安第斯高地生态边界"},
+    {"id":"S008","page":"331-334","type":"body/database","section":"Results, Discussion, NCBI records","paper_md_anchor":"#S008","evidence":"项目录入字段、植物病原标签和安全审核边界"}
+  ],
+  "assets": [
+    {"id":"F001","path":"assets/figure-2.png","source":"https://www.scirp.org/pdf/aim_2021062814281135.pdf","page":"330","caption":"Figure 2. Signs and symptoms of retamilla rust on Dalea pennellii var. chilensis."},
+    {"id":"F002","path":"assets/figure-3.png","source":"https://www.scirp.org/pdf/aim_2021062814281135.pdf","page":"331","caption":"Figure 3. Uropyxis daleae var. socoromensis teliospores and urediniospores."},
+    {"id":"F003","path":"assets/figure-4.png","source":"https://www.scirp.org/pdf/aim_2021062814281135.pdf","page":"332","caption":"Figure 4. Phylogenetic tree based on LSU analysis of Uropyxis daleae var. socoromensis."}
+  ],
+  "terminology": [
+    {"en":"rust fungus","zh":"锈菌"},
+    {"en":"urediniospore","zh":"夏孢子"},
+    {"en":"teliospore","zh":"冬孢子"},
+    {"en":"obligate parasite","zh":"专性寄生"},
+    {"en":"host specificity","zh":"宿主专一性"}
+  ]
+}
