@@ -189,6 +189,12 @@ func (r *PostgresRepository) SubmitPathway(ctx context.Context, value, submitter
 	}
 	return scan(r.pool.QueryRow(ctx, selectSQL+` WHERE a.id::text=$1`, auditID))
 }
+
+// Keep the assignment and comparison on the same PostgreSQL parameter type.
+const updateSpeciesReviewSQL = `UPDATE species SET status=$2::varchar,
+    published_at=CASE WHEN $2::varchar='published' THEN NOW() ELSE NULL END
+    WHERE id=$1::uuid`
+
 func (r *PostgresRepository) Review(ctx context.Context, id, reviewerID string, approve bool, comment string) (Record, error) {
 	tx, e := r.pool.Begin(ctx)
 	if e != nil {
@@ -224,7 +230,7 @@ func (r *PostgresRepository) Review(ctx context.Context, id, reviewerID string, 
 		return Record{}, e
 	}
 	if entityType == "species" {
-		_, e = tx.Exec(ctx, `UPDATE species SET status=$2,published_at=CASE WHEN $2='published' THEN NOW() ELSE NULL END WHERE id=$1::uuid`, entityID, nextSpecies)
+		_, e = tx.Exec(ctx, updateSpeciesReviewSQL, entityID, nextSpecies)
 	} else {
 		_, e = tx.Exec(ctx, `UPDATE pathways SET status=$2,updated_at=NOW() WHERE id=$1::uuid`, entityID, nextSpecies)
 	}
