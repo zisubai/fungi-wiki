@@ -1,3 +1,4 @@
+import { Landing } from './features/search/Landing';
 import { FormEvent, useEffect, useMemo, useRef, useState } from 'react';
 import { getUserToken, request, setUserToken } from './api';
 import { RecommendationPanel } from './features/recommend/RecommendationPanel';
@@ -134,6 +135,7 @@ export function App() {
     detailRequest.current += 1; setDetailLoading(false);
     if (path !== '/account') { setSelected(null); setSpeciesFunctions([]); setCultureConditions([]); setEvidences([]); setAliases([]); setApplicationCases([]);setSpeciesProfile(null); }
     navigateTo(path);
+    document.documentElement.scrollTop = 0;
   }
 
   async function submitRecommendation(event: FormEvent) { event.preventDefault(); setRecommending(true); setError(''); setRecommendFeedback(''); try { const payload = { requirement: recommendRequirement, functionTag: recommendFunction || undefined, temperature: filters.temperature ? Number(filters.temperature) : undefined, ph: filters.ph ? Number(filters.ph) : undefined, safetyLevel: filters.safetyLevel || undefined, sourceEnvironment: filters.sourceEnvironment || undefined, limit: 5 }; setRecommendation(await request<RecommendationResponse>('/api/recommendations', { method: 'POST', body: JSON.stringify(payload) })); } catch (err) { setError(err instanceof Error ? err.message : '推荐失败'); } finally { setRecommending(false); } }
@@ -171,44 +173,58 @@ export function App() {
 
   return (
     <main className="page">
-      <header className="siteHeader"><button className="brand" onClick={() => navigatePage('/')}><span>菌</span><strong>Fungi Wiki</strong></button><nav aria-label="主导航"><button className={routePage === 'search' ? 'active' : ''} onClick={() => navigatePage('/')}>菌种检索</button><button className={routePage === 'recommend' ? 'active' : ''} onClick={() => navigatePage('/recommend')}>智能推荐</button><button className={routePage === 'pathways' ? 'active' : ''} onClick={() => navigatePage('/pathways')}>代谢通路</button><button className={routePage === 'designs' ? 'active' : ''} onClick={() => navigatePage('/designs')}>设计项目</button><button className={routePage === 'topics' ? 'active' : ''} onClick={() => navigatePage('/topics')}>专题库</button><button className={routePage === 'account' ? 'active' : ''} onClick={() => navigatePage('/account')}>我的资料库</button></nav></header>
+      <header className="siteHeader">
+        <button className="brand" onClick={() => { navigatePage('/'); if (submittedQuery || activeFilterCount) resetSearch(); }}>
+          <svg width="38" height="38" viewBox="0 0 36 36" aria-hidden="true" fill="none" stroke="currentColor" strokeWidth="3" strokeLinejoin="round">
+            <path d="M2 18Q18-11 34 18Z" stroke="#158361"/><path d="M14 19l-2 12h12l-2-12"/><circle cx="18" cy="12" r="2" stroke="#e59f38"/>
+          </svg>Fungi Wiki
+        </button>
+        <nav aria-label="主导航">
+          {Object.entries({search:'菌种检索',recommend:'智能推荐',pathways:'代谢通路',designs:'设计项目',topics:'专题库'}).map(([key,name]) =>
+            <button key={key} className={routePage === key ? 'active' : ''} onClick={() => {
+              if (key !== 'search') return navigatePage('/' + key);
+              navigatePage('/');
+              requestAnimationFrame(() => document.getElementById('catalog')?.scrollIntoView());
+            }}>{name}</button>)}
+        </nav>
+        <div className="libraryLinks">
+          <button onClick={() => navigatePage('/account')}>我的资料库</button>
+          {!user && <button className="signIn" onClick={() => navigatePage('/account')}>登录 / 注册</button>}
+        </div>
+      </header>
 
       {routePage === 'search' && <>
+        {!routeSlug && !submittedQuery && !activeFilterCount && <Landing navigate={navigatePage} />}
+        <div className="catalog">
         <SearchHero routeSlug={routeSlug} query={query} loading={loading} filters={filters} functionTags={functionTags} onBack={closeDetail} onQueryChange={setQuery} onFiltersChange={setFilters} onSubmit={submitSearch} />
-        <section className="searchMode"><strong>{semanticEnabled ? '混合检索已启用' : '关键词与规则检索'}</strong>{expandedTerms.length>1&&<span>同义词扩展：{expandedTerms.slice(1).join('、')}</span>}</section>
-        <section className="stats">
-        <article>
-          <strong>{total}</strong>
-          <span>已发布菌种</span>
-        </article>
-        <article>
-          <strong>{stats.modelCount}</strong>
-          <span>模式菌 / 底盘菌</span>
-        </article>
-        <article>
-          <strong>{stats.safetyLevelCount}</strong>
-          <span>安全等级类型</span>
-        </article>
-        </section>
+        <div className="results">
+        <div className="catalogMeta">
+          <span>{semanticEnabled ? '混合检索' : '关键词检索'}{expandedTerms.length > 1 && ` · 同义词 ${expandedTerms.slice(1).join('、')}`}</span>
+          {!!items.length && <span>本页含模式菌或底盘菌 {stats.modelCount} 种 · 安全等级 {stats.safetyLevelCount} 类</span>}
+        </div>
 
-        {error && <div className="message error">{error}</div>}
+        {error && <div className="message error" role="alert">{error.startsWith('Failed to fetch') ? '暂时无法连接数据服务，请确认服务已启动。' : error}
+          {!items.length && !routeSlug && <button onClick={() => void loadSpecies()}>重新加载</button>}
+        </div>}
 
         <section className={`contentGrid ${selected || detailLoading || routeSlug ? 'hasDetail' : 'listOnly'} ${routeSlug ? 'detailRoute' : ''}`}>
-          <SpeciesListPanel items={items} selectedId={selected?.id} loading={loading} submittedQuery={submittedQuery} activeFilterCount={activeFilterCount} page={page} pageSize={pageSize} total={total} sort={sort} appliedFilters={appliedFilters} compareIds={compareIds} onReset={resetSearch} onSort={(value) => void loadSpecies(submittedQuery, appliedFilters, 1, value)} onPage={(target) => void loadSpecies(submittedQuery, appliedFilters, target)} onSelect={(slug) => void loadDetail(slug)} onToggleCompare={toggleCompare} onCompare={() => void loadComparison()} />
+          {(!error || items.length > 0) && <SpeciesListPanel items={items} selectedId={selected?.id} loading={loading} submittedQuery={submittedQuery} activeFilterCount={activeFilterCount} page={page} pageSize={pageSize} total={total} sort={sort} appliedFilters={appliedFilters} compareIds={compareIds} onReset={resetSearch} onSort={(value) => void loadSpecies(submittedQuery, appliedFilters, 1, value)} onPage={(target) => void loadSpecies(submittedQuery, appliedFilters, target)} onSelect={(slug) => void loadDetail(slug)} onToggleCompare={toggleCompare} onCompare={() => void loadComparison()} />}
           {(selected || detailLoading || routeSlug) && <SpeciesDetailPanel selected={selected} profile={speciesProfile} detailLoading={detailLoading} routeSlug={routeSlug} aliases={aliases} functions={speciesFunctions} conditions={cultureConditions} evidences={evidences} applicationCases={applicationCases} onClose={closeDetail} />}
         </section>
+        </div>
+        </div>
         <SpeciesComparisonPanel items={comparison} loading={comparisonLoading} onClose={() => { setComparison([]); setCompareIds([]); }} />
       </>}
 
-      {routePage === 'recommend' && <section className="subPage"><div className="pageIntro"><p className="eyebrow">AI Research Assistant</p><h1>智能推荐</h1><p>描述研究目标，获得可解释的单菌候选或组合菌设计建议。</p></div>{error && <div className="message error">{error}</div>}<RecommendationPanel requirement={recommendRequirement} functionCode={recommendFunction} recommending={recommending} recommendation={recommendation} feedback={recommendFeedback} functionTags={functionTags} onRequirementChange={setRecommendRequirement} onFunctionChange={setRecommendFunction} onSubmit={submitRecommendation} onOpenSpecies={(slug) => void loadDetail(slug)} onFeedback={(type) => void sendRecommendationFeedback(type)} /><CombinationPanel functionTags={functionTags} onOpenSpecies={(slug) => void loadDetail(slug)} /></section>}
+      {routePage === 'recommend' && <section className="subPage"><div className="pageIntro"><h1>智能推荐</h1><p>描述研究目标，获得可解释的单菌候选或组合菌设计建议。</p></div>{error && <div className="message error">{error}</div>}<RecommendationPanel requirement={recommendRequirement} functionCode={recommendFunction} recommending={recommending} recommendation={recommendation} feedback={recommendFeedback} functionTags={functionTags} onRequirementChange={setRecommendRequirement} onFunctionChange={setRecommendFunction} onSubmit={submitRecommendation} onOpenSpecies={(slug) => void loadDetail(slug)} onFeedback={(type) => void sendRecommendationFeedback(type)} /><CombinationPanel functionTags={functionTags} onOpenSpecies={(slug) => void loadDetail(slug)} /></section>}
 
-      {routePage === 'topics' && <section className="subPage"><div className="pageIntro"><p className="eyebrow">Curated Collections</p><h1>功能菌专题库</h1><p>按功能方向快速进入经过整理的已发布菌种集合。</p></div><section className="topicLibrary"><div>{functionTags.map((tag) => <button key={tag.id} onClick={() => { const next = { ...emptyFilters, functionTag: tag.code }; setFilters(next); navigateTo('/'); void loadSpecies('', next, 1, 'quality'); }}><strong>{tag.name}</strong><span>{tag.publishedSpeciesCount ?? 0} 个菌种</span><small>{tag.description || '查看该功能方向的候选菌种'}</small></button>)}</div></section></section>}
+      {routePage === 'topics' && <section className="subPage"><div className="pageIntro"><h1>功能菌专题库</h1><p>选择一项功能，查看相关菌种。</p></div><section className="topicLibrary"><div>{functionTags.map((tag) => <button key={tag.id} onClick={() => { const next = { ...emptyFilters, functionTag: tag.code }; setFilters(next); navigateTo('/'); void loadSpecies('', next, 1, 'quality'); }}><strong>{tag.name}</strong><span>{tag.publishedSpeciesCount ?? 0} 个菌种</span><small>{tag.description || '查看该功能方向的候选菌种'}</small></button>)}</div></section></section>}
 
-      {routePage === 'account' && <section className="subPage"><div className="pageIntro"><p className="eyebrow">Personal Library</p><h1>我的资料库</h1><p>集中管理收藏菌种和检索历史，随时继续上一次研究。</p></div><AccountPanel user={user} selected={selected} favorites={favorites} history={history} onLogin={login} onRegister={register} onLogout={logout} onToggleFavorite={(item)=>void toggleFavorite(item)} onRunHistory={(item) => { navigateTo('/'); runHistory(item); }} onClearHistory={()=>void clearHistory()} onOpenSpecies={(slug)=>void loadDetail(slug)}/></section>}
+      {routePage === 'account' && <section className="subPage libraryPage"><div className="pageIntro"><h1>我的资料库</h1><p>查看收藏的菌种和最近的检索记录。</p></div><AccountPanel user={user} selected={selected} favorites={favorites} history={history} onLogin={login} onRegister={register} onLogout={logout} onToggleFavorite={(item)=>void toggleFavorite(item)} onRunHistory={(item) => { navigateTo('/'); runHistory(item); }} onClearHistory={()=>void clearHistory()} onOpenSpecies={(slug)=>void loadDetail(slug)}/></section>}
 
-      {routePage === 'designs' && <section className="subPage"><div className="pageIntro"><p className="eyebrow">Synthetic Biology Workspace</p><h1>设计项目空间</h1><p>从目标功能或产物出发，保存候选底盘与风险评估；所有建议仍需专家审核和实验验证。</p></div><DesignProjectsPanel user={user} /></section>}
+      {routePage === 'designs' && <section className="subPage"><div className="pageIntro"><h1>设计项目空间</h1><p>从目标功能或产物出发，保存候选底盘与风险评估；所有建议仍需专家审核和实验验证。</p></div><DesignProjectsPanel user={user} /></section>}
 
-      {routePage === 'pathways' && <section className="subPage"><div className="pageIntro"><p className="eyebrow">Curated Metabolic Knowledge</p><h1>代谢通路库</h1><p>查询人工整理的通路、底物产物与外部数据库来源，不包含可直接执行的实验步骤。</p></div><PathwayLibrary /></section>}
+      {routePage === 'pathways' && <section className="subPage"><div className="pageIntro"><h1>代谢通路库</h1><p>查询人工整理的通路、底物产物与外部数据库来源，不包含可直接执行的实验步骤。</p></div><PathwayLibrary /></section>}
 
     </main>
   );
