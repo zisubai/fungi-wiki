@@ -513,7 +513,7 @@ dd {
 @media (max-width: 680px) {
   .accountGrid, .welcome { grid-template-columns: minmax(0,1fr); }
   .siteHeader .brand { font-size: 18px; gap: 3px; }
-  .brand svg { width: 28px; }
+  .brand img { width: 28px; height: 28px; }
   .siteHeader nav { gap: 4px; }
   .siteHeader nav button { font-size: 12px; padding: 12px 0; }
   .libraryLinks { gap: 8px; }

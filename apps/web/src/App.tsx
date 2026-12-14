@@ -175,9 +175,8 @@ export function App() {
     <main className="page">
       <header className="siteHeader">
         <button className="brand" onClick={() => { navigatePage('/'); if (submittedQuery || activeFilterCount) resetSearch(); }}>
-          <svg width="38" height="38" viewBox="0 0 36 36" aria-hidden="true" fill="none" stroke="currentColor" strokeWidth="3" strokeLinejoin="round">
-            <path d="M2 18Q18-11 34 18Z" stroke="#158361"/><path d="M14 19l-2 12h12l-2-12"/><circle cx="18" cy="12" r="2" stroke="#e59f38"/>
-          </svg>Fungi Wiki
+          <img src="/fungi-mark.svg" width="38" height="38" alt="" />
+          Fungi Wiki
         </button>
         <nav aria-label="主导航">
           {Object.entries({search:'菌种检索',recommend:'智能推荐',pathways:'代谢通路',designs:'设计项目',topics:'专题库'}).map(([key,name]) =>
