@@ -21,8 +21,8 @@ type Project struct {
 
 type Input struct {
 	Name             string `json:"name" binding:"required,max=200"`
-	TargetType       string `json:"targetType" binding:"required,oneof=function product"`
-	TargetValue      string `json:"targetValue" binding:"required,max=255"`
+	TargetType       string `json:"targetType" binding:"required,oneof=function product reading"`
+	TargetValue      string `json:"targetValue" binding:"required_unless=TargetType reading,max=255"`
 	Objective        string `json:"objective"`
 	ChassisSpeciesID string `json:"chassisSpeciesId"`
 	Notes            string `json:"notes"`

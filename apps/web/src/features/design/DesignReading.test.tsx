@@ -2,7 +2,7 @@ import { fireEvent, render, screen, waitFor } from '@testing-library/react';
 import { expect, it, vi } from 'vitest';
 import { request } from '../../api';
 import { DesignProjectsPanel } from './DesignProjectsPanel';
-import { projectLink } from './reading';
+import { projectLink } from './legacyReading';
 
 vi.mock('../../api', () => ({ request: vi.fn() }));
 

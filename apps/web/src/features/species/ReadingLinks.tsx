@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react';
 import { request } from '../../api';
 import type { Evidence, Pathway, Species } from '../../types';
-import { projectLink } from '../design/reading';
+import { projectLink } from '../design/legacyReading';
 
 export function ReadingLinks({ species, papers }: {species: Species; papers: Evidence[]}) {
   const [paths, setPaths] = useState<Pathway[]>([]);

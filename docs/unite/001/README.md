@@ -8,7 +8,7 @@
 
 原始压缩包 SHA-256 为 `4f8e15e7875b77687223c64303f120d5d5678d51d95a2883d3aaa11b507afb1a`。清单编号指向 UNITE 在 GBIF 发布的分类记录，SH 链接分别指向对应物种假说的 DOI。
 
-当前版本使用 [084 迁移](../../../apps/api/migrations/084_unite_fungi_batch_001.sql)。本地 019 版本使用[兼容脚本](../../../scripts/import-unite-001-019.sql)，将来源保存在 import_rows 的 raw_data 中，批次标记为 unite-001。
+当前版本使用 [088 迁移](../../../apps/api/migrations/088_unite_fungi_batch_001.sql)。本地 019 版本使用[兼容脚本](../../../scripts/import-unite-001-019.sql)，将来源保存在 import_rows 的 raw_data 中，批次标记为 unite-001。
 
 ## 新增草稿
 

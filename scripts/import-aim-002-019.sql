@@ -23,7 +23,7 @@ CREATE TEMP TABLE species_source_records (
   PRIMARY KEY (source_name,external_id)
 ) ON COMMIT DROP;
 
-\ir ../apps/api/migrations/083_aim_fungi_batch_002.sql
+\ir ../apps/api/migrations/087_aim_fungi_batch_002.sql
 
 WITH batch AS (
   INSERT INTO import_batches (entity_type,source_filename,total_rows,success_rows,status,completed_at)

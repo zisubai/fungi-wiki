@@ -195,6 +195,7 @@ export function App() {
   useEffect(()=>{if(getUserToken())void request<User>('/api/auth/me').then(async u=>{setUser(u);await loadLibrary()}).catch(()=>logout())},[]);
 
   useEffect(() => {
+    if (window.location.hash === '#catalog') document.getElementById('catalog')?.scrollIntoView?.();
     void loadSpecies('');
     void request<{ items: FunctionTag[] }>('/api/function-tags?limit=200').then((data) => setFunctionTags(data.items)).catch(() => undefined);
   }, []);

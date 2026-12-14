@@ -1,5 +1,5 @@
 import { expect, it } from 'vitest';
-import { incomingReading, parseNotes, projectLink, saveNotes } from './reading';
+import { incomingReading, parseNotes, projectLink, saveNotes } from './legacyReading';
 
 it('保留旧笔记和每篇资料的阅读进度', () => {
   const notes = '第一行\n第二行';

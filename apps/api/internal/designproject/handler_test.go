@@ -65,3 +65,26 @@ func TestCreateDesignProjectRejectsUnknownTargetType(t *testing.T) {
 		t.Fatalf("status = %d body=%s", response.Code, response.Body.String())
 	}
 }
+
+func TestReadingProjectUsesNameWithoutDesignFields(t *testing.T) {
+	repo := &fakeRepository{}
+	for _, test := range []struct {
+		body string
+		want int
+	}{
+		{`{"name":" 读书笔记 ","targetType":"reading"}`, 201},
+		{`{"name":"目标","targetType":"function"}`, 400},
+		{`{"name":" ","targetType":"reading"}`, 400},
+	} {
+		res := httptest.NewRecorder()
+		req := httptest.NewRequest(http.MethodPost, "/design-projects", strings.NewReader(test.body))
+		req.Header.Set("Content-Type", "application/json")
+		testRouter(repo).ServeHTTP(res, req)
+		if res.Code != test.want {
+			t.Fatalf("expected %d, got %d: %s", test.want, res.Code, res.Body.String())
+		}
+	}
+	if repo.input.TargetValue != "读书笔记" {
+		t.Fatal("missing reading project title")
+	}
+}
