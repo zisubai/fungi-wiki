@@ -10,3 +10,5 @@ backups/
 !.env.example
 !.env.production.example
 apps/api/server
+/tmp/rag/
+/scripts/rag/__pycache__/
