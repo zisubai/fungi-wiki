@@ -1,0 +1,131 @@
+{
+  "source": {
+    "title": "Characterization of Yeasts Capable of Neutralizing Acidic Media from Natural Neutral Environments",
+    "authors": [
+      "Shintaro Nagaoka",
+      "Takako Kobayashi",
+      "Yuko Kajiwara",
+      "Masahiko Okai",
+      "Masami Ishida",
+      "Naoto Urano"
+    ],
+    "doi": "10.4236/aim.2017.712068",
+    "journal": "Advances in Microbiology",
+    "publication_year": 2017,
+    "article_url": "https://www.scirp.org/journal/paperinformation?paperid=81331",
+    "source_url": "https://www.scirp.org/pdf/aim_2017122614373340.pdf",
+    "source_type": "publisher_pdf",
+    "page_anchors_available": true,
+    "visual_assets_provided": false
+  },
+  "blocks": [
+    {
+      "id": "S001",
+      "pages": [
+        892
+      ],
+      "locator": "表 2",
+      "original_name": "Bullera alba",
+      "accepted_name": "Bullera alba",
+      "gbif_species_key": 2518293,
+      "action": "new",
+      "conclusion": "作者将自然环境样本中的部分酵母鉴定为 Bullera alba，该分类结果不代表整个物种的功能。"
+    },
+    {
+      "id": "S002",
+      "pages": [
+        892
+      ],
+      "locator": "表 2",
+      "original_name": "Filobasidium magnum",
+      "accepted_name": "Filobasidium magnum",
+      "gbif_species_key": 9782081,
+      "action": "new",
+      "conclusion": "作者将自然环境样本中的部分酵母鉴定为 Filobasidium magnum，该分类结果不代表整个物种的功能。"
+    },
+    {
+      "id": "S003",
+      "pages": [
+        892
+      ],
+      "locator": "表 2",
+      "original_name": "Hannaella pagnoccae",
+      "accepted_name": "Hannaella pagnoccae",
+      "gbif_species_key": 7992799,
+      "action": "new",
+      "conclusion": "作者将自然环境样本中的部分酵母鉴定为 Hannaella pagnoccae，该分类结果不代表整个物种的功能。"
+    },
+    {
+      "id": "S004",
+      "pages": [
+        892
+      ],
+      "locator": "表 2",
+      "original_name": "Leucosporidium golubevii",
+      "accepted_name": "Leucosporidium golubevii",
+      "gbif_species_key": 3384411,
+      "action": "new",
+      "conclusion": "作者将自然环境样本中的部分酵母鉴定为 Leucosporidium golubevii，该分类结果不代表整个物种的功能。"
+    },
+    {
+      "id": "S005",
+      "pages": [
+        892
+      ],
+      "locator": "表 2",
+      "original_name": "Candida cylindracea",
+      "accepted_name": "Limtongozyma cylindracea",
+      "gbif_species_key": 12197618,
+      "action": "new",
+      "conclusion": "作者将自然环境样本中的部分酵母鉴定为 Candida cylindracea，该分类结果不代表整个物种的功能。"
+    },
+    {
+      "id": "S006",
+      "pages": [
+        892
+      ],
+      "locator": "表 2",
+      "original_name": "Meyerozyma guilliermondii",
+      "accepted_name": "Meyerozyma guilliermondii",
+      "gbif_species_key": 5893383,
+      "action": "new",
+      "conclusion": "作者将自然环境样本中的部分酵母鉴定为 Meyerozyma guilliermondii，该分类结果不代表整个物种的功能。"
+    },
+    {
+      "id": "S007",
+      "pages": [
+        892
+      ],
+      "locator": "表 2",
+      "original_name": "Microbotryozyma collariae",
+      "accepted_name": "Microbotryozyma collariae",
+      "gbif_species_key": 7816159,
+      "action": "new",
+      "conclusion": "作者将自然环境样本中的部分酵母鉴定为 Microbotryozyma collariae，该分类结果不代表整个物种的功能。"
+    },
+    {
+      "id": "S008",
+      "pages": [
+        892
+      ],
+      "locator": "表 2",
+      "original_name": "Pseudozyma antarctica",
+      "accepted_name": "Moesziomyces antarcticus",
+      "gbif_species_key": 9766303,
+      "action": "new",
+      "conclusion": "作者将自然环境样本中的部分酵母鉴定为 Pseudozyma antarctica，该分类结果不代表整个物种的功能。"
+    },
+    {
+      "id": "S009",
+      "pages": [
+        892
+      ],
+      "locator": "表 2",
+      "original_name": "Hannaella coprosmae",
+      "accepted_name": "Symmetrospora coprosmae",
+      "gbif_species_key": 9659558,
+      "action": "new",
+      "conclusion": "作者将自然环境样本中的部分酵母鉴定为 Hannaella coprosmae，该分类结果不代表整个物种的功能。"
+    }
+  ]
+}

@@ -1,0 +1,120 @@
+{
+  "source": {
+    "title": "The Evaluation of Bioremediation Potential of a Yeast Collection Isolated from Composting",
+    "authors": [
+      "Bianca Trama",
+      "João Daniel Santos Fernandes",
+      "Geórgia Labuto",
+      "Júlio Cézar Franco de Oliveira",
+      "Cristina Viana-Niero",
+      "Renata C. Pascon",
+      "Marcelo A. Vallim"
+    ],
+    "doi": "10.4236/aim.2014.412088",
+    "journal": "Advances in Microbiology",
+    "publication_year": 2014,
+    "article_url": "https://www.scirp.org/journal/paperinformation?paperid=49778",
+    "source_url": "https://www.scirp.org/pdf/aim_2014091713434064.pdf",
+    "source_type": "publisher_pdf",
+    "page_anchors_available": true,
+    "visual_assets_provided": false
+  },
+  "blocks": [
+    {
+      "id": "S001",
+      "pages": [
+        802
+      ],
+      "locator": "表 2",
+      "original_name": "Candida ethanolica",
+      "accepted_name": "Candida ethanolica",
+      "gbif_species_key": 3480019,
+      "action": "new",
+      "conclusion": "圣保罗动物园堆肥酵母名录中出现 Candida ethanolica。论文未据分类结果证明该物种具有普遍的修复能力。"
+    },
+    {
+      "id": "S002",
+      "pages": [
+        801
+      ],
+      "locator": "表 2",
+      "original_name": "Candida catenulata",
+      "accepted_name": "Diutina catenulata",
+      "gbif_species_key": 9785711,
+      "action": "new",
+      "conclusion": "圣保罗动物园堆肥酵母名录中出现 Candida catenulata。论文未据分类结果证明该物种具有普遍的修复能力。"
+    },
+    {
+      "id": "S003",
+      "pages": [
+        802
+      ],
+      "locator": "表 2",
+      "original_name": "Candida rugosa",
+      "accepted_name": "Diutina rugosa",
+      "gbif_species_key": 9805785,
+      "action": "new",
+      "conclusion": "圣保罗动物园堆肥酵母名录中出现 Candida rugosa。论文未据分类结果证明该物种具有普遍的修复能力。"
+    },
+    {
+      "id": "S004",
+      "pages": [
+        802
+      ],
+      "locator": "表 2",
+      "original_name": "Hanseniaspora guilliermondii",
+      "accepted_name": "Hanseniaspora guilliermondii",
+      "gbif_species_key": 3480779,
+      "action": "new",
+      "conclusion": "圣保罗动物园堆肥酵母名录中出现 Hanseniaspora guilliermondii。论文未据分类结果证明该物种具有普遍的修复能力。"
+    },
+    {
+      "id": "S005",
+      "pages": [
+        802
+      ],
+      "locator": "表 2",
+      "original_name": "Candida humilis",
+      "accepted_name": "Kazachstania humilis",
+      "gbif_species_key": 10266842,
+      "action": "new",
+      "conclusion": "圣保罗动物园堆肥酵母名录中出现 Candida humilis。论文未据分类结果证明该物种具有普遍的修复能力。"
+    },
+    {
+      "id": "S006",
+      "pages": [
+        802
+      ],
+      "locator": "表 2",
+      "original_name": "Pichia barkeri",
+      "accepted_name": "Pichia barkeri",
+      "gbif_species_key": 3479625,
+      "action": "new",
+      "conclusion": "圣保罗动物园堆肥酵母名录中出现 Pichia barkeri。论文未据分类结果证明该物种具有普遍的修复能力。"
+    },
+    {
+      "id": "S007",
+      "pages": [
+        802
+      ],
+      "locator": "表 2",
+      "original_name": "Pichia fermentans",
+      "accepted_name": "Pichia fermentans",
+      "gbif_species_key": 2599398,
+      "action": "new",
+      "conclusion": "圣保罗动物园堆肥酵母名录中出现 Pichia fermentans。论文未据分类结果证明该物种具有普遍的修复能力。"
+    },
+    {
+      "id": "S008",
+      "pages": [
+        802
+      ],
+      "locator": "表 2",
+      "original_name": "Candida sorbosa",
+      "accepted_name": "Pichia occidentalis",
+      "gbif_species_key": 3479462,
+      "action": "new",
+      "conclusion": "圣保罗动物园堆肥酵母名录中出现 Candida sorbosa。论文未据分类结果证明该物种具有普遍的修复能力。"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "source": {
+    "title": "Assessment of Factors Influencing Trace Element Content of the Basidiomycetes in the European Part of Russia",
+    "authors": [
+      "Anatoly Gorbunov",
+      "Sergey Lyapunov",
+      "Elizaveta Mochalova",
+      "Marina Frontasyeva",
+      "Sergey Pavlov"
+    ],
+    "doi": "10.4236/aim.2013.38A007",
+    "journal": "Advances in Microbiology",
+    "publication_year": 2013,
+    "article_url": "https://www.scirp.org/journal/paperinformation?paperid=41290",
+    "source_url": "https://www.scirp.org/pdf/aim_2013122616012672.pdf",
+    "source_type": "publisher_pdf",
+    "page_anchors_available": true,
+    "visual_assets_provided": false
+  },
+  "blocks": [
+    {
+      "id": "S001",
+      "pages": [
+        40
+      ],
+      "locator": "表 2",
+      "original_name": "Lactarius deterrimus",
+      "accepted_name": "Lactarius deterrimus",
+      "gbif_species_key": 7925734,
+      "action": "new",
+      "conclusion": "作者列出了 Lactarius deterrimus 的微量元素测量结果，表中样本量为 5。"
+    }
+  ]
+}

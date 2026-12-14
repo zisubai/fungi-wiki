@@ -1,0 +1,45 @@
+{
+  "source": {
+    "title": "In Vitro Screening of Endophytic Trichoderma sp. Isolated from Oil Palm in FGV Plantation against Ganoderma boninense",
+    "authors": [
+      "Elya Masya Mohd Fishal",
+      "Ili Bazilah Abd Razak",
+      "Nor Hidayah Bohari",
+      "Muhammad Ashraf Arif Mohd Nasir"
+    ],
+    "doi": "10.4236/aim.2022.127031",
+    "journal": "Advances in Microbiology",
+    "publication_year": 2022,
+    "article_url": "https://www.scirp.org/journal/paperinformation?paperid=118934",
+    "source_url": "https://www.scirp.org/pdf/aim_2022072815363776.pdf",
+    "source_type": "publisher_pdf",
+    "page_anchors_available": true,
+    "visual_assets_provided": false
+  },
+  "blocks": [
+    {
+      "id": "S001",
+      "pages": [
+        451
+      ],
+      "locator": "表 5",
+      "original_name": "Trichoderma asperellum",
+      "accepted_name": "Trichoderma asperellum",
+      "gbif_species_key": 5251325,
+      "action": "new",
+      "conclusion": "论文在油棕内生真菌的分类研究中报告了 Trichoderma asperellum，物种名仅用于追溯研究对象。"
+    },
+    {
+      "id": "S002",
+      "pages": [
+        451
+      ],
+      "locator": "表 5",
+      "original_name": "Trichoderma harzianum",
+      "accepted_name": "Trichoderma harzianum",
+      "gbif_species_key": 5251352,
+      "action": "supplement",
+      "conclusion": "论文在油棕内生真菌的分类研究中报告了 Trichoderma harzianum，物种名仅用于追溯研究对象。"
+    }
+  ]
+}

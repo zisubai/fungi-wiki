@@ -1,0 +1,962 @@
+{
+  "source": {
+    "title": "Indoor Air Mycological Survey and Occupational Exposure in Libraries in Mato Grosso-Central Region—Brazil",
+    "authors": [
+      "Diniz Pereira Leite Júnior",
+      "Ronaldo Sousa Pereira",
+      "Washington Santos de Almeida",
+      "Sara de Almeida Alves Simões",
+      "Ana Caroline Akeme Yamamoto",
+      "Janaina Vasconcellos Ribeiro de Souza",
+      "Evelin Rodrigues Martins",
+      "Fábio Alexandre Leal dos Santos",
+      "Rosane Christine Hahn"
+    ],
+    "doi": "10.4236/aim.2018.84022",
+    "journal": "Advances in Microbiology",
+    "publication_year": 2018,
+    "article_url": "https://www.scirp.org/journal/paperinformation?paperid=84342",
+    "source_url": "https://www.scirp.org/pdf/aim_2018050315153045.pdf",
+    "source_type": "publisher_pdf",
+    "page_anchors_available": true,
+    "visual_assets_provided": false
+  },
+  "blocks": [
+    {
+      "id": "S001",
+      "pages": [
+        333
+      ],
+      "locator": "表 1 第 156 项",
+      "original_name": "Ulocladium alternariae",
+      "accepted_name": "Alternaria alternariae",
+      "gbif_species_key": 8404562,
+      "action": "new",
+      "conclusion": "巴西马托格罗索州七座图书馆的联合调查在环境样本名录中列出 Ulocladium alternariae。该记录仅支持本次调查范围内的出现信息。"
+    },
+    {
+      "id": "S002",
+      "pages": [
+        333
+      ],
+      "locator": "表 1 第 157 项",
+      "original_name": "Ulocladium botrytis",
+      "accepted_name": "Alternaria botrytis",
+      "gbif_species_key": 8407362,
+      "action": "new",
+      "conclusion": "巴西马托格罗索州七座图书馆的联合调查在环境样本名录中列出 Ulocladium botrytis。该记录仅支持本次调查范围内的出现信息。"
+    },
+    {
+      "id": "S003",
+      "pages": [
+        332
+      ],
+      "locator": "表 1 第 135 项",
+      "original_name": "Alternaria chlamydospora",
+      "accepted_name": "Alternaria chlamydospora",
+      "gbif_species_key": 2616115,
+      "action": "new",
+      "conclusion": "巴西马托格罗索州七座图书馆的联合调查在环境样本名录中列出 Alternaria chlamydospora。该记录仅支持本次调查范围内的出现信息。"
+    },
+    {
+      "id": "S004",
+      "pages": [
+        332
+      ],
+      "locator": "表 1 第 136 项",
+      "original_name": "Alternaria citri",
+      "accepted_name": "Alternaria citri",
+      "gbif_species_key": 2616137,
+      "action": "new",
+      "conclusion": "巴西马托格罗索州七座图书馆的联合调查在环境样本名录中列出 Alternaria citri。该记录仅支持本次调查范围内的出现信息。"
+    },
+    {
+      "id": "S005",
+      "pages": [
+        332
+      ],
+      "locator": "表 1 第 137 项",
+      "original_name": "Alternaria geophila",
+      "accepted_name": "Alternaria geophila",
+      "gbif_species_key": 2616317,
+      "action": "new",
+      "conclusion": "巴西马托格罗索州七座图书馆的联合调查在环境样本名录中列出 Alternaria geophila。该记录仅支持本次调查范围内的出现信息。"
+    },
+    {
+      "id": "S006",
+      "pages": [
+        333
+      ],
+      "locator": "表 1 第 138 项",
+      "original_name": "Alternaria infectoria",
+      "accepted_name": "Alternaria infectoria",
+      "gbif_species_key": 2616954,
+      "action": "new",
+      "conclusion": "巴西马托格罗索州七座图书馆的联合调查在环境样本名录中列出 Alternaria infectoria。该记录仅支持本次调查范围内的出现信息。"
+    },
+    {
+      "id": "S007",
+      "pages": [
+        333
+      ],
+      "locator": "表 1 第 139 项",
+      "original_name": "Alternaria longissima",
+      "accepted_name": "Alternaria longissima",
+      "gbif_species_key": 2615876,
+      "action": "new",
+      "conclusion": "巴西马托格罗索州七座图书馆的联合调查在环境样本名录中列出 Alternaria longissima。该记录仅支持本次调查范围内的出现信息。"
+    },
+    {
+      "id": "S008",
+      "pages": [
+        333
+      ],
+      "locator": "表 1 第 140 项",
+      "original_name": "Alternaria tenuissima",
+      "accepted_name": "Alternaria tenuissima",
+      "gbif_species_key": 2616214,
+      "action": "new",
+      "conclusion": "巴西马托格罗索州七座图书馆的联合调查在环境样本名录中列出 Alternaria tenuissima。该记录仅支持本次调查范围内的出现信息。"
+    },
+    {
+      "id": "S009",
+      "pages": [
+        329
+      ],
+      "locator": "表 1 第 1 项",
+      "original_name": "Aspergillus aculeatus",
+      "accepted_name": "Aspergillus aculeatus",
+      "gbif_species_key": 5259902,
+      "action": "supplement",
+      "conclusion": "巴西马托格罗索州七座图书馆的联合调查在环境样本名录中列出 Aspergillus aculeatus。该记录仅支持本次调查范围内的出现信息。"
+    },
+    {
+      "id": "S010",
+      "pages": [
+        329
+      ],
+      "locator": "表 1 第 2 项",
+      "original_name": "Aspergillus amstelodami",
+      "accepted_name": "Aspergillus amstelodami",
+      "gbif_species_key": 5260103,
+      "action": "new",
+      "conclusion": "巴西马托格罗索州七座图书馆的联合调查在环境样本名录中列出 Aspergillus amstelodami。该记录仅支持本次调查范围内的出现信息。"
+    },
+    {
+      "id": "S011",
+      "pages": [
+        329
+      ],
+      "locator": "表 1 第 4 项",
+      "original_name": "Aspergillus candidus",
+      "accepted_name": "Aspergillus candidus",
+      "gbif_species_key": 5260032,
+      "action": "new",
+      "conclusion": "巴西马托格罗索州七座图书馆的联合调查在环境样本名录中列出 Aspergillus candidus。该记录仅支持本次调查范围内的出现信息。"
+    },
+    {
+      "id": "S012",
+      "pages": [
+        329
+      ],
+      "locator": "表 1 第 6 项",
+      "original_name": "Aspergillus carneus",
+      "accepted_name": "Aspergillus carneus",
+      "gbif_species_key": 5259925,
+      "action": "new",
+      "conclusion": "巴西马托格罗索州七座图书馆的联合调查在环境样本名录中列出 Aspergillus carneus。该记录仅支持本次调查范围内的出现信息。"
+    },
+    {
+      "id": "S013",
+      "pages": [
+        329
+      ],
+      "locator": "表 1 第 7 项",
+      "original_name": "Aspergillus chevalieri",
+      "accepted_name": "Aspergillus chevalieri",
+      "gbif_species_key": 5260101,
+      "action": "new",
+      "conclusion": "巴西马托格罗索州七座图书馆的联合调查在环境样本名录中列出 Aspergillus chevalieri。该记录仅支持本次调查范围内的出现信息。"
+    },
+    {
+      "id": "S014",
+      "pages": [
+        329
+      ],
+      "locator": "表 1 第 10 项",
+      "original_name": "Aspergillus conicus",
+      "accepted_name": "Aspergillus conicus",
+      "gbif_species_key": 5259953,
+      "action": "new",
+      "conclusion": "巴西马托格罗索州七座图书馆的联合调查在环境样本名录中列出 Aspergillus conicus。该记录仅支持本次调查范围内的出现信息。"
+    },
+    {
+      "id": "S015",
+      "pages": [
+        329
+      ],
+      "locator": "表 1 第 12 项",
+      "original_name": "Aspergillus flavipes",
+      "accepted_name": "Aspergillus flavipes",
+      "gbif_species_key": 5259935,
+      "action": "new",
+      "conclusion": "巴西马托格罗索州七座图书馆的联合调查在环境样本名录中列出 Aspergillus flavipes。该记录仅支持本次调查范围内的出现信息。"
+    },
+    {
+      "id": "S016",
+      "pages": [
+        329
+      ],
+      "locator": "表 1 第 16 项",
+      "original_name": "Aspergillus giganteus",
+      "accepted_name": "Aspergillus giganteus",
+      "gbif_species_key": 5259848,
+      "action": "new",
+      "conclusion": "巴西马托格罗索州七座图书馆的联合调查在环境样本名录中列出 Aspergillus giganteus。该记录仅支持本次调查范围内的出现信息。"
+    },
+    {
+      "id": "S017",
+      "pages": [
+        329
+      ],
+      "locator": "表 1 第 17 项",
+      "original_name": "Aspergillus glaucus",
+      "accepted_name": "Aspergillus glaucus",
+      "gbif_species_key": 8629532,
+      "action": "new",
+      "conclusion": "巴西马托格罗索州七座图书馆的联合调查在环境样本名录中列出 Aspergillus glaucus。该记录仅支持本次调查范围内的出现信息。"
+    },
+    {
+      "id": "S018",
+      "pages": [
+        329
+      ],
+      "locator": "表 1 第 18 项",
+      "original_name": "Aspergillus japonicus",
+      "accepted_name": "Aspergillus japonicus",
+      "gbif_species_key": 5259787,
+      "action": "new",
+      "conclusion": "巴西马托格罗索州七座图书馆的联合调查在环境样本名录中列出 Aspergillus japonicus。该记录仅支持本次调查范围内的出现信息。"
+    },
+    {
+      "id": "S019",
+      "pages": [
+        329
+      ],
+      "locator": "表 1 第 19 项",
+      "original_name": "Aspergillus melleus",
+      "accepted_name": "Aspergillus melleus",
+      "gbif_species_key": 5259905,
+      "action": "new",
+      "conclusion": "巴西马托格罗索州七座图书馆的联合调查在环境样本名录中列出 Aspergillus melleus。该记录仅支持本次调查范围内的出现信息。"
+    },
+    {
+      "id": "S020",
+      "pages": [
+        329
+      ],
+      "locator": "表 1 第 25 项",
+      "original_name": "Aspergillus ornatulus",
+      "accepted_name": "Aspergillus ornatulus",
+      "gbif_species_key": 5488902,
+      "action": "new",
+      "conclusion": "巴西马托格罗索州七座图书馆的联合调查在环境样本名录中列出 Aspergillus ornatulus。该记录仅支持本次调查范围内的出现信息。"
+    },
+    {
+      "id": "S021",
+      "pages": [
+        329
+      ],
+      "locator": "表 1 第 28 项",
+      "original_name": "Aspergillus penicillioides",
+      "accepted_name": "Aspergillus penicillioides",
+      "gbif_species_key": 5259984,
+      "action": "new",
+      "conclusion": "巴西马托格罗索州七座图书馆的联合调查在环境样本名录中列出 Aspergillus penicillioides。该记录仅支持本次调查范围内的出现信息。"
+    },
+    {
+      "id": "S022",
+      "pages": [
+        329
+      ],
+      "locator": "表 1 第 30 项",
+      "original_name": "Aspergillus reptans",
+      "accepted_name": "Aspergillus repens",
+      "gbif_species_key": 5259907,
+      "action": "new",
+      "conclusion": "巴西马托格罗索州七座图书馆的联合调查在环境样本名录中列出 Aspergillus reptans。该记录仅支持本次调查范围内的出现信息。"
+    },
+    {
+      "id": "S023",
+      "pages": [
+        329
+      ],
+      "locator": "表 1 第 31 项",
+      "original_name": "Aspergillus rubrum",
+      "accepted_name": "Aspergillus ruber",
+      "gbif_species_key": 5259965,
+      "action": "new",
+      "conclusion": "巴西马托格罗索州七座图书馆的联合调查在环境样本名录中列出 Aspergillus rubrum。该记录仅支持本次调查范围内的出现信息。"
+    },
+    {
+      "id": "S024",
+      "pages": [
+        330
+      ],
+      "locator": "表 1 第 33 项",
+      "original_name": "Aspergillus sclerotiorum",
+      "accepted_name": "Aspergillus sclerotiorum",
+      "gbif_species_key": 5259970,
+      "action": "new",
+      "conclusion": "巴西马托格罗索州七座图书馆的联合调查在环境样本名录中列出 Aspergillus sclerotiorum。该记录仅支持本次调查范围内的出现信息。"
+    },
+    {
+      "id": "S025",
+      "pages": [
+        330
+      ],
+      "locator": "表 1 第 34 项",
+      "original_name": "Aspergillus sojae",
+      "accepted_name": "Aspergillus sojae",
+      "gbif_species_key": 5259880,
+      "action": "new",
+      "conclusion": "巴西马托格罗索州七座图书馆的联合调查在环境样本名录中列出 Aspergillus sojae。该记录仅支持本次调查范围内的出现信息。"
+    },
+    {
+      "id": "S026",
+      "pages": [
+        330
+      ],
+      "locator": "表 1 第 35 项",
+      "original_name": "Aspergillus sulphureus",
+      "accepted_name": "Aspergillus sulphureus",
+      "gbif_species_key": 5259852,
+      "action": "new",
+      "conclusion": "巴西马托格罗索州七座图书馆的联合调查在环境样本名录中列出 Aspergillus sulphureus。该记录仅支持本次调查范围内的出现信息。"
+    },
+    {
+      "id": "S027",
+      "pages": [
+        330
+      ],
+      "locator": "表 1 第 37 项",
+      "original_name": "Aspergillus tamarii",
+      "accepted_name": "Aspergillus tamarii",
+      "gbif_species_key": 5260043,
+      "action": "supplement",
+      "conclusion": "巴西马托格罗索州七座图书馆的联合调查在环境样本名录中列出 Aspergillus tamarii。该记录仅支持本次调查范围内的出现信息。"
+    },
+    {
+      "id": "S028",
+      "pages": [
+        330
+      ],
+      "locator": "表 1 第 39 项",
+      "original_name": "Aspergillus unguis",
+      "accepted_name": "Aspergillus unguis",
+      "gbif_species_key": 5259981,
+      "action": "new",
+      "conclusion": "巴西马托格罗索州七座图书馆的联合调查在环境样本名录中列出 Aspergillus unguis。该记录仅支持本次调查范围内的出现信息。"
+    },
+    {
+      "id": "S029",
+      "pages": [
+        330
+      ],
+      "locator": "表 1 第 42 项",
+      "original_name": "Aspergillus violaceofuscus",
+      "accepted_name": "Aspergillus violaceofuscus",
+      "gbif_species_key": 5259912,
+      "action": "new",
+      "conclusion": "巴西马托格罗索州七座图书馆的联合调查在环境样本名录中列出 Aspergillus violaceofuscus。该记录仅支持本次调查范围内的出现信息。"
+    },
+    {
+      "id": "S030",
+      "pages": [
+        331
+      ],
+      "locator": "表 1 第 71 项",
+      "original_name": "Aureobasidium melanogenum",
+      "accepted_name": "Aureobasidium melanogenum",
+      "gbif_species_key": 8184772,
+      "action": "new",
+      "conclusion": "巴西马托格罗索州七座图书馆的联合调查在环境样本名录中列出 Aureobasidium melanogenum。该记录仅支持本次调查范围内的出现信息。"
+    },
+    {
+      "id": "S031",
+      "pages": [
+        333
+      ],
+      "locator": "表 1 第 147 项",
+      "original_name": "Chrysosporium fastidium",
+      "accepted_name": "Bettsia fastidia",
+      "gbif_species_key": 7788881,
+      "action": "new",
+      "conclusion": "巴西马托格罗索州七座图书馆的联合调查在环境样本名录中列出 Chrysosporium fastidium。该记录仅支持本次调查范围内的出现信息。"
+    },
+    {
+      "id": "S032",
+      "pages": [
+        332
+      ],
+      "locator": "表 1 第 111 项",
+      "original_name": "Rhodotorula aurantiaca",
+      "accepted_name": "Buckleyzyma aurantiaca",
+      "gbif_species_key": 9652462,
+      "action": "new",
+      "conclusion": "巴西马托格罗索州七座图书馆的联合调查在环境样本名录中列出 Rhodotorula aurantiaca。该记录仅支持本次调查范围内的出现信息。"
+    },
+    {
+      "id": "S033",
+      "pages": [
+        330
+      ],
+      "locator": "表 1 第 60 项",
+      "original_name": "Chaetomium globosum",
+      "accepted_name": "Chaetomium globosum",
+      "gbif_species_key": 2573741,
+      "action": "new",
+      "conclusion": "巴西马托格罗索州七座图书馆的联合调查在环境样本名录中列出 Chaetomium globosum。该记录仅支持本次调查范围内的出现信息。"
+    },
+    {
+      "id": "S034",
+      "pages": [
+        333
+      ],
+      "locator": "表 1 第 171 项",
+      "original_name": "Circinella muscae",
+      "accepted_name": "Circinella muscae",
+      "gbif_species_key": 5250654,
+      "action": "new",
+      "conclusion": "巴西马托格罗索州七座图书馆的联合调查在环境样本名录中列出 Circinella muscae。该记录仅支持本次调查范围内的出现信息。"
+    },
+    {
+      "id": "S035",
+      "pages": [
+        330
+      ],
+      "locator": "表 1 第 64 项",
+      "original_name": "Cladosporium colocasiae",
+      "accepted_name": "Cladosporium colocasiae",
+      "gbif_species_key": 2620645,
+      "action": "new",
+      "conclusion": "巴西马托格罗索州七座图书馆的联合调查在环境样本名录中列出 Cladosporium colocasiae。该记录仅支持本次调查范围内的出现信息。"
+    },
+    {
+      "id": "S036",
+      "pages": [
+        330
+      ],
+      "locator": "表 1 第 65 项",
+      "original_name": "Cladosporium delicatulum",
+      "accepted_name": "Cladosporium delicatulum",
+      "gbif_species_key": 3502008,
+      "action": "new",
+      "conclusion": "巴西马托格罗索州七座图书馆的联合调查在环境样本名录中列出 Cladosporium delicatulum。该记录仅支持本次调查范围内的出现信息。"
+    },
+    {
+      "id": "S037",
+      "pages": [
+        330
+      ],
+      "locator": "表 1 第 67 项",
+      "original_name": "Cladosporium herbarum",
+      "accepted_name": "Cladosporium herbarum",
+      "gbif_species_key": 2620585,
+      "action": "new",
+      "conclusion": "巴西马托格罗索州七座图书馆的联合调查在环境样本名录中列出 Cladosporium herbarum。该记录仅支持本次调查范围内的出现信息。"
+    },
+    {
+      "id": "S038",
+      "pages": [
+        330
+      ],
+      "locator": "表 1 第 68 项",
+      "original_name": "Cladosporium macrocarpum",
+      "accepted_name": "Cladosporium macrocarpum",
+      "gbif_species_key": 2620615,
+      "action": "new",
+      "conclusion": "巴西马托格罗索州七座图书馆的联合调查在环境样本名录中列出 Cladosporium macrocarpum。该记录仅支持本次调查范围内的出现信息。"
+    },
+    {
+      "id": "S039",
+      "pages": [
+        331
+      ],
+      "locator": "表 1 第 69 项",
+      "original_name": "Cladosporium sphaerospermum",
+      "accepted_name": "Cladosporium sphaerospermum",
+      "gbif_species_key": 2620632,
+      "action": "new",
+      "conclusion": "巴西马托格罗索州七座图书馆的联合调查在环境样本名录中列出 Cladosporium sphaerospermum。该记录仅支持本次调查范围内的出现信息。"
+    },
+    {
+      "id": "S040",
+      "pages": [
+        331
+      ],
+      "locator": "表 1 第 70 项",
+      "original_name": "Cladosporium tenuissimum",
+      "accepted_name": "Cladosporium tenuissimum",
+      "gbif_species_key": 2620623,
+      "action": "new",
+      "conclusion": "巴西马托格罗索州七座图书馆的联合调查在环境样本名录中列出 Cladosporium tenuissimum。该记录仅支持本次调查范围内的出现信息。"
+    },
+    {
+      "id": "S041",
+      "pages": [
+        332
+      ],
+      "locator": "表 1 第 124 项",
+      "original_name": "Paecilomyces farinosus",
+      "accepted_name": "Cordyceps farinosa",
+      "gbif_species_key": 10604897,
+      "action": "new",
+      "conclusion": "巴西马托格罗索州七座图书馆的联合调查在环境样本名录中列出 Paecilomyces farinosus。该记录仅支持本次调查范围内的出现信息。"
+    },
+    {
+      "id": "S042",
+      "pages": [
+        333
+      ],
+      "locator": "表 1 第 150 项",
+      "original_name": "Bipolaris australiensis",
+      "accepted_name": "Curvularia australiensis",
+      "gbif_species_key": 8216905,
+      "action": "new",
+      "conclusion": "巴西马托格罗索州七座图书馆的联合调查在环境样本名录中列出 Bipolaris australiensis。该记录仅支持本次调查范围内的出现信息。"
+    },
+    {
+      "id": "S043",
+      "pages": [
+        333
+      ],
+      "locator": "表 1 第 160 项",
+      "original_name": "Curvularia brachyspora",
+      "accepted_name": "Curvularia brachyspora",
+      "gbif_species_key": 2616467,
+      "action": "new",
+      "conclusion": "巴西马托格罗索州七座图书馆的联合调查在环境样本名录中列出 Curvularia brachyspora。该记录仅支持本次调查范围内的出现信息。"
+    },
+    {
+      "id": "S044",
+      "pages": [
+        333
+      ],
+      "locator": "表 1 第 161 项",
+      "original_name": "Curvularia clavata",
+      "accepted_name": "Curvularia clavata",
+      "gbif_species_key": 2616422,
+      "action": "new",
+      "conclusion": "巴西马托格罗索州七座图书馆的联合调查在环境样本名录中列出 Curvularia clavata。该记录仅支持本次调查范围内的出现信息。"
+    },
+    {
+      "id": "S045",
+      "pages": [
+        333
+      ],
+      "locator": "表 1 第 151 项",
+      "original_name": "Bipolaris hawaiiensis",
+      "accepted_name": "Curvularia hawaiiensis",
+      "gbif_species_key": 8240153,
+      "action": "new",
+      "conclusion": "巴西马托格罗索州七座图书馆的联合调查在环境样本名录中列出 Bipolaris hawaiiensis。该记录仅支持本次调查范围内的出现信息。"
+    },
+    {
+      "id": "S046",
+      "pages": [
+        333
+      ],
+      "locator": "表 1 第 163 项",
+      "original_name": "Curvularia lunata",
+      "accepted_name": "Curvularia lunata",
+      "gbif_species_key": 2616016,
+      "action": "new",
+      "conclusion": "巴西马托格罗索州七座图书馆的联合调查在环境样本名录中列出 Curvularia lunata。该记录仅支持本次调查范围内的出现信息。"
+    },
+    {
+      "id": "S047",
+      "pages": [
+        333
+      ],
+      "locator": "表 1 第 152 项",
+      "original_name": "Bipolaris spicifera",
+      "accepted_name": "Curvularia spicifera",
+      "gbif_species_key": 2615960,
+      "action": "new",
+      "conclusion": "巴西马托格罗索州七座图书馆的联合调查在环境样本名录中列出 Bipolaris spicifera。该记录仅支持本次调查范围内的出现信息。"
+    },
+    {
+      "id": "S048",
+      "pages": [
+        332
+      ],
+      "locator": "表 1 第 113 项",
+      "original_name": "Rhodotorula minuta",
+      "accepted_name": "Cystobasidium minutum",
+      "gbif_species_key": 7535089,
+      "action": "new",
+      "conclusion": "巴西马托格罗索州七座图书馆的联合调查在环境样本名录中列出 Rhodotorula minuta。该记录仅支持本次调查范围内的出现信息。"
+    },
+    {
+      "id": "S049",
+      "pages": [
+        330
+      ],
+      "locator": "表 1 第 41 项",
+      "original_name": "Aspergillus versicolor",
+      "accepted_name": "Emericella versicolor",
+      "gbif_species_key": 12221741,
+      "action": "new",
+      "conclusion": "巴西马托格罗索州七座图书馆的联合调查在环境样本名录中列出 Aspergillus versicolor。该记录仅支持本次调查范围内的出现信息。"
+    },
+    {
+      "id": "S050",
+      "pages": [
+        333
+      ],
+      "locator": "表 1 第 153、154 项",
+      "original_name": "Epicoccum nigrum",
+      "accepted_name": "Epicoccum nigrum",
+      "gbif_species_key": 2617206,
+      "action": "new",
+      "conclusion": "巴西马托格罗索州七座图书馆的联合调查在环境样本名录中列出 Epicoccum nigrum。原表另列 Epicoccum purpurascens，按同一分类键合并。"
+    },
+    {
+      "id": "S051",
+      "pages": [
+        333
+      ],
+      "locator": "表 1 第 146 项",
+      "original_name": "Cylindrocarpon destructans",
+      "accepted_name": "Ilyonectria destructans",
+      "gbif_species_key": 7523992,
+      "action": "new",
+      "conclusion": "巴西马托格罗索州七座图书馆的联合调查在环境样本名录中列出 Cylindrocarpon destructans。该记录仅支持本次调查范围内的出现信息。"
+    },
+    {
+      "id": "S052",
+      "pages": [
+        332
+      ],
+      "locator": "表 1 第 123 项",
+      "original_name": "Paecilomyces carneus",
+      "accepted_name": "Keithomyces carneus",
+      "gbif_species_key": 11954699,
+      "action": "new",
+      "conclusion": "巴西马托格罗索州七座图书馆的联合调查在环境样本名录中列出 Paecilomyces carneus。该记录仅支持本次调查范围内的出现信息。"
+    },
+    {
+      "id": "S053",
+      "pages": [
+        330
+      ],
+      "locator": "表 1 第 61 项",
+      "original_name": "Mariannaea elegans",
+      "accepted_name": "Mariannaea elegans",
+      "gbif_species_key": 7418504,
+      "action": "new",
+      "conclusion": "巴西马托格罗索州七座图书馆的联合调查在环境样本名录中列出 Mariannaea elegans。该记录仅支持本次调查范围内的出现信息。"
+    },
+    {
+      "id": "S054",
+      "pages": [
+        330
+      ],
+      "locator": "表 1 第 43 项",
+      "original_name": "Monascus ruber",
+      "accepted_name": "Monascus ruber",
+      "gbif_species_key": 5259746,
+      "action": "new",
+      "conclusion": "巴西马托格罗索州七座图书馆的联合调查在环境样本名录中列出 Monascus ruber。该记录仅支持本次调查范围内的出现信息。"
+    },
+    {
+      "id": "S055",
+      "pages": [
+        334
+      ],
+      "locator": "表 1 第 174 项",
+      "original_name": "Mucor mucedo",
+      "accepted_name": "Mucor mucedo",
+      "gbif_species_key": 5250488,
+      "action": "new",
+      "conclusion": "巴西马托格罗索州七座图书馆的联合调查在环境样本名录中列出 Mucor mucedo。该记录仅支持本次调查范围内的出现信息。"
+    },
+    {
+      "id": "S056",
+      "pages": [
+        333
+      ],
+      "locator": "表 1 第 166 项",
+      "original_name": "Chrysonilia sitophila",
+      "accepted_name": "Neurospora sitophila",
+      "gbif_species_key": 5253985,
+      "action": "new",
+      "conclusion": "巴西马托格罗索州七座图书馆的联合调查在环境样本名录中列出 Chrysonilia sitophila。该记录仅支持本次调查范围内的出现信息。"
+    },
+    {
+      "id": "S057",
+      "pages": [
+        333
+      ],
+      "locator": "表 1 第 168 项",
+      "original_name": "Nigrospora sphaerica",
+      "accepted_name": "Nigrospora oryzae",
+      "gbif_species_key": 2569650,
+      "action": "new",
+      "conclusion": "巴西马托格罗索州七座图书馆的联合调查在环境样本名录中列出 Nigrospora sphaerica。该记录仅支持本次调查范围内的出现信息。"
+    },
+    {
+      "id": "S058",
+      "pages": [
+        330
+      ],
+      "locator": "表 1 第 66 项",
+      "original_name": "Cladosporium elatum",
+      "accepted_name": "Ochrocladosporium elatum",
+      "gbif_species_key": 2615498,
+      "action": "new",
+      "conclusion": "巴西马托格罗索州七座图书馆的联合调查在环境样本名录中列出 Cladosporium elatum。该记录仅支持本次调查范围内的出现信息。"
+    },
+    {
+      "id": "S059",
+      "pages": [
+        332
+      ],
+      "locator": "表 1 第 127 项",
+      "original_name": "Paecilomyces penicillatus",
+      "accepted_name": "Paecilomyces penicillatus",
+      "gbif_species_key": 2598166,
+      "action": "new",
+      "conclusion": "巴西马托格罗索州七座图书馆的联合调查在环境样本名录中列出 Paecilomyces penicillatus。该记录仅支持本次调查范围内的出现信息。"
+    },
+    {
+      "id": "S060",
+      "pages": [
+        330
+      ],
+      "locator": "表 1 第 45 项",
+      "original_name": "Penicillium citreonigrum",
+      "accepted_name": "Penicillium citreonigrum",
+      "gbif_species_key": 2597594,
+      "action": "supplement",
+      "conclusion": "巴西马托格罗索州七座图书馆的联合调查在环境样本名录中列出 Penicillium citreonigrum。该记录仅支持本次调查范围内的出现信息。"
+    },
+    {
+      "id": "S061",
+      "pages": [
+        330
+      ],
+      "locator": "表 1 第 46 项",
+      "original_name": "Penicillium citrinum",
+      "accepted_name": "Penicillium citrinum",
+      "gbif_species_key": 2597681,
+      "action": "new",
+      "conclusion": "巴西马托格罗索州七座图书馆的联合调查在环境样本名录中列出 Penicillium citrinum。该记录仅支持本次调查范围内的出现信息。"
+    },
+    {
+      "id": "S062",
+      "pages": [
+        330
+      ],
+      "locator": "表 1 第 47 项",
+      "original_name": "Penicillium corylophilum",
+      "accepted_name": "Penicillium corylophilum",
+      "gbif_species_key": 2597689,
+      "action": "new",
+      "conclusion": "巴西马托格罗索州七座图书馆的联合调查在环境样本名录中列出 Penicillium corylophilum。该记录仅支持本次调查范围内的出现信息。"
+    },
+    {
+      "id": "S063",
+      "pages": [
+        330
+      ],
+      "locator": "表 1 第 50 项",
+      "original_name": "Penicillium glabrum",
+      "accepted_name": "Penicillium glabrum",
+      "gbif_species_key": 2597849,
+      "action": "supplement",
+      "conclusion": "巴西马托格罗索州七座图书馆的联合调查在环境样本名录中列出 Penicillium glabrum。该记录仅支持本次调查范围内的出现信息。"
+    },
+    {
+      "id": "S064",
+      "pages": [
+        330
+      ],
+      "locator": "表 1 第 51 项",
+      "original_name": "Penicillium implicatum",
+      "accepted_name": "Penicillium implicatum",
+      "gbif_species_key": 2597977,
+      "action": "supplement",
+      "conclusion": "巴西马托格罗索州七座图书馆的联合调查在环境样本名录中列出 Penicillium implicatum。该记录仅支持本次调查范围内的出现信息。"
+    },
+    {
+      "id": "S065",
+      "pages": [
+        330
+      ],
+      "locator": "表 1 第 52 项",
+      "original_name": "Penicillium italicum",
+      "accepted_name": "Penicillium italicum",
+      "gbif_species_key": 2597864,
+      "action": "new",
+      "conclusion": "巴西马托格罗索州七座图书馆的联合调查在环境样本名录中列出 Penicillium italicum。该记录仅支持本次调查范围内的出现信息。"
+    },
+    {
+      "id": "S066",
+      "pages": [
+        330
+      ],
+      "locator": "表 1 第 54 项",
+      "original_name": "Penicillium restrictum",
+      "accepted_name": "Penicillium restrictum",
+      "gbif_species_key": 2597648,
+      "action": "supplement",
+      "conclusion": "巴西马托格罗索州七座图书馆的联合调查在环境样本名录中列出 Penicillium restrictum。该记录仅支持本次调查范围内的出现信息。"
+    },
+    {
+      "id": "S067",
+      "pages": [
+        330
+      ],
+      "locator": "表 1 第 55 项",
+      "original_name": "Penicillium sclerotiorum",
+      "accepted_name": "Penicillium sclerotiorum",
+      "gbif_species_key": 2597858,
+      "action": "new",
+      "conclusion": "巴西马托格罗索州七座图书馆的联合调查在环境样本名录中列出 Penicillium sclerotiorum。该记录仅支持本次调查范围内的出现信息。"
+    },
+    {
+      "id": "S068",
+      "pages": [
+        330
+      ],
+      "locator": "表 1 第 57 项",
+      "original_name": "Penicillium spinulosum",
+      "accepted_name": "Penicillium spinulosum",
+      "gbif_species_key": 2597887,
+      "action": "supplement",
+      "conclusion": "巴西马托格罗索州七座图书馆的联合调查在环境样本名录中列出 Penicillium spinulosum。该记录仅支持本次调查范围内的出现信息。"
+    },
+    {
+      "id": "S069",
+      "pages": [
+        332
+      ],
+      "locator": "表 1 第 118 项",
+      "original_name": "Pestalotiopsis funerea",
+      "accepted_name": "Pestalotiopsis funerea",
+      "gbif_species_key": 2574871,
+      "action": "new",
+      "conclusion": "巴西马托格罗索州七座图书馆的联合调查在环境样本名录中列出 Pestalotiopsis funerea。该记录仅支持本次调查范围内的出现信息。"
+    },
+    {
+      "id": "S070",
+      "pages": [
+        332
+      ],
+      "locator": "表 1 第 119 项",
+      "original_name": "Pestalotiopsis microspora",
+      "accepted_name": "Pestalotiopsis microspora",
+      "gbif_species_key": 2574966,
+      "action": "new",
+      "conclusion": "巴西马托格罗索州七座图书馆的联合调查在环境样本名录中列出 Pestalotiopsis microspora。该记录仅支持本次调查范围内的出现信息。"
+    },
+    {
+      "id": "S071",
+      "pages": [
+        334
+      ],
+      "locator": "表 1 第 176 项",
+      "original_name": "Rhizopus chlamydosporus",
+      "accepted_name": "Rhizopus arrhizus",
+      "gbif_species_key": 3386532,
+      "action": "new",
+      "conclusion": "巴西马托格罗索州七座图书馆的联合调查在环境样本名录中列出 Rhizopus chlamydosporus。该记录仅支持本次调查范围内的出现信息。"
+    },
+    {
+      "id": "S072",
+      "pages": [
+        332
+      ],
+      "locator": "表 1 第 115 项",
+      "original_name": "Sporobolomyces roseus",
+      "accepted_name": "Sporobolomyces roseus",
+      "gbif_species_key": 2556456,
+      "action": "new",
+      "conclusion": "巴西马托格罗索州七座图书馆的联合调查在环境样本名录中列出 Sporobolomyces roseus。该记录仅支持本次调查范围内的出现信息。"
+    },
+    {
+      "id": "S073",
+      "pages": [
+        332
+      ],
+      "locator": "表 1 第 116 项",
+      "original_name": "Sporobolomyces salmonicolor",
+      "accepted_name": "Sporobolomyces salmonicolor",
+      "gbif_species_key": 3383956,
+      "action": "new",
+      "conclusion": "巴西马托格罗索州七座图书馆的联合调查在环境样本名录中列出 Sporobolomyces salmonicolor。该记录仅支持本次调查范围内的出现信息。"
+    },
+    {
+      "id": "S074",
+      "pages": [
+        333
+      ],
+      "locator": "表 1 第 158 项",
+      "original_name": "Stemphylium botryosum",
+      "accepted_name": "Stemphylium botryosum",
+      "gbif_species_key": 7485478,
+      "action": "new",
+      "conclusion": "巴西马托格罗索州七座图书馆的联合调查在环境样本名录中列出 Stemphylium botryosum。该记录仅支持本次调查范围内的出现信息。"
+    },
+    {
+      "id": "S075",
+      "pages": [
+        331
+      ],
+      "locator": "表 1 第 73 项",
+      "original_name": "Hormonema dematioides",
+      "accepted_name": "Sydowia polyspora",
+      "gbif_species_key": 2612876,
+      "action": "new",
+      "conclusion": "巴西马托格罗索州七座图书馆的联合调查在环境样本名录中列出 Hormonema dematioides。该记录仅支持本次调查范围内的出现信息。"
+    },
+    {
+      "id": "S076",
+      "pages": [
+        332
+      ],
+      "locator": "表 1 第 108 项",
+      "original_name": "Talaromyces rugulosus",
+      "accepted_name": "Talaromyces rugulosus",
+      "gbif_species_key": 7642580,
+      "action": "new",
+      "conclusion": "巴西马托格罗索州七座图书馆的联合调查在环境样本名录中列出 Talaromyces rugulosus。该记录仅支持本次调查范围内的出现信息。"
+    },
+    {
+      "id": "S077",
+      "pages": [
+        333
+      ],
+      "locator": "表 1 第 142 项",
+      "original_name": "Trichoderma roseum",
+      "accepted_name": "Trichothecium roseum",
+      "gbif_species_key": 2561979,
+      "action": "new",
+      "conclusion": "巴西马托格罗索州七座图书馆的联合调查在环境样本名录中列出 Trichoderma roseum。该记录仅支持本次调查范围内的出现信息。"
+    },
+    {
+      "id": "S078",
+      "pages": [
+        330
+      ],
+      "locator": "表 1 第 62 项",
+      "original_name": "Tritirachium oryzae",
+      "accepted_name": "Tritirachium oryzae",
+      "gbif_species_key": 2591099,
+      "action": "new",
+      "conclusion": "巴西马托格罗索州七座图书馆的联合调查在环境样本名录中列出 Tritirachium oryzae。该记录仅支持本次调查范围内的出现信息。"
+    }
+  ]
+}
