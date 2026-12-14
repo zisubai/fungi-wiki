@@ -151,6 +151,9 @@ export function App() {
     detailRequest.current += 1;
     setSelected(null); setSpeciesFunctions([]); setCultureConditions([]); setEvidences([]); setAliases([]); setApplicationCases([]);setSpeciesProfile(null);
     if (window.location.pathname !== '/') navigateTo('/');
+    if (routeSlug && window.matchMedia?.('(max-width: 960px)').matches) {
+      requestAnimationFrame(() => document.getElementById('catalog')?.scrollIntoView());
+    }
   }
 
   function navigatePage(path: string) {
@@ -189,6 +192,7 @@ export function App() {
 
   useEffect(() => {
     if (routeSlug) {
+      if (window.matchMedia?.('(max-width: 960px)').matches) document.documentElement.scrollTop = 0;
       void loadDetail(routeSlug, false);
     }
   }, [routeSlug]);
@@ -209,7 +213,7 @@ export function App() {
             }}>{labels[key]}</button>)}
         </nav>
         <div className="libraryLinks">
-          <button onClick={() => navigatePage('/account')}>我的资料库</button>
+          <button className={user ? undefined : 'guestLibrary'} onClick={() => navigatePage('/account')}>我的资料库</button>
           {!user && <button className="signIn" onClick={() => navigatePage('/account')}>登录 / 注册</button>}
         </div>
       </header>
@@ -217,7 +221,7 @@ export function App() {
       {routePage === 'search' && <>
         {!routeSlug && !submittedQuery && !activeFilterCount && <><Landing site={site} navigate={navigatePage} />
         {!!featured.length && <div className="featuredLinks"><strong>推荐菌种</strong>{featured.map(item => <button key={item.id} onClick={() => void loadDetail(item.slug)}>{item.chineseName || item.latinName}</button>)}</div>}</>}
-        <div className="catalog">
+        <div className={routeSlug ? 'catalog detailOpen' : 'catalog'}>
         <SearchHero routeSlug={routeSlug} query={query} loading={loading} filters={filters} functionTags={functionTags} onBack={closeDetail} onQueryChange={setQuery} onFiltersChange={setFilters} onSubmit={submitSearch} />
         <div className="results">
         <div className="catalogMeta">
