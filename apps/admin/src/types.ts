@@ -1,4 +1,5 @@
-export type SpeciesStatus = 'draft' | 'pending_review' | 'published' | 'archived';
+import type { SpeciesStatus } from '@fungi-wiki/shared';
+export type { SpeciesStatus };
 export type ActiveMenu = '网站装修' | '菌种管理' | '功能标签' | '代谢通路' | '应用与版本' | '批量导入' | '文献证据' | '数据审核' | '数据质量' | '搜索分析' | '搜索配置' | '账号管理' | '推荐质量' | '安全审计';
 export type OrganismType = 'bacteria'|'fungi'|'archaea'|'virus'|'other';
 export type Species = { id:string;slug:string;latinName:string;chineseName:string;strainNumber:string;organismType:OrganismType;sourceEnvironment:string;safetyLevel:string;isModelOrganism:boolean;summary:string;status:SpeciesStatus;dataQualityScore:number;createdAt:string;updatedAt:string;publishedAt?:string };

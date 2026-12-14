@@ -1,4 +1,5 @@
-export type SpeciesStatus = 'draft' | 'pending_review' | 'published' | 'archived';
+import type { SpeciesStatus } from '@fungi-wiki/shared';
+export type { SpeciesStatus };
 
 export type Species = {
   id: string;

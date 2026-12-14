@@ -1,6 +1,6 @@
-import type { ApplicationCase, CultureCondition, Evidence, SearchFilters, Species, SpeciesAlias, SpeciesComparison, SpeciesFunction, SpeciesProfile } from '../../types';
+import type { ApplicationCase, CultureCondition, Evidence, Species, SpeciesAlias, SpeciesComparison, SpeciesFunction, SpeciesProfile } from '../../types';
 
-type ListProps = { items: Species[]; selectedId?: string; loading: boolean; submittedQuery: string; activeFilterCount: number; page: number; pageSize: number; total: number; sort: string; appliedFilters: SearchFilters; compareIds: string[]; onReset: () => void; onSort: (sort: string) => void; onPage: (page: number) => void; onSelect: (slug: string) => void; onToggleCompare: (slug: string) => void; onCompare: () => void };
+type ListProps = { items: Species[]; selectedId?: string; loading: boolean; submittedQuery: string; activeFilterCount: number; page: number; pageSize: number; total: number; sort: string; compareIds: string[]; onReset: () => void; onSort: (sort: string) => void; onPage: (page: number) => void; onSelect: (slug: string) => void; onToggleCompare: (slug: string) => void; onCompare: () => void };
 
 export function SpeciesListPanel(props: ListProps) {
   const { items, selectedId, loading, submittedQuery, activeFilterCount, page, pageSize, total, sort, compareIds, onReset, onSort, onPage, onSelect, onToggleCompare, onCompare } = props;

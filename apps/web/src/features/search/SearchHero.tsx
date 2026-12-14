@@ -16,19 +16,15 @@ type Props = {
 export function SearchHero({ routeSlug, query, loading, filters, functionTags, onBack, onQueryChange, onFiltersChange, onSubmit }: Props) {
   return <>
     <section className="hero" id="catalog">
-    {routeSlug && <button className="backLink" onClick={onBack}>← 返回菌种列表</button>}
-    <div className="cover">
-      <div>
-        <h2>菌种检索</h2>
-        <form className="searchBox" id="species-search" onSubmit={onSubmit}>
-          <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" aria-hidden="true">
-            <circle cx="10" cy="10" r="7" /><path d="m15 15 6 6" />
-          </svg>
-          <input aria-label="搜索菌种" value={query} onChange={(e) => onQueryChange(e.target.value)} placeholder="搜索菌种、功能或应用场景" />
-          <button disabled={loading}>{loading ? '搜索中…' : '搜索'}</button>
-        </form>
-      </div>
-    </div>
+      {routeSlug && <button className="backLink" onClick={onBack}>← 返回菌种列表</button>}
+      <h2>菌种检索</h2>
+      <form className="searchBox" id="species-search" onSubmit={onSubmit}>
+        <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" aria-hidden="true">
+          <circle cx="10" cy="10" r="7" /><path d="m15 15 6 6" />
+        </svg>
+        <input aria-label="搜索菌种" value={query} onChange={(e) => onQueryChange(e.target.value)} placeholder="搜索菌种、功能或应用场景" />
+        <button disabled={loading}>{loading ? '搜索中…' : '搜索'}</button>
+      </form>
     </section>
     <details className="filterPanel" open={!window.matchMedia?.('(max-width: 960px)').matches}>
       <summary>

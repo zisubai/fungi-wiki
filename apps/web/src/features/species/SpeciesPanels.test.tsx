@@ -4,12 +4,11 @@ import type { Species } from '../../types';
 import { SpeciesComparisonPanel, SpeciesDetailPanel, SpeciesListPanel } from './SpeciesPanels';
 
 const species: Species = { id: 'species-1', slug: 'bacillus-test', latinName: 'Bacillus test', chineseName: '测试芽孢杆菌', strainNumber: 'CGMCC 1.1', sourceEnvironment: '土壤', safetyLevel: 'BSL-1', isModelOrganism: true, summary: '测试摘要', status: 'published', dataQualityScore: 90, createdAt: '2026-01-01', updatedAt: '2026-01-01' };
-const emptyFilters = { functionTag: '', temperature: '', ph: '', safetyLevel: '', sourceEnvironment: '' };
 
 describe('SpeciesPanels', () => {
   it('菌种列表支持选择、排序、分页和重置', () => {
     const onSelect = vi.fn(); const onSort = vi.fn(); const onPage = vi.fn(); const onReset = vi.fn(); const onToggleCompare = vi.fn();
-    render(<SpeciesListPanel items={[species]} selectedId="species-1" loading={false} submittedQuery="芽孢" activeFilterCount={2} page={1} pageSize={10} total={21} sort="updated" appliedFilters={emptyFilters} compareIds={[]} onReset={onReset} onSort={onSort} onPage={onPage} onSelect={onSelect} onToggleCompare={onToggleCompare} onCompare={vi.fn()} />);
+    render(<SpeciesListPanel items={[species]} selectedId="species-1" loading={false} submittedQuery="芽孢" activeFilterCount={2} page={1} pageSize={10} total={21} sort="updated" compareIds={[]} onReset={onReset} onSort={onSort} onPage={onPage} onSelect={onSelect} onToggleCompare={onToggleCompare} onCompare={vi.fn()} />);
     expect(screen.getByText('关键词“芽孢” · 2 个筛选条件')).toBeInTheDocument();
     fireEvent.click(screen.getByRole('button', { name: /Bacillus test/ }));
     fireEvent.change(screen.getByRole('combobox', { name: '结果排序' }), { target: { value: 'quality' } });

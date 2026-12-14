@@ -389,15 +389,6 @@ func normalizeOrganismType(value string) string {
 	}
 }
 
-func normalizeStatus(status Status) Status {
-	switch status {
-	case StatusPendingReview, StatusPublished, StatusArchived:
-		return status
-	default:
-		return StatusDraft
-	}
-}
-
 func isUniqueViolation(err error) bool {
 	var pgErr *pgconn.PgError
 	return errors.As(err, &pgErr) && pgErr.Code == "23505"

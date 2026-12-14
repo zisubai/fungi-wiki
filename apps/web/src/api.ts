@@ -1,4 +1,4 @@
-const apiBaseUrl = import.meta.env.VITE_API_BASE_URL ?? 'http://localhost:8080';
+import { apiBaseUrl } from '@fungi-wiki/config';
 export const userTokenKey = 'fungi_user_token';
 
 export function getUserToken() {
