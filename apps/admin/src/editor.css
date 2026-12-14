@@ -32,10 +32,6 @@
 .preview .highlights { display: flex; align-items: center; gap: 5px; font-size: 12px; }
 .preview .welcome p { font-size: 13px; }
 .preview .welcome a { padding: 10px 22px; font-size: 13px; }
-.preview .shortcuts { gap: 12px; grid-template-columns: repeat(2, 1fr); }
-.preview .shortcuts strong { font-size: 13px; }
-.preview .shortcuts small { font-size: 11px; }
-.preview .shortcuts svg { width: 30px; padding: 6px; }
 .layout:has(.studio) { min-width: 1024px; }
 @media (max-width: 1180px) {
   .layout { grid-template-columns: 192px minmax(0, 1fr); }

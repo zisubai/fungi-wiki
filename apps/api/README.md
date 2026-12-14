@@ -366,6 +366,7 @@ GET  /api/admin/recommendations
 
 ## 首页版本管理
 
+- `GET /api/site/stats` 返回已发布菌种数、这些菌种关联的去重功能标签数、有文献来源的证据条数和已发布通路数。字段依次为 `species`、`functions`、`evidences`、`pathways`。
 - `GET /api/site` 返回最新发布的首页，未发布时返回 `null`。推荐列表按编辑顺序只保留当前已发布的菌种。
 - `GET /api/admin/site` 供运营人员和管理员使用。返回最新编辑内容 `content`、线上版本号 `publishedId`、最近 20 条 `history` 和下一页游标 `nextBefore`。游标为空时已到末页。
 - `GET /api/admin/site?before=<nextBefore>` 读取更早的版本列表，`content` 为 `null`。翻页时保留首次加载的编辑内容和版本号。

@@ -13,6 +13,7 @@ describe('public App', () => {
     window.history.replaceState({}, '', '/');
     requestMock.mockReset();
     requestMock.mockImplementation((path: string, options?: RequestInit) => {
+      if (path === '/api/site/stats') return Promise.resolve({ species: 1234, functions: 12, evidences: 402, pathways: 0 });
       if (path.startsWith('/api/search?')) return Promise.resolve({ items: [species], total: 1, limit: 10, offset: 0, semanticEnabled: true, expandedTerms: [] });
       if (path === '/api/function-tags?limit=200') return Promise.resolve({ items: [{ id: 'tag-1', name: '生防', code: 'biocontrol' }, { id: 'tag-2', name: '发酵', code: 'fermentation' }] });
       if (path === '/api/species/bacillus-test') return Promise.resolve(species);
@@ -35,6 +36,14 @@ describe('public App', () => {
       }
       return Promise.resolve(undefined);
     });
+  });
+
+  it('首页展示公开统计并保留主导航', async () => {
+    render(<App />);
+    const overview = screen.getByLabelText('知识库数据概览');
+    expect(await screen.findByText('1,234')).toBeInTheDocument();
+    expect(overview).toHaveTextContent('收录菌种1,234功能分类12文献证据402代谢通路0');
+    expect(screen.getAllByRole('button', { name: /智能推荐/ })).toHaveLength(1);
   });
 
   it('推荐无结果时展示放宽建议', async () => {

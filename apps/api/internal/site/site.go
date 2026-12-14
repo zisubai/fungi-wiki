@@ -83,6 +83,27 @@ func (s Content) valid() bool {
 }
 
 func Register(api, admin *gin.RouterGroup, pool *pgxpool.Pool) {
+	api.GET("/site/stats", func(c *gin.Context) {
+		var counts struct {
+			Species   int64 `json:"species"`
+			Functions int64 `json:"functions"`
+			Evidences int64 `json:"evidences"`
+			Pathways  int64 `json:"pathways"`
+		}
+		err := pool.QueryRow(c.Request.Context(), `
+            WITH visible AS (SELECT id FROM species WHERE status='published')
+            SELECT (SELECT count(*) FROM visible),
+                   (SELECT count(DISTINCT sf.function_tag_id) FROM species_functions sf JOIN visible v ON v.id=sf.species_id),
+                   (SELECT count(*) FROM evidences e JOIN visible v ON v.id=e.species_id JOIN literatures l ON l.id=e.literature_id),
+                   (SELECT count(*) FROM pathways WHERE status='published')`).
+			Scan(&counts.Species, &counts.Functions, &counts.Evidences, &counts.Pathways)
+		if err != nil {
+			c.JSON(500, gin.H{"message": "数据概览暂不可用"})
+			return
+		}
+		c.Header("Cache-Control", "no-store")
+		c.JSON(200, counts)
+	})
 	api.GET("/site", func(c *gin.Context) {
 		c.Header("Cache-Control", "no-store")
 		var data json.RawMessage
