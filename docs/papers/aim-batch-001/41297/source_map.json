@@ -1,0 +1,373 @@
+{
+  "source": {
+    "title": "Diversity of Filamentous Fungi of Area from Brazilian Caatinga and High-Level Tannase Production Using Mango (Mangifera indica L.) and Surinam Cherry (Eugenia uniflora L.) Leaves under SSF",
+    "authors": [
+      "Roberta Cruz",
+      "Juliana Silva de Lima",
+      "Julyana Cordoville Fonseca",
+      "Maria José dos Santos Fernandes",
+      "Débora Maria Massa Lima",
+      "Gustavo Pereira Duda",
+      "Keila Aparecida Moreira",
+      "Cristina Maria de Souza Motta"
+    ],
+    "journal": "Advances in Microbiology",
+    "publication_year": 2013,
+    "doi": "10.4236/aim.2013.38A009",
+    "article_url": "https://www.scirp.org/journal/paperinformation?paperid=41297",
+    "source_url": "https://www.scirp.org/pdf/aim_2013122616170502.pdf",
+    "source_type": "publisher_pdf",
+    "page_anchors_available": true,
+    "visual_assets_provided": false
+  },
+  "blocks": [
+    {
+      "id": "S001",
+      "pages": [
+        55
+      ],
+      "locator": "表 1",
+      "original_name": "Acremonium terricola",
+      "accepted_name": "Sarocladium terricola",
+      "gbif_species_key": 7585530,
+      "action": "new",
+      "conclusion": "巴西卡廷加土壤调查在雨季和旱季样本中记录到该菌。该文的酶学结果不外推至整个物种。"
+    },
+    {
+      "id": "S002",
+      "pages": [
+        55
+      ],
+      "locator": "表 1",
+      "original_name": "Aspergillus aculeatus",
+      "accepted_name": "Aspergillus aculeatus",
+      "gbif_species_key": 5259902,
+      "action": "new",
+      "conclusion": "巴西卡廷加土壤调查在旱季样本中记录到该菌。该文的酶学结果不外推至整个物种。"
+    },
+    {
+      "id": "S003",
+      "pages": [
+        55
+      ],
+      "locator": "表 1",
+      "original_name": "Aspergillus stromatoides",
+      "accepted_name": "Aspergillus stromatoides",
+      "gbif_species_key": 5259983,
+      "action": "new",
+      "conclusion": "巴西卡廷加土壤调查在旱季样本中记录到该菌。该文的酶学结果不外推至整个物种。"
+    },
+    {
+      "id": "S004",
+      "pages": [
+        55
+      ],
+      "locator": "表 1",
+      "original_name": "Aspergillus tamarii",
+      "accepted_name": "Aspergillus tamarii",
+      "gbif_species_key": 5260043,
+      "action": "new",
+      "conclusion": "巴西卡廷加土壤调查在旱季样本中记录到该菌。该文的酶学结果不外推至整个物种。"
+    },
+    {
+      "id": "S005",
+      "pages": [
+        55
+      ],
+      "locator": "表 1",
+      "original_name": "Chaetomium cupreum",
+      "accepted_name": "Arcopilus cupreus",
+      "gbif_species_key": 9693852,
+      "action": "new",
+      "conclusion": "巴西卡廷加土壤调查在旱季样本中记录到该菌。该文的酶学结果不外推至整个物种。"
+    },
+    {
+      "id": "S006",
+      "pages": [
+        55
+      ],
+      "locator": "表 1",
+      "original_name": "Curvularia pallescens",
+      "accepted_name": "Curvularia pallescens",
+      "gbif_species_key": 2616087,
+      "action": "new",
+      "conclusion": "巴西卡廷加土壤调查在旱季样本中记录到该菌。该文的酶学结果不外推至整个物种。"
+    },
+    {
+      "id": "S007",
+      "pages": [
+        55
+      ],
+      "locator": "表 1",
+      "original_name": "Gliomastix murorum",
+      "accepted_name": "Acremonium murorum",
+      "gbif_species_key": 3450284,
+      "action": "new",
+      "conclusion": "巴西卡廷加土壤调查在旱季样本中记录到该菌。该文的酶学结果不外推至整个物种。"
+    },
+    {
+      "id": "S008",
+      "pages": [
+        55
+      ],
+      "locator": "表 1",
+      "original_name": "Gongronella butleri",
+      "accepted_name": "Gongronella butleri",
+      "gbif_species_key": 2558212,
+      "action": "new",
+      "conclusion": "巴西卡廷加土壤调查在雨季样本中记录到该菌。该文的酶学结果不外推至整个物种。"
+    },
+    {
+      "id": "S009",
+      "pages": [
+        56
+      ],
+      "locator": "表 1",
+      "original_name": "Penicillium adametzii",
+      "accepted_name": "Penicillium adametzii",
+      "gbif_species_key": 10749288,
+      "action": "new",
+      "conclusion": "巴西卡廷加土壤调查在旱季样本中记录到该菌。该文的酶学结果不外推至整个物种。"
+    },
+    {
+      "id": "S010",
+      "pages": [
+        56
+      ],
+      "locator": "表 1",
+      "original_name": "Penicillium aurantiogriseum",
+      "accepted_name": "Penicillium aurantiogriseum",
+      "gbif_species_key": 2597954,
+      "action": "new",
+      "conclusion": "巴西卡廷加土壤调查在雨季和旱季样本中记录到该菌。该文的酶学结果不外推至整个物种。"
+    },
+    {
+      "id": "S011",
+      "pages": [
+        56
+      ],
+      "locator": "表 1",
+      "original_name": "Penicillium canescens",
+      "accepted_name": "Penicillium canescens",
+      "gbif_species_key": 2597714,
+      "action": "new",
+      "conclusion": "巴西卡廷加土壤调查在旱季样本中记录到该菌。该文的酶学结果不外推至整个物种。"
+    },
+    {
+      "id": "S012",
+      "pages": [
+        56
+      ],
+      "locator": "表 1",
+      "original_name": "Penicillium citreonigrum",
+      "accepted_name": "Penicillium citreonigrum",
+      "gbif_species_key": 2597594,
+      "action": "new",
+      "conclusion": "巴西卡廷加土壤调查在雨季和旱季样本中记录到该菌。该文的酶学结果不外推至整个物种。"
+    },
+    {
+      "id": "S013",
+      "pages": [
+        56
+      ],
+      "locator": "表 1",
+      "original_name": "Penicillium decumbens",
+      "accepted_name": "Penicillium decumbens",
+      "gbif_species_key": 2597979,
+      "action": "new",
+      "conclusion": "巴西卡廷加土壤调查在旱季样本中记录到该菌。该文的酶学结果不外推至整个物种。"
+    },
+    {
+      "id": "S014",
+      "pages": [
+        56
+      ],
+      "locator": "表 1",
+      "original_name": "Penicillium glabrum",
+      "accepted_name": "Penicillium glabrum",
+      "gbif_species_key": 2597849,
+      "action": "new",
+      "conclusion": "巴西卡廷加土壤调查在雨季和旱季样本中记录到该菌。该文的酶学结果不外推至整个物种。"
+    },
+    {
+      "id": "S015",
+      "pages": [
+        56
+      ],
+      "locator": "表 1",
+      "original_name": "Penicillium implicatum",
+      "accepted_name": "Penicillium implicatum",
+      "gbif_species_key": 2597977,
+      "action": "new",
+      "conclusion": "巴西卡廷加土壤调查在雨季和旱季样本中记录到该菌。该文的酶学结果不外推至整个物种。"
+    },
+    {
+      "id": "S016",
+      "pages": [
+        56
+      ],
+      "locator": "表 1",
+      "original_name": "Penicillium janczewskii",
+      "accepted_name": "Penicillium janczewskii",
+      "gbif_species_key": 10737715,
+      "action": "new",
+      "conclusion": "巴西卡廷加土壤调查在雨季和旱季样本中记录到该菌。该文的酶学结果不外推至整个物种。"
+    },
+    {
+      "id": "S017",
+      "pages": [
+        56
+      ],
+      "locator": "表 1",
+      "original_name": "Penicillium lanosum",
+      "accepted_name": "Penicillium lanosum",
+      "gbif_species_key": 2597952,
+      "action": "new",
+      "conclusion": "巴西卡廷加土壤调查在旱季样本中记录到该菌。该文的酶学结果不外推至整个物种。"
+    },
+    {
+      "id": "S018",
+      "pages": [
+        56
+      ],
+      "locator": "表 1",
+      "original_name": "Penicillium lapidosum",
+      "accepted_name": "Penicillium lapidosum",
+      "gbif_species_key": 2597661,
+      "action": "new",
+      "conclusion": "巴西卡廷加土壤调查在雨季样本中记录到该菌。该文的酶学结果不外推至整个物种。"
+    },
+    {
+      "id": "S019",
+      "pages": [
+        56
+      ],
+      "locator": "表 1",
+      "original_name": "Penicillium lividum",
+      "accepted_name": "Penicillium lividum",
+      "gbif_species_key": 2597919,
+      "action": "new",
+      "conclusion": "巴西卡廷加土壤调查在雨季和旱季样本中记录到该菌。该文的酶学结果不外推至整个物种。"
+    },
+    {
+      "id": "S020",
+      "pages": [
+        56
+      ],
+      "locator": "表 1",
+      "original_name": "Penicillium melinii",
+      "accepted_name": "Penicillium melinii",
+      "gbif_species_key": 2597698,
+      "action": "new",
+      "conclusion": "巴西卡廷加土壤调查在雨季和旱季样本中记录到该菌。该文的酶学结果不外推至整个物种。"
+    },
+    {
+      "id": "S021",
+      "pages": [
+        56
+      ],
+      "locator": "表 1",
+      "original_name": "Penicillium montanense",
+      "accepted_name": "Penicillium montanense",
+      "gbif_species_key": 4910993,
+      "action": "new",
+      "conclusion": "巴西卡廷加土壤调查在旱季样本中记录到该菌。该文的酶学结果不外推至整个物种。"
+    },
+    {
+      "id": "S022",
+      "pages": [
+        56
+      ],
+      "locator": "表 1",
+      "original_name": "Penicillium oxalicum",
+      "accepted_name": "Penicillium oxalicum",
+      "gbif_species_key": 2597950,
+      "action": "supplement",
+      "conclusion": "巴西卡廷加土壤调查在旱季样本中记录到该菌。该文的酶学结果不外推至整个物种。"
+    },
+    {
+      "id": "S023",
+      "pages": [
+        56
+      ],
+      "locator": "表 1",
+      "original_name": "Penicillium pinophilum",
+      "accepted_name": "Penicillium pinophilum",
+      "gbif_species_key": 8270454,
+      "action": "new",
+      "conclusion": "巴西卡廷加土壤调查在雨季和旱季样本中记录到该菌。该文的酶学结果不外推至整个物种。"
+    },
+    {
+      "id": "S024",
+      "pages": [
+        56
+      ],
+      "locator": "表 1",
+      "original_name": "Penicillium purpurogenum",
+      "accepted_name": "Penicillium purpurogenum",
+      "gbif_species_key": 2597585,
+      "action": "new",
+      "conclusion": "巴西卡廷加土壤调查在旱季样本中记录到该菌。该文的酶学结果不外推至整个物种。"
+    },
+    {
+      "id": "S025",
+      "pages": [
+        56
+      ],
+      "locator": "表 1",
+      "original_name": "Penicillium restrictum",
+      "accepted_name": "Penicillium restrictum",
+      "gbif_species_key": 2597648,
+      "action": "new",
+      "conclusion": "巴西卡廷加土壤调查在雨季和旱季样本中记录到该菌。该文的酶学结果不外推至整个物种。"
+    },
+    {
+      "id": "S026",
+      "pages": [
+        56
+      ],
+      "locator": "表 1",
+      "original_name": "Penicillium spinulosum",
+      "accepted_name": "Penicillium spinulosum",
+      "gbif_species_key": 2597887,
+      "action": "new",
+      "conclusion": "巴西卡廷加土壤调查在雨季和旱季样本中记录到该菌。该文的酶学结果不外推至整个物种。"
+    },
+    {
+      "id": "S027",
+      "pages": [
+        56
+      ],
+      "locator": "表 1",
+      "original_name": "Penicillium verruculosum",
+      "accepted_name": "Talaromyces verruculosus",
+      "gbif_species_key": 8155988,
+      "action": "new",
+      "conclusion": "巴西卡廷加土壤调查在旱季样本中记录到该菌。该文的酶学结果不外推至整个物种。"
+    },
+    {
+      "id": "S028",
+      "pages": [
+        56
+      ],
+      "locator": "表 1",
+      "original_name": "Penicillium vulpinum",
+      "accepted_name": "Penicillium vulpinum",
+      "gbif_species_key": 2598018,
+      "action": "new",
+      "conclusion": "巴西卡廷加土壤调查在旱季样本中记录到该菌。该文的酶学结果不外推至整个物种。"
+    },
+    {
+      "id": "S029",
+      "pages": [
+        56
+      ],
+      "locator": "表 1",
+      "original_name": "Penicillium waksmanii",
+      "accepted_name": "Penicillium waksmanii",
+      "gbif_species_key": 10713423,
+      "action": "new",
+      "conclusion": "巴西卡廷加土壤调查在雨季和旱季样本中记录到该菌。该文的酶学结果不外推至整个物种。"
+    }
+  ]
+}

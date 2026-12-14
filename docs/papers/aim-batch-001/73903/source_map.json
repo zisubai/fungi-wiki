@@ -1,0 +1,126 @@
+{
+  "source": {
+    "title": "Solid-State Cultivation of Edible Oyster Mushrooms, Pleurotus spp. under Laboratory Conditions",
+    "authors": [
+      "Anastasia A. Shnyreva",
+      "Elena Y. Kozhevnikova",
+      "Artem V. Barkov",
+      "Alla V. Shnyreva"
+    ],
+    "journal": "Advances in Microbiology",
+    "publication_year": 2017,
+    "doi": "10.4236/aim.2017.72010",
+    "article_url": "https://www.scirp.org/journal/paperinformation?paperid=73903",
+    "source_url": "https://www.scirp.org/pdf/aim_2017020414214140.pdf",
+    "source_type": "publisher_pdf",
+    "page_anchors_available": true,
+    "visual_assets_provided": false
+  },
+  "blocks": [
+    {
+      "id": "S001",
+      "pages": [
+        127,
+        130,
+        131,
+        132
+      ],
+      "locator": "表 1、表 2、表 3 及讨论",
+      "original_name": "Pleurotus djamor",
+      "accepted_name": "Pleurotus djamor",
+      "gbif_species_key": 2526599,
+      "action": "new",
+      "conclusion": "菌株 1526 在两组试验中仅有一组形成子实体。"
+    },
+    {
+      "id": "S002",
+      "pages": [
+        127,
+        130,
+        131,
+        132
+      ],
+      "locator": "表 1、表 2、表 3 及讨论",
+      "original_name": "Pleurotus cornucopiae",
+      "accepted_name": "Pleurotus cornucopiae",
+      "gbif_species_key": 7830030,
+      "action": "new",
+      "conclusion": "作者在 H-14 菌株的两组试验中均记录到两潮子实体。"
+    },
+    {
+      "id": "S003",
+      "pages": [
+        127,
+        130,
+        131,
+        132
+      ],
+      "locator": "表 1、表 2、表 3 及讨论",
+      "original_name": "Pleurotus calyptratus",
+      "accepted_name": "Pleurotus calyptratus",
+      "gbif_species_key": 2526494,
+      "action": "new",
+      "conclusion": "野生来源的 C-1 和 1935 在该研究中仅出现一潮子实体。"
+    },
+    {
+      "id": "S004",
+      "pages": [
+        127,
+        130,
+        131,
+        132
+      ],
+      "locator": "表 1、表 2、表 3 及讨论",
+      "original_name": "Pleurotus cystidiosus",
+      "accepted_name": "Pleurotus cystidiosus",
+      "gbif_species_key": 2526556,
+      "action": "new",
+      "conclusion": "作者在 AG 55/466 的一组试验中观察到两潮成熟子实体。"
+    },
+    {
+      "id": "S005",
+      "pages": [
+        127,
+        130,
+        131,
+        132
+      ],
+      "locator": "表 1、表 2、表 3 及讨论",
+      "original_name": "Pleurotus eryngii",
+      "accepted_name": "Pleurotus eryngii",
+      "gbif_species_key": 9075265,
+      "action": "new",
+      "conclusion": "商业菌株 H-7 在该试验中未形成子实体，不能据此推断该物种普遍不出菇。"
+    },
+    {
+      "id": "S006",
+      "pages": [
+        127,
+        130,
+        131,
+        132
+      ],
+      "locator": "表 1、表 2、表 3 及讨论",
+      "original_name": "Pleurotus dryinus",
+      "accepted_name": "Pleurotus dryinus",
+      "gbif_species_key": 2526564,
+      "action": "new",
+      "conclusion": "AGI/467 在该试验中未形成子实体，结论限于所测材料。"
+    },
+    {
+      "id": "S007",
+      "pages": [
+        127,
+        130,
+        131,
+        132
+      ],
+      "locator": "表 1、表 2、表 3 及讨论",
+      "original_name": "Pleurotus ostreatus",
+      "accepted_name": "Pleurotus ostreatus",
+      "gbif_species_key": 2526530,
+      "action": "supplement",
+      "conclusion": "研究区分了商业菌株 N001 和野生来源菌株 H-5，分别记录了两潮子实体的表现。"
+    }
+  ]
+}

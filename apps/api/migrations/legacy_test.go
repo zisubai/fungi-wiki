@@ -12,7 +12,7 @@ func TestLegacyImportOrder(t *testing.T) {
 		t.Fatal(err)
 	}
 	order := executionOrder(slices.Clone(names))
-	i := slices.Index(order, "082_legacy_import_schema.sql")
+	i := slices.Index(order, "084_legacy_import_schema.sql")
 	if i <= 0 || i+1 >= len(order) || !strings.HasPrefix(order[i-1], "029_") || !strings.HasPrefix(order[i+1], "030_") {
 		t.Fatal("missing schema prerequisite before import 030")
 	}

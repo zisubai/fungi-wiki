@@ -1,0 +1,199 @@
+{
+  "source": {
+    "title": "Changes in Microfungal Community in Cherrapunji—The Wettest Patch on Earth as Influenced by Heavy Rain and Soil Degradation",
+    "authors": [
+      "Purabi Saikia",
+      "Santa Ram Joshi"
+    ],
+    "journal": "Advances in Microbiology",
+    "publication_year": 2012,
+    "doi": "10.4236/aim.2012.24059",
+    "article_url": "https://www.scirp.org/journal/paperinformation?paperid=25845",
+    "source_url": "https://www.scirp.org/pdf/aim20120400008_64303535.pdf",
+    "source_type": "publisher_pdf",
+    "page_anchors_available": true,
+    "visual_assets_provided": false
+  },
+  "blocks": [
+    {
+      "id": "S001",
+      "pages": [
+        461
+      ],
+      "locator": "表 2",
+      "original_name": "Absidia spinosa",
+      "accepted_name": "Absidia spinosa",
+      "gbif_species_key": 3385789,
+      "action": "new",
+      "conclusion": "作者在乞拉朋齐的林地和退化地土样中记录到该菌，列出了分季节的相对丰度。"
+    },
+    {
+      "id": "S002",
+      "pages": [
+        461
+      ],
+      "locator": "表 2",
+      "original_name": "Penicillium nalgiovense",
+      "accepted_name": "Penicillium nalgiovense",
+      "gbif_species_key": 2597693,
+      "action": "new",
+      "conclusion": "作者在乞拉朋齐的林地和退化地土样中记录到该菌，列出了分季节的相对丰度。"
+    },
+    {
+      "id": "S003",
+      "pages": [
+        461
+      ],
+      "locator": "表 2",
+      "original_name": "Penicillium brevicompactum",
+      "accepted_name": "Penicillium brevicompactum",
+      "gbif_species_key": 2597936,
+      "action": "new",
+      "conclusion": "作者在乞拉朋齐的林地土样中记录到该菌，列出了分季节的相对丰度。"
+    },
+    {
+      "id": "S004",
+      "pages": [
+        461
+      ],
+      "locator": "表 2",
+      "original_name": "Penicillium sacculum",
+      "accepted_name": "Penicillium sacculum",
+      "gbif_species_key": 5260171,
+      "action": "new",
+      "conclusion": "作者在乞拉朋齐的林地土样中记录到该菌，列出了分季节的相对丰度。"
+    },
+    {
+      "id": "S005",
+      "pages": [
+        462
+      ],
+      "locator": "表 2",
+      "original_name": "Trichoderma koningii",
+      "accepted_name": "Trichoderma koningii",
+      "gbif_species_key": 5251362,
+      "action": "new",
+      "conclusion": "作者在乞拉朋齐的林地和退化地土样中记录到该菌，列出了分季节的相对丰度。"
+    },
+    {
+      "id": "S006",
+      "pages": [
+        462
+      ],
+      "locator": "表 2",
+      "original_name": "Trichoderma harzianum",
+      "accepted_name": "Trichoderma harzianum",
+      "gbif_species_key": 5251352,
+      "action": "supplement",
+      "conclusion": "作者在乞拉朋齐的林地和退化地土样中记录到该菌，列出了分季节的相对丰度。"
+    },
+    {
+      "id": "S007",
+      "pages": [
+        462
+      ],
+      "locator": "表 2",
+      "original_name": "Talaromyces flavus",
+      "accepted_name": "Talaromyces flavus",
+      "gbif_species_key": 2597897,
+      "action": "new",
+      "conclusion": "作者在乞拉朋齐的林地和退化地土样中记录到该菌，列出了分季节的相对丰度。"
+    },
+    {
+      "id": "S008",
+      "pages": [
+        462
+      ],
+      "locator": "表 2",
+      "original_name": "Eupenicillium osmophilum",
+      "accepted_name": "Penicillium osmophilum",
+      "gbif_species_key": 2597822,
+      "action": "new",
+      "conclusion": "作者在乞拉朋齐的林地土样中记录到该菌，列出了分季节的相对丰度。"
+    },
+    {
+      "id": "S009",
+      "pages": [
+        462
+      ],
+      "locator": "表 2",
+      "original_name": "Verticillium nigrescens",
+      "accepted_name": "Gibellulopsis nigrescens",
+      "gbif_species_key": 2569088,
+      "action": "new",
+      "conclusion": "作者在乞拉朋齐的林地和退化地土样中记录到该菌，列出了分季节的相对丰度。"
+    },
+    {
+      "id": "S010",
+      "pages": [
+        461
+      ],
+      "locator": "表 2",
+      "original_name": "Penicillium glabrum",
+      "accepted_name": "Penicillium glabrum",
+      "gbif_species_key": 2597849,
+      "action": "new",
+      "conclusion": "作者在乞拉朋齐的林地和退化地土样中记录到该菌，列出了分季节的相对丰度。"
+    },
+    {
+      "id": "S011",
+      "pages": [
+        461
+      ],
+      "locator": "表 2",
+      "original_name": "Penicillium purpurogenum",
+      "accepted_name": "Penicillium purpurogenum",
+      "gbif_species_key": 2597585,
+      "action": "new",
+      "conclusion": "作者在乞拉朋齐的林地和退化地土样中记录到该菌，列出了分季节的相对丰度。"
+    },
+    {
+      "id": "S012",
+      "pages": [
+        461
+      ],
+      "locator": "表 2",
+      "original_name": "Penicillium janczewskii",
+      "accepted_name": "Penicillium janczewskii",
+      "gbif_species_key": 10737715,
+      "action": "new",
+      "conclusion": "作者在乞拉朋齐的林地土样中记录到该菌，列出了分季节的相对丰度。"
+    },
+    {
+      "id": "S013",
+      "pages": [
+        461
+      ],
+      "locator": "表 2",
+      "original_name": "Penicillium decumbens",
+      "accepted_name": "Penicillium decumbens",
+      "gbif_species_key": 2597979,
+      "action": "new",
+      "conclusion": "作者在乞拉朋齐的林地和退化地土样中记录到该菌，列出了分季节的相对丰度。"
+    },
+    {
+      "id": "S014",
+      "pages": [
+        461
+      ],
+      "locator": "表 2",
+      "original_name": "Penicillium verruculosum",
+      "accepted_name": "Talaromyces verruculosus",
+      "gbif_species_key": 8155988,
+      "action": "new",
+      "conclusion": "作者在乞拉朋齐的林地和退化地土样中记录到该菌，列出了分季节的相对丰度。"
+    },
+    {
+      "id": "S015",
+      "pages": [
+        461
+      ],
+      "locator": "表 2",
+      "original_name": "Penicillium pinophilum",
+      "accepted_name": "Penicillium pinophilum",
+      "gbif_species_key": 8270454,
+      "action": "new",
+      "conclusion": "作者在乞拉朋齐的林地和退化地土样中记录到该菌，列出了分季节的相对丰度。"
+    }
+  ]
+}

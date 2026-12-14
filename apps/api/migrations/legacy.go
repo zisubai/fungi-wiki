@@ -9,7 +9,7 @@ import (
 // The original scripts and their recorded checksums must remain immutable.
 // Run the schema prerequisite once, before the first import that needs it.
 func executionOrder(names []string) []string {
-	const prerequisite = "082_legacy_import_schema.sql"
+	const prerequisite = "084_legacy_import_schema.sql"
 	i := slices.Index(names, prerequisite)
 	j := slices.IndexFunc(names, func(name string) bool { return strings.HasPrefix(name, "030_") })
 	if j >= 0 && i > j {

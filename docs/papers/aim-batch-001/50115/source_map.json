@@ -1,0 +1,31 @@
+{
+  "source": {
+    "title": "Comparative Studies on Biodegradative Abilities of Pleurotus ostreatus and P. pulmonarius in Soils Contaminated with Crude and Used Engine Oils",
+    "authors": [
+      "Fatuyi Olanipekun Ekundayo"
+    ],
+    "journal": "Advances in Microbiology",
+    "publication_year": 2014,
+    "doi": "10.4236/aim.2014.412094",
+    "article_url": "https://www.scirp.org/journal/paperinformation?paperid=50115",
+    "source_url": "https://www.scirp.org/pdf/aim_2014092609583987.pdf",
+    "source_type": "publisher_pdf",
+    "page_anchors_available": true,
+    "visual_assets_provided": false
+  },
+  "blocks": [
+    {
+      "id": "S001",
+      "pages": [
+        853,
+        854
+      ],
+      "locator": "表 1 与结论",
+      "original_name": "Pleurotus ostreatus",
+      "accepted_name": "Pleurotus ostreatus",
+      "gbif_species_key": 2526530,
+      "action": "supplement",
+      "conclusion": "油污染土壤模拟试验中，作者报告糙皮侧耳组的石油烃含量下降。结果限于实验体系，未验证现场修复效果。"
+    }
+  ]
+}

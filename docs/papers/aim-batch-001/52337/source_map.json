@@ -1,0 +1,417 @@
+{
+  "source": {
+    "title": "Variation of the Consumption of Mushrooms by Pygmies and Bantus in the North of Gabon",
+    "authors": [
+      "Hugues Calixte Eyi Ndong",
+      "Steeve Mounguengui",
+      "Christiane Attéké",
+      "Geraldine Obone Ndong"
+    ],
+    "journal": "Advances in Microbiology",
+    "publication_year": 2014,
+    "doi": "10.4236/aim.2014.416131",
+    "article_url": "https://www.scirp.org/journal/paperinformation?paperid=52337",
+    "source_url": "https://www.scirp.org/pdf/aim_2014121708094538.pdf",
+    "source_type": "publisher_pdf",
+    "page_anchors_available": true,
+    "visual_assets_provided": false
+  },
+  "blocks": [
+    {
+      "id": "S001",
+      "pages": [
+        1219
+      ],
+      "locator": "表 3",
+      "original_name": "Armillaria heimii",
+      "accepted_name": "Armillaria heimii",
+      "gbif_species_key": 2536907,
+      "action": "new",
+      "conclusion": "加蓬北部的八个受访群体中，有 4 个报告食用该菌。这项调查不构成食用安全鉴定。"
+    },
+    {
+      "id": "S002",
+      "pages": [
+        1219
+      ],
+      "locator": "表 3",
+      "original_name": "Auricularia cornea",
+      "accepted_name": "Auricularia cornea",
+      "gbif_species_key": 5249287,
+      "action": "new",
+      "conclusion": "加蓬北部的八个受访群体中，有 7 个报告食用该菌。这项调查不构成食用安全鉴定。"
+    },
+    {
+      "id": "S003",
+      "pages": [
+        1219
+      ],
+      "locator": "表 3",
+      "original_name": "Cantharellus congolensis",
+      "accepted_name": "Cantharellus congolensis",
+      "gbif_species_key": 5467112,
+      "action": "new",
+      "conclusion": "加蓬北部的八个受访群体中，有 5 个报告食用该菌。这项调查不构成食用安全鉴定。"
+    },
+    {
+      "id": "S004",
+      "pages": [
+        1219
+      ],
+      "locator": "表 3",
+      "original_name": "Cantharellus croceifolius",
+      "accepted_name": "Cantharellus croceifolius",
+      "gbif_species_key": 5249558,
+      "action": "new",
+      "conclusion": "加蓬北部的八个受访群体中，有 8 个报告食用该菌。这项调查不构成食用安全鉴定。"
+    },
+    {
+      "id": "S005",
+      "pages": [
+        1219
+      ],
+      "locator": "表 3",
+      "original_name": "Cantharellus defibulatus",
+      "accepted_name": "Cantharellus defibulatus",
+      "gbif_species_key": 5249565,
+      "action": "new",
+      "conclusion": "加蓬北部的八个受访群体中，有 8 个报告食用该菌。这项调查不构成食用安全鉴定。"
+    },
+    {
+      "id": "S006",
+      "pages": [
+        1219
+      ],
+      "locator": "表 3",
+      "original_name": "Cantharellus densifolius",
+      "accepted_name": "Cantharellus densifolius",
+      "gbif_species_key": 5249604,
+      "action": "new",
+      "conclusion": "加蓬北部的八个受访群体中，有 8 个报告食用该菌。这项调查不构成食用安全鉴定。"
+    },
+    {
+      "id": "S007",
+      "pages": [
+        1219
+      ],
+      "locator": "表 3",
+      "original_name": "Cantharellus floridulus",
+      "accepted_name": "Cantharellus floridulus",
+      "gbif_species_key": 5249526,
+      "action": "new",
+      "conclusion": "加蓬北部的八个受访群体中，有 7 个报告食用该菌。这项调查不构成食用安全鉴定。"
+    },
+    {
+      "id": "S008",
+      "pages": [
+        1219
+      ],
+      "locator": "表 3",
+      "original_name": "Cantharellus goossensiae",
+      "accepted_name": "Cantharellus goossensiae",
+      "gbif_species_key": 5466926,
+      "action": "new",
+      "conclusion": "加蓬北部的八个受访群体中，有 5 个报告食用该菌。这项调查不构成食用安全鉴定。"
+    },
+    {
+      "id": "S009",
+      "pages": [
+        1219
+      ],
+      "locator": "表 3",
+      "original_name": "Cantharellus isabellinus",
+      "accepted_name": "Cantharellus isabellinus",
+      "gbif_species_key": 5249569,
+      "action": "new",
+      "conclusion": "加蓬北部的八个受访群体中，有 8 个报告食用该菌。这项调查不构成食用安全鉴定。"
+    },
+    {
+      "id": "S010",
+      "pages": [
+        1219
+      ],
+      "locator": "表 3",
+      "original_name": "Cantharellus luteopunctatus",
+      "accepted_name": "Cantharellus luteopunctatus",
+      "gbif_species_key": 5249535,
+      "action": "new",
+      "conclusion": "加蓬北部的八个受访群体中，有 7 个报告食用该菌。这项调查不构成食用安全鉴定。"
+    },
+    {
+      "id": "S011",
+      "pages": [
+        1219
+      ],
+      "locator": "表 3",
+      "original_name": "Cantharellus microcibarius",
+      "accepted_name": "Cantharellus microcibarius",
+      "gbif_species_key": 5467054,
+      "action": "new",
+      "conclusion": "加蓬北部的八个受访群体中，有 7 个报告食用该菌。这项调查不构成食用安全鉴定。"
+    },
+    {
+      "id": "S012",
+      "pages": [
+        1219
+      ],
+      "locator": "表 3",
+      "original_name": "Cantharellus platyphyllus",
+      "accepted_name": "Afrocantharellus platyphyllus",
+      "gbif_species_key": 7572245,
+      "action": "new",
+      "conclusion": "加蓬北部的八个受访群体中，有 5 个报告食用该菌。这项调查不构成食用安全鉴定。"
+    },
+    {
+      "id": "S013",
+      "pages": [
+        1219
+      ],
+      "locator": "表 3",
+      "original_name": "Cantharellus ruber",
+      "accepted_name": "Cantharellus ruber",
+      "gbif_species_key": 5467169,
+      "action": "new",
+      "conclusion": "加蓬北部的八个受访群体中，有 5 个报告食用该菌。这项调查不构成食用安全鉴定。"
+    },
+    {
+      "id": "S014",
+      "pages": [
+        1219
+      ],
+      "locator": "表 3",
+      "original_name": "Cantharellus rufopunctatus",
+      "accepted_name": "Cantharellus rufopunctatus",
+      "gbif_species_key": 7241866,
+      "action": "new",
+      "conclusion": "表中两个变种均有食用记录，按一个物种收录。这项调查不构成食用安全鉴定。"
+    },
+    {
+      "id": "S015",
+      "pages": [
+        1219
+      ],
+      "locator": "表 3",
+      "original_name": "Cantharellus subincarnatus",
+      "accepted_name": "Cantharellus subincarnatus",
+      "gbif_species_key": 5249533,
+      "action": "new",
+      "conclusion": "加蓬北部的八个受访群体中，有 7 个报告食用该菌。这项调查不构成食用安全鉴定。"
+    },
+    {
+      "id": "S016",
+      "pages": [
+        1219
+      ],
+      "locator": "表 3",
+      "original_name": "Favolus tenuiculus",
+      "accepted_name": "Favolus tenuiculus",
+      "gbif_species_key": 5246358,
+      "action": "new",
+      "conclusion": "加蓬北部的八个受访群体中，有 5 个报告食用该菌。这项调查不构成食用安全鉴定。"
+    },
+    {
+      "id": "S017",
+      "pages": [
+        1219
+      ],
+      "locator": "表 3",
+      "original_name": "Gerronema hungo",
+      "accepted_name": "Gerronema hungo",
+      "gbif_species_key": 3320198,
+      "action": "new",
+      "conclusion": "加蓬北部的八个受访群体中，有 5 个报告食用该菌。这项调查不构成食用安全鉴定。"
+    },
+    {
+      "id": "S018",
+      "pages": [
+        1219
+      ],
+      "locator": "表 3",
+      "original_name": "Gymnopilus zenkeri",
+      "accepted_name": "Gymnopilus zenkeri",
+      "gbif_species_key": 3342980,
+      "action": "new",
+      "conclusion": "加蓬北部的八个受访群体中，有 3 个报告食用该菌。这项调查不构成食用安全鉴定。"
+    },
+    {
+      "id": "S019",
+      "pages": [
+        1219
+      ],
+      "locator": "表 3",
+      "original_name": "Laccaria amethystina",
+      "accepted_name": "Laccaria amethystina",
+      "gbif_species_key": 2530983,
+      "action": "new",
+      "conclusion": "加蓬北部的八个受访群体中，有 2 个报告食用该菌。这项调查不构成食用安全鉴定。"
+    },
+    {
+      "id": "S020",
+      "pages": [
+        1219
+      ],
+      "locator": "表 3",
+      "original_name": "Lactarius gymnocarpus",
+      "accepted_name": "Lactifluus gymnocarpus",
+      "gbif_species_key": 7504138,
+      "action": "new",
+      "conclusion": "加蓬北部的八个受访群体中，有 5 个报告食用该菌。这项调查不构成食用安全鉴定。"
+    },
+    {
+      "id": "S021",
+      "pages": [
+        1219
+      ],
+      "locator": "表 3",
+      "original_name": "Lentinus brunneofloccosus",
+      "accepted_name": "Lentinus brunneofloccosus",
+      "gbif_species_key": 3364127,
+      "action": "new",
+      "conclusion": "加蓬北部的八个受访群体中，有 5 个报告食用该菌。这项调查不构成食用安全鉴定。"
+    },
+    {
+      "id": "S022",
+      "pages": [
+        1219
+      ],
+      "locator": "表 3",
+      "original_name": "Lentinus tuber-regium",
+      "accepted_name": "Pleurotus tuber-regium",
+      "gbif_species_key": 2545411,
+      "action": "new",
+      "conclusion": "加蓬北部的八个受访群体中，有 8 个报告食用该菌。这项调查不构成食用安全鉴定。"
+    },
+    {
+      "id": "S023",
+      "pages": [
+        1219
+      ],
+      "locator": "表 3",
+      "original_name": "Marasmius bekolacongoli",
+      "accepted_name": "Marasmius bekolacongoli",
+      "gbif_species_key": 7243729,
+      "action": "new",
+      "conclusion": "加蓬北部的八个受访群体中，有 5 个报告食用该菌。这项调查不构成食用安全鉴定。"
+    },
+    {
+      "id": "S024",
+      "pages": [
+        1219
+      ],
+      "locator": "表 3",
+      "original_name": "Nothopanus hygrophanus",
+      "accepted_name": "Neonothopanus hygrophanus",
+      "gbif_species_key": 7836152,
+      "action": "new",
+      "conclusion": "加蓬北部的八个受访群体中，有 3 个报告食用该菌。这项调查不构成食用安全鉴定。"
+    },
+    {
+      "id": "S025",
+      "pages": [
+        1219
+      ],
+      "locator": "表 3",
+      "original_name": "Russula pseudocarmesina",
+      "accepted_name": "Russula pseudocarmesina",
+      "gbif_species_key": 3359065,
+      "action": "new",
+      "conclusion": "加蓬北部的八个受访群体中，有 2 个报告食用该菌。这项调查不构成食用安全鉴定。"
+    },
+    {
+      "id": "S026",
+      "pages": [
+        1219
+      ],
+      "locator": "表 3",
+      "original_name": "Termitomyces fuliginosus",
+      "accepted_name": "Termitomyces fuliginosus",
+      "gbif_species_key": 3347384,
+      "action": "new",
+      "conclusion": "加蓬北部的八个受访群体中，有 8 个报告食用该菌。这项调查不构成食用安全鉴定。"
+    },
+    {
+      "id": "S027",
+      "pages": [
+        1219
+      ],
+      "locator": "表 3",
+      "original_name": "Termitomyces globulus",
+      "accepted_name": "Termitomyces globulus",
+      "gbif_species_key": 2530634,
+      "action": "new",
+      "conclusion": "加蓬北部的八个受访群体中，有 8 个报告食用该菌。这项调查不构成食用安全鉴定。"
+    },
+    {
+      "id": "S028",
+      "pages": [
+        1219
+      ],
+      "locator": "表 3",
+      "original_name": "Termitomyces mammiformis",
+      "accepted_name": "Termitomyces mammiformis",
+      "gbif_species_key": 2530619,
+      "action": "new",
+      "conclusion": "加蓬北部的八个受访群体中，有 8 个报告食用该菌。这项调查不构成食用安全鉴定。"
+    },
+    {
+      "id": "S029",
+      "pages": [
+        1219
+      ],
+      "locator": "表 3",
+      "original_name": "Termitomyces microcarpus",
+      "accepted_name": "Termitomyces microcarpus",
+      "gbif_species_key": 2530625,
+      "action": "new",
+      "conclusion": "加蓬北部的八个受访群体中，有 8 个报告食用该菌。这项调查不构成食用安全鉴定。"
+    },
+    {
+      "id": "S030",
+      "pages": [
+        1219
+      ],
+      "locator": "表 3",
+      "original_name": "Termitomyces robustus",
+      "accepted_name": "Termitomyces robustus",
+      "gbif_species_key": 2530596,
+      "action": "new",
+      "conclusion": "加蓬北部的八个受访群体中，有 8 个报告食用该菌。这项调查不构成食用安全鉴定。"
+    },
+    {
+      "id": "S031",
+      "pages": [
+        1219
+      ],
+      "locator": "表 3",
+      "original_name": "Termitomyces striatus",
+      "accepted_name": "Termitomyces striatus",
+      "gbif_species_key": 3347354,
+      "action": "new",
+      "conclusion": "调查同时列出原种与种下类型，合并为一个物种记录。这项调查不构成食用安全鉴定。"
+    },
+    {
+      "id": "S032",
+      "pages": [
+        1219
+      ],
+      "locator": "表 3",
+      "original_name": "Trogia infundibuliformis",
+      "accepted_name": "Trogia infundibuliformis",
+      "gbif_species_key": 3320673,
+      "action": "new",
+      "conclusion": "加蓬北部的八个受访群体中，有 6 个报告食用该菌。这项调查不构成食用安全鉴定。"
+    },
+    {
+      "id": "S033",
+      "pages": [
+        1219
+      ],
+      "locator": "表 3",
+      "original_name": "Volvariella volvacea",
+      "accepted_name": "Volvariella volvacea",
+      "gbif_species_key": 5241445,
+      "action": "supplement",
+      "conclusion": "加蓬北部的八个受访群体中，有 3 个报告食用该菌。这项调查不构成食用安全鉴定。"
+    }
+  ]
+}

@@ -1,0 +1,162 @@
+{
+  "source": {
+    "title": "Utilization of Ceramic Beads for Edible Mushrooms Cultivation",
+    "authors": [
+      "Poyu Huang",
+      "Shoji Ohga"
+    ],
+    "journal": "Advances in Microbiology",
+    "publication_year": 2017,
+    "doi": "10.4236/aim.2017.712065",
+    "article_url": "https://www.scirp.org/journal/paperinformation?paperid=81311",
+    "source_url": "https://www.scirp.org/pdf/aim_2017122515270329.pdf",
+    "source_type": "publisher_pdf",
+    "page_anchors_available": true,
+    "visual_assets_provided": false
+  },
+  "blocks": [
+    {
+      "id": "S001",
+      "pages": [
+        855,
+        857
+      ],
+      "locator": "表 1（A）、图 2（a）",
+      "original_name": "Agrocybe cylindrica",
+      "accepted_name": "Agrocybe cylindrica",
+      "gbif_species_key": 7584583,
+      "action": "new",
+      "conclusion": "论文图 2（a）记录了该菌在陶瓷珠基质上的子实体。该观察本身不能证明产量提高。"
+    },
+    {
+      "id": "S002",
+      "pages": [
+        855,
+        857
+      ],
+      "locator": "表 1（I）、图 2（i）",
+      "original_name": "Hypsizygus marmoreus",
+      "accepted_name": "Hypsizygus marmoreus",
+      "gbif_species_key": 2530653,
+      "action": "new",
+      "conclusion": "论文图 2（i）记录了该菌在陶瓷珠基质上的子实体。该观察本身不能证明产量提高。"
+    },
+    {
+      "id": "S003",
+      "pages": [
+        855,
+        857
+      ],
+      "locator": "表 1（L）、图 2（l）",
+      "original_name": "Pholiota adiposa",
+      "accepted_name": "Pholiota adiposa",
+      "gbif_species_key": 2534085,
+      "action": "new",
+      "conclusion": "论文图 2（l）记录了该菌在陶瓷珠基质上的子实体。该观察本身不能证明产量提高。"
+    },
+    {
+      "id": "S004",
+      "pages": [
+        855,
+        857
+      ],
+      "locator": "表 1（M）、图 2（m）",
+      "original_name": "Pholiota microspora",
+      "accepted_name": "Pholiota microspora",
+      "gbif_species_key": 9751347,
+      "action": "new",
+      "conclusion": "论文图 2（m）记录了该菌在陶瓷珠基质上的子实体。该观察本身不能证明产量提高。"
+    },
+    {
+      "id": "S005",
+      "pages": [
+        855,
+        857
+      ],
+      "locator": "表 1（T）、图 2（t）",
+      "original_name": "Sparassis crispa",
+      "accepted_name": "Sparassis crispa",
+      "gbif_species_key": 2550247,
+      "action": "new",
+      "conclusion": "论文图 2（t）记录了该菌在陶瓷珠基质上的子实体。该观察本身不能证明产量提高。"
+    },
+    {
+      "id": "S006",
+      "pages": [
+        855,
+        857
+      ],
+      "locator": "表 1（J）、图 2（j）",
+      "original_name": "Lentinula edodes",
+      "accepted_name": "Lentinula edodes",
+      "gbif_species_key": 2537743,
+      "action": "supplement",
+      "conclusion": "论文图 2（j）记录了该菌在陶瓷珠基质上的子实体。该观察本身不能证明产量提高。"
+    },
+    {
+      "id": "S007",
+      "pages": [
+        855,
+        857
+      ],
+      "locator": "表 1（G）、图 2（g）",
+      "original_name": "Grifola frondosa",
+      "accepted_name": "Grifola frondosa",
+      "gbif_species_key": 2540800,
+      "action": "supplement",
+      "conclusion": "论文图 2（g）记录了该菌在陶瓷珠基质上的子实体。该观察本身不能证明产量提高。原文拼作 Glifola frondosa，名称按属名校正。"
+    },
+    {
+      "id": "S008",
+      "pages": [
+        855,
+        857
+      ],
+      "locator": "表 1（H）、图 2（h）",
+      "original_name": "Hericium erinaceus",
+      "accepted_name": "Hericium erinaceus",
+      "gbif_species_key": 5248508,
+      "action": "supplement",
+      "conclusion": "论文图 2（h）记录了该菌在陶瓷珠基质上的子实体。该观察本身不能证明产量提高。"
+    },
+    {
+      "id": "S009",
+      "pages": [
+        855,
+        857
+      ],
+      "locator": "表 1（N）、图 2（n）",
+      "original_name": "Pleurotus cornucopiae",
+      "accepted_name": "Pleurotus cornucopiae",
+      "gbif_species_key": 7830030,
+      "action": "new",
+      "conclusion": "论文图 2（n）记录了该菌在陶瓷珠基质上的子实体。该观察本身不能证明产量提高。"
+    },
+    {
+      "id": "S010",
+      "pages": [
+        855,
+        857
+      ],
+      "locator": "表 1（P）、图 2（p）",
+      "original_name": "Pleurotus eryngii",
+      "accepted_name": "Pleurotus eryngii",
+      "gbif_species_key": 9075265,
+      "action": "new",
+      "conclusion": "论文图 2（p）记录了该菌在陶瓷珠基质上的子实体。该观察本身不能证明产量提高。"
+    },
+    {
+      "id": "S011",
+      "pages": [
+        855,
+        857
+      ],
+      "locator": "表 1（Q）、图 2（q）",
+      "original_name": "Pleurotus ostreatus",
+      "accepted_name": "Pleurotus ostreatus",
+      "gbif_species_key": 2526530,
+      "action": "supplement",
+      "conclusion": "论文图 2（q）记录了该菌在陶瓷珠基质上的子实体。该观察本身不能证明产量提高。"
+    }
+  ]
+}
