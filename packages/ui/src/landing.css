@@ -32,17 +32,52 @@
   border-radius: 8px;
   box-shadow: 0 5px 12px #182e5026;
 }
-.shortcuts { display: grid; grid-template-columns: repeat(4,1fr); gap: 18px; margin-top: 26px; }
-.shortcuts button { text-align: left; gap: 12px; white-space: normal; }
-.shortcuts svg { width: 40px; flex: none; border: 1px solid #cce1d7; padding: 9px; color: #267159; border-radius: 12px; box-shadow: 0 4px 10px #304d7214; }
-.shortcuts strong { color: #172720; font-size: 15px; }
-.shortcuts small { display: block; color: #667287; margin-top: 6px; }
+.catalogStats {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  margin: 16px 0 0;
+  padding: 24px 0;
+  border-block: 1px solid #deebe5;
+  container-type: inline-size;
+}
+.catalogStats > div {
+  display: grid;
+  grid-template-columns: auto auto;
+  justify-content: center;
+  align-items: center;
+  column-gap: 16px;
+  row-gap: 4px;
+}
+.catalogStats > div + div { border-left: 1px solid #deebe5; }
+.catalogStats dt { display: contents; color: #53685f; font-size: 14px; }
+.catalogStats svg {
+  grid-row: 1 / 3;
+  width: 50px;
+  height: 50px;
+  padding: 12px;
+  color: var(--theme);
+  background: color-mix(in srgb, var(--theme) 8%, white);
+  border-radius: 50%;
+}
+.catalogStats dd {
+  grid-area: 1 / 2;
+  margin: 0;
+  font: 650 32px/1.1 Inter, system-ui, sans-serif;
+  font-variant-numeric: tabular-nums;
+  color: #123e31;
+}
+@container (max-width: 760px) {
+  .catalogStats > div { grid-template-columns: 1fr; text-align: center; }
+  .catalogStats svg { display: none; }
+  .catalogStats dd { grid-area: 1 / 1; font-size: clamp(18px, 5.5cqw, 26px); }
+  .catalogStats dt { font-size: clamp(12px, 3cqw, 14px); }
+}
 .landing { overflow-wrap: anywhere; }
 .landing .welcome p { white-space: pre-line; }
 .landing .labArt { object-fit: contain; max-height: 520px; }
-.landing .welcome h1 span, .landing .shortcuts svg { color: var(--theme); }
+.landing .welcome h1 span { color: var(--theme); }
 .landing .topicLink span, .landing .welcome a { background: var(--theme); }
 .landing::before { background: linear-gradient(color-mix(in srgb,var(--theme) 5%,white),white); }
 .landing.reverse { display: flex; flex-direction: column; }
-.landing.reverse .shortcuts { order: -1; }
+.landing.reverse .catalogStats { order: -1; margin: 0 0 16px; }
 @media(max-width:680px) { .landing .labArt { max-height:270px; } }

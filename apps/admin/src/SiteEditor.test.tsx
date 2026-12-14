@@ -4,7 +4,11 @@ import { defaults } from '../../../packages/ui/src/site';
 import { SiteEditor } from './SiteEditor';
 
 const request = vi.hoisted(() => vi.fn());
-vi.mock('./api', () => ({ request }));
+vi.mock('./api', () => ({
+  request: (path: string, options?: RequestInit) => path === '/api/site/stats'
+    ? Promise.resolve({ species: 100, functions: 6, evidences: 122, pathways: 3 })
+    : options ? request(path, options) : request(path),
+}));
 
 it('运营人员可编辑和保存草稿，不能发布', async () => {
   const content = { ...defaults, title: '菌物' };

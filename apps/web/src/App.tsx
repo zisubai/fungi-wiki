@@ -228,7 +228,7 @@ export function App() {
       </header>
 
       {routePage === 'search' && <>
-        {!routeSlug && !submittedQuery && !activeFilterCount && <><Landing site={site} navigate={navigatePage} />
+        {!routeSlug && !submittedQuery && !activeFilterCount && <><Landing request={request} site={site} navigate={navigatePage} />
         {!!featured.length && <div className="featuredLinks"><strong>推荐菌种</strong>{featured.map(item => <button key={item.id} onClick={() => void loadDetail(item.slug)}>{item.chineseName || item.latinName}</button>)}</div>}</>}
         <div className={routeSlug ? 'catalog detailOpen' : 'catalog'}>
         <SearchHero routeSlug={routeSlug} query={query} loading={loading} filters={filters} functionTags={functionTags} onBack={closeDetail} onQueryChange={setQuery} onFiltersChange={setFilters} onSubmit={submitSearch} />

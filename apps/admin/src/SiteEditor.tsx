@@ -109,10 +109,10 @@ export function SiteEditor({ canPublish, onDirty }: { canPublish: boolean; onDir
     });
   }
 
-  function order(key: 'links' | 'nav', index: number, step: number) {
-    const next = [...site[key]];
+  function orderNav(index: number, step: number) {
+    const next = [...site.nav];
     next.splice(index + step, 0, ...next.splice(index, 1));
-    change({ [key]: next });
+    change({ nav: next });
   }
 
   return <section className="studio">
@@ -142,12 +142,12 @@ export function SiteEditor({ canPublish, onDirty }: { canPublish: boolean; onDir
           </div>)}
         </>}
         {tab === 2 && <>
-          <label>模块顺序<select value={Number(site.reverse)} onChange={e => change({reverse:e.target.value === '1'})}><option value="0">主视觉在前</option><option value="1">快捷入口在前</option></select></label>
-          {(['nav','links'] as const).map(key => <div key={key}><h3>{key === 'nav' ? '顶部导航' : '快捷入口'}</h3>
-            {site[key].map((item,i) => <div className="sortLine" key={item}>{labels[item]}
-              <button aria-label={'上移'+labels[item]} disabled={!i} onClick={() => order(key,i,-1)}>↑</button>
-              <button aria-label={'下移'+labels[item]} disabled={i===site[key].length-1} onClick={() => order(key,i,1)}>↓</button>
-            </div>)}</div>)}
+          <label>模块顺序<select value={Number(site.reverse)} onChange={e => change({reverse:e.target.value === '1'})}><option value="0">主视觉在前</option><option value="1">数据概览在前</option></select></label>
+          <div><h3>顶部导航</h3>
+            {site.nav.map((item,i) => <div className="sortLine" key={item}>{labels[item]}
+              <button aria-label={'上移'+labels[item]} disabled={!i} onClick={() => orderNav(i,-1)}>↑</button>
+              <button aria-label={'下移'+labels[item]} disabled={i===site.nav.length-1} onClick={() => orderNav(i,1)}>↓</button>
+            </div>)}</div>
           <label>推荐菌种 · 最多 4 个
             <input placeholder="中文名或拉丁名" value={keyword}
               onChange={e => { setKeyword(e.target.value); setMatches([]); }}
@@ -189,7 +189,7 @@ export function SiteEditor({ canPublish, onDirty }: { canPublish: boolean; onDir
           if (field) requestAnimationFrame(() => document.getElementById(field)?.focus());
         }}>
           <div className="miniHeader"><img width="24" height="24" src={site.logo || '/fungi-mark.svg'} alt=""/><b style={{color:site.color}}>{site.brand}</b>{site.nav.map(n => <span key={n}>{labels[n]}</span>)}</div>
-          <Landing site={site} navigate={() => {}}/>
+          <Landing request={request} site={site} navigate={() => {}}/>
           {site.featured.length>0 && <p>推荐菌种　{site.featured.join(' · ')}</p>}
         </div>
         <small>点击预览中的文字或插图即可定位编辑项</small>
