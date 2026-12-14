@@ -1,0 +1,46 @@
+{
+  "source": {
+    "title": "Bioethanol Production from Molasses by Yeasts with Stress-Tolerance Isolated from Aquatic Environments in Japan",
+    "authors": [
+      "Yuka Naito",
+      "Masahiko Okai",
+      "Masami Ishida",
+      "Masachika Takashio",
+      "Naoto Urano"
+    ],
+    "doi": "10.4236/aim.2019.912065",
+    "journal": "Advances in Microbiology",
+    "publication_year": 2019,
+    "article_url": "https://www.scirp.org/journal/paperinformation?paperid=97275",
+    "source_url": "https://www.scirp.org/pdf/aim_2019122014141060.pdf",
+    "source_type": "publisher_pdf",
+    "page_anchors_available": true,
+    "visual_assets_provided": false
+  },
+  "blocks": [
+    {
+      "id": "S001",
+      "pages": [
+        1006
+      ],
+      "locator": "表 2",
+      "original_name": "Lachancea kluyveri",
+      "accepted_name": "Lachancea kluyveri",
+      "gbif_species_key": 2599161,
+      "action": "new",
+      "conclusion": "论文在不同采样站的水环境酵母中均记录到 Lachancea kluyveri，同名材料合并为一条物种记录。"
+    },
+    {
+      "id": "S002",
+      "pages": [
+        1006
+      ],
+      "locator": "表 2",
+      "original_name": "Wickerhamomyces anomalus",
+      "accepted_name": "Wickerhamomyces anomalus",
+      "gbif_species_key": 3480803,
+      "action": "supplement",
+      "conclusion": "论文在不同采样站的水环境酵母中均记录到 Wickerhamomyces anomalus，同名材料合并为一条物种记录。"
+    }
+  ]
+}

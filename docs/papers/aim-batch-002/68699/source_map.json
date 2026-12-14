@@ -1,0 +1,30 @@
+{
+  "source": {
+    "title": "Heavy Metal Profile of Oreochromis niloticus Harvested from E-Waste Polluted Vials and Associated Fungi",
+    "authors": [
+      "Adeyemi Isaac Sanusi"
+    ],
+    "doi": "10.4236/aim.2016.68056",
+    "journal": "Advances in Microbiology",
+    "publication_year": 2016,
+    "article_url": "https://www.scirp.org/journal/paperinformation?paperid=68699",
+    "source_url": "https://www.scirp.org/pdf/aim_2016072016562078.pdf",
+    "source_type": "publisher_pdf",
+    "page_anchors_available": true,
+    "visual_assets_provided": false
+  },
+  "blocks": [
+    {
+      "id": "S001",
+      "pages": [
+        559
+      ],
+      "locator": "表 2",
+      "original_name": "Articulospora inflata",
+      "accepted_name": "Geniculospora inflata",
+      "gbif_species_key": 2577812,
+      "action": "new",
+      "conclusion": "原文将 Articulospora inflata 列于含电子废弃物的土壤组，不能据此判断其修复作用。"
+    }
+  ]
+}

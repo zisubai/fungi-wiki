@@ -1,0 +1,43 @@
+{
+  "source": {
+    "title": "Changes in Microfungal Community in Cherrapunji—The Wettest Patch on Earth as Influenced by Heavy Rain and Soil Degradation",
+    "authors": [
+      "Purabi Saikia",
+      "Santa Ram Joshi"
+    ],
+    "doi": "10.4236/aim.2012.24059",
+    "journal": "Advances in Microbiology",
+    "publication_year": 2012,
+    "article_url": "https://www.scirp.org/journal/paperinformation?paperid=25845",
+    "source_url": "https://www.scirp.org/pdf/aim20120400008_64303535.pdf",
+    "source_type": "publisher_pdf",
+    "page_anchors_available": true,
+    "visual_assets_provided": false
+  },
+  "blocks": [
+    {
+      "id": "S001",
+      "pages": [
+        462
+      ],
+      "locator": "表 2",
+      "original_name": "Curvularia lunata",
+      "accepted_name": "Curvularia lunata",
+      "gbif_species_key": 2616016,
+      "action": "new",
+      "conclusion": "乞拉朋齐土壤群落调查列出了 Curvularia lunata 的季节分布记录。"
+    },
+    {
+      "id": "S002",
+      "pages": [
+        461
+      ],
+      "locator": "表 2",
+      "original_name": "Syncephalastrum racemosum",
+      "accepted_name": "Syncephalastrum racemosum",
+      "gbif_species_key": 2558362,
+      "action": "new",
+      "conclusion": "乞拉朋齐土壤群落调查列出了 Syncephalastrum racemosum 的季节分布记录。"
+    }
+  ]
+}

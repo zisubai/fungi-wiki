@@ -1,0 +1,85 @@
+{
+  "source": {
+    "title": "Diversity of Filamentous Fungi of Area from Brazilian Caatinga and High-Level Tannase Production Using Mango (Mangifera indica L.) and Surinam Cherry (Eugenia uniflora L.) Leaves under SSF",
+    "authors": [
+      "Roberta Cruz",
+      "Juliana Silva de Lima",
+      "Julyana Cordoville Fonseca",
+      "Maria José dos Santos Fernandes",
+      "Débora Maria Massa Lima",
+      "Gustavo Pereira Duda",
+      "Keila Aparecida Moreira",
+      "Cristina Maria de Souza Motta"
+    ],
+    "doi": "10.4236/aim.2013.38A009",
+    "journal": "Advances in Microbiology",
+    "publication_year": 2013,
+    "article_url": "https://www.scirp.org/journal/paperinformation?paperid=41297",
+    "source_url": "https://www.scirp.org/pdf/aim_2013122616170502.pdf",
+    "source_type": "publisher_pdf",
+    "page_anchors_available": true,
+    "visual_assets_provided": false
+  },
+  "blocks": [
+    {
+      "id": "S001",
+      "pages": [
+        55
+      ],
+      "locator": "表 1",
+      "original_name": "Aspergillus avenaceus",
+      "accepted_name": "Aspergillus avenaceus",
+      "gbif_species_key": 5259890,
+      "action": "new",
+      "conclusion": "巴西卡廷加土壤真菌名录在旱季样本中记录到 Aspergillus avenaceus。"
+    },
+    {
+      "id": "S002",
+      "pages": [
+        55
+      ],
+      "locator": "表 1",
+      "original_name": "Aspergillus candidus",
+      "accepted_name": "Aspergillus candidus",
+      "gbif_species_key": 5260032,
+      "action": "new",
+      "conclusion": "巴西卡廷加土壤真菌名录在旱季样本中记录到 Aspergillus candidus。"
+    },
+    {
+      "id": "S003",
+      "pages": [
+        55
+      ],
+      "locator": "表 1",
+      "original_name": "Aspergillus carneus",
+      "accepted_name": "Aspergillus carneus",
+      "gbif_species_key": 5259925,
+      "action": "new",
+      "conclusion": "巴西卡廷加土壤真菌名录在旱季样本中记录到 Aspergillus carneus。"
+    },
+    {
+      "id": "S004",
+      "pages": [
+        55
+      ],
+      "locator": "表 1",
+      "original_name": "Aspergillus flavofurcatus",
+      "accepted_name": "Aspergillus flavofurcatus",
+      "gbif_species_key": 5260028,
+      "action": "new",
+      "conclusion": "巴西卡廷加土壤真菌名录在旱季样本中记录到 Aspergillus flavofurcatus。"
+    },
+    {
+      "id": "S005",
+      "pages": [
+        55
+      ],
+      "locator": "表 1",
+      "original_name": "Aspergillus sulphureus",
+      "accepted_name": "Aspergillus sulphureus",
+      "gbif_species_key": 5259852,
+      "action": "new",
+      "conclusion": "巴西卡廷加土壤真菌名录在旱季样本中记录到 Aspergillus sulphureus。"
+    }
+  ]
+}

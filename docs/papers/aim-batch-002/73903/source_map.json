@@ -1,0 +1,33 @@
+{
+  "source": {
+    "title": "Solid-State Cultivation of Edible Oyster Mushrooms, Pleurotus spp. under Laboratory Conditions",
+    "authors": [
+      "Anastasia A. Shnyreva",
+      "Elena Y. Kozhevnikova",
+      "Artem V. Barkov",
+      "Alla V. Shnyreva"
+    ],
+    "doi": "10.4236/aim.2017.72010",
+    "journal": "Advances in Microbiology",
+    "publication_year": 2017,
+    "article_url": "https://www.scirp.org/journal/paperinformation?paperid=73903",
+    "source_url": "https://www.scirp.org/pdf/aim_2017020414214140.pdf",
+    "source_type": "publisher_pdf",
+    "page_anchors_available": true,
+    "visual_assets_provided": false
+  },
+  "blocks": [
+    {
+      "id": "S001",
+      "pages": [
+        127
+      ],
+      "locator": "表 1",
+      "original_name": "Pleurotus sajor-caju",
+      "accepted_name": "Lentinus sajor-caju",
+      "gbif_species_key": 9031899,
+      "action": "new",
+      "conclusion": "论文以 Pleurotus sajor-caju 列出两份商业来源材料，名称仅按原文与分类数据库对照。"
+    }
+  ]
+}

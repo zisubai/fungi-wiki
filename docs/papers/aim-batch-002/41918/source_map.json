@@ -1,0 +1,43 @@
+{
+  "source": {
+    "title": "Cultivated Mushrooms in Malawi: A Look at the Present Situation",
+    "authors": [
+      "Alfred Chioza",
+      "Shoji Ohga"
+    ],
+    "doi": "10.4236/aim.2014.41002",
+    "journal": "Advances in Microbiology",
+    "publication_year": 2014,
+    "article_url": "https://www.scirp.org/journal/paperinformation?paperid=41918",
+    "source_url": "https://www.scirp.org/pdf/aim_2014011315223073.pdf",
+    "source_type": "publisher_pdf",
+    "page_anchors_available": true,
+    "visual_assets_provided": false
+  },
+  "blocks": [
+    {
+      "id": "S001",
+      "pages": [
+        6
+      ],
+      "locator": "摘要",
+      "original_name": "Agaricus bisporus",
+      "accepted_name": "Agaricus bisporus",
+      "gbif_species_key": 5243447,
+      "action": "supplement",
+      "conclusion": "论文记录马拉维部分超市销售南非进口的双孢蘑菇。记录限于调查时期。"
+    },
+    {
+      "id": "S002",
+      "pages": [
+        6
+      ],
+      "locator": "摘要",
+      "original_name": "Pleurotus ostreatus",
+      "accepted_name": "Pleurotus ostreatus",
+      "gbif_species_key": 2526530,
+      "action": "supplement",
+      "conclusion": "论文记录马拉维当地种植者向超市供应糙皮侧耳。记录限于调查时期。"
+    }
+  ]
+}

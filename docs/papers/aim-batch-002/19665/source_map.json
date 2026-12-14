@@ -1,0 +1,113 @@
+{
+  "source": {
+    "title": "The Ability of Edible Mushrooms to Act as Biocatalysts: Preparation of Chiral Alcohols Using Basidiomycete Strains",
+    "authors": [
+      "Kohji Ishihara",
+      "Yukiko Nishikawa",
+      "Mari Kaneko",
+      "Anna Kinoshita",
+      "Nozomi Kumazawa",
+      "Daichi Kobashigawa",
+      "Kohei Kuroda",
+      "Masashi Osawa",
+      "Tatsunori Yamamoto",
+      "Nobuyoshi Nakajima",
+      "Hiroki Hamada",
+      "Noriyoshi Masuoka"
+    ],
+    "doi": "10.4236/aim.2012.22008",
+    "journal": "Advances in Microbiology",
+    "publication_year": 2012,
+    "article_url": "https://www.scirp.org/journal/paperinformation?paperid=19665",
+    "source_url": "https://www.scirp.org/pdf/aim20120200001_90036125.pdf",
+    "source_type": "publisher_pdf",
+    "page_anchors_available": true,
+    "visual_assets_provided": false
+  },
+  "blocks": [
+    {
+      "id": "S001",
+      "pages": [
+        68
+      ],
+      "locator": "表 1",
+      "original_name": "Agaricus bisporus",
+      "accepted_name": "Agaricus bisporus",
+      "gbif_species_key": 5243447,
+      "action": "supplement",
+      "conclusion": "Agaricus bisporus 被列为大型真菌生物催化研究的前期比较材料。该表不能单独证明催化活性。"
+    },
+    {
+      "id": "S002",
+      "pages": [
+        68
+      ],
+      "locator": "表 1",
+      "original_name": "Grifola frondosa",
+      "accepted_name": "Grifola frondosa",
+      "gbif_species_key": 2540800,
+      "action": "supplement",
+      "conclusion": "Grifola frondosa 被列为大型真菌生物催化研究的前期比较材料。该表不能单独证明催化活性。"
+    },
+    {
+      "id": "S003",
+      "pages": [
+        68
+      ],
+      "locator": "表 1",
+      "original_name": "Lyophyllum ulmarium",
+      "accepted_name": "Hypsizygus ulmarius",
+      "gbif_species_key": 9113338,
+      "action": "new",
+      "conclusion": "Lyophyllum ulmarium 被列为大型真菌生物催化研究的前期比较材料。该表不能单独证明催化活性。"
+    },
+    {
+      "id": "S004",
+      "pages": [
+        68
+      ],
+      "locator": "表 1",
+      "original_name": "Lentinula edodes",
+      "accepted_name": "Lentinula edodes",
+      "gbif_species_key": 2537743,
+      "action": "supplement",
+      "conclusion": "Lentinula edodes 被列为大型真菌生物催化研究的前期比较材料。该表不能单独证明催化活性。"
+    },
+    {
+      "id": "S005",
+      "pages": [
+        68
+      ],
+      "locator": "表 1",
+      "original_name": "Lepista sordida",
+      "accepted_name": "Lepista sordida",
+      "gbif_species_key": 5242097,
+      "action": "new",
+      "conclusion": "Lepista sordida 被列为大型真菌生物催化研究的前期比较材料。该表不能单独证明催化活性。"
+    },
+    {
+      "id": "S006",
+      "pages": [
+        68
+      ],
+      "locator": "表 1",
+      "original_name": "Tricholoma giganteum",
+      "accepted_name": "Macrocybe gigantea",
+      "gbif_species_key": 2531680,
+      "action": "new",
+      "conclusion": "Tricholoma giganteum 被列为大型真菌生物催化研究的前期比较材料。该表不能单独证明催化活性。"
+    },
+    {
+      "id": "S007",
+      "pages": [
+        68
+      ],
+      "locator": "表 1",
+      "original_name": "Tricholoma matsutake",
+      "accepted_name": "Tricholoma matsutake",
+      "gbif_species_key": 5241820,
+      "action": "new",
+      "conclusion": "Tricholoma matsutake 被列为大型真菌生物催化研究的前期比较材料。该表不能单独证明催化活性。"
+    }
+  ]
+}
