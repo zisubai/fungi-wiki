@@ -111,6 +111,20 @@ func TestSitePostgres(t *testing.T) {
 			}
 		}
 	}
+	var before, after map[string]int
+	call("site/stats", "", nil, 200, &before)
+	if len(before) != 4 || before["species"] == 0 || before["functions"] == 0 || before["evidences"] == 0 || before["pathways"] == 0 {
+		t.Fatalf("missing public statistics: %v", before)
+	}
+	if _, err := pool.Exec(ctx, `
+        INSERT INTO species(slug,latin_name,status) VALUES ('stats-test','Stats fixture','draft');
+        INSERT INTO pathways(code,name,status) VALUES ('stats-test','Stats fixture','draft')`); err != nil {
+		t.Fatal(err)
+	}
+	call("site/stats", "", nil, 200, &after)
+	if after["species"] != before["species"] || after["pathways"] != before["pathways"] {
+		t.Fatalf("drafts visible in stats: %v => %v", before, after)
+	}
 	type saved struct{ ID, RemovedFeatured int }
 	save := func(base int, publish bool, data Content, want int) saved {
 		t.Helper()
