@@ -10,6 +10,8 @@ import (
 	_ "image/png"
 	"net/http"
 	"regexp"
+	"slices"
+	"strconv"
 	"strings"
 	"unicode/utf8"
 
@@ -82,8 +84,9 @@ func (s Content) valid() bool {
 
 func Register(api, admin *gin.RouterGroup, pool *pgxpool.Pool) {
 	api.GET("/site", func(c *gin.Context) {
+		c.Header("Cache-Control", "no-store")
 		var data json.RawMessage
-		err := pool.QueryRow(c.Request.Context(), "SELECT content FROM site_versions WHERE published ORDER BY id DESC LIMIT 1").Scan(&data)
+		err := pool.QueryRow(c.Request.Context(), "SELECT content FROM site_version_content WHERE published ORDER BY id DESC LIMIT 1").Scan(&data)
 		if errors.Is(err, pgx.ErrNoRows) {
 			c.JSON(200, nil)
 			return
@@ -92,7 +95,6 @@ func Register(api, admin *gin.RouterGroup, pool *pgxpool.Pool) {
 			failure(c)
 			return
 		}
-		c.Header("Cache-Control", "no-store")
 		c.JSON(200, data)
 	})
 	group := admin.Group("/site", func(c *gin.Context) {
@@ -103,22 +105,15 @@ func Register(api, admin *gin.RouterGroup, pool *pgxpool.Pool) {
 		}
 		c.Header("Cache-Control", "no-store")
 	})
-	group.GET("", func(c *gin.Context) {
-		var state json.RawMessage
-		err := pool.QueryRow(c.Request.Context(), `SELECT json_build_object(
- 'content',(SELECT content FROM site_versions ORDER BY id DESC LIMIT 1),
- 'history',COALESCE((SELECT json_agg(v ORDER BY id DESC) FROM
- (SELECT s.id,s.published,s.created_at AS "createdAt",u.display_name AS author
- FROM site_versions s LEFT JOIN users u ON u.id=s.author ORDER BY s.id DESC) v),'[]'))`).Scan(&state)
-		if err != nil {
-			failure(c)
+	group.GET("", history(pool))
+	group.GET("/:id", func(c *gin.Context) {
+		id, err := strconv.ParseInt(c.Param("id"), 10, 64)
+		if err != nil || id <= 0 {
+			c.JSON(404, gin.H{"message": "版本不存在"})
 			return
 		}
-		c.JSON(200, state)
-	})
-	group.GET("/:id", func(c *gin.Context) {
 		var content json.RawMessage
-		err := pool.QueryRow(c.Request.Context(), "SELECT content FROM site_versions WHERE id::text=$1", c.Param("id")).Scan(&content)
+		err = pool.QueryRow(c.Request.Context(), "SELECT content FROM site_version_content WHERE id=$1", id).Scan(&content)
 		if errors.Is(err, pgx.ErrNoRows) {
 			c.JSON(404, gin.H{"message": "版本不存在"})
 			return
@@ -165,24 +160,29 @@ func Register(api, admin *gin.RouterGroup, pool *pgxpool.Pool) {
 			c.JSON(409, gin.H{"message": "另一个窗口已保存新版本，请备份当前编辑后刷新"})
 			return
 		}
+		removed := 0
 		if len(input.Content.Featured) > 0 {
-			var count int
-			if tx.QueryRow(ctx, "SELECT count(*) FROM species WHERE status='published' AND slug=ANY($1::text[])", input.Content.Featured).Scan(&count) != nil {
+			var visible, previous []string
+			if err := tx.QueryRow(ctx, featuredSQL, input.Content.Featured, latest).Scan(&visible, &previous); err != nil {
 				failure(c)
 				return
 			}
-			if count != len(input.Content.Featured) {
-				c.JSON(400, gin.H{"message": "推荐菌种必须已发布"})
-				return
+			for _, slug := range input.Content.Featured {
+				if !slices.Contains(visible, slug) && !slices.Contains(previous, slug) {
+					c.JSON(400, gin.H{"message": "推荐菌种必须已发布"})
+					return
+				}
 			}
+			removed = len(input.Content.Featured) - len(visible)
+			input.Content.Featured = visible
 		}
 		var id int64
-		err = tx.QueryRow(ctx, "INSERT INTO site_versions(content,published,author) VALUES($1,$2,$3) RETURNING id", input.Content, input.Publish, c.GetString("userID")).Scan(&id)
+		err = tx.QueryRow(ctx, insertVersionSQL, input.Content, input.Publish, c.GetString("userID")).Scan(&id)
 		if err != nil || tx.Commit(ctx) != nil {
 			failure(c)
 			return
 		}
-		c.JSON(201, gin.H{"id": id})
+		c.JSON(201, gin.H{"id": id, "removedFeatured": removed})
 	})
 }
 
