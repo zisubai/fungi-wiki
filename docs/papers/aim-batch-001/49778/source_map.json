@@ -1,0 +1,84 @@
+{
+  "source": {
+    "title": "The Evaluation of Bioremediation Potential of a Yeast Collection Isolated from Composting",
+    "authors": [
+      "Bianca Trama",
+      "João Daniel Santos Fernandes",
+      "Geórgia Labuto",
+      "Júlio Cézar Franco de Oliveira",
+      "Cristina Viana-Niero",
+      "Renata C. Pascon",
+      "Marcelo A. Vallim"
+    ],
+    "journal": "Advances in Microbiology",
+    "publication_year": 2014,
+    "doi": "10.4236/aim.2014.412088",
+    "article_url": "https://www.scirp.org/journal/paperinformation?paperid=49778",
+    "source_url": "https://www.scirp.org/pdf/aim_2014091713434064.pdf",
+    "source_type": "publisher_pdf",
+    "page_anchors_available": true,
+    "visual_assets_provided": false
+  },
+  "blocks": [
+    {
+      "id": "S001",
+      "pages": [
+        801
+      ],
+      "locator": "表 2",
+      "original_name": "Pichia kluyveri",
+      "accepted_name": "Pichia kluyveri",
+      "gbif_species_key": 3479491,
+      "action": "new",
+      "conclusion": "圣保罗动物园堆肥酵母名录将 ULP 385、387、393 和 394 归入该种。表中的分类记录不能证明修复能力。"
+    },
+    {
+      "id": "S002",
+      "pages": [
+        801
+      ],
+      "locator": "表 2",
+      "original_name": "Pichia heedii",
+      "accepted_name": "Pichia heedii",
+      "gbif_species_key": 3479472,
+      "action": "new",
+      "conclusion": "圣保罗动物园堆肥酵母名录将 ULP 475 归入该种。表中的分类记录不能证明修复能力。"
+    },
+    {
+      "id": "S003",
+      "pages": [
+        801
+      ],
+      "locator": "表 2",
+      "original_name": "Candida olivae",
+      "accepted_name": "Candida olivae",
+      "gbif_species_key": 8243290,
+      "action": "new",
+      "conclusion": "圣保罗动物园堆肥酵母名录将 USM 418 归入该种。表中的分类记录不能证明修复能力。"
+    },
+    {
+      "id": "S004",
+      "pages": [
+        801
+      ],
+      "locator": "表 2",
+      "original_name": "Rhodotorula glutinis",
+      "accepted_name": "Rhodotorula glutinis",
+      "gbif_species_key": 2556470,
+      "action": "new",
+      "conclusion": "圣保罗动物园堆肥酵母名录将 UED 498 归入该种。表中的分类记录不能证明修复能力。"
+    },
+    {
+      "id": "S005",
+      "pages": [
+        801
+      ],
+      "locator": "表 2",
+      "original_name": "Debaryomyces hansenii",
+      "accepted_name": "Debaryomyces hansenii",
+      "gbif_species_key": 2599491,
+      "action": "supplement",
+      "conclusion": "圣保罗动物园堆肥酵母名录将 USM 399、404、405 和 406 归入该种。表中的分类记录不能证明修复能力。"
+    }
+  ]
+}

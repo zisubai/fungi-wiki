@@ -1,0 +1,50 @@
+{
+  "source": {
+    "title": "Isolation and Identification of Indigenous Yeasts from “Rabilé”, a Starter Culture Used for Production of Traditional Beer “dolo”, a Condiment in Burkina Faso",
+    "authors": [
+      "Iliassou Mogmenga",
+      "Yérobessor Dadiré",
+      "Marius K. Somda",
+      "Ibrahim Keita",
+      "Lewis I. Ezeogu",
+      "Jerry Ugwuanyi",
+      "Alfred S. Traoré"
+    ],
+    "journal": "Advances in Microbiology",
+    "publication_year": 2019,
+    "doi": "10.4236/aim.2019.97040",
+    "article_url": "https://www.scirp.org/journal/paperinformation?paperid=94109",
+    "source_url": "https://www.scirp.org/pdf/aim_2019073018330769.pdf",
+    "source_type": "publisher_pdf",
+    "page_anchors_available": true,
+    "visual_assets_provided": false
+  },
+  "blocks": [
+    {
+      "id": "S001",
+      "pages": [
+        651,
+        653
+      ],
+      "locator": "结果及图 2",
+      "original_name": "Candida heliconiae",
+      "accepted_name": "Candida heliconiae",
+      "gbif_species_key": 3480324,
+      "action": "new",
+      "conclusion": "作者对传统发酵剂 Rabilé 中的酵母进行表型鉴定，归为该种的分离物占比为 12%。未据此判断食用安全性。"
+    },
+    {
+      "id": "S002",
+      "pages": [
+        651,
+        653
+      ],
+      "locator": "结果及图 2",
+      "original_name": "Sporobolomyces odoratus",
+      "accepted_name": "Rhodosporidiobolus odoratus",
+      "gbif_species_key": 9647896,
+      "action": "new",
+      "conclusion": "作者对传统发酵剂 Rabilé 中的酵母进行表型鉴定，归为该种的分离物占比为 2%。未据此判断食用安全性。"
+    }
+  ]
+}

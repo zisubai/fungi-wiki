@@ -1,0 +1,71 @@
+{
+  "source": {
+    "title": "The Influence of Bioproducts on Mycorrhizal Occurrence and Diversity in the Rhizosphere of Strawberry Plants under Controlled Conditions",
+    "authors": [
+      "Lidia Sas Paszt",
+      "Eligio Malusá",
+      "Beata Sumorok",
+      "Loredana Canfora",
+      "Edyta Derkowska",
+      "Sławomir Głuszek"
+    ],
+    "journal": "Advances in Microbiology",
+    "publication_year": 2015,
+    "doi": "10.4236/aim.2015.51005",
+    "article_url": "https://www.scirp.org/journal/paperinformation?paperid=53492",
+    "source_url": "https://www.scirp.org/pdf/aim_2015012316211478.pdf",
+    "source_type": "publisher_pdf",
+    "page_anchors_available": true,
+    "visual_assets_provided": false
+  },
+  "blocks": [
+    {
+      "id": "S001",
+      "pages": [
+        45
+      ],
+      "locator": "表 3",
+      "original_name": "Claroideoglomus claroideum",
+      "accepted_name": "Entrophospora claroidea",
+      "gbif_species_key": 12203831,
+      "action": "new",
+      "conclusion": "草莓根际土壤的捕获培养调查中，全部十组均记录到该菌。调查未单独验证其促生作用。"
+    },
+    {
+      "id": "S002",
+      "pages": [
+        45
+      ],
+      "locator": "表 3",
+      "original_name": "Rhizophagus fasciculatus",
+      "accepted_name": "Rhizophagus fasciculatus",
+      "gbif_species_key": 8375208,
+      "action": "new",
+      "conclusion": "草莓根际土壤的捕获培养调查中，对照组等四组记录到该菌。调查未单独验证其促生作用。"
+    },
+    {
+      "id": "S003",
+      "pages": [
+        45
+      ],
+      "locator": "表 3",
+      "original_name": "Funneliformis mosseae",
+      "accepted_name": "Funneliformis mosseae",
+      "gbif_species_key": 7578300,
+      "action": "new",
+      "conclusion": "草莓根际土壤的捕获培养调查中，七个处理组记录到该菌。调查未单独验证其促生作用。"
+    },
+    {
+      "id": "S004",
+      "pages": [
+        45
+      ],
+      "locator": "表 3",
+      "original_name": "Scutellospora dipurpurescens",
+      "accepted_name": "Scutellospora dipurpurescens",
+      "gbif_species_key": 3311399,
+      "action": "new",
+      "conclusion": "草莓根际土壤的捕获培养调查中，仅有机厩肥组记录到该菌。调查未单独验证其促生作用。"
+    }
+  ]
+}

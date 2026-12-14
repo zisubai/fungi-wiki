@@ -1,0 +1,63 @@
+{
+  "source": {
+    "title": "Isolation and Characterization of Endophytic Fungi from Purslane and the Effects of Isolates on the Growth of the Host",
+    "authors": [
+      "Mandlaa",
+      "Yu Zhang",
+      "Yongqing Wan",
+      "Ying Tie",
+      "Bo Zhang",
+      "Ruigang Wang",
+      "Guangxia Wang"
+    ],
+    "journal": "Advances in Microbiology",
+    "publication_year": 2019,
+    "doi": "10.4236/aim.2019.95026",
+    "article_url": "https://www.scirp.org/journal/paperinformation?paperid=92405",
+    "source_url": "https://www.scirp.org/pdf/aim_2019051514330984.pdf",
+    "source_type": "publisher_pdf",
+    "page_anchors_available": true,
+    "visual_assets_provided": false
+  },
+  "blocks": [
+    {
+      "id": "S001",
+      "pages": [
+        441,
+        443
+      ],
+      "locator": "第 3.1 节",
+      "original_name": "Penicillium ochrochloron",
+      "accepted_name": "Penicillium ochrochloron",
+      "gbif_species_key": 2597616,
+      "action": "new",
+      "conclusion": "作者将马齿苋内生真菌分离物 I 鉴定为该种。记录限于这些分离物。"
+    },
+    {
+      "id": "S002",
+      "pages": [
+        441,
+        443
+      ],
+      "locator": "第 3.1 节",
+      "original_name": "Penicillium indicum",
+      "accepted_name": "Penicillium chermesinum",
+      "gbif_species_key": 2597873,
+      "action": "new",
+      "conclusion": "作者将马齿苋内生真菌分离物 M 鉴定为该种。记录限于这些分离物。"
+    },
+    {
+      "id": "S003",
+      "pages": [
+        441,
+        443
+      ],
+      "locator": "第 3.1 节",
+      "original_name": "Penicillium citreonigrum",
+      "accepted_name": "Penicillium citreonigrum",
+      "gbif_species_key": 2597594,
+      "action": "new",
+      "conclusion": "作者将马齿苋内生真菌分离物 K 和 N 鉴定为该种。记录限于这些分离物。"
+    }
+  ]
+}

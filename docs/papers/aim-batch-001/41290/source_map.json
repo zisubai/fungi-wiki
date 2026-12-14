@@ -1,0 +1,142 @@
+{
+  "source": {
+    "title": "Assessment of Factors Influencing Trace Element Content of the Basidiomycetes in the European Part of Russia",
+    "authors": [
+      "Anatoly Gorbunov",
+      "Sergey Lyapunov",
+      "Elizaveta Mochalova",
+      "Marina Frontasyeva",
+      "Sergey Pavlov"
+    ],
+    "journal": "Advances in Microbiology",
+    "publication_year": 2013,
+    "doi": "10.4236/aim.2013.38A007",
+    "article_url": "https://www.scirp.org/journal/paperinformation?paperid=41290",
+    "source_url": "https://www.scirp.org/pdf/aim_2013122616012672.pdf",
+    "source_type": "publisher_pdf",
+    "page_anchors_available": true,
+    "visual_assets_provided": false
+  },
+  "blocks": [
+    {
+      "id": "S001",
+      "pages": [
+        39
+      ],
+      "locator": "表 1",
+      "original_name": "Boletus edulis",
+      "accepted_name": "Boletus edulis",
+      "gbif_species_key": 5954958,
+      "action": "new",
+      "conclusion": "俄罗斯欧洲部分的调查报告了该菌样本的微量元素浓度，表列样本量为 29。"
+    },
+    {
+      "id": "S002",
+      "pages": [
+        40
+      ],
+      "locator": "表 2",
+      "original_name": "Cantharellus cibarius",
+      "accepted_name": "Cantharellus cibarius",
+      "gbif_species_key": 5249504,
+      "action": "new",
+      "conclusion": "俄罗斯欧洲部分的调查报告了该菌样本的微量元素浓度，表列样本量为 17。"
+    },
+    {
+      "id": "S003",
+      "pages": [
+        39
+      ],
+      "locator": "表 1",
+      "original_name": "Leccinum scabrum",
+      "accepted_name": "Leccinum scabrum",
+      "gbif_species_key": 9141390,
+      "action": "new",
+      "conclusion": "俄罗斯欧洲部分的调查报告了该菌样本的微量元素浓度，表列样本量为 20。"
+    },
+    {
+      "id": "S004",
+      "pages": [
+        39
+      ],
+      "locator": "表 1",
+      "original_name": "Leccinum aurantiacum",
+      "accepted_name": "Leccinum aurantiacum",
+      "gbif_species_key": 2524513,
+      "action": "new",
+      "conclusion": "俄罗斯欧洲部分的调查报告了该菌样本的微量元素浓度，表列样本量为 11。学名采用正文拼写。"
+    },
+    {
+      "id": "S005",
+      "pages": [
+        39
+      ],
+      "locator": "表 1",
+      "original_name": "Suillus luteus",
+      "accepted_name": "Suillus luteus",
+      "gbif_species_key": 7777157,
+      "action": "new",
+      "conclusion": "俄罗斯欧洲部分的调查报告了该菌样本的微量元素浓度，表列样本量为 17。"
+    },
+    {
+      "id": "S006",
+      "pages": [
+        40
+      ],
+      "locator": "表 2",
+      "original_name": "Russula vesca",
+      "accepted_name": "Russula vesca",
+      "gbif_species_key": 2551415,
+      "action": "new",
+      "conclusion": "俄罗斯欧洲部分的调查报告了该菌样本的微量元素浓度，表列样本量为 15。"
+    },
+    {
+      "id": "S007",
+      "pages": [
+        40
+      ],
+      "locator": "表 2",
+      "original_name": "Lactarius torminosus",
+      "accepted_name": "Lactarius torminosus",
+      "gbif_species_key": 8122710,
+      "action": "new",
+      "conclusion": "俄罗斯欧洲部分的调查报告了该菌样本的微量元素浓度，表列样本量为 6。"
+    },
+    {
+      "id": "S008",
+      "pages": [
+        40
+      ],
+      "locator": "表 2",
+      "original_name": "Paxillus involutus",
+      "accepted_name": "Paxillus involutus",
+      "gbif_species_key": 5240002,
+      "action": "new",
+      "conclusion": "俄罗斯欧洲部分的调查报告了该菌样本的微量元素浓度，表列样本量为 22。"
+    },
+    {
+      "id": "S009",
+      "pages": [
+        43
+      ],
+      "locator": "表 5",
+      "original_name": "Agaricus campestris",
+      "accepted_name": "Agaricus campestris",
+      "gbif_species_key": 5243458,
+      "action": "new",
+      "conclusion": "作者比较了不同采集地点的该菌样本中多种微量元素的富集系数。"
+    },
+    {
+      "id": "S010",
+      "pages": [
+        41
+      ],
+      "locator": "表 3",
+      "original_name": "Pleurotus ostreatus",
+      "accepted_name": "Pleurotus ostreatus",
+      "gbif_species_key": 2526530,
+      "action": "supplement",
+      "conclusion": "俄罗斯欧洲部分的调查报告了该菌样本的微量元素浓度，表列样本量为 21。"
+    }
+  ]
+}
