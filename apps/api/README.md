@@ -363,3 +363,17 @@ GET  /api/admin/recommendations
 ```
 
 `feedbackType` 支持 `helpful` 和 `unhelpful`。运营端质量接口返回推荐总量、有帮助/无帮助数量、风险等级、候选结果及单条推荐反馈统计。
+
+## 首页版本管理
+
+- `GET /api/site` 返回最新发布的首页，未发布时返回 `null`。推荐列表按编辑顺序只保留当前已发布的菌种。
+- `GET /api/admin/site` 供运营人员和管理员使用。返回最新编辑内容 `content`、线上版本号 `publishedId`、最近 20 条 `history` 和下一页游标 `nextBefore`。游标为空时已到末页。
+- `GET /api/admin/site?before=<nextBefore>` 读取更早的版本列表，`content` 为 `null`。翻页时保留首次加载的编辑内容和版本号。
+- `GET /api/admin/site/:id` 载入指定版本供预览，已失效的推荐不会重新出现。重新发布需要另存新版本。
+- `POST /api/admin/site` 传入最新版本号 `base`（首次为 0）、`content` 和 `publish`。只有管理员可以发布。版本冲突返回 409。保存时自动移除从基准版本继承且已失效的推荐，响应返回 `id` 和移除数量 `removedFeatured`。新增未发布或不存在的推荐返回 400。
+
+### 升级与回归验证
+
+通过 API 启动执行迁移。082 是 030 起历史导入的前置条件，由迁移程序提前执行。程序只对待执行的旧脚本处理事务边界、缺列及重复别名，校验仍使用原始文件。083 为新版本按内容去重保存图片，已有版本保留原图。部署时先更新 API 再更新管理端。旧版 API 无法还原新版本的独立图片引用，回滚前应备份并协调恢复。
+
+指定 `TEST_DATABASE_URL` 后，`npm run verify` 会额外执行真实数据库回归。连接账号需有创建数据库权限。测试从 template0 创建独立临时库，执行两次迁移并验证首页接口，结束时删除临时库。未提供该变量时跳过此集成测试。CI 已启用。

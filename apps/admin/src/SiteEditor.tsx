@@ -4,8 +4,13 @@ import { Landing } from '../../../packages/ui/src/Landing';
 import { request } from './api';
 import './editor.css';
 
-type Version = { id: number; published: boolean; author: string; createdAt: string };
-type State = { history: Version[]; content: Site | null };
+type Version = { id: number; published: boolean; author: string | null; createdAt: string };
+type State = {
+  history: Version[];
+  content: Site | null;
+  publishedId: number | null;
+  nextBefore: number | null;
+};
 const path = '/api/admin/site';
 const tabs = ['文字', '图片与主题', '布局', '历史'];
 const fields = [
@@ -23,7 +28,7 @@ export function SiteEditor({ canPublish, onDirty }: { canPublish: boolean; onDir
   const [matches, setMatches] = useState<{slug: string; latinName: string; chineseName: string}[]>([]);
   const upload = useRef<HTMLInputElement>(null);
   const base = state?.history[0]?.id ?? 0;
-  const live = state?.history.find(v => v.published);
+  const liveId = state?.publishedId ?? state?.history.find(v => v.published)?.id;
   const dirty = (Object.keys(defaults) as (keyof Site)[]).some(key =>
     JSON.stringify((state?.content ?? defaults)[key]) !== JSON.stringify(site[key]));
 
@@ -50,6 +55,12 @@ export function SiteEditor({ canPublish, onDirty }: { canPublish: boolean; onDir
     return () => window.removeEventListener('beforeunload', warn);
   }, [dirty]);
 
+  async function loadMore() {
+    if (!state?.nextBefore) return;
+    const page = await request<State>(path + '?before=' + state.nextBefore);
+    setState({ ...state, history: [...state.history, ...page.history], nextBefore: page.nextBefore });
+  }
+
   function change(update: Partial<Site>) {
     setSite(old => ({ ...old, ...update }));
     setMessage('');
@@ -58,9 +69,12 @@ export function SiteEditor({ canPublish, onDirty }: { canPublish: boolean; onDir
   async function save(publish: boolean, content = site) {
     if (publish && !window.confirm('将当前预览发布到用户端？')) return;
     await run(async () => {
-      await request(path, { method: 'POST', body: JSON.stringify({ publish, base, content }) });
+      const result = await request<{ removedFeatured: number }>(path, {
+        method: 'POST', body: JSON.stringify({ publish, base, content }),
+      });
       await load();
-      setMessage(publish ? '已发布，切换至用户端即可查看' : '草稿已保存，用户端保持原样');
+      const saved = publish ? '已发布，切换至用户端即可查看' : '草稿已保存，用户端保持原样';
+      setMessage(result.removedFeatured ? saved + '。已移除失效推荐 ' + result.removedFeatured + ' 项' : saved);
     });
   }
 
@@ -103,7 +117,7 @@ export function SiteEditor({ canPublish, onDirty }: { canPublish: boolean; onDir
 
   return <section className="studio">
     <header>
-      <div><h1>网站装修</h1><small>{live ? '线上版本 V' + live.id : '线上使用默认首页'} · {dirty ? '有未保存修改' : base ? '正在编辑 V' + base : '默认配置'}</small></div>
+      <div><h1>网站装修</h1><small>{liveId ? '线上版本 V' + liveId : '线上使用默认首页'} · {dirty ? '有未保存修改' : base ? '正在编辑 V' + base : '默认配置'}</small></div>
       <div>
         <button disabled={!state || busy} onClick={() => void save(false)}>保存草稿</button>
         {canPublish && <button className="publish" disabled={!state || busy} onClick={() => void save(true)}>发布首页</button>}
@@ -162,6 +176,7 @@ export function SiteEditor({ canPublish, onDirty }: { canPublish: boolean; onDir
             if (dirty && !window.confirm("放弃未保存修改并载入历史版本？")) return;
             setSite(await request<Site>(path+'/'+v.id));setMessage('已载入 V'+v.id+'，尚未发布');
           })}>V{v.id} · {v.published?'发布':'草稿'} · {v.author}<small>{new Date(v.createdAt).toLocaleString()}</small></button>)}
+          {state.nextBefore && <button onClick={() => void run(loadMore)}>加载更多历史版本</button>}
         </>}
       </fieldset>
       <section className="previewBox">

@@ -5,12 +5,14 @@ import (
 	"crypto/sha256"
 	"embed"
 	"encoding/hex"
+	"errors"
 	"fmt"
 	"io/fs"
 	"sort"
 	"strings"
 	"time"
 
+	"github.com/jackc/pgx/v5"
 	"github.com/jackc/pgx/v5/pgxpool"
 )
 
@@ -45,7 +47,7 @@ func Run(ctx context.Context, pool *pgxpool.Pool) error {
 	if err = baselineExisting(ctx, connection, names); err != nil {
 		return err
 	}
-	for _, name := range names {
+	for _, name := range executionOrder(names) {
 		content, readErr := files.ReadFile(name)
 		if readErr != nil {
 			return readErr
@@ -59,11 +61,18 @@ func Run(ctx context.Context, pool *pgxpool.Pool) error {
 			}
 			continue
 		}
+		if !errors.Is(err, pgx.ErrNoRows) {
+			return err
+		}
+		sql, err := migrationSQL(name, string(content))
+		if err != nil {
+			return err
+		}
 		tx, beginErr := connection.Begin(ctx)
 		if beginErr != nil {
 			return beginErr
 		}
-		if _, execErr := tx.Exec(ctx, string(content)); execErr != nil {
+		if _, execErr := tx.Exec(ctx, sql); execErr != nil {
 			tx.Rollback(ctx)
 			return fmt.Errorf("apply migration %s: %w", name, execErr)
 		}

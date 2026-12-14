@@ -79,8 +79,10 @@ jobs:
         with:
           go-version-file: apps/api/go.mod
           cache-dependency-path: apps/api/go.sum
-      - name: Test API
-        run: go test ./...
+      - name: Test API and fresh database migrations
+        env:
+          TEST_DATABASE_URL: postgres://fungi:fungi@localhost:5432/fungi_wiki?sslmode=disable
+        run: go test -count=1 ./...
       - name: Vet API
         run: go vet ./...
       - name: Build API
