@@ -108,7 +108,7 @@ func (repository *PostgresRepository) Delete(ctx context.Context, idOrCode strin
 }
 
 func (repository *PostgresRepository) ListProject(ctx context.Context, ownerID, projectID string) ([]ProjectLink, error) {
-	rows, err := repository.pool.Query(ctx, `SELECT `+fields+`,dpp.pathway_role,COALESCE(dpp.notes,'') FROM design_project_pathways dpp JOIN design_projects dp ON dp.id=dpp.project_id JOIN pathways p ON p.id=dpp.pathway_id WHERE dp.id::text=$1 AND dp.owner_id=$2::uuid ORDER BY dpp.created_at`, projectID, ownerID)
+	rows, err := repository.pool.Query(ctx, `SELECT `+fields+`,dpp.pathway_role,COALESCE(dpp.notes,'') FROM design_project_pathways dpp JOIN design_projects dp ON dp.id=dpp.project_id JOIN pathways p ON p.id=dpp.pathway_id AND p.status='published' WHERE dp.id::text=$1 AND dp.owner_id=$2::uuid ORDER BY dpp.created_at`, projectID, ownerID)
 	if err != nil {
 		return nil, err
 	}

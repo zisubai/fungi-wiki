@@ -27,10 +27,21 @@ describe('DesignProjectsPanel', () => {
     expect(screen.getByText('登录后创建设计项目')).toBeInTheDocument();
   });
 
+  it('默认只填名称就能创建阅读项目', async () => {
+    render(<DesignProjectsPanel user={user} />);
+    await screen.findByText('乳酸设计');
+    expect(screen.queryByLabelText('目标内容 *')).not.toBeInTheDocument();
+    fireEvent.change(screen.getByLabelText('项目名称 *'), { target: { value: '阅读笔记' } });
+    fireEvent.click(screen.getByText('创建草稿'));
+    await waitFor(() => expect(requestMock).toHaveBeenCalledWith('/api/me/design-projects',
+      expect.objectContaining({ method: 'POST', body: expect.stringContaining('"targetType":"reading"') })));
+  });
+
   it('创建目标产物设计草稿', async () => {
     render(<DesignProjectsPanel user={user} />);
     await screen.findByText('乳酸设计');
     fireEvent.change(screen.getByLabelText('项目名称 *'), { target: { value: '新乳酸项目' } });
+    fireEvent.change(screen.getByLabelText('目标类型 *'), { target: { value: 'product' } });
     fireEvent.change(screen.getByLabelText('目标内容 *'), { target: { value: 'L-lactic acid' } });
     fireEvent.change(screen.getByLabelText('候选底盘菌'), { target: { value: 'species-1' } });
     fireEvent.click(screen.getByRole('button', { name: '创建草稿' }));
@@ -42,7 +53,11 @@ describe('DesignProjectsPanel', () => {
   it('删除自己的设计草稿', async () => {
     render(<DesignProjectsPanel user={user} />);
     await screen.findByText('乳酸设计');
+    const confirm = vi.spyOn(window, 'confirm').mockReturnValueOnce(false).mockReturnValueOnce(true);
     fireEvent.click(screen.getByRole('button', { name: '删除' }));
+    expect(requestMock).not.toHaveBeenCalledWith('/api/me/design-projects/project-1', { method: 'DELETE' });
+    fireEvent.click(screen.getByRole('button', { name: '删除' }));
+    confirm.mockRestore();
     await waitFor(() => expect(requestMock).toHaveBeenCalledWith('/api/me/design-projects/project-1', { method: 'DELETE' }));
   });
 

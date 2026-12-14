@@ -3,6 +3,7 @@ package designproject
 import (
 	"errors"
 	"net/http"
+	"strings"
 
 	"github.com/gin-gonic/gin"
 )
@@ -28,8 +29,8 @@ func (handler *Handler) list(ctx *gin.Context) {
 
 func (handler *Handler) create(ctx *gin.Context) {
 	var input Input
-	if err := ctx.ShouldBindJSON(&input); err != nil {
-		ctx.JSON(http.StatusBadRequest, gin.H{"message": err.Error()})
+	if err := ctx.ShouldBindJSON(&input); err != nil || !input.normalize() {
+		ctx.JSON(http.StatusBadRequest, gin.H{"message": "请填写项目名称和有效的目标信息"})
 		return
 	}
 	project, err := handler.repository.Create(ctx.Request.Context(), ctx.GetString("userID"), input)
@@ -42,8 +43,8 @@ func (handler *Handler) create(ctx *gin.Context) {
 
 func (handler *Handler) update(ctx *gin.Context) {
 	var input Input
-	if err := ctx.ShouldBindJSON(&input); err != nil {
-		ctx.JSON(http.StatusBadRequest, gin.H{"message": err.Error()})
+	if err := ctx.ShouldBindJSON(&input); err != nil || !input.normalize() {
+		ctx.JSON(http.StatusBadRequest, gin.H{"message": "请填写项目名称和有效的目标信息"})
 		return
 	}
 	project, err := handler.repository.Update(ctx.Request.Context(), ctx.GetString("userID"), ctx.Param("projectId"), input)
@@ -72,4 +73,14 @@ func respondError(ctx *gin.Context, err error) {
 		return
 	}
 	ctx.JSON(http.StatusInternalServerError, gin.H{"message": "internal server error"})
+}
+
+func (input *Input) normalize() bool {
+	input.Name = strings.TrimSpace(input.Name)
+	input.TargetValue = strings.TrimSpace(input.TargetValue)
+	if input.TargetType == "reading" {
+		input.TargetValue = input.Name
+		input.ChassisSpeciesID = ""
+	}
+	return input.Name != "" && input.TargetValue != ""
 }

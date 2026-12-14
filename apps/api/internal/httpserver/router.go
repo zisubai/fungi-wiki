@@ -97,6 +97,7 @@ func NewRouter(cfg config.Config, pool *pgxpool.Pool) (*gin.Engine, error) {
 		smartsearch.RegisterPublicRoutes(api.Group("/search", auth.OptionalAuthenticate(tokenService)), searchRepo)
 		smartsearch.RegisterUserRoutes(api.Group("/me", auth.Authenticate(tokenService)), searchRepo)
 		designproject.RegisterUserRoutes(api.Group("/me/design-projects", auth.Authenticate(tokenService)), designProjectRepo)
+		designproject.RegisterReadingRoutes(api.Group("/me/reading", auth.Authenticate(tokenService)), pool)
 		pathway.RegisterProjectRoutes(api.Group("/me/design-projects", auth.Authenticate(tokenService)), pathwayRepo)
 
 		admin := api.Group("/admin", auth.Authenticate(tokenService), auth.AuthorizeAdmin())

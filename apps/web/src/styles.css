@@ -559,3 +559,34 @@ button:disabled { cursor: not-allowed; opacity: .65; }
 @media (max-width: 360px) {
   .filterGrid { grid-template-columns: minmax(0,1fr); }
 }
+
+.readingList { margin-bottom: 20px; scroll-margin-top: 16px; }
+.readingList h2 { margin: 0 0 10px; }
+.readingList p, .detail > small { font-size: 14px; color: #536c65; line-height: 1.65; }
+.readingList ul { padding: 0; list-style: none; margin-bottom: 0; }
+.readingList li { border-top: 1px solid var(--line); padding-top: 16px; margin-top: 12px; }
+.readingList a, .readingActions a, .pathwayDetails .saveLink { color: var(--theme); font-weight: 600; text-underline-offset: 3px; }
+.readingList li > small { color: #526c64; margin-right: 6px; }
+.readingActions { display: flex; align-items: center; flex-wrap: wrap; gap: 6px 16px; margin: 10px 0; }
+.readingActions button, .readingActions select, .paperSearch, .readingList textarea {
+  padding: 10px 12px; border: 1px solid #cddfd7; border-radius: 7px; background: white; color: var(--ink); max-width: 100%;
+}
+.readingActions button:enabled:hover { background: #eff9f5; }
+.readingActions select + button { background: var(--theme); color: white; }
+.readingActions select + button:enabled:hover { background: #104e3d; }
+.readingActions a, .pathwayDetails .saveLink { display: inline-block; padding: 10px 0; }
+.pathwayDetails .saveLink { margin-right: 20px; }
+.paperSearch, .readingList textarea { width: 100%; margin: 12px 0 0; }
+.paperSearch { margin: 0 0 12px; }
+.readingList textarea { display: block; resize: vertical; }
+.readingList .readingActions button, .detail .readingActions { font-size: 14px; }
+.pendingHint { grid-column: 1 / -1; margin: 0; color: var(--theme); font-weight: 600; }
+.evidenceCards article { scroll-margin-top: 18px; overflow-wrap: anywhere; }
+.evidenceCards .activeSource, .evidenceCards article:target { outline: 2px solid var(--theme); }
+.designList article, .designList article > div:last-child { flex-wrap: wrap; gap: 8px; }
+@media (max-width: 680px) {
+  .readingList { padding: 16px; }
+  .readingActions { gap: 6px 12px; }
+  .readingActions select { width: 100%; }
+  .pendingHint + .projectExample { display: none; }
+}
