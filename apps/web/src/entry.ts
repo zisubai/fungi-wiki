@@ -1,12 +1,20 @@
-// Only run before the first render. In-app navigation uses pushState.
-export function prepareEntry(type: NavigationTimingType | undefined, referrer: string) {
-  if (type !== 'navigate' || window.location.hash) return;
+const sectionPaths = new Set(['/recommend', '/topics', '/account', '/designs', '/pathways']);
 
-  const { pathname, search } = window.location;
-  if (pathname === '/recommend' && !search && !referrer) {
+export function prepareEntry(type: NavigationTimingType | undefined, referrer: string) {
+  const { pathname, search, hash, origin } = window.location;
+  if (type === 'back_forward' || hash) return;
+
+  if (pathname !== '/') {
+    if (search || !sectionPaths.has(pathname)) return;
+    // Some internal links open a new document instead of using pushState.
+    if (type !== 'reload' && referrer.startsWith(origin + '/')) return;
     window.history.replaceState(null, '', '/');
   }
-  if (window.location.pathname === '/') {
-    document.documentElement.scrollTop = 0;
-  }
+
+  // Prevent the browser from restoring an old scroll offset after rendering.
+  window.history.scrollRestoration = 'manual';
+  document.documentElement.scrollTop = 0;
+  window.addEventListener('pageshow', () => {
+    window.history.scrollRestoration = 'auto';
+  }, { once: true });
 }

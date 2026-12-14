@@ -27,7 +27,7 @@ export function SpeciesDetailPanel({ selected, profile, detailLoading, routeSlug
     {selected ? <article className="detail"><div className="titleRow"><div><h3>{selected.latinName}</h3><p>{selected.chineseName || '暂无中文名'}</p></div><div className="detailBadges"><span className="badge">{selected.safetyLevel || '未标注'}</span>{profile?.curatedLevel==='featured'&&<span className="featuredBadge">精品条目</span>}</div></div><div className="readingActions">
         <a href="#papers">查看文献（{evidences.length}）</a>
         <SaveLink kind="species" targetId={selected.id} />
-        <a href="/pathways" target="_blank" rel="noreferrer">查阅通路库 ↗</a>
+        <a href="/pathways" target="_blank" rel="noopener" referrerPolicy="same-origin">查阅通路库 ↗</a>
       </div>
       <SharedSources key={selected.id} items={evidences} />
       <p className="description">{selected.summary || '暂无摘要。'}</p>
