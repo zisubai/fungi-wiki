@@ -40,9 +40,13 @@ describe('DesignProjectsPanel', () => {
   });
 
   it('删除自己的设计草稿', async () => {
+    const confirm = vi.spyOn(window, 'confirm').mockReturnValueOnce(false).mockReturnValueOnce(true);
     render(<DesignProjectsPanel user={user} />);
     await screen.findByText('乳酸设计');
     fireEvent.click(screen.getByRole('button', { name: '删除' }));
+    expect(requestMock).not.toHaveBeenCalledWith('/api/me/design-projects/project-1', { method: 'DELETE' });
+    fireEvent.click(screen.getByRole('button', { name: '删除' }));
+    confirm.mockRestore();
     await waitFor(() => expect(requestMock).toHaveBeenCalledWith('/api/me/design-projects/project-1', { method: 'DELETE' }));
   });
 

@@ -178,7 +178,9 @@ export function App() {
   const returningToProjects = routePage === 'account' && new URLSearchParams(window.location.search).get('from') === 'designs';
   useEffect(() => {
     if (returningToProjects && user) {
-      window.history.replaceState({}, '', '/designs');
+      const params = new URLSearchParams(window.location.search);
+      params.delete('from');
+      window.history.replaceState({}, '', '/designs' + (params.toString() ? '?' + params : ''));
       setRoutePage('designs');
       document.documentElement.scrollTop = 0;
     }
@@ -257,7 +259,7 @@ export function App() {
 
       {routePage === 'account' && <section className="subPage libraryPage"><div className="pageIntro"><h1>我的资料库</h1><p>查看收藏的菌种和最近的检索记录。</p></div><AccountPanel returningToProjects={returningToProjects} user={user} selected={selected} favorites={favorites} history={history} onLogin={login} onRegister={register} onLogout={logout} onToggleFavorite={(item)=>void toggleFavorite(item)} onRunHistory={(item) => { navigateTo('/'); runHistory(item); }} onClearHistory={()=>void clearHistory()} onOpenSpecies={(slug)=>void loadDetail(slug)}/></section>}
 
-      {routePage === 'designs' && <section className="subPage"><div className="pageIntro"><h1>设计项目</h1><p>把一个研究问题和相关资料放在一起。先存一份草稿，下次回来接着整理。</p></div><DesignProjectsPanel user={user} /></section>}
+      {routePage === 'designs' && <section className="subPage"><div className="pageIntro"><h1>设计项目</h1><p>把一个研究问题和相关资料放在一起。先存一份草稿，下次回来接着整理。</p></div><DesignProjectsPanel key={user?.id} user={user} /></section>}
 
       {routePage === 'pathways' && <section className="subPage"><div className="pageIntro"><h1>代谢通路库</h1><p>代谢通路记录了细胞内一系列物质变化。想知道一种物质从哪里来、会变成什么，可以从这里查起。</p></div><PathwayLibrary /></section>}
 
