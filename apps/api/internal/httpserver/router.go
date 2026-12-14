@@ -27,6 +27,7 @@ import (
 	"fungi-wiki/apps/api/internal/recommendation"
 	"fungi-wiki/apps/api/internal/searchanalytics"
 	"fungi-wiki/apps/api/internal/securityaudit"
+	"fungi-wiki/apps/api/internal/site"
 	"fungi-wiki/apps/api/internal/smartsearch"
 	"fungi-wiki/apps/api/internal/species"
 	"fungi-wiki/apps/api/internal/speciesalias"
@@ -100,6 +101,7 @@ func NewRouter(cfg config.Config, pool *pgxpool.Pool) (*gin.Engine, error) {
 
 		admin := api.Group("/admin", auth.Authenticate(tokenService), auth.AuthorizeAdmin())
 		{
+			site.Register(api, admin, pool)
 			species.RegisterAdminRoutes(admin.Group("/species"), speciesRepo)
 			speciesfunction.RegisterAdminRoutes(admin.Group("/species"), speciesFunctionRepo)
 			culturecondition.RegisterAdminRoutes(admin.Group("/species"), cultureRepo)

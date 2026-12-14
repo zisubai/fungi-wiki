@@ -1,3 +1,4 @@
+import { SiteEditor } from './SiteEditor';
 import { useEffect, useState } from 'react';
 import { authTokenKey, request } from './api';
 import { DataQualityPage, RecommendationQualityPage, SearchAnalytics } from './features/analytics/AnalyticsPages';
@@ -14,7 +15,7 @@ import { SecurityAuditManagement } from './features/security/SecurityAuditManage
 import { PathwayManagement } from './features/pathway/PathwayManagement';
 import type { ActiveMenu, AuthUser } from './types';
 
-const menus: ActiveMenu[] = ['菌种管理', '功能标签', '代谢通路', '应用与版本', '批量导入', '文献证据', '数据审核', '数据质量', '搜索分析', '搜索配置', '账号管理', '推荐质量', '安全审计'];
+const menus: ActiveMenu[] = ['菌种管理', '网站装修', '功能标签', '代谢通路', '应用与版本', '批量导入', '文献证据', '数据审核', '数据质量', '搜索分析', '搜索配置', '账号管理', '推荐质量', '安全审计'];
 
 function menusFor(user: AuthUser): ActiveMenu[] {
   if (user.role === 'admin') return menus;
@@ -23,8 +24,14 @@ function menusFor(user: AuthUser): ActiveMenu[] {
 }
 
 export function App() {
-  const [activeMenu, setActiveMenu] = useState<ActiveMenu>('菌种管理');
+  const [activeMenu, setActiveMenu] = useState<ActiveMenu>(() => window.location.hash === '#site' ? '网站装修' : '菌种管理');
   const [user, setUser] = useState<AuthUser | null>(null);
+  const [editing, setEditing] = useState(false);
+  function mayLeave() {
+    if (editing && !window.confirm('有未保存的首页修改，仍要离开吗？')) return false;
+    setEditing(false);
+    return true;
+  }
   const [checkingAuth, setCheckingAuth] = useState(true);
 
   useEffect(() => {
@@ -42,15 +49,19 @@ export function App() {
 
   const visibleMenus = menusFor(user);
   const currentMenu = visibleMenus.includes(activeMenu) ? activeMenu : visibleMenus[0];
-  function logout() { window.localStorage.removeItem(authTokenKey); setUser(null); }
+  function logout() { if (!mayLeave()) return; window.localStorage.removeItem(authTokenKey); setUser(null); }
 
   return <main className="layout">
     <aside className="sidebar">
-      <h1>运营端</h1>
+      <h1>作者中心</h1>
       <div className="currentUser"><strong>{user.displayName}</strong><span>{user.email} · {user.role}</span></div>
-      {visibleMenus.map((menu) => <button className={menu === currentMenu ? 'active' : ''} key={menu} onClick={() => setActiveMenu(menu)}>{menu}</button>)}
+      {visibleMenus.map((menu) => <button className={menu === currentMenu ? 'active' : ''} key={menu} onClick={() => { if (menu !== currentMenu && mayLeave()) {
+        setActiveMenu(menu);
+        window.history.replaceState(null, '', menu === '网站装修' ? '#site' : window.location.pathname);
+      } }}>{menu}</button>)}
       <button className="logoutButton" onClick={logout}>退出登录</button>
     </aside>
+    {currentMenu === '网站装修' && <SiteEditor onDirty={setEditing} canPublish={user.role === 'admin'} />}
     {currentMenu === '菌种管理' && <SpeciesManagement />}
     {currentMenu === '功能标签' && <FunctionTagManagement />}
     {currentMenu === '代谢通路' && <PathwayManagement />}

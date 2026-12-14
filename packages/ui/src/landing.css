@@ -1,0 +1,48 @@
+.landing {
+  position: relative;
+  isolation: isolate;
+  margin-bottom: 32px;
+  padding: 18px 0 56px;
+  color: #172720;
+}
+.landing::before {
+  content: "";
+  position: absolute;
+  inset: 0 -100vmax;
+  background: linear-gradient(#f1f8f4, white);
+  z-index: -1;
+}
+
+.welcome { display: grid; grid-template-columns: 47% 53%; align-items: center; min-height: min(66vh, 680px); }
+.labArt { width: 100%; }
+.topicLink { display: flex; align-items: center; gap: 12px; }
+.topicLink span { color: white; padding: 5px 10px; background: #10805d; font-size: 12px; border-radius: 5px; }
+.welcome h1 { font-size: clamp(44px, 5vw, 70px); letter-spacing: 0; margin: 22px 0; }
+.welcome h1 span { color: #087653; }
+.highlights { gap: 16px; font-size: 17px; font-weight: 600; }
+.highlights i { height: 16px; width: 1px; background: #a6b1c4; }
+.welcome p { color: #536073; line-height: 1.85; margin: 12px 0 26px; }
+.welcome a {
+  display: inline-block;
+  text-align: center;
+  text-decoration: none;
+  padding: 14px 46px;
+  color: white;
+  background: linear-gradient(165deg,#1b634e,#0b3e32 70%);
+  border-radius: 8px;
+  box-shadow: 0 5px 12px #182e5026;
+}
+.shortcuts { display: grid; grid-template-columns: repeat(4,1fr); gap: 18px; margin-top: 26px; }
+.shortcuts button { text-align: left; gap: 12px; white-space: normal; }
+.shortcuts svg { width: 40px; flex: none; border: 1px solid #cce1d7; padding: 9px; color: #267159; border-radius: 12px; box-shadow: 0 4px 10px #304d7214; }
+.shortcuts strong { color: #172720; font-size: 15px; }
+.shortcuts small { display: block; color: #667287; margin-top: 6px; }
+.landing { overflow-wrap: anywhere; }
+.landing .welcome p { white-space: pre-line; }
+.landing .labArt { object-fit: contain; max-height: 520px; }
+.landing .welcome h1 span, .landing .shortcuts svg { color: var(--theme); }
+.landing .topicLink span, .landing .welcome a { background: var(--theme); }
+.landing::before { background: linear-gradient(color-mix(in srgb,var(--theme) 5%,white),white); }
+.landing.reverse { display: flex; flex-direction: column; }
+.landing.reverse .shortcuts { order: -1; }
+@media(max-width:680px) { .landing .labArt { max-height:270px; } }

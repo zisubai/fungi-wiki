@@ -1,4 +1,5 @@
-import { Landing } from './features/search/Landing';
+import { Landing } from '../../../packages/ui/src/Landing';
+import { defaults, labels, type Site } from '../../../packages/ui/src/site';
 import { FormEvent, useEffect, useMemo, useRef, useState } from 'react';
 import { getUserToken, request, setUserToken } from './api';
 import { RecommendationPanel } from './features/recommend/RecommendationPanel';
@@ -32,6 +33,27 @@ function navigateTo(path: string) {
 }
 
 export function App() {
+  const [site, setSite] = useState(defaults);
+  const [featured, setFeatured] = useState<Species[]>([]);
+  useEffect(() => {
+    let generation = 0;
+    async function refresh() {
+      const current = ++generation;
+      const data = await request<Site | null>('/api/site').catch(() => undefined);
+      if (current !== generation || data === undefined) return;
+      const next = data ?? defaults;
+      setSite(next);
+      document.title = next.brand + ' · ' + next.title + next.accent;
+      const icon = document.querySelector<HTMLLinkElement>('link[rel="icon"]');
+      if (icon) icon.href = next.logo || '/fungi-mark.svg';
+      const records = await Promise.all(next.featured.map(slug =>
+        request<Species>('/api/species/' + encodeURIComponent(slug)).catch(() => null)));
+      if (current === generation) setFeatured(records.filter((r): r is Species => !!r));
+    }
+    void refresh();
+    window.addEventListener('focus', refresh);
+    return () => { generation++; window.removeEventListener('focus', refresh); };
+  }, []);
   const [items, setItems] = useState<Species[]>([]);
   const [selected, setSelected] = useState<Species | null>(null);
   const [query, setQuery] = useState('');
@@ -172,19 +194,19 @@ export function App() {
   }, [routeSlug]);
 
   return (
-    <main className="page">
+    <main className="page" style={{ "--theme": site.color } as React.CSSProperties}>
       <header className="siteHeader">
         <button className="brand" onClick={() => { navigatePage('/'); if (submittedQuery || activeFilterCount) resetSearch(); }}>
-          <img src="/fungi-mark.svg" width="38" height="38" alt="" />
-          Fungi Wiki
+          <img src={site.logo || "/fungi-mark.svg"} width="38" height="38" alt="" />
+          {site.brand}
         </button>
         <nav aria-label="主导航">
-          {Object.entries({search:'菌种检索',recommend:'智能推荐',pathways:'代谢通路',designs:'设计项目',topics:'专题库'}).map(([key,name]) =>
+          {site.nav.map(key =>
             <button key={key} className={routePage === key ? 'active' : ''} onClick={() => {
               if (key !== 'search') return navigatePage('/' + key);
               navigatePage('/');
               requestAnimationFrame(() => document.getElementById('catalog')?.scrollIntoView());
-            }}>{name}</button>)}
+            }}>{labels[key]}</button>)}
         </nav>
         <div className="libraryLinks">
           <button onClick={() => navigatePage('/account')}>我的资料库</button>
@@ -193,7 +215,8 @@ export function App() {
       </header>
 
       {routePage === 'search' && <>
-        {!routeSlug && !submittedQuery && !activeFilterCount && <Landing navigate={navigatePage} />}
+        {!routeSlug && !submittedQuery && !activeFilterCount && <><Landing site={site} navigate={navigatePage} />
+        {!!featured.length && <div className="featuredLinks"><strong>推荐菌种</strong>{featured.map(item => <button key={item.id} onClick={() => void loadDetail(item.slug)}>{item.chineseName || item.latinName}</button>)}</div>}</>}
         <div className="catalog">
         <SearchHero routeSlug={routeSlug} query={query} loading={loading} filters={filters} functionTags={functionTags} onBack={closeDetail} onQueryChange={setQuery} onFiltersChange={setFilters} onSubmit={submitSearch} />
         <div className="results">

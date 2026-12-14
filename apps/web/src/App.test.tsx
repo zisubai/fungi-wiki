@@ -1,3 +1,4 @@
+import { defaults } from '../../../packages/ui/src/site';
 import { fireEvent, render, screen, waitFor } from '@testing-library/react';
 import { beforeEach, describe, expect, it, vi } from 'vitest';
 
@@ -56,6 +57,21 @@ describe('public App', () => {
     expect(screen.getByText('共同温度：25–30 °C · 共同 pH：6–6')).toBeInTheDocument();
     fireEvent.click(screen.getByRole('button', { name: '👍 有帮助' }));
     await waitFor(() => expect(requestMock).toHaveBeenCalledWith('/api/recommendations/combinations/combination-1/feedback', { method: 'POST', body: JSON.stringify({ feedbackType: 'helpful', content: '培养窗口清晰' }) }));
+  });
+
+  it('读取已发布首页并在返回页面时更新推荐菌种', async () => {
+    const fallback = requestMock.getMockImplementation()!;
+    let title = '物种';
+    requestMock.mockImplementation((path: string, options?: RequestInit) =>
+      path === '/api/site'
+        ? Promise.resolve({ ...defaults, title, featured: [species.slug] })
+        : fallback(path, options));
+    render(<App />);
+    expect(await screen.findByText('物种')).toBeInTheDocument();
+    expect(await screen.findByText('推荐菌种')).toBeInTheDocument();
+    title = '分类';
+    fireEvent.focus(window);
+    expect(await screen.findByText('分类')).toBeInTheDocument();
   });
 
   it('组合关键词、功能、温度、pH、安全等级和来源环境进行搜索', async () => {
