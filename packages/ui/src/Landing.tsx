@@ -5,8 +5,8 @@ import './landing.css';
 const links = [
   ['/topics', '专题库', '按功能浏览菌种', 'M3 5h7l2 2h9v13H3Z'],
   ['/recommend', '智能推荐', '根据研究需求查找菌种', 'M9 3h6M10 3v7L4 20h16l-6-10V3M8 14h8'],
-  ['/pathways', '代谢通路', '查看底物与产物关系', 'M3 3h6v6H3ZM15 15h6v6h-6ZM9 6h9v9M6 9v9h9'],
-  ['/designs', '设计项目', '查看已保存的研究项目', 'M5 3h14v18H5ZM9 8h6M9 12h6M9 16h3'],
+  ['/pathways', '代谢通路', '查物质如何变化', 'M3 3h6v6H3ZM15 15h6v6h-6ZM9 6h9v9M6 9v9h9'],
+  ['/designs', '设计项目', '整理资料和笔记', 'M5 3h14v18H5ZM9 8h6M9 12h6M9 16h3'],
 ];
 
 export function Landing({ site, navigate }: { site: Site; navigate: (path: string) => void }) {

@@ -277,7 +277,41 @@ button:disabled { cursor: not-allowed; opacity: .65; }
 .designForm label,.designForm label span { display: grid; gap: 7px; }
 .designForm input,.designForm select,.designForm textarea { border: 1px solid #c9ded7; border-radius: 11px; font: inherit; padding: 11px 12px; }
 .designForm .primary { background: #16735f; color: white; }
-.designLogin { margin: 0 auto; max-width: 720px; text-align: center; }
+.designLogin {
+  display: grid;
+  grid-template-columns: 1.15fr 1fr;
+  gap: clamp(20px, 4vw, 60px);
+  align-items: center;
+  line-height: 1.65;
+}
+.designLogin h2 { font-size: 21px; margin: 6px 0; }
+.designLogin p, .readingExample p { color: #49615b; }
+.projectExample, .readingExample {
+  padding: clamp(16px, 2vw, 26px);
+  background: #eef7f3;
+  border-radius: 10px;
+}
+.projectExample dl { grid-template-columns: 1fr; margin: 16px 0; }
+.projectExample a, .readingExample button { color: var(--theme); font-weight: 600; }
+.projectLoginLink {
+  display: inline-block;
+  background: var(--theme);
+  color: white;
+  padding: 10px 24px;
+  border-radius: 8px;
+  text-decoration: none;
+}
+.readingExample { margin-bottom: 18px; border: 1px solid #cbded6; }
+.readingExample summary { cursor: pointer; font-weight: 600; line-height: 1.6; }
+.readingExample p { line-height: 1.65; margin: 10px 0; }
+.readingExample button { background: none; border: none; padding: 10px 0; text-align: left; }
+.pathwayCards article { scroll-margin-top: 16px; }
+@media (max-width: 800px) {
+  .designLogin { grid-template-columns: minmax(0, 1fr); padding: 16px; }
+  .designLogin h2 { font-size: 19px; }
+  .designForm input, .designForm textarea, .designForm select { width: 100%; }
+  .designList article, .designList article > div:last-child { flex-wrap: wrap; gap: 8px; }
+}
 .projectPathways { margin-top: 20px; }.linkedPathways article { align-items: center; border-bottom: 1px solid #edf4f1; display: flex; justify-content: space-between; padding: 14px 0; }.linkedPathways small { color: #73837e; display: block; margin-top: 4px; }.linkedPathways article>div:last-child { align-items: center; display: flex; gap: 8px; }.linkedPathways select { border: 1px solid #c9ded7; border-radius: 9px; padding: 8px 9px; }.linkedPathways button { border: 0; border-radius: 9px; padding: 9px 11px; }.pathwayCandidates { display: grid; gap: 9px; margin-top: 22px; }.candidateHeader { align-items: center; display: flex; gap: 14px; justify-content: space-between; }.candidateHeader input { border: 1px solid #c9ded7; border-radius: 10px; max-width: 340px; padding: 9px 11px; }.pathwayCandidates>button { background: #edf5f2; border: 1px solid transparent; border-radius: 11px; color: #234b41; padding: 12px 14px; text-align: left; }.pathwayCandidates>button:hover { border-color: #8bc2b1; }.pathwayCandidates>button:disabled { cursor: wait; opacity: .55; }.pathwayCandidates span,.pathwayCandidates small { display: block; }.pathwayCandidates small { color: #73837e; margin-top: 4px; }
 @media (max-width: 800px) { .designGrid { grid-template-columns: 1fr; } }
 .pathwaySearch { display: flex; gap: 10px; margin-bottom: 18px; }.pathwaySearchInput { align-items: center; background: white; border: 1px solid #c9ded7; border-radius: 13px; display: flex; flex: 1; padding-left: 14px; }.pathwaySearchInput span { color: #6b817a; font-size: 22px; }.pathwaySearchInput input { border: 0; flex: 1; }.pathwaySearchInput button { background: transparent; color: #73837e; font-size: 20px; padding: 0 14px; }.pathwaySearch>button { background: #16735f; border: 0; border-radius: 11px; color: white; padding: 0 20px; }.pathwaySearch>button:disabled { opacity: .6; }

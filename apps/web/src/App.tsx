@@ -175,6 +175,15 @@ export function App() {
   }, []);
 
   async function loadLibrary(){const [a,b]=await Promise.all([request<{items:Species[]}>('/api/me/favorites'),request<{items:SearchHistory[]}>('/api/me/search-history')]);setFavorites(a.items);setHistory(b.items)}
+  const returningToProjects = routePage === 'account' && new URLSearchParams(window.location.search).get('from') === 'designs';
+  useEffect(() => {
+    if (returningToProjects && user) {
+      window.history.replaceState({}, '', '/designs');
+      setRoutePage('designs');
+      document.documentElement.scrollTop = 0;
+    }
+  }, [returningToProjects, user]);
+
   async function login(email:string,password:string){const data=await request<{token:string;user:User}>('/api/auth/login',{method:'POST',body:JSON.stringify({email,password})});setUserToken(data.token);setUser(data.user);await loadLibrary()}
   async function register(displayName:string,email:string,password:string){const data=await request<{token:string;user:User}>('/api/auth/register',{method:'POST',body:JSON.stringify({displayName,email,password})});setUserToken(data.token);setUser(data.user);await loadLibrary()}
   function logout(){setUserToken('');setUser(null);setFavorites([]);setHistory([])}
@@ -246,11 +255,11 @@ export function App() {
 
       {routePage === 'topics' && <section className="subPage"><div className="pageIntro"><h1>功能菌专题库</h1><p>选择一项功能，查看相关菌种。</p></div><section className="topicLibrary"><div>{functionTags.map((tag) => <button key={tag.id} onClick={() => { const next = { ...emptyFilters, functionTag: tag.code }; setFilters(next); navigateTo('/'); void loadSpecies('', next, 1, 'quality'); }}><strong>{tag.name}</strong><span>{tag.publishedSpeciesCount ?? 0} 个菌种</span><small>{tag.description || '查看该功能方向的候选菌种'}</small></button>)}</div></section></section>}
 
-      {routePage === 'account' && <section className="subPage libraryPage"><div className="pageIntro"><h1>我的资料库</h1><p>查看收藏的菌种和最近的检索记录。</p></div><AccountPanel user={user} selected={selected} favorites={favorites} history={history} onLogin={login} onRegister={register} onLogout={logout} onToggleFavorite={(item)=>void toggleFavorite(item)} onRunHistory={(item) => { navigateTo('/'); runHistory(item); }} onClearHistory={()=>void clearHistory()} onOpenSpecies={(slug)=>void loadDetail(slug)}/></section>}
+      {routePage === 'account' && <section className="subPage libraryPage"><div className="pageIntro"><h1>我的资料库</h1><p>查看收藏的菌种和最近的检索记录。</p></div><AccountPanel returningToProjects={returningToProjects} user={user} selected={selected} favorites={favorites} history={history} onLogin={login} onRegister={register} onLogout={logout} onToggleFavorite={(item)=>void toggleFavorite(item)} onRunHistory={(item) => { navigateTo('/'); runHistory(item); }} onClearHistory={()=>void clearHistory()} onOpenSpecies={(slug)=>void loadDetail(slug)}/></section>}
 
-      {routePage === 'designs' && <section className="subPage"><div className="pageIntro"><h1>设计项目空间</h1><p>从目标功能或产物出发，保存候选底盘与风险评估；所有建议仍需专家审核和实验验证。</p></div><DesignProjectsPanel user={user} /></section>}
+      {routePage === 'designs' && <section className="subPage"><div className="pageIntro"><h1>设计项目</h1><p>把一个研究问题和相关资料放在一起。先存一份草稿，下次回来接着整理。</p></div><DesignProjectsPanel user={user} /></section>}
 
-      {routePage === 'pathways' && <section className="subPage"><div className="pageIntro"><h1>代谢通路库</h1><p>查询人工整理的通路、底物产物与外部数据库来源，不包含可直接执行的实验步骤。</p></div><PathwayLibrary /></section>}
+      {routePage === 'pathways' && <section className="subPage"><div className="pageIntro"><h1>代谢通路库</h1><p>代谢通路记录了细胞内一系列物质变化。想知道一种物质从哪里来、会变成什么，可以从这里查起。</p></div><PathwayLibrary /></section>}
 
     </main>
   );

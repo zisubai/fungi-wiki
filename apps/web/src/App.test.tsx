@@ -136,4 +136,21 @@ describe('public App', () => {
   it('注册普通用户', async () => {
     render(<App />); fireEvent.click(screen.getByRole('button', { name: '我的资料库' })); fireEvent.click(screen.getByRole('button', { name: '创建账号' })); fireEvent.change(screen.getByLabelText('显示名称'), { target: { value: '新用户' } }); fireEvent.change(screen.getByLabelText('用户邮箱'), { target: { value: 'new@example.com' } }); fireEvent.change(screen.getByLabelText('用户密码'), { target: { value: 'password1' } }); fireEvent.click(screen.getByRole('button', { name: '注册' })); await waitFor(() => expect(requestMock).toHaveBeenCalledWith('/api/auth/register', expect.objectContaining({ method: 'POST' }))); expect(await screen.findByText('新用户 的资料库')).toBeInTheDocument();
   });
+  it('项目访客可以预览笔记，登录后回到项目页', async () => {
+    window.history.replaceState({}, '', '/designs');
+    const preview = render(<App />);
+    expect(screen.getByText('项目示例 · 仅供预览')).toBeInTheDocument();
+    const link = screen.getByRole('link', { name: '登录 / 注册' });
+    expect(link).toHaveAttribute('href', '/account?from=designs');
+    window.history.replaceState({}, '', link.getAttribute('href')!);
+    preview.unmount();
+    render(<App />);
+    expect(screen.getByText('登录后继续整理项目')).toBeInTheDocument();
+    fireEvent.change(screen.getByLabelText('用户邮箱'), { target: { value: 'user@example.com' } });
+    fireEvent.change(screen.getByLabelText('用户密码'), { target: { value: 'password123' } });
+    fireEvent.click(screen.getByRole('button', { name: '登录' }));
+    expect(await screen.findByText('新建设计项目')).toBeInTheDocument();
+    expect(window.location.pathname).toBe('/designs');
+    expect(window.location.search).toBe('');
+  });
 });
