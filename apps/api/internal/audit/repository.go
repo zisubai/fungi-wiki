@@ -6,6 +6,8 @@ import (
 	"fmt"
 	"strings"
 
+	"fungi-wiki/apps/api/internal/evidence"
+
 	"github.com/jackc/pgx/v5"
 	"github.com/jackc/pgx/v5/pgxpool"
 )
@@ -34,7 +36,7 @@ type PostgresRepository struct{ pool *pgxpool.Pool }
 
 func NewPostgresRepository(p *pgxpool.Pool) *PostgresRepository { return &PostgresRepository{p} }
 
-const selectSQL = `SELECT a.id::text,a.entity_type,a.entity_id::text,COALESCE(s.latin_name,p.name,''),a.action,a.status,COALESCE(a.comment,''),CASE WHEN a.entity_type='pathway' THEN jsonb_build_object('category',COALESCE(p.category,''),'description',COALESCE(p.description,''),'inputs',p.input_compounds,'outputs',p.output_compounds,'evidenceSummary',COALESCE(p.evidence_summary,''),'source',COALESCE(p.source_url,p.external_database||':'||p.external_id,'')) ELSE jsonb_build_object('safetyLevel',COALESCE(s.safety_level,''),'summary',COALESCE(s.summary,''),'qualityScore',COALESCE(s.data_quality_score,0)) END,a.submitted_at,a.reviewed_at FROM audit_records a LEFT JOIN species s ON a.entity_type='species' AND s.id=a.entity_id LEFT JOIN pathways p ON a.entity_type='pathway' AND p.id=a.entity_id`
+const selectSQL = `SELECT a.id::text,a.entity_type,a.entity_id::text,COALESCE(s.latin_name,p.name,''),a.action,a.status,COALESCE(a.comment,''),CASE WHEN a.entity_type='evidence' THEN a.evidence_submission WHEN a.entity_type='pathway' THEN jsonb_build_object('category',COALESCE(p.category,''),'description',COALESCE(p.description,''),'inputs',p.input_compounds,'outputs',p.output_compounds,'evidenceSummary',COALESCE(p.evidence_summary,''),'source',COALESCE(p.source_url,p.external_database||':'||p.external_id,'')) ELSE jsonb_build_object('safetyLevel',COALESCE(s.safety_level,''),'summary',COALESCE(s.summary,''),'qualityScore',COALESCE(s.data_quality_score,0)) END,a.submitted_at,a.reviewed_at FROM audit_records a LEFT JOIN species s ON (a.entity_type='species' AND s.id=a.entity_id) OR (a.entity_type='evidence' AND s.id=(a.evidence_submission->>'speciesId')::uuid) LEFT JOIN pathways p ON a.entity_type='pathway' AND p.id=a.entity_id`
 
 func scan(row interface{ Scan(...any) error }) (Record, error) {
 	var x Record
@@ -202,7 +204,7 @@ func (r *PostgresRepository) Review(ctx context.Context, id, reviewerID string, 
 	}
 	defer tx.Rollback(ctx)
 	var entityID, entityType, status string
-	e = tx.QueryRow(ctx, `SELECT entity_id::text,entity_type,status FROM audit_records WHERE id::text=$1 AND entity_type IN('species','pathway') FOR UPDATE`, id).Scan(&entityID, &entityType, &status)
+	e = tx.QueryRow(ctx, `SELECT entity_id::text,entity_type,status FROM audit_records WHERE id::text=$1 AND entity_type IN('species','pathway','evidence') FOR UPDATE`, id).Scan(&entityID, &entityType, &status)
 	if errors.Is(e, pgx.ErrNoRows) {
 		return Record{}, ErrNotFound
 	}
@@ -211,6 +213,11 @@ func (r *PostgresRepository) Review(ctx context.Context, id, reviewerID string, 
 	}
 	if status != "pending" {
 		return Record{}, ErrInvalidState
+	}
+	if approve && entityType == "evidence" {
+		if err := evidence.Publish(ctx, tx, id, reviewerID); err != nil {
+			return Record{}, err
+		}
 	}
 	if approve && entityType == "species" {
 		quality, qualityErr := loadSubmissionQuality(ctx, tx, entityID)
@@ -231,7 +238,7 @@ func (r *PostgresRepository) Review(ctx context.Context, id, reviewerID string, 
 	}
 	if entityType == "species" {
 		_, e = tx.Exec(ctx, updateSpeciesReviewSQL, entityID, nextSpecies)
-	} else {
+	} else if entityType == "pathway" {
 		_, e = tx.Exec(ctx, `UPDATE pathways SET status=$2,updated_at=NOW() WHERE id=$1::uuid`, entityID, nextSpecies)
 	}
 	if e != nil {

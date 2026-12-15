@@ -40,3 +40,13 @@ describe('AuditManagement', () => {
     await waitFor(()=>expect(requestMock).toHaveBeenCalledWith('/api/admin/audits/audit-1/reject',{method:'POST',body:JSON.stringify({comment:'需要补充来源文献'})}));
   });
 });
+
+it('专家按文献筛选并查看来源和结论', async () => {
+  requestMock.mockResolvedValueOnce({ items: [{ id:'a', entityType:'evidence', entityName:'示例条目', submittedAt:'2026-12-01',
+    details:{ title:'示例引用', doi:'10.1234/sample', conclusion:'摘要说明', evidenceScore:60, evidenceLevel:'medium' } }] });
+  render(<AuditManagement />);
+  fireEvent.change(screen.getByLabelText('审核类型'), { target:{ value:'evidence' } });
+  expect(await screen.findByText('示例引用')).toBeVisible();
+  expect(screen.getByText('10.1234/sample')).toHaveAttribute('href','https://doi.org/10.1234/sample');
+  expect(screen.getByText('摘要说明')).toBeVisible();
+});

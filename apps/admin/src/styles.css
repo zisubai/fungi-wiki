@@ -478,3 +478,11 @@ code {
 .sourceQueue label { display: flex; align-items: center; gap: 10px; }
 .sourceQueue select { width: auto; max-width: 32rem; }
 .sourceQueue .pagination { margin: 0; padding: 0; }
+
+.citationProgress { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; color: #46615b; font-size: 13px; margin: 8px 0; }
+.citationProgress progress { width: 90px; height: 8px; accent-color: #14795b; }
+.citationHistory { margin: 14px 0; overflow-wrap: anywhere; }
+.citationHistory summary { cursor: pointer; font-weight: 600; }
+.citationHistory article { padding: 10px 0; border-bottom: 1px solid #dde7e3; }
+.citationHistory button { margin-left: 8px; }
+.auditDetails dd, .evidenceList article { overflow-wrap: anywhere; }

@@ -21,6 +21,7 @@ describe('EvidenceManagement', () => {
     requestMock.mockImplementation((path: string, options?: RequestInit) => {
       if (path.startsWith('/api/search?papers=taxonomy')) return Promise.resolve({ items: [species[1]], total: 51 });
       if (path === '/api/admin/species?limit=100') return Promise.resolve({ items: species });
+      if (path.endsWith('/evidence-submissions')) return Promise.resolve({ items: [] });
       if (path.endsWith('/evidences') && options?.method === 'POST') return Promise.resolve({ id: 'evidence-2' });
       if (path.includes('/evidences/') && options?.method === 'DELETE') { evidences = []; return Promise.resolve(undefined); }
       if (path.endsWith('/evidences')) return Promise.resolve({ items: evidences });
@@ -34,13 +35,13 @@ describe('EvidenceManagement', () => {
     fireEvent.change(screen.getByLabelText('文献标题 *'), { target: { value: 'New paper' } });
     fireEvent.change(screen.getByLabelText('年份'), { target: { value: '2026' } });
     fireEvent.change(screen.getByLabelText('实验结论 *'), { target: { value: '支持生防功能' } });
-    fireEvent.click(screen.getByRole('button', { name: '保存证据' }));
+    fireEvent.click(screen.getByRole('button', { name: '提交审核' }));
 
     await waitFor(() => expect(requestMock).toHaveBeenCalledWith('/api/admin/species/bacillus-test/evidences', expect.objectContaining({
       method: 'POST',
       body: expect.stringContaining('"publicationYear":2026'),
     })));
-    expect(await screen.findByText('文献证据已添加')).toBeInTheDocument();
+    expect(await screen.findByText('文献已提交审核，通过后才会加入证据列表。')).toBeInTheDocument();
   });
 
   it('切换菌种后按当前关联删除证据', async () => {
@@ -63,4 +64,31 @@ describe('EvidenceManagement', () => {
     fireEvent.click(screen.getByRole('button', { name: '下一页' }));
     await waitFor(() => expect(requestMock).toHaveBeenCalledWith('/api/search?papers=taxonomy&sort=name&limit=50&offset=50'));
   });
+});
+
+it('从 DOI 链接提取编号，展示完整度，拦截冲突编号', async () => {
+  requestMock.mockImplementation((path: string) => Promise.resolve({items: path.includes('limit=100') ? species : []}));
+  render(<EvidenceManagement />);
+  const source = await screen.findByLabelText('来源链接');
+  fireEvent.change(source, { target: { value: 'https://doi.org/10.1234/ABC?ref=wiki' } });
+  expect(screen.getByText('识别到 DOI · 10.1234/abc')).toBeVisible();
+  expect(screen.getByText(/书目信息 1\/5/)).toBeVisible();
+  fireEvent.change(screen.getByLabelText('DOI'), { target: { value: '10.1234/def' } });
+  expect(screen.getByRole('alert')).toHaveTextContent('DOI 与来源链接不一致');
+  expect(screen.getByRole('button', { name: '提交审核' })).toBeDisabled();
+});
+
+it('作者能从被驳回的记录恢复内容，修订后重新提交', async () => {
+  requestMock.mockImplementation((path: string) => Promise.resolve({ items: path.includes('limit=100') ? species
+    : path.endsWith('/evidence-submissions') ? [{ id:'a', status:'rejected', comment:'请补充作者', input:existingEvidence }] : [] }));
+  render(<EvidenceManagement />);
+  fireEvent.click(await screen.findByText(/最近提交/));
+  expect(screen.getByText('审核意见 · 请补充作者')).toBeVisible();
+  fireEvent.click(screen.getByRole('button', { name:'修改后重新提交' }));
+  expect(screen.getByLabelText('文献标题 *')).toHaveValue('Existing paper');
+  expect(screen.getByLabelText('年份')).toHaveValue(2025);
+  fireEvent.change(screen.getByLabelText('作者'), { target: { value:'Li' } });
+  fireEvent.click(screen.getByRole('button', { name:'提交审核' }));
+  await waitFor(() => expect(requestMock).toHaveBeenCalledWith('/api/admin/species/bacillus-test/evidences',
+    expect.objectContaining({ method:'POST', body:expect.stringContaining('"authors":"Li"') })));
 });

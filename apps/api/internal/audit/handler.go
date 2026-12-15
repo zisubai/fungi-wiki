@@ -2,6 +2,7 @@ package audit
 
 import (
 	"errors"
+	"fungi-wiki/apps/api/internal/evidence"
 	"github.com/gin-gonic/gin"
 	"strings"
 )
@@ -64,7 +65,7 @@ func fail(c *gin.Context, e error) {
 	switch {
 	case errors.Is(e, ErrNotFound), errors.Is(e, ErrSpeciesNotFound), errors.Is(e, ErrPathwayNotFound):
 		c.JSON(404, gin.H{"message": e.Error()})
-	case errors.Is(e, ErrInvalidState):
+	case errors.Is(e, ErrInvalidState), errors.Is(e, evidence.ErrConflict), errors.Is(e, evidence.ErrDuplicate):
 		c.JSON(409, gin.H{"message": e.Error()})
 	case errors.As(e, &qualityErr):
 		c.JSON(422, gin.H{"message": qualityErr.Error(), "score": qualityErr.Score, "missing": qualityErr.Missing})

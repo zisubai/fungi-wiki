@@ -405,3 +405,14 @@ GET  /api/admin/recommendations
 
 
 迁移 `089_catalog_sources.sql` 创建只读查询用的视图，不改动原始记录。期刊名为 NCBI Taxonomy 或指向 NCBI Taxonomy 路径的来源计入 `taxonomyCount`，详情返回 `isTaxonomy`。这类记录不参与文献关键词匹配、文献数量、首页文献证据数、缺年份统计或 RIS 导出。其他来源按文献记录统计，尚未逐篇核实。管理端「文献证据」中的文献待办仅列已发布条目，每页 50 条。
+
+### 作者端文献审核
+
+迁移 `090_evidence_review.sql` 将新增文献的待审内容保存在审核记录中。既有文献不回填审核状态。部署时同步更新 API 与管理端。
+
+- `POST /api/admin/species/:id/evidences` 由运营或管理员提交，返回 HTTP 202 和 `auditId`、`status=pending`。支持 DOI 编号、doi 前缀和 doi.org 链接。只做本地格式识别。
+- `GET /api/admin/species/:id/evidence-submissions` 返回该条目最近 20 次提交及审核意见。
+- 专家或管理员通过原有 `/api/admin/audits` 队列核对文献。驳回须填写原因。通过时在同一事务中复查标识、写入证据和更新审核状态。公开页面仍只展示已发布条目的证据。
+- 同一条目、文献、功能标签和结论重复提交，或现有记录发生书目冲突时，返回 HTTP 409。复用已有文献不会覆盖共享书目信息。通过其他导入流程写入的数据不在该提交审核流程内。
+
+书目信息完整度只表示标题、来源、作者、期刊和年份的填写情况。NCBI 分类资料仅检查标题和来源。完整度不参与证据评分。
