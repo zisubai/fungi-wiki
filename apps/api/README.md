@@ -410,9 +410,15 @@ GET  /api/admin/recommendations
 
 迁移 `090_evidence_review.sql` 将新增文献的待审内容保存在审核记录中。既有文献不回填审核状态。部署时同步更新 API 与管理端。
 
-- `POST /api/admin/species/:id/evidences` 由运营或管理员提交，返回 HTTP 202 和 `auditId`、`status=pending`。支持 DOI 编号、doi 前缀和 doi.org 链接。只做本地格式识别。
+- `POST /api/admin/species/:id/evidences` 由运营或管理员提交，返回 HTTP 202 和 `auditId`、`status=pending`。支持 DOI 编号、doi 前缀和 doi.org 链接。提交时在本地校验格式。
 - `GET /api/admin/species/:id/evidence-submissions` 返回该条目最近 20 次提交及审核意见。
 - 专家或管理员通过原有 `/api/admin/audits` 队列核对文献。驳回须填写原因。通过时在同一事务中复查标识、写入证据和更新审核状态。公开页面仍只展示已发布条目的证据。
 - 同一条目、文献、功能标签和结论重复提交，或现有记录发生书目冲突时，返回 HTTP 409。复用已有文献不会覆盖共享书目信息。通过其他导入流程写入的数据不在该提交审核流程内。
 
 书目信息完整度只表示标题、来源、作者、期刊和年份的填写情况。NCBI 分类资料仅检查标题和来源。完整度不参与证据评分。
+
+### DOI 书目补全
+
+作者端在输入有效 DOI 或 doi.org 来源链接并停顿 650 毫秒后调用 `GET /api/admin/literature/lookup?doi=...`。后端仅向 Crossref 发送 DOI，限制 8 秒超时并校验返回编号。界面只自动填入未编辑的标题、作者、期刊和年份，年份依次取 published、issued、published-online、published-print。切换 DOI 会清除旧自动值，手动修改的内容会保留。查询不写库，未收录、限流及服务异常时可手填或重试。
+
+在 apps/api 运行 `TEST_CROSSREF=1 go test -count=1 ./internal/evidence` 可额外验证真实请求。

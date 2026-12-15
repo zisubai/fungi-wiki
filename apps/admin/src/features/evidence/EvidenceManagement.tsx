@@ -1,3 +1,4 @@
+import { useMetadata, type Metadata } from './useMetadata';
 import { FormEvent, useEffect, useState } from 'react';
 import { Completeness, extractDOI } from './Citation';
 import { request } from '../../api';
@@ -21,7 +22,12 @@ export function EvidenceManagement() {
   const [items, setItems] = useState<Evidence[]>([]);
   const [error, setError] = useState('');
   const [notice, setNotice] = useState('');
-  const [form, setForm] = useState(emptyForm);
+  const [draft, setForm] = useState(emptyForm);
+  const [edited, setEdited] = useState<Partial<Record<keyof Metadata, boolean>>>({});
+  function resetDraft() {
+    setForm(emptyForm);
+    setEdited({});
+  }
   const pages = usePagination(items, 10);
 
   useEffect(() => {
@@ -61,8 +67,8 @@ export function EvidenceManagement() {
   }, [selected, detailRevision]);
 
   function resetSelection() {
-    if (form !== emptyForm && !window.confirm('切换条目会清空尚未保存的文献，确认继续？')) return false;
-    setForm(emptyForm);
+    if (draft !== emptyForm && !window.confirm('切换条目会清空尚未保存的文献，确认继续？')) return false;
+    resetDraft();
     setNotice('');
     setError('');
     pages.resetPage();
@@ -74,9 +80,24 @@ export function EvidenceManagement() {
     else reloadDetails(n => n + 1);
   }
 
-  const detected = extractDOI(form.sourceUrl);
-  const doi = extractDOI(form.doi) || (!form.doi.trim() ? detected : '');
-  const doiError = form.doi.trim() && !doi ? '请核对 DOI 格式' : detected && doi !== detected ? 'DOI 与来源链接不一致' : '';
+  const detected = extractDOI(draft.sourceUrl);
+  const doi = extractDOI(draft.doi) || (!draft.doi.trim() ? detected : '');
+  const doiError = draft.doi.trim() && !doi ? '请核对 DOI 格式' : detected && doi !== detected ? 'DOI 与来源链接不一致' : '';
+  const { result, retry } = useMetadata(doiError || !selected ? '' : doi);
+  const form = { ...draft };
+  const filled: string[] = [];
+  const labels = { title: '标题', authors: '作者', journal: '期刊', publicationYear: '年份' };
+  for (const key of Object.keys(labels) as (keyof Metadata)[]) {
+    const value = result?.data?.[key];
+    if (value && !draft[key] && !edited[key]) {
+      form[key] = value;
+      filled.push(labels[key]);
+    }
+  }
+  function editField(key: keyof Metadata, value: string) {
+    setEdited(prev => ({ ...prev, [key]: true }));
+    setForm(prev => ({ ...prev, [key]: value }));
+  }
   const existing = items.find(x => doi && extractDOI(x.doi || '') === doi || form.pmid.trim() && x.pmid === form.pmid.trim());
 
   async function submit(event: FormEvent) {
@@ -86,7 +107,7 @@ export function EvidenceManagement() {
     setError('');
     try {
       await request(`/api/admin/species/${selected}/evidences`, { method: 'POST', body: JSON.stringify({ ...form, doi, publicationYear: form.publicationYear ? Number(form.publicationYear) : null }) });
-      setNotice('文献已提交审核，通过后才会加入证据列表。'); setForm(emptyForm); reloadDetails(n => n + 1);
+      setNotice('文献已提交审核，通过后才会加入证据列表。'); resetDraft(); reloadDetails(n => n + 1);
     } catch (e) { setError(e instanceof Error ? e.message : '保存失败'); } finally { setPending(false); }
   }
   async function remove(id: string) {
@@ -129,16 +150,22 @@ export function EvidenceManagement() {
     </details>}
     <section className="mainGrid"><div className="panel tablePanel"><div className="panelTitle"><h3>证据列表</h3><span>{items.length} 条</span></div><div className="evidenceList">{pages.pageItems.map((x) => <article key={x.id}><strong>{x.isTaxonomy && <small>分类资料 · </small>}{x.title}</strong><Completeness item={x} /><p>{x.conclusion}</p><small>{x.journal} {x.publicationYear ?? ''} · {x.evidenceLevel} · {x.evidenceScore} 分</small><button disabled={pending} className="danger" onClick={() => remove(x.id)}>删除</button></article>)}{!items.length && <div className="empty">暂无文献证据。</div>}</div><Pagination {...pages} /></div>
       {selected && <form className="panel formPanel" onSubmit={submit}><div className="panelTitle"><h3>新增文献证据</h3><small>{species.find(x => x.slug === selected)?.latinName}</small></div>
-        <Completeness item={form} />
-        <label><span>文献标题 *</span><input required value={form.title} onChange={(e) => setForm({ ...form, title: e.target.value })} /></label>
-        <label><span>作者</span><input value={form.authors} onChange={(e) => setForm({ ...form, authors: e.target.value })} /></label>
-        <div className="twoCols"><label><span>期刊</span><input value={form.journal} onChange={(e) => setForm({ ...form, journal: e.target.value })} /></label><label><span>年份</span><input type="number" value={form.publicationYear} onChange={(e) => setForm({ ...form, publicationYear: e.target.value })} /></label></div>
-        <div className="twoCols"><label><span>DOI</span><input value={form.doi} placeholder="编号或 DOI 链接" onBlur={() => { if (doi) setForm({ ...form, doi }); }} onChange={(e) => setForm({ ...form, doi: e.target.value })} /></label><label><span>PMID</span><input value={form.pmid} onChange={(e) => setForm({ ...form, pmid: e.target.value })} /></label></div>
-        <label><span>来源链接</span><input type="url" value={form.sourceUrl} onChange={(e) => setForm({ ...form, sourceUrl: e.target.value })} /></label>
+        <div className="twoCols"><label><span>DOI</span><input value={form.doi} placeholder="编号或 DOI 链接" onBlur={() => { if (doi && draft.doi.trim()) setForm({ ...draft, doi }); }} onChange={(e) => setForm({ ...draft, doi: e.target.value })} /></label><label><span>PMID</span><input value={form.pmid} onChange={(e) => setForm({ ...draft, pmid: e.target.value })} /></label></div>
+        <label><span>来源链接</span><input type="url" value={form.sourceUrl} onChange={(e) => setForm({ ...draft, sourceUrl: e.target.value })} /></label>
         {doiError ? <small role="alert">{doiError}</small> : doi && <small>识别到 DOI · {doi}</small>}
         {existing && <small>已有文献《{existing.title}》，可补充不同结论。</small>}
-        <label><span>实验结论 *</span><textarea required rows={4} value={form.conclusion} onChange={(e) => setForm({ ...form, conclusion: e.target.value })} /></label>
-        <div className="twoCols"><label><span>证据等级</span><select value={form.evidenceLevel} onChange={(e) => setForm({ ...form, evidenceLevel: e.target.value })}><option value="low">低</option><option value="medium">中</option><option value="high">高</option><option value="expert_verified">专家确认</option></select></label><label><span>证据分</span><input type="number" min="0" max="100" value={form.evidenceScore} onChange={(e) => setForm({ ...form, evidenceScore: Number(e.target.value) })} /></label></div>
+        {doi && !doiError && <div className="lookupStatus" role="status">
+          {result?.error ? <>{result.error} <button type="button" onClick={retry}>重试</button></>
+            : !result ? '正在查询 Crossref…'
+            : filled.length ? 'Crossref 已补全' + filled.join('、') + '，请核对后提交。'
+            : 'Crossref 未补充新字段，已保留手填内容。'}
+        </div>}
+        <Completeness item={form} />
+        <label><span>文献标题 *</span><input required value={form.title} onChange={(e) => editField('title', e.target.value)} /></label>
+        <label><span>作者</span><input value={form.authors} onChange={(e) => editField('authors', e.target.value)} /></label>
+        <div className="twoCols"><label><span>期刊</span><input value={form.journal} onChange={(e) => editField('journal', e.target.value)} /></label><label><span>年份</span><input type="number" value={form.publicationYear} onChange={(e) => editField('publicationYear', e.target.value)} /></label></div>
+        <label><span>实验结论 *</span><textarea required rows={4} value={form.conclusion} onChange={(e) => setForm({ ...draft, conclusion: e.target.value })} /></label>
+        <div className="twoCols"><label><span>证据等级</span><select value={form.evidenceLevel} onChange={(e) => setForm({ ...draft, evidenceLevel: e.target.value })}><option value="low">低</option><option value="medium">中</option><option value="high">高</option><option value="expert_verified">专家确认</option></select></label><label><span>证据分</span><input type="number" min="0" max="100" value={form.evidenceScore} onChange={(e) => setForm({ ...draft, evidenceScore: Number(e.target.value) })} /></label></div>
         <button className="primary full" disabled={!selected || pending || !!doiError}>提交审核</button></form>}</section>
   </section>;
 }

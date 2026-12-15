@@ -92,3 +92,47 @@ it('作者能从被驳回的记录恢复内容，修订后重新提交', async (
   await waitFor(() => expect(requestMock).toHaveBeenCalledWith('/api/admin/species/bacillus-test/evidences',
     expect.objectContaining({ method:'POST', body:expect.stringContaining('"authors":"Li"') })));
 });
+
+it('自动补全 DOI，保留手填字段并清除上一篇的自动值', async () => {
+  requestMock.mockImplementation(async (path: string) => {
+    if (path.includes('/literature/lookup')) {
+      const doi = decodeURIComponent(path.split('doi=')[1]);
+      return { doi, title: '标题 ' + doi, authors: 'Li', publicationYear: 2022, journal: 'Test' };
+    }
+    return { items: path.includes('limit=100') ? species : [] };
+  });
+  render(<EvidenceManagement />);
+  const input = await screen.findByLabelText('DOI');
+  fireEvent.change(screen.getByLabelText('作者'), { target: { value: '手填作者' } });
+  fireEvent.change(input, { target: { value: 'https://doi.org/10.1234/ABC' } });
+  await screen.findByDisplayValue('标题 10.1234/abc', {}, { timeout: 2500 });
+  expect(screen.getByLabelText('作者')).toHaveValue('手填作者');
+  expect(screen.getByLabelText('年份')).toHaveValue(2022);
+  fireEvent.change(screen.getByLabelText('期刊'), { target: { value:'校正期刊' } });
+  fireEvent.change(input, { target: { value: '10.1234/second' } });
+  expect(screen.getByLabelText('文献标题 *')).toHaveValue('');
+  await screen.findByDisplayValue('标题 10.1234/second', {}, { timeout: 2500 });
+  expect(screen.getByLabelText('期刊')).toHaveValue('校正期刊');
+});
+
+it('空白表单切换无需确认，切换后忽略旧条目的迟到响应', async () => {
+  const confirm = vi.spyOn(window, 'confirm').mockReturnValue(true);
+  let resolve!: (data: unknown) => void;
+  requestMock.mockImplementation(async (path: string) => {
+    if (path.includes('/literature/lookup')) return new Promise(done => { resolve = done; });
+    return { items: path.includes('limit=100') ? species : [] };
+  });
+  try {
+    render(<EvidenceManagement />);
+    await screen.findByLabelText('DOI');
+    const select = screen.getByLabelText('关联菌种');
+    fireEvent.change(select, { target: { value: 'yeast-test' } });
+    expect(confirm).not.toHaveBeenCalled();
+    fireEvent.change(screen.getByLabelText('DOI'), { target: { value: '10.1234/old' } });
+    await waitFor(() => expect(resolve).toBeDefined(), { timeout: 2500 });
+    fireEvent.change(select, { target: { value: 'bacillus-test' } });
+    expect(confirm).toHaveBeenCalledOnce();
+    resolve({ doi:'10.1234/old', title:'旧标题' });
+    await waitFor(() => expect(screen.getByLabelText('文献标题 *')).toHaveValue(''));
+  } finally { confirm.mockRestore(); }
+});
