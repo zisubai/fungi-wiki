@@ -7,9 +7,10 @@ import (
 
 type ResultItem struct {
 	species.Species
-	PaperCount   int      `json:"paperCount"`
-	HybridScore  float64  `json:"hybridScore"`
-	MatchReasons []string `json:"matchReasons"`
+	TaxonomyCount int      `json:"taxonomyCount"`
+	PaperCount    int      `json:"paperCount"`
+	HybridScore   float64  `json:"hybridScore"`
+	MatchReasons  []string `json:"matchReasons"`
 }
 type Result struct {
 	Items           []ResultItem `json:"items"`

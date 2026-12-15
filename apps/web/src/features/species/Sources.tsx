@@ -25,6 +25,7 @@ export function toRIS(items: Evidence[]) {
     if (text) lines.push(tag + '  - ' + text);
   }
   for (const item of uniquePapers(items)) {
+    if (item.isTaxonomy) continue;
     const { links } = citation(item);
     const doi = links.find(link => link.label === 'DOI');
     field('TY', item.journal ? 'JOUR' : 'GEN');
@@ -61,10 +62,10 @@ function Paper({ item, highlighted }: { item: Evidence; highlighted: boolean }) 
   }
   const levels: Record<string, string> = { high: '高', medium: '中', low: '低', expert_verified: '专家已核验' };
   return <article className={highlighted ? 'activeSource' : undefined} id={'evidence-' + item.id}>
-    <strong>{links[0] ? <a href={links[0].href} target="_blank" rel="noreferrer">{item.title}</a> : item.title}</strong>
+    <strong>{item.isTaxonomy && <small>分类资料 · </small>}{links[0] ? <a href={links[0].href} target="_blank" rel="noreferrer">{item.title}</a> : item.title}</strong>
     <p>{[item.authors, item.journal, item.publicationYear].filter(Boolean).join(' · ')}</p>
     <p>{item.conclusion || '尚未整理结论'}</p>
-    <small>证据等级 · {levels[item.evidenceLevel] || item.evidenceLevel || '未标注'}</small>
+    {!item.isTaxonomy && <small>证据等级 · {levels[item.evidenceLevel] || item.evidenceLevel || '未标注'}</small>}
     <div className="readingActions">
       {links.map(link => <a key={link.label} target="_blank" rel="noreferrer" href={link.href}>{link.label} ↗</a>)}
       {!links.length && <small>未提供外部链接</small>}
@@ -89,12 +90,15 @@ export function Sources({ items }: { items: Evidence[] }) {
     target?.scrollIntoView?.({ block: 'center' });
   }, [items, anchor]);
   const displayed = items.filter(item => (citation(item).text + ' ' + item.conclusion).toLowerCase().includes(query.trim().toLowerCase()));
+  const papers = displayed.filter(item => !item.isTaxonomy);
+  const taxonomy = displayed.filter(item => item.isTaxonomy);
   return <section className="functionSection" id="papers">
     <h4>文献证据</h4>
     {items.length > 1 && <input className="paperSearch" type="search" aria-label="筛选文献" placeholder="搜索标题、作者、年份或 DOI" value={query} onChange={e => setQuery(e.target.value)} />}
     {displayed.length > 0 && <div className="readingActions">
-      <small>当前显示 {uniquePapers(displayed).length} 条文献记录，{displayed.length} 条证据</small>
-      <button type="button" onClick={() => downloadPapers(displayed)}>导出当前文献（RIS）</button>
+      <small>当前显示 {uniquePapers(papers).length} 条文献记录，{papers.length} 条证据</small>
+      {taxonomy.length > 0 && <small>另有 {uniquePapers(taxonomy).length} 条分类资料，仅供核对分类信息，不计入文献导出。</small>}
+      {papers.length > 0 && <button type="button" onClick={() => downloadPapers(papers)}>导出当前文献（RIS）</button>}
     </div>}
     <div className="evidenceCards">{displayed.map(item => <Paper key={item.id} item={item} highlighted={anchor === 'evidence-' + item.id} />)}</div>
     {!displayed.length && <small>{items.length ? '没有匹配结果，请更换关键词。' : '暂无文献证据'}</small>}

@@ -52,7 +52,7 @@ func (h *Handler) search(c *gin.Context) {
 		return
 	}
 	papers, paperQuery := c.Query("papers"), strings.TrimSpace(c.Query("paperQuery"))
-	if (papers != "" && papers != "with" && papers != "without") || (papers == "without" && paperQuery != "") || len([]rune(paperQuery)) > 500 {
+	if (papers != "" && papers != "with" && papers != "without" && papers != "taxonomy") || ((papers == "without" || papers == "taxonomy") && paperQuery != "") || len([]rune(paperQuery)) > 500 {
 		c.JSON(400, gin.H{"message": "请检查文献筛选条件，文献关键词最多 500 字"})
 		return
 	}

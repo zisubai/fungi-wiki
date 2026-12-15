@@ -39,7 +39,7 @@ func (repo *PostgresRepository) Report(ctx context.Context) (Report, error) {
 		       COUNT(*) FILTER (WHERE NOT EXISTS(SELECT 1 FROM species_aliases sa WHERE sa.species_id=species.id)),
 		       COUNT(*) FILTER (WHERE NOT EXISTS(SELECT 1 FROM species_functions sf WHERE sf.species_id=species.id)),
 		       COUNT(*) FILTER (WHERE NOT EXISTS(SELECT 1 FROM culture_conditions cc WHERE cc.species_id=species.id)),
-		       COUNT(*) FILTER (WHERE NOT EXISTS(SELECT 1 FROM evidences e WHERE e.species_id=species.id))
+		       COUNT(*) FILTER (WHERE NOT EXISTS(SELECT 1 FROM evidences e JOIN catalog_sources l ON l.id=e.literature_id WHERE e.species_id=species.id AND NOT l.is_taxonomy))
 		FROM species WHERE status <> 'archived'
 	`).Scan(&strain, &source, &safety, &summary, &aliases, &functions, &culture, &evidences)
 	if err != nil {

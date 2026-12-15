@@ -29,11 +29,11 @@ func resolve(ctx context.Context, q interface {
 	return id, e
 }
 
-const listSQL = `SELECT e.id::text,e.species_id::text,COALESCE(e.function_tag_id::text,''),COALESCE(ft.name,''),l.id::text,l.title,COALESCE(l.authors,''),COALESCE(l.journal,''),l.publication_year,COALESCE(l.doi,''),COALESCE(l.pmid,''),COALESCE(l.source_url,''),COALESCE(l.abstract,''),e.conclusion,e.evidence_level,e.evidence_score,e.created_at,e.updated_at FROM evidences e JOIN literatures l ON l.id=e.literature_id LEFT JOIN function_tags ft ON ft.id=e.function_tag_id WHERE e.species_id=$1::uuid ORDER BY e.created_at DESC`
+const listSQL = `SELECT e.id::text,e.species_id::text,COALESCE(e.function_tag_id::text,''),COALESCE(ft.name,''),l.id::text,l.is_taxonomy,l.title,COALESCE(l.authors,''),COALESCE(l.journal,''),l.publication_year,COALESCE(l.doi,''),COALESCE(l.pmid,''),COALESCE(l.source_url,''),COALESCE(l.abstract,''),e.conclusion,e.evidence_level,e.evidence_score,e.created_at,e.updated_at FROM evidences e JOIN catalog_sources l ON l.id=e.literature_id LEFT JOIN function_tags ft ON ft.id=e.function_tag_id WHERE e.species_id=$1::uuid ORDER BY e.created_at DESC`
 
 func scan(row interface{ Scan(...any) error }) (Evidence, error) {
 	var x Evidence
-	e := row.Scan(&x.ID, &x.SpeciesID, &x.FunctionTagID, &x.FunctionTagName, &x.LiteratureID, &x.Title, &x.Authors, &x.Journal, &x.PublicationYear, &x.DOI, &x.PMID, &x.SourceURL, &x.Abstract, &x.Conclusion, &x.EvidenceLevel, &x.EvidenceScore, &x.CreatedAt, &x.UpdatedAt)
+	e := row.Scan(&x.ID, &x.SpeciesID, &x.FunctionTagID, &x.FunctionTagName, &x.LiteratureID, &x.IsTaxonomy, &x.Title, &x.Authors, &x.Journal, &x.PublicationYear, &x.DOI, &x.PMID, &x.SourceURL, &x.Abstract, &x.Conclusion, &x.EvidenceLevel, &x.EvidenceScore, &x.CreatedAt, &x.UpdatedAt)
 	return x, e
 }
 func (r *PostgresRepository) List(ctx context.Context, v string) ([]Evidence, error) {

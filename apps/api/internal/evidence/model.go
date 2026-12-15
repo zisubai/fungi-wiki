@@ -7,6 +7,7 @@ type Evidence struct {
 	SpeciesID       string    `json:"speciesId"`
 	FunctionTagID   string    `json:"functionTagId"`
 	FunctionTagName string    `json:"functionTagName"`
+	IsTaxonomy      bool      `json:"isTaxonomy"`
 	LiteratureID    string    `json:"literatureId"`
 	Title           string    `json:"title"`
 	Authors         string    `json:"authors"`

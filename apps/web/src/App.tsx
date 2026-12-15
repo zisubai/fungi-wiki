@@ -243,7 +243,7 @@ export function App() {
         <div className="results">
         <div className="catalogMeta">
           {(appliedFilters.papers || appliedFilters.paperQuery) && <strong className="paperSummary" role="status">
-            {appliedFilters.paperQuery ? `文献含“${appliedFilters.paperQuery}”` : appliedFilters.papers === 'with' ? '有关联文献' : '暂无关联文献'} · 共 {total} 个菌种
+            {appliedFilters.paperQuery ? `文献含“${appliedFilters.paperQuery}”` : appliedFilters.papers === 'taxonomy' ? '仅有分类资料' : appliedFilters.papers === 'with' ? '有关联文献' : '暂无关联文献'} · 共 {total} 个菌种
           </strong>}
           <span>{semanticEnabled ? '混合检索' : '关键词检索'}{expandedTerms.length > 1 && ` · 同义词 ${expandedTerms.slice(1).join('、')}`}</span>
           {!!items.length && <span>本页含模式菌或底盘菌 {stats.modelCount} 种 · 安全等级 {stats.safetyLevelCount} 类</span>}

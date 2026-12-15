@@ -27,13 +27,14 @@ export function SearchHero({ routeSlug, query, loading, filters, functionTags, o
       </form>
       <div className="paperFilters">
         <select form="species-search" aria-label="文献收录情况" value={filters.papers}
-          onChange={e => onFiltersChange({ ...filters, papers: e.target.value, paperQuery: e.target.value === 'without' ? '' : filters.paperQuery })}>
+          onChange={e => onFiltersChange({ ...filters, papers: e.target.value, paperQuery: ['without', 'taxonomy'].includes(e.target.value) ? '' : filters.paperQuery })}>
           <option value="">全部条目</option>
           <option value="with">有关联文献</option>
           <option value="without">暂无关联文献</option>
+          <option value="taxonomy">仅有分类资料</option>
         </select>
         <input type="search" form="species-search" maxLength={500} aria-label="文献关键词"
-          placeholder="论文标题、作者、期刊、年份或 DOI" disabled={filters.papers === 'without'}
+          placeholder="论文标题、作者、期刊、年份或 DOI" disabled={['without', 'taxonomy'].includes(filters.papers)}
           value={filters.paperQuery} onChange={e => onFiltersChange({ ...filters, paperQuery: e.target.value })} />
       </div>
     </section>

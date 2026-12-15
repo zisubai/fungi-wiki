@@ -94,7 +94,7 @@ func Register(api, admin *gin.RouterGroup, pool *pgxpool.Pool) {
             WITH visible AS (SELECT id FROM species WHERE status='published')
             SELECT (SELECT count(*) FROM visible),
                    (SELECT count(DISTINCT sf.function_tag_id) FROM species_functions sf JOIN visible v ON v.id=sf.species_id),
-                   (SELECT count(*) FROM evidences e JOIN visible v ON v.id=e.species_id JOIN literatures l ON l.id=e.literature_id),
+                   (SELECT count(*) FROM evidences e JOIN visible v ON v.id=e.species_id JOIN catalog_sources l ON l.id=e.literature_id WHERE NOT l.is_taxonomy),
                    (SELECT count(*) FROM pathways WHERE status='published')`).
 			Scan(&counts.Species, &counts.Functions, &counts.Evidences, &counts.Pathways)
 		if err != nil {

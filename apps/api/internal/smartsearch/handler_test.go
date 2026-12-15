@@ -11,7 +11,7 @@ import (
 func TestInvalidPaperFilters(t *testing.T) {
 	router := gin.New()
 	RegisterPublicRoutes(router.Group("/api/search"), nil)
-	for _, query := range []string{"papers=unknown", "papers=without&paperQuery=test", "paperQuery=" + strings.Repeat("x", 501)} {
+	for _, query := range []string{"papers=unknown", "papers=taxonomy&paperQuery=abc", "papers=without&paperQuery=test", "paperQuery=" + strings.Repeat("x", 501)} {
 		w := httptest.NewRecorder()
 		router.ServeHTTP(w, httptest.NewRequest("GET", "/api/search?"+query, nil))
 		if w.Code != 400 {

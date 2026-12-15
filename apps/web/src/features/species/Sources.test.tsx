@@ -41,3 +41,14 @@ it('按文献记录去重导出，保留全部证据，避免多行标题注入�
   fireEvent.change(screen.getByLabelText('筛选文献'), { target: { value: '研究' } });
   expect(screen.getByText('当前显示 1 条文献记录，2 条证据')).toBeVisible();
 });
+
+it('分类资料保留可访问的来源，排除在论文计数和 RIS 导出之外', () => {
+  const record = { id: 't', title: '分类记录', isTaxonomy: true, sourceUrl: 'https://www.ncbi.nlm.nih.gov/Taxonomy/' } as Evidence;
+  const paper = { id: 'p', title: '论文甲' } as Evidence;
+  render(<Sources items={[record, paper]} />);
+  expect(screen.getByText('当前显示 1 条文献记录，1 条证据')).toBeVisible();
+  expect(toRIS([record, paper])).toEqual(toRIS([paper]));
+  fireEvent.change(screen.getByLabelText('筛选文献'), { target: { value: '分类记录' } });
+  expect(screen.getByText('分类记录')).toHaveAttribute('href', record.sourceUrl);
+  expect(screen.queryByText(/导出当前文献/)).toBeNull();
+});

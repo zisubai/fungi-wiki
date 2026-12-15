@@ -19,6 +19,7 @@ describe('EvidenceManagement', () => {
     evidences = [existingEvidence];
     requestMock.mockReset();
     requestMock.mockImplementation((path: string, options?: RequestInit) => {
+      if (path.startsWith('/api/search?papers=taxonomy')) return Promise.resolve({ items: [species[1]], total: 51 });
       if (path === '/api/admin/species?limit=100') return Promise.resolve({ items: species });
       if (path.endsWith('/evidences') && options?.method === 'POST') return Promise.resolve({ id: 'evidence-2' });
       if (path.includes('/evidences/') && options?.method === 'DELETE') { evidences = []; return Promise.resolve(undefined); }
@@ -51,5 +52,15 @@ describe('EvidenceManagement', () => {
     fireEvent.click(screen.getByRole('button', { name: '删除' }));
     await waitFor(() => expect(requestMock).toHaveBeenCalledWith('/api/admin/species/yeast-test/evidences/evidence-1', { method: 'DELETE' }));
     expect(await screen.findByText('暂无文献证据。')).toBeInTheDocument();
+  });
+
+  it('按已发布菌种分页检查仅有分类资料的条目', async () => {
+    render(<EvidenceManagement />);
+    await screen.findByText('Existing paper');
+    fireEvent.change(screen.getByLabelText('文献待办'), { target: { value: 'taxonomy' } });
+    expect(await screen.findByText('待补文献 51 条')).toBeVisible();
+    expect(screen.getByLabelText('关联菌种')).toHaveValue('yeast-test');
+    fireEvent.click(screen.getByRole('button', { name: '下一页' }));
+    await waitFor(() => expect(requestMock).toHaveBeenCalledWith('/api/search?papers=taxonomy&sort=name&limit=50&offset=50'));
   });
 });

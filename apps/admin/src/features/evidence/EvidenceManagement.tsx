@@ -6,6 +6,11 @@ import type { Evidence, ListResponse, Species } from '../../types';
 const emptyForm = { title: '', authors: '', journal: '', publicationYear: '', doi: '', pmid: '', sourceUrl: '', conclusion: '', evidenceLevel: 'medium', evidenceScore: 50 };
 
 export function EvidenceManagement() {
+  const [queue, setQueue] = useState('');
+  const [page, setPage] = useState(1);
+  const [total, setTotal] = useState(0);
+  const [revision, refresh] = useState(0);
+  const [pending, setPending] = useState(false);
   const [species, setSpecies] = useState<Species[]>([]);
   const [selected, setSelected] = useState('');
   const [items, setItems] = useState<Evidence[]>([]);
@@ -15,37 +20,90 @@ export function EvidenceManagement() {
   const pages = usePagination(items, 10);
 
   useEffect(() => {
-    void request<ListResponse<Species>>('/api/admin/species?limit=100')
-      .then((x) => { setSpecies(x.items); if (x.items[0]) setSelected(x.items[0].slug); })
-      .catch((e) => setError(e instanceof Error ? e.message : '菌种加载失败'));
-  }, []);
+    let active = true;
+    const path = queue
+      ? `/api/search?papers=${queue}&sort=name&limit=50&offset=${(page - 1) * 50}`
+      : '/api/admin/species?limit=100';
+    setSpecies([]);
+    setSelected('');
+    setTotal(0);
+    setError('');
+    void request<ListResponse<Species> & { total?: number }>(path)
+      .then(x => {
+        if (!active) return;
+        if (!x.items.length && page > 1) { setPage(page - 1); return; }
+        setSpecies(x.items);
+        setTotal(x.total ?? x.items.length);
+        setSelected(x.items[0]?.slug ?? '');
+      })
+      .catch(e => { if (active) setError(e instanceof Error ? e.message : '菌种加载失败'); });
+    return () => { active = false; };
+  }, [queue, page, revision]);
 
-  async function load(id = selected) {
-    if (!id) return;
-    try { const x = await request<ListResponse<Evidence>>(`/api/admin/species/${id}/evidences`); setItems(x.items); }
-    catch (e) { setError(e instanceof Error ? e.message : '加载失败'); }
+  const [detailRevision, reloadDetails] = useState(0);
+  useEffect(() => {
+    let active = true;
+    setItems([]);
+    if (!selected) return;
+    void request<ListResponse<Evidence>>(`/api/admin/species/${selected}/evidences`)
+      .then(x => { if (active) setItems(x.items); })
+      .catch(e => { if (active) setError(e instanceof Error ? e.message : '加载失败'); });
+    return () => { active = false; };
+  }, [selected, detailRevision]);
+
+  function resetSelection() {
+    if (form !== emptyForm && !window.confirm('切换条目会清空尚未保存的文献，确认继续？')) return false;
+    setForm(emptyForm);
+    setNotice('');
+    setError('');
+    pages.resetPage();
+    return true;
   }
-  useEffect(() => { void load(selected); }, [selected]);
+
+  function reload() {
+    if (queue) refresh(n => n + 1);
+    else reloadDetails(n => n + 1);
+  }
 
   async function submit(event: FormEvent) {
     event.preventDefault();
+    if (!selected || pending) return;
+    setPending(true);
+    setError('');
     try {
       await request(`/api/admin/species/${selected}/evidences`, { method: 'POST', body: JSON.stringify({ ...form, publicationYear: form.publicationYear ? Number(form.publicationYear) : null }) });
-      setNotice('文献证据已添加'); setForm(emptyForm); await load();
-    } catch (e) { setError(e instanceof Error ? e.message : '保存失败'); }
+      setNotice('文献证据已添加'); setForm(emptyForm); reload();
+    } catch (e) { setError(e instanceof Error ? e.message : '保存失败'); } finally { setPending(false); }
   }
   async function remove(id: string) {
     if (!window.confirm('确认删除该证据关联？')) return;
-    try { await request(`/api/admin/species/${selected}/evidences/${id}`, { method: 'DELETE' }); await load(); }
-    catch (e) { setError(e instanceof Error ? e.message : '删除失败'); }
+    if (queue && !resetSelection()) return;
+    setPending(true);
+    try { await request(`/api/admin/species/${selected}/evidences/${id}`, { method: 'DELETE' }); reload(); }
+    catch (e) { setError(e instanceof Error ? e.message : '删除失败'); } finally { setPending(false); }
   }
 
   return <section className="content">
     <PageHeader title="文献证据" description="维护文献来源、实验结论和证据等级。" />
-    <section className="toolbar compactToolbar"><select aria-label="关联菌种" value={selected} onChange={(e) => { pages.resetPage(); setSelected(e.target.value); }}>{species.map((x) => <option key={x.id} value={x.slug}>{x.latinName}</option>)}</select><button onClick={() => load()}>刷新</button></section>
+    <fieldset className="sourceQueue" disabled={pending}>
+      <label>文献待办
+        <select value={queue} onChange={e => { if (!resetSelection()) return; setPage(1); setQueue(e.target.value); }}>
+          <option value="">常用列表（前 100 条）</option>
+          <option value="taxonomy">仅有分类资料</option>
+          <option value="without">所有暂无文献的已发布条目</option>
+        </select>
+      </label>
+      <select aria-label="关联菌种" value={selected} onChange={e => { if (!resetSelection()) return; setSelected(e.target.value); }}>
+        {species.map(x => <option key={x.id} value={x.slug}>{x.latinName}</option>)}
+      </select>
+      <button onClick={() => { if (!queue || resetSelection()) reload(); }}>刷新</button>
+      {queue && <span>待补文献 {total} 条</span>}
+      {queue && <Pagination page={page} pageCount={Math.ceil(total / 50)} total={total}
+        onPage={next => { if (!resetSelection()) return; setPage(next); }} />}
+    </fieldset>
     <Messages error={error} notice={notice} />
-    <section className="mainGrid"><div className="panel tablePanel"><div className="panelTitle"><h3>证据列表</h3><span>{items.length} 条</span></div><div className="evidenceList">{pages.pageItems.map((x) => <article key={x.id}><strong>{x.title}</strong><p>{x.conclusion}</p><small>{x.journal} {x.publicationYear ?? ''} · {x.evidenceLevel} · {x.evidenceScore} 分</small><button className="danger" onClick={() => remove(x.id)}>删除</button></article>)}{!items.length && <div className="empty">暂无文献证据。</div>}</div><Pagination {...pages} /></div>
-      <form className="panel formPanel" onSubmit={submit}><div className="panelTitle"><h3>新增文献证据</h3></div>
+    <section className="mainGrid"><div className="panel tablePanel"><div className="panelTitle"><h3>证据列表</h3><span>{items.length} 条</span></div><div className="evidenceList">{pages.pageItems.map((x) => <article key={x.id}><strong>{x.isTaxonomy && <small>分类资料 · </small>}{x.title}</strong><p>{x.conclusion}</p><small>{x.journal} {x.publicationYear ?? ''} · {x.evidenceLevel} · {x.evidenceScore} 分</small><button disabled={pending} className="danger" onClick={() => remove(x.id)}>删除</button></article>)}{!items.length && <div className="empty">暂无文献证据。</div>}</div><Pagination {...pages} /></div>
+      {selected && <form className="panel formPanel" onSubmit={submit}><div className="panelTitle"><h3>新增文献证据</h3><small>{species.find(x => x.slug === selected)?.latinName}</small></div>
         <label><span>文献标题 *</span><input required value={form.title} onChange={(e) => setForm({ ...form, title: e.target.value })} /></label>
         <label><span>作者</span><input value={form.authors} onChange={(e) => setForm({ ...form, authors: e.target.value })} /></label>
         <div className="twoCols"><label><span>期刊</span><input value={form.journal} onChange={(e) => setForm({ ...form, journal: e.target.value })} /></label><label><span>年份</span><input type="number" value={form.publicationYear} onChange={(e) => setForm({ ...form, publicationYear: e.target.value })} /></label></div>
@@ -53,6 +111,6 @@ export function EvidenceManagement() {
         <label><span>来源链接</span><input type="url" value={form.sourceUrl} onChange={(e) => setForm({ ...form, sourceUrl: e.target.value })} /></label>
         <label><span>实验结论 *</span><textarea required rows={4} value={form.conclusion} onChange={(e) => setForm({ ...form, conclusion: e.target.value })} /></label>
         <div className="twoCols"><label><span>证据等级</span><select value={form.evidenceLevel} onChange={(e) => setForm({ ...form, evidenceLevel: e.target.value })}><option value="low">低</option><option value="medium">中</option><option value="high">高</option><option value="expert_verified">专家确认</option></select></label><label><span>证据分</span><input type="number" min="0" max="100" value={form.evidenceScore} onChange={(e) => setForm({ ...form, evidenceScore: Number(e.target.value) })} /></label></div>
-        <button className="primary full">保存证据</button></form></section>
+        <button className="primary full" disabled={!selected || pending}>保存证据</button></form>}</section>
   </section>;
 }
