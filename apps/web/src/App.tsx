@@ -1,6 +1,7 @@
 import { Landing } from '../../../packages/ui/src/Landing';
 import { defaults, labels, type Site } from '../../../packages/ui/src/site';
 import { FormEvent, useEffect, useMemo, useRef, useState } from 'react';
+import { useLatestRequest } from './useLatestRequest';
 import { getUserToken, request, setUserToken } from './api';
 import { RecommendationPanel } from './features/recommend/RecommendationPanel';
 import { CombinationPanel } from './features/recommend/CombinationPanel';
@@ -58,7 +59,6 @@ export function App() {
   const [selected, setSelected] = useState<Species | null>(null);
   const [query, setQuery] = useState('');
   const [submittedQuery, setSubmittedQuery] = useState('');
-  const [loading, setLoading] = useState(false);
   const [detailLoading, setDetailLoading] = useState(false);
   const [error, setError] = useState('');
   const [routeSlug, setRouteSlug] = useState(() => getRouteSpeciesSlug());
@@ -79,6 +79,7 @@ export function App() {
   const [recommendFeedback, setRecommendFeedback] = useState('');
   const [compareIds, setCompareIds] = useState<string[]>([]); const [comparison, setComparison] = useState<SpeciesComparison[]>([]); const [comparisonLoading, setComparisonLoading] = useState(false);
   const detailRequest = useRef(0);
+  const { loading, run, cancel } = useLatestRequest(setError);
 
   const stats = useMemo(() => {
     const modelCount = items.filter((item) => item.isModelOrganism).length;
@@ -87,24 +88,19 @@ export function App() {
   }, [items]);
 
   async function loadSpecies(search = query, nextFilters = filters, targetPage = 1, nextSort = sort) {
-    setLoading(true);
-    setError('');
-    try {
+    return run(async (signal) => {
       const params = new URLSearchParams();
       if (search.trim()) params.set('q', search.trim());
       Object.entries(nextFilters).forEach(([key, value]) => { if (value.trim()) params.set(key, value.trim()); });
       params.set('limit', String(pageSize)); params.set('offset', String((targetPage - 1) * pageSize)); params.set('sort', nextSort);
-      const data = await request<ListResponse & {semanticEnabled?:boolean;expandedTerms?:string[]}>(`/api/search?${params.toString()}`);
+      return request<ListResponse & {semanticEnabled?:boolean;expandedTerms?:string[]}>(`/api/search?${params.toString()}`, { signal });
+    }, (data) => {
       setItems(data.items);
       setTotal(data.total); setPage(targetPage); setSort(nextSort);
       setSubmittedQuery(search.trim());
       setAppliedFilters(nextFilters);
       setSemanticEnabled(Boolean(data.semanticEnabled)); setExpandedTerms(data.expandedTerms ?? []);
-    } catch (err) {
-      setError(err instanceof Error ? err.message : '加载菌种失败');
-    } finally {
-      setLoading(false);
-    }
+    });
   }
 
   async function loadDetail(idOrSlug: string, shouldNavigate = true) {
@@ -234,7 +230,7 @@ export function App() {
         {!routeSlug && !submittedQuery && !activeFilterCount && <><Landing request={request} site={site} navigate={navigatePage} />
         {!!featured.length && <div className="featuredLinks"><strong>推荐菌种</strong>{featured.map(item => <button key={item.id} onClick={() => void loadDetail(item.slug)}>{item.chineseName || item.latinName}</button>)}</div>}</>}
         <div className={routeSlug ? 'catalog detailOpen' : 'catalog'}>
-        <SearchHero routeSlug={routeSlug} query={query} loading={loading} filters={filters} functionTags={functionTags} onBack={closeDetail} onQueryChange={setQuery} onFiltersChange={setFilters} onSubmit={submitSearch} />
+        <SearchHero routeSlug={routeSlug} query={query} loading={loading} filters={filters} functionTags={functionTags} onBack={closeDetail} onQueryChange={value => { cancel(); setQuery(value); }} onFiltersChange={value => { cancel(); setFilters(value); }} onSubmit={submitSearch} />
         <div className="results">
         <div className="catalogMeta">
           <span>{semanticEnabled ? '混合检索' : '关键词检索'}{expandedTerms.length > 1 && ` · 同义词 ${expandedTerms.slice(1).join('、')}`}</span>
