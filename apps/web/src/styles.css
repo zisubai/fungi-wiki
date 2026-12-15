@@ -654,3 +654,24 @@ button:disabled { cursor: not-allowed; opacity: .65; }
   .readingActions select { width: 100%; }
   .pendingHint + .projectExample { display: none; }
 }
+
+.paperFilters { display: flex; gap: 10px; margin-top: 10px; }
+.paperFilters select, .paperFilters input {
+  min-width: 0;
+  padding: 10px 12px;
+  color: var(--ink);
+  background: white;
+  border: 1px solid #ccdcd7;
+  border-radius: 6px;
+  min-height: 44px;
+}
+.paperFilters input { flex: 1; }
+.paperFilters input:disabled { background: var(--paper); }
+.paperSummary { flex-basis: 100%; overflow-wrap: anywhere; }
+.speciesItem .paperCount, .paperSummary { color: var(--theme); }
+.speciesItem .paperMissing { color: #66726e; }
+@media (max-width: 560px) {
+  .paperFilters { flex-direction: column; gap: 8px; }
+  .paperFilters input, .paperFilters select { width: 100%; font-size: 16px; }
+  .paperFilters input::placeholder { font-size: 13px; }
+}

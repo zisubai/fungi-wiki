@@ -14,6 +14,42 @@ export function citation(item: Evidence) {
   return { text, links };
 }
 
+export function uniquePapers(items: Evidence[]) {
+  return Array.from(new Map(items.map(item => [item.literatureId || item.id, item])).values());
+}
+
+export function toRIS(items: Evidence[]) {
+  const lines: string[] = [];
+  function field(tag: string, value?: string | number | null) {
+    const text = String(value ?? '').replace(/[\r\n]+/g, ' ').trim();
+    if (text) lines.push(tag + '  - ' + text);
+  }
+  for (const item of uniquePapers(items)) {
+    const { links } = citation(item);
+    const doi = links.find(link => link.label === 'DOI');
+    field('TY', item.journal ? 'JOUR' : 'GEN');
+    field('TI', item.title);
+    for (const author of item.authors?.split(/[;；]/) ?? []) field('AU', author);
+    field('JO', item.journal);
+    field('PY', item.publicationYear);
+    field('DO', doi?.href.slice('https://doi.org/'.length));
+    if (/^\d+$/.test(item.pmid)) field('AN', item.pmid);
+    field('UR', links[0]?.href);
+    lines.push('ER  -', '');
+  }
+  return lines.join('\r\n');
+}
+
+function downloadPapers(items: Evidence[]) {
+  const link = document.createElement('a');
+  link.href = URL.createObjectURL(new Blob([toRIS(items)], { type: 'application/x-research-info-systems' }));
+  link.download = 'fungi-wiki.ris';
+  document.body.appendChild(link);
+  link.click();
+  link.remove();
+  window.setTimeout(() => URL.revokeObjectURL(link.href), 30000);
+}
+
 function Paper({ item, highlighted }: { item: Evidence; highlighted: boolean }) {
   const [result, setResult] = useState('');
   const { text, links } = citation(item);
@@ -56,6 +92,10 @@ export function Sources({ items }: { items: Evidence[] }) {
   return <section className="functionSection" id="papers">
     <h4>文献证据</h4>
     {items.length > 1 && <input className="paperSearch" type="search" aria-label="筛选文献" placeholder="搜索标题、作者、年份或 DOI" value={query} onChange={e => setQuery(e.target.value)} />}
+    {displayed.length > 0 && <div className="readingActions">
+      <small>当前显示 {uniquePapers(displayed).length} 条文献记录，{displayed.length} 条证据</small>
+      <button type="button" onClick={() => downloadPapers(displayed)}>导出当前文献（RIS）</button>
+    </div>}
     <div className="evidenceCards">{displayed.map(item => <Paper key={item.id} item={item} highlighted={anchor === 'evidence-' + item.id} />)}</div>
     {!displayed.length && <small>{items.length ? '没有匹配结果，请更换关键词。' : '暂无文献证据'}</small>}
   </section>;

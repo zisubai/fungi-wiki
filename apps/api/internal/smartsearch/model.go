@@ -7,6 +7,7 @@ import (
 
 type ResultItem struct {
 	species.Species
+	PaperCount   int      `json:"paperCount"`
 	HybridScore  float64  `json:"hybridScore"`
 	MatchReasons []string `json:"matchReasons"`
 }
@@ -19,6 +20,7 @@ type Result struct {
 	ExpandedTerms   []string     `json:"expandedTerms"`
 }
 type Params struct {
+	Papers, PaperQuery                                       string
 	Query, FunctionTag, SafetyLevel, SourceEnvironment, Sort string
 	Temperature, PH                                          *float64
 	Limit, Offset                                            int

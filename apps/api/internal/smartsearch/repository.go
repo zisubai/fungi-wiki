@@ -59,20 +59,30 @@ func (r *Repository) Search(ctx context.Context, p Params) (Result, error) {
 			semantic = true
 		}
 	}
-	const rankedSQL = `WITH ranked AS (
-SELECT s.id::text,s.slug,s.latin_name,COALESCE(s.chinese_name,''),COALESCE(s.strain_number,''),COALESCE(s.organism_type,'bacteria'),COALESCE(s.source_environment,''),COALESCE(s.safety_level,''),s.is_model_organism,COALESCE(s.summary,''),s.status,s.data_quality_score,s.created_at,s.updated_at,s.published_at,
+	// Count each bibliography record once per published species, even if it
+	// supports multiple findings. Filter before counting and paginating.
+	const rankedSQL = `WITH bibliography AS (
+ SELECT e.species_id, COUNT(DISTINCT l.id) AS papers,
+   bool_or($10='' OR strpos(lower(concat_ws(' ',l.title,l.authors,l.journal,l.publication_year,l.doi,l.pmid)),lower($10))>0) AS matched
+ FROM evidences e JOIN literatures l ON l.id=e.literature_id
+ GROUP BY e.species_id
+ ), ranked AS (
+SELECT s.id::text,s.slug,s.latin_name,COALESCE(s.chinese_name,''),COALESCE(s.strain_number,''),COALESCE(s.organism_type,'bacteria'),COALESCE(s.source_environment,''),COALESCE(s.safety_level,''),s.is_model_organism,COALESCE(s.summary,''),s.status,s.data_quality_score,s.created_at,s.updated_at,s.published_at,COALESCE(b.papers,0) AS paper_count,
 GREATEST(CASE WHEN $1='' THEN 0 ELSE similarity(s.slug,$1) END,CASE WHEN $1='' THEN 0 ELSE similarity(s.latin_name,$1) END,CASE WHEN $1='' THEN 0 ELSE similarity(COALESCE(s.chinese_name,''),$1) END,COALESCE((SELECT MAX(similarity(sa.alias_name,$1)) FROM species_aliases sa WHERE sa.species_id=s.id),0)) AS keyword_score,
 COALESCE(cosine_similarity(se.embedding,$3::real[]),0) AS semantic_score,
 COALESCE((SELECT MAX(rr.boost) FROM search_recall_rules rr WHERE rr.enabled AND lower($1) LIKE '%'||lower(rr.query_pattern)||'%' AND (rr.safety_level IS NULL OR rr.safety_level=s.safety_level) AND (rr.function_tag_code IS NULL OR EXISTS(SELECT 1 FROM species_functions rsf JOIN function_tags rft ON rft.id=rsf.function_tag_id WHERE rsf.species_id=s.id AND rft.code=rr.function_tag_code))),0) AS rule_boost
 FROM species s LEFT JOIN species_embeddings se ON se.species_id=s.id
+LEFT JOIN bibliography b ON b.species_id=s.id
 WHERE s.status='published'
+AND ($9='' OR ($9='with' AND b.species_id IS NOT NULL) OR ($9='without' AND b.species_id IS NULL))
+AND ($10='' OR b.matched)
 AND ($4='' OR EXISTS(SELECT 1 FROM species_functions sf JOIN function_tags ft ON ft.id=sf.function_tag_id WHERE sf.species_id=s.id AND (ft.id::text=$4 OR ft.code=$4)))
 AND ($5::double precision IS NULL OR EXISTS(SELECT 1 FROM culture_conditions cc WHERE cc.species_id=s.id AND (cc.temperature_min IS NULL OR cc.temperature_min<=$5) AND (cc.temperature_max IS NULL OR cc.temperature_max>=$5)))
 AND ($6::double precision IS NULL OR EXISTS(SELECT 1 FROM culture_conditions cc WHERE cc.species_id=s.id AND (cc.ph_min IS NULL OR cc.ph_min<=$6) AND (cc.ph_max IS NULL OR cc.ph_max>=$6)))
 AND ($7='' OR s.safety_level ILIKE $7) AND ($8='' OR s.source_environment ILIKE '%'||$8||'%')
 AND ($1='' OR EXISTS(SELECT 1 FROM unnest($2::text[]) pattern WHERE s.slug ILIKE pattern OR s.latin_name ILIKE pattern OR COALESCE(s.chinese_name,'') ILIKE pattern OR COALESCE(s.summary,'') ILIKE pattern OR EXISTS(SELECT 1 FROM species_aliases sa WHERE sa.species_id=s.id AND sa.alias_name ILIKE pattern) OR EXISTS(SELECT 1 FROM species_functions sf JOIN function_tags ft ON ft.id=sf.function_tag_id WHERE sf.species_id=s.id AND (ft.name ILIKE pattern OR ft.description ILIKE pattern))) OR COALESCE(cosine_similarity(se.embedding,$3::real[]),0)>=0.35)
 )`
-	args := []any{query, patterns, vector, p.FunctionTag, p.Temperature, p.PH, p.SafetyLevel, p.SourceEnvironment}
+	args := []any{query, patterns, vector, p.FunctionTag, p.Temperature, p.PH, p.SafetyLevel, p.SourceEnvironment, p.Papers, normalizePaperQuery(p.PaperQuery)}
 	var total int
 	if err := r.pool.QueryRow(ctx, rankedSQL+` SELECT COUNT(*) FROM ranked`, args...).Scan(&total); err != nil {
 		return Result{}, err
@@ -81,6 +91,8 @@ AND ($1='' OR EXISTS(SELECT 1 FROM unnest($2::text[]) pattern WHERE s.slug ILIKE
 	switch p.Sort {
 	case "name":
 		orderBy = "latin_name ASC"
+	case "papers":
+		orderBy = "paper_count DESC,latin_name ASC"
 	case "quality":
 		orderBy = "data_quality_score DESC,updated_at DESC"
 	case "oldest":
@@ -88,7 +100,7 @@ AND ($1='' OR EXISTS(SELECT 1 FROM unnest($2::text[]) pattern WHERE s.slug ILIKE
 	case "updated":
 		orderBy = "updated_at DESC"
 	}
-	rows, err := r.pool.Query(ctx, rankedSQL+` SELECT *, (keyword_score*0.45+semantic_score*0.40+LEAST(data_quality_score/100.0,1)*0.10+rule_boost) AS hybrid_score FROM ranked ORDER BY `+orderBy+` LIMIT $9 OFFSET $10`, append(args, p.Limit, p.Offset)...)
+	rows, err := r.pool.Query(ctx, rankedSQL+` SELECT *, (keyword_score*0.45+semantic_score*0.40+LEAST(data_quality_score/100.0,1)*0.10+rule_boost) AS hybrid_score FROM ranked ORDER BY `+orderBy+`,id ASC LIMIT $11 OFFSET $12`, append(args, p.Limit, p.Offset)...)
 	if err != nil {
 		return Result{}, err
 	}
@@ -97,7 +109,7 @@ AND ($1='' OR EXISTS(SELECT 1 FROM unnest($2::text[]) pattern WHERE s.slug ILIKE
 	for rows.Next() {
 		var item ResultItem
 		var keywordScore, semanticScore, ruleBoost float64
-		if err = rows.Scan(&item.ID, &item.Slug, &item.LatinName, &item.ChineseName, &item.StrainNumber, &item.OrganismType, &item.SourceEnvironment, &item.SafetyLevel, &item.IsModelOrganism, &item.Summary, &item.Status, &item.DataQualityScore, &item.CreatedAt, &item.UpdatedAt, &item.PublishedAt, &keywordScore, &semanticScore, &ruleBoost, &item.HybridScore); err != nil {
+		if err = rows.Scan(&item.ID, &item.Slug, &item.LatinName, &item.ChineseName, &item.StrainNumber, &item.OrganismType, &item.SourceEnvironment, &item.SafetyLevel, &item.IsModelOrganism, &item.Summary, &item.Status, &item.DataQualityScore, &item.CreatedAt, &item.UpdatedAt, &item.PublishedAt, &item.PaperCount, &keywordScore, &semanticScore, &ruleBoost, &item.HybridScore); err != nil {
 			return Result{}, err
 		}
 		if keywordScore > 0.15 {
@@ -155,7 +167,7 @@ func (r *Repository) Reindex(ctx context.Context) (int, error) {
 }
 
 func (r *Repository) LogHistory(ctx context.Context, userID string, p Params, count int) error {
-	filters, _ := json.Marshal(map[string]any{"functionTag": p.FunctionTag, "temperature": p.Temperature, "ph": p.PH, "safetyLevel": p.SafetyLevel, "sourceEnvironment": p.SourceEnvironment})
+	filters, _ := json.Marshal(map[string]any{"papers": p.Papers, "paperQuery": p.PaperQuery, "functionTag": p.FunctionTag, "temperature": p.Temperature, "ph": p.PH, "safetyLevel": p.SafetyLevel, "sourceEnvironment": p.SourceEnvironment})
 	_, err := r.pool.Exec(ctx, `INSERT INTO user_search_history(user_id,query,filters,result_count)VALUES($1::uuid,$2,$3,$4)`, userID, p.Query, filters, count)
 	return err
 }
@@ -290,4 +302,16 @@ func parseFloat(value string) (*float64, error) {
 	var x float64
 	_, err := fmt.Sscan(value, &x)
 	return &x, err
+}
+
+func normalizePaperQuery(query string) string {
+	value := strings.TrimSpace(query)
+	for _, prefix := range []string{"https://doi.org/", "http://doi.org/", "https://dx.doi.org/", "doi:", "pmid:"} {
+		if strings.HasPrefix(strings.ToLower(value), prefix) {
+			if rest := strings.TrimSpace(value[len(prefix):]); rest != "" {
+				return rest
+			}
+		}
+	}
+	return value
 }

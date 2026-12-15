@@ -25,6 +25,17 @@ export function SearchHero({ routeSlug, query, loading, filters, functionTags, o
         <input aria-label="搜索菌种" value={query} onChange={(e) => onQueryChange(e.target.value)} placeholder="搜索菌种、功能或应用场景" />
         <button disabled={loading}>{loading ? '搜索中…' : '搜索'}</button>
       </form>
+      <div className="paperFilters">
+        <select form="species-search" aria-label="文献收录情况" value={filters.papers}
+          onChange={e => onFiltersChange({ ...filters, papers: e.target.value, paperQuery: e.target.value === 'without' ? '' : filters.paperQuery })}>
+          <option value="">全部条目</option>
+          <option value="with">有关联文献</option>
+          <option value="without">暂无关联文献</option>
+        </select>
+        <input type="search" form="species-search" maxLength={500} aria-label="文献关键词"
+          placeholder="论文标题、作者、期刊、年份或 DOI" disabled={filters.papers === 'without'}
+          value={filters.paperQuery} onChange={e => onFiltersChange({ ...filters, paperQuery: e.target.value })} />
+      </div>
     </section>
     <details className="filterPanel" open={!window.matchMedia?.('(max-width: 960px)').matches}>
       <summary>

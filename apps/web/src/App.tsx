@@ -11,7 +11,7 @@ import { DesignProjectsPanel } from './features/design/DesignProjectsPanel';
 import { PathwayLibrary } from './features/pathway/PathwayLibrary';
 import { SpeciesComparisonPanel, SpeciesDetailPanel, SpeciesListPanel } from './features/species/SpeciesPanels';
 import type { ApplicationCase, CultureCondition, Evidence, FunctionTag, ListResponse, RecommendationResponse, SearchFilters, SearchHistory, Species, SpeciesAlias, SpeciesComparison, SpeciesFunction, SpeciesProfile, User } from './types';
-const emptyFilters: SearchFilters = { functionTag: '', temperature: '', ph: '', safetyLevel: '', sourceEnvironment: '' };
+const emptyFilters: SearchFilters = { papers: '', paperQuery: '', functionTag: '', temperature: '', ph: '', safetyLevel: '', sourceEnvironment: '' };
 
 function getRouteSpeciesSlug() {
   const match = window.location.pathname.match(/^\/species\/([^/]+)\/?$/);
@@ -186,7 +186,16 @@ export function App() {
   async function register(displayName:string,email:string,password:string){const data=await request<{token:string;user:User}>('/api/auth/register',{method:'POST',body:JSON.stringify({displayName,email,password})});setUserToken(data.token);setUser(data.user);await loadLibrary()}
   function logout(){setUserToken('');setUser(null);setFavorites([]);setHistory([])}
   async function toggleFavorite(item:Species){const exists=favorites.some(x=>x.id===item.id);await request(`/api/me/favorites/${item.slug||item.id}`,{method:exists?'DELETE':'PUT',body:exists?undefined:'{}'});await loadLibrary()}
-  function runHistory(item:SearchHistory){const next={...emptyFilters,...item.filters};setQuery(item.query);setFilters(next);void loadSpecies(item.query,next,1,'relevance')}
+  function runHistory(item: SearchHistory) {
+    const next = { ...emptyFilters };
+    for (const key of Object.keys(next) as (keyof SearchFilters)[]) {
+      const value = item.filters?.[key];
+      next[key] = value == null ? '' : String(value);
+    }
+    setQuery(item.query);
+    setFilters(next);
+    void loadSpecies(item.query, next, 1, 'relevance');
+  }
   async function clearHistory(){await request('/api/me/search-history',{method:'DELETE'});setHistory([])}
   useEffect(()=>{if(getUserToken())void request<User>('/api/auth/me').then(async u=>{setUser(u);await loadLibrary()}).catch(()=>logout())},[]);
 
@@ -233,6 +242,9 @@ export function App() {
         <SearchHero routeSlug={routeSlug} query={query} loading={loading} filters={filters} functionTags={functionTags} onBack={closeDetail} onQueryChange={value => { cancel(); setQuery(value); }} onFiltersChange={value => { cancel(); setFilters(value); }} onSubmit={submitSearch} />
         <div className="results">
         <div className="catalogMeta">
+          {(appliedFilters.papers || appliedFilters.paperQuery) && <strong className="paperSummary" role="status">
+            {appliedFilters.paperQuery ? `文献含“${appliedFilters.paperQuery}”` : appliedFilters.papers === 'with' ? '有关联文献' : '暂无关联文献'} · 共 {total} 个菌种
+          </strong>}
           <span>{semanticEnabled ? '混合检索' : '关键词检索'}{expandedTerms.length > 1 && ` · 同义词 ${expandedTerms.slice(1).join('、')}`}</span>
           {!!items.length && <span>本页含模式菌或底盘菌 {stats.modelCount} 种 · 安全等级 {stats.safetyLevelCount} 类</span>}
         </div>

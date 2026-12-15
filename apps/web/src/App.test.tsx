@@ -26,7 +26,7 @@ describe('public App', () => {
       if (path === '/api/auth/register') return Promise.resolve({ token: 'new-token', user: { id: 'user-2', email: 'new@example.com', displayName: '新用户', role: 'member' } });
       if (path === '/api/auth/me') return Promise.resolve({ id: 'user-1', email: 'user@example.com', displayName: '测试用户', role: 'member' });
       if (path === '/api/me/favorites') return Promise.resolve({ items: [] });
-      if (path === '/api/me/search-history') return Promise.resolve({ items: [{ id: 'history-1', query: '历史生防', filters: { functionTag: 'biocontrol' }, resultCount: 1, createdAt: '2026-01-01' }] });
+      if (path === '/api/me/search-history') return Promise.resolve({ items: [{ id: 'history-1', query: '历史生防', filters: { functionTag: 'biocontrol', temperature: null, ph: 7 }, resultCount: 1, createdAt: '2026-01-01' }] });
       if (path.startsWith('/api/me/favorites/')) return Promise.resolve(undefined);
       if (path === '/api/recommendations/combinations' && options?.method === 'POST') return Promise.resolve({ recordId: 'combination-1', items: [{ members: [{ id: 'species-1', slug: 'bacillus-test', latinName: 'Bacillus test', chineseName: '测试菌', safetyLevel: 'BSL-1', functionTags: ['biocontrol'], evidenceCount: 1 }, { id: 'species-2', slug: 'yeast', latinName: 'Saccharomyces cerevisiae', chineseName: '酿酒酵母', safetyLevel: 'BSL-1', functionTags: ['fermentation'], evidenceCount: 1 }], score: 95, temperatureMin: 25, temperatureMax: 30, phMin: 6, phMax: 6, compatible: true, reasons: ['功能互补'] }], disclaimer: '需要实验验证' });
       if (path === '/api/recommendations/combinations/combination-1/feedback' && options?.method === 'POST') return Promise.resolve({ message: 'ok' });
@@ -81,6 +81,21 @@ describe('public App', () => {
     title = '分类';
     fireEvent.focus(window);
     expect(await screen.findByText('分类')).toBeInTheDocument();
+  });
+
+  it('文献检索提交关键词，切到缺文献时清除互斥条件', async () => {
+    render(<App />);
+    await screen.findAllByText('Bacillus test');
+    const mode = screen.getByLabelText('文献收录情况');
+    const input = screen.getByLabelText('文献关键词');
+    fireEvent.change(mode, { target: { value: 'with' } });
+    fireEvent.change(input, { target: { value: 'Li 2024' } });
+    fireEvent.click(screen.getByRole('button', { name: '搜索' }));
+    await screen.findByText(/文献含“Li 2024”/);
+    expect(requestMock.mock.calls.some(([path]) => String(path).includes('paperQuery=Li+2024'))).toBe(true);
+    fireEvent.change(mode, { target: { value: 'without' } });
+    expect(input).toHaveValue('');
+    expect(input).toBeDisabled();
   });
 
   it('组合关键词、功能、温度、pH、安全等级和来源环境进行搜索', async () => {

@@ -394,3 +394,11 @@ GET  /api/admin/recommendations
 | DELETE /api/me/reading/:id | 移除一条资料及其笔记 |
 
 资料下架后不再展示。删除原条目或项目会级联移除对应资料和笔记。升级前先备份并在独立数据库验证恢复。回滚应用时保留新增表和已保存的阅读项目。
+
+### 公开检索的文献筛选
+
+`GET /api/search` 支持 `papers=with`（有关联文献）或 `papers=without`（本站暂无关联文献）。省略时包含两类。可用 `paperQuery` 按标题、作者、期刊、年份、DOI 或 PMID 做不区分大小写的子串匹配，支持 DOI 链接。关键词最多 500 字，与 `without` 互斥。筛选在分页前生效。
+
+`sort=papers` 按每个条目的全部关联文献数降序排列。`paperCount` 按文献记录 ID 去重，同一条文献的多条证据只计一次。数量不代表证据质量。详情页可将当前筛选出的引用导出为 RIS。
+
+在仓库根目录运行 `psql -X "$DATABASE_URL" -v ON_ERROR_STOP=1 -f scripts/catalog-quality.sql` 可只读统计已发布条目的文献覆盖率及缺少标题、年份或来源标识的文献记录数。

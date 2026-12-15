@@ -1,4 +1,4 @@
-import { SharedSources, Sources } from './Sources';
+import { SharedSources, Sources, uniquePapers } from './Sources';
 import { SaveLink } from '../design/Reading';
 import type { ApplicationCase, CultureCondition, Evidence, Species, SpeciesAlias, SpeciesComparison, SpeciesFunction, SpeciesProfile } from '../../types';
 
@@ -8,8 +8,11 @@ export function SpeciesListPanel(props: ListProps) {
   const { items, selectedId, loading, submittedQuery, activeFilterCount, page, pageSize, total, sort, compareIds, onReset, onSort, onPage, onSelect, onToggleCompare, onCompare } = props;
   return <section className="panel listPanel">
     <div className="panelTitle"><div><h2>菌种列表</h2><p>{submittedQuery || activeFilterCount ? `${submittedQuery ? `关键词“${submittedQuery}” · ` : ''}${activeFilterCount} 个筛选条件` : `共 ${total} 条记录`}</p></div><button className="ghost" onClick={onReset}>重置</button></div>
-    <div className="resultControls"><span>第 {page} / {Math.max(1, Math.ceil(total / pageSize))} 页</span><div><button className="ghost" disabled={compareIds.length < 2} onClick={onCompare}>对比已选 {compareIds.length} 项</button><select aria-label="结果排序" value={sort} onChange={(e) => onSort(e.target.value)}><option value="relevance">相关度优先</option><option value="updated">最近更新</option><option value="name">拉丁名 A–Z</option><option value="quality">资料完整度优先</option><option value="oldest">最早更新</option></select></div></div>
-    <div className="speciesList">{items.map((item) => <div className="speciesRow" key={item.id}><label className="compareToggle" title="加入对比"><input type="checkbox" aria-label={`对比 ${item.latinName}`} checked={compareIds.includes(item.slug || item.id)} disabled={!compareIds.includes(item.slug || item.id) && compareIds.length >= 3} onChange={() => onToggleCompare(item.slug || item.id)} /></label><button className={`speciesItem ${selectedId === item.id ? 'selected' : ''}`} onClick={() => onSelect(item.slug || item.id)}><span><strong>{item.latinName}</strong><small>{item.chineseName || item.slug}</small></span><em>{item.summary?.startsWith('基础百科 · ') ? '基础百科' : item.safetyLevel || '未标注'}</em></button></div>)}{!items.length && !loading && <div className="empty">{submittedQuery || activeFilterCount ? '没有匹配的菌种，请尝试其他关键词或重置筛选。' : '暂无已发布的菌种。'}</div>}</div>
+    <div className="resultControls"><span>第 {page} / {Math.max(1, Math.ceil(total / pageSize))} 页</span><div><button className="ghost" disabled={compareIds.length < 2} onClick={onCompare}>对比已选 {compareIds.length} 项</button><select aria-label="结果排序" value={sort} onChange={(e) => onSort(e.target.value)}><option value="relevance">相关度优先</option><option value="updated">最近更新</option><option value="name">拉丁名 A–Z</option><option value="papers">关联文献最多</option><option value="quality">资料完整度优先</option><option value="oldest">最早更新</option></select></div></div>
+    <div className="speciesList">{items.map((item) => <div className="speciesRow" key={item.id}><label className="compareToggle" title="加入对比"><input type="checkbox" aria-label={`对比 ${item.latinName}`} checked={compareIds.includes(item.slug || item.id)} disabled={!compareIds.includes(item.slug || item.id) && compareIds.length >= 3} onChange={() => onToggleCompare(item.slug || item.id)} /></label><button className={`speciesItem ${selectedId === item.id ? 'selected' : ''}`} onClick={() => onSelect(item.slug || item.id)}><span><strong>{item.latinName}</strong><small>{item.chineseName || item.slug}</small>
+        {item.paperCount != null && <small className={item.paperCount ? 'paperCount' : 'paperMissing'}>
+          {item.paperCount ? `${item.paperCount} 篇关联文献` : '本站暂无关联文献'}
+        </small>}</span><em>{item.summary?.startsWith('基础百科 · ') ? '基础百科' : item.safetyLevel || '未标注'}</em></button></div>)}{!items.length && !loading && <div className="empty">{submittedQuery || activeFilterCount ? '没有匹配的菌种，请尝试其他关键词或重置筛选。' : '暂无已发布的菌种。'}</div>}</div>
     {total > pageSize && <nav className="pagination"><button disabled={page <= 1 || loading} onClick={() => onPage(page - 1)}>上一页</button><span>{(page - 1) * pageSize + 1}–{Math.min(page * pageSize, total)} / {total}</span><button disabled={page * pageSize >= total || loading} onClick={() => onPage(page + 1)}>下一页</button></nav>}
   </section>;
 }
@@ -25,7 +28,7 @@ type DetailProps = { selected: Species | null; profile?:SpeciesProfile|null; det
 export function SpeciesDetailPanel({ selected, profile, detailLoading, routeSlug, aliases, functions, conditions, evidences, applicationCases = [], onClose }: DetailProps) {
   return <section className="panel detailPanel"><div className="panelTitle"><div><h2>菌种详情</h2><p>{detailLoading ? '详情加载中...' : routeSlug ? `直达详情页：/species/${routeSlug}` : '菌种完整资料'}</p></div>{onClose && <button className="detailClose" onClick={onClose} aria-label="关闭菌种详情">×<span>关闭</span></button>}</div>
     {selected ? <article className="detail"><div className="titleRow"><div><h3>{selected.latinName}</h3><p>{selected.chineseName || '暂无中文名'}</p></div><div className="detailBadges"><span className="badge">{selected.summary?.startsWith('基础百科 · ') ? '基础百科' : selected.safetyLevel || '未标注'}</span>{profile?.curatedLevel==='featured'&&<span className="featuredBadge">精品条目</span>}</div></div><div className="readingActions">
-        <a href="#papers">查看文献（{evidences.length}）</a>
+        <a href="#papers">查看文献（{uniquePapers(evidences).length}）</a>
         <SaveLink kind="species" targetId={selected.id} />
         <a href="/pathways" target="_blank" rel="noopener" referrerPolicy="same-origin">查阅通路库 ↗</a>
       </div>

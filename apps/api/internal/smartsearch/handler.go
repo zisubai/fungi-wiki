@@ -51,13 +51,18 @@ func (h *Handler) search(c *gin.Context) {
 		c.JSON(400, gin.H{"message": "ph must be between 0 and 14"})
 		return
 	}
-	p := Params{Query: c.Query("q"), FunctionTag: c.Query("functionTag"), Temperature: temperature, PH: ph, SafetyLevel: c.Query("safetyLevel"), SourceEnvironment: c.Query("sourceEnvironment"), Sort: c.Query("sort"), Limit: intQuery(c, "limit", 20), Offset: intQuery(c, "offset", 0)}
+	papers, paperQuery := c.Query("papers"), strings.TrimSpace(c.Query("paperQuery"))
+	if (papers != "" && papers != "with" && papers != "without") || (papers == "without" && paperQuery != "") || len([]rune(paperQuery)) > 500 {
+		c.JSON(400, gin.H{"message": "请检查文献筛选条件，文献关键词最多 500 字"})
+		return
+	}
+	p := Params{Papers: papers, PaperQuery: paperQuery, Query: c.Query("q"), FunctionTag: c.Query("functionTag"), Temperature: temperature, PH: ph, SafetyLevel: c.Query("safetyLevel"), SourceEnvironment: c.Query("sourceEnvironment"), Sort: c.Query("sort"), Limit: intQuery(c, "limit", 20), Offset: intQuery(c, "offset", 0)}
 	result, e := h.repo.Search(c.Request.Context(), p)
 	if e != nil {
 		c.JSON(500, gin.H{"message": "search failed"})
 		return
 	}
-	if userID := c.GetString("userID"); userID != "" && (strings.TrimSpace(p.Query) != "" || p.FunctionTag != "") {
+	if userID := c.GetString("userID"); userID != "" && (strings.TrimSpace(p.Query) != "" || p.FunctionTag != "" || papers != "" || paperQuery != "") {
 		_ = h.repo.LogHistory(c.Request.Context(), userID, p, result.Total)
 	}
 	c.JSON(200, result)

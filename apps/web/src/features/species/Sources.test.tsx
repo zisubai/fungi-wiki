@@ -1,7 +1,7 @@
 import { fireEvent, render, screen } from '@testing-library/react';
 import { expect, it, vi } from 'vitest';
 import type { Evidence } from '../../types';
-import { SharedSources, citation, Sources } from './Sources';
+import { SharedSources, citation, Sources, toRIS } from './Sources';
 
 it('核对 DOI、PubMed 和引用文本，拒绝不安全的原文地址', async () => {
   const item = {id:'one',title:'文章甲',authors:'Li',publicationYear:2024,doi:'https://doi.org/10.1234/test',pmid:'1234',sourceUrl:'javascript:alert(1)'} as Evidence;
@@ -27,4 +27,17 @@ it('同源链接只按完整地址匹配', async () => {
   render(<SharedSources items={[{ id: 'a', sourceUrl: 'https://example.org/paper' } as Evidence]} />);
   expect(await screen.findByText('同一来源')).toHaveAttribute('href', '/pathways?q=' + encodeURIComponent('同一来源') + '#pathway-1');
   expect(screen.queryByText('另一来源')).not.toBeInTheDocument();
+});
+
+it('按文献记录去重导出，保留全部证据，避免多行标题注入字段', () => {
+  const paper = { id: '1', literatureId: 'a', title: '研究\nER  -', authors: 'Li, J;吴', doi: 'doi:10.1234/test', sourceUrl: 'javascript:x' } as Evidence;
+  const items = [paper, { ...paper, id: '2' }, { id: '3', title: '其他' } as Evidence];
+  render(<Sources items={items} />);
+  expect(screen.getByText('当前显示 2 条文献记录，3 条证据')).toBeVisible();
+  const ris = toRIS(items);
+  expect(ris.match(/^ER  -/gm)).toHaveLength(2);
+  expect(ris).toContain('AU  - Li, J\r\nAU  - 吴\r\nDO  - 10.1234/test');
+  expect(ris).not.toContain('javascript:');
+  fireEvent.change(screen.getByLabelText('筛选文献'), { target: { value: '研究' } });
+  expect(screen.getByText('当前显示 1 条文献记录，2 条证据')).toBeVisible();
 });
