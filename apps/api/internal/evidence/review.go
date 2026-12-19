@@ -35,6 +35,10 @@ func canonicalDOI(raw string) string {
 }
 
 func normalize(in *CreateInput) error {
+	in.Abstract = strings.TrimSpace(in.Abstract)
+	if len([]rune(in.Abstract)) > 4000 {
+		return errors.New("摘要最多 4000 字")
+	}
 	in.Authors = strings.TrimSpace(in.Authors)
 	in.Journal = strings.TrimSpace(in.Journal)
 	in.Title = strings.TrimSpace(in.Title)
@@ -180,6 +184,14 @@ func Publish(ctx context.Context, tx pgx.Tx, auditID, reviewer string) error {
 		err = tx.QueryRow(ctx, `INSERT INTO literatures(title,authors,journal,publication_year,doi,pmid,source_url,abstract) VALUES($1,NULLIF($2,''),NULLIF($3,''),$4,NULLIF($5,''),NULLIF($6,''),NULLIF($7,''),NULLIF($8,'')) RETURNING id::text`, s.Title, s.Authors, s.Journal, s.PublicationYear, s.DOI, s.PMID, s.SourceURL, s.Abstract).Scan(&lid)
 		if err != nil {
 			return err
+		}
+	} else if s.Abstract != "" {
+		cmd, err := tx.Exec(ctx, `UPDATE literatures SET abstract=$2,updated_at=now() WHERE id=$1::uuid AND (coalesce(trim(abstract),'')='' OR abstract=$2)`, lid, s.Abstract)
+		if err != nil {
+			return err
+		}
+		if cmd.RowsAffected() == 0 {
+			return ErrConflict
 		}
 	}
 	cmd, err := tx.Exec(ctx, `INSERT INTO evidences(id,species_id,function_tag_id,literature_id,conclusion,evidence_level,evidence_score,reviewed_by,reviewed_at)

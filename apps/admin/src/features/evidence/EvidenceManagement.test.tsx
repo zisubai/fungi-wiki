@@ -136,3 +136,24 @@ it('空白表单切换无需确认，切换后忽略旧条目的迟到响应', a
     await waitFor(() => expect(screen.getByLabelText('文献标题 *')).toHaveValue(''));
   } finally { confirm.mockRestore(); }
 });
+
+it('批量导入去重、报告无效行、填入书目并整理中文摘要', async () => {
+  requestMock.mockImplementation(async (path: string) => {
+    if (path.includes('/literature/lookup')) return { doi:'10.1234/test', title:'示例论文', authors:'Li', publicationYear:2024, journal:'Example' };
+    return { items: path.includes('limit=100') ? species : [] };
+  });
+  render(<EvidenceManagement />);
+  await screen.findByLabelText('DOI');
+  fireEvent.click(screen.getByText(/PDF 与批量 DOI/));
+  fireEvent.change(screen.getByLabelText('批量 DOI'), { target:{ value:'10.1234/test\nhttps://doi.org/10.1234/Test\nbad' } });
+  fireEvent.click(screen.getByText('批量读取书目'));
+  expect(await screen.findByText(/跳过重复 1 条.*格式有误/)).toBeVisible();
+  fireEvent.click(screen.getByText('填入表单'));
+  expect(screen.getByLabelText('文献标题 *')).toHaveValue('示例论文');
+  expect(screen.getByLabelText('年份')).toHaveValue(2024);
+  fireEvent.change(screen.getByLabelText('中文摘要'), { target:{ value:'示 例\n 摘要' } });
+  fireEvent.click(screen.getByText('整理摘要空格和换行'));
+  expect(screen.getByLabelText('中文摘要')).toHaveValue('示例摘要');
+  fireEvent.click(screen.getByText('移除'));
+  expect(screen.queryByText('填入表单')).toBeNull();
+});

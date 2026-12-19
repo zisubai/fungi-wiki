@@ -17,6 +17,7 @@ function DetailSummary({ item }:{ item:AuditRecord }) {
         {detail.pmid ? ' PMID ' + String(detail.pmid) : ''}
         {!doi && !detail.pmid && '未填写'}</dd></div>
       <div><dt>来源</dt><dd>{/^https?:\/\//i.test(link) ? <a href={link} target="_blank" rel="noreferrer">{link}</a> : '未填写'}</dd></div>
+      {detail.abstract ? <div><dt>摘要</dt><dd>{String(detail.abstract)}</dd></div> : null}
       <div><dt>结论</dt><dd>{String(detail.conclusion)}</dd></div>
       <div><dt>等级与评分</dt><dd>{String(detail.evidenceLevel)} · {Number(detail.evidenceScore)} 分</dd></div>
     </dl>;

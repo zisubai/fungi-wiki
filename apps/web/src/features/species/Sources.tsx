@@ -64,6 +64,7 @@ function Paper({ item, highlighted }: { item: Evidence; highlighted: boolean }) 
   return <article className={highlighted ? 'activeSource' : undefined} id={'evidence-' + item.id}>
     <strong>{item.isTaxonomy && <small>分类资料 · </small>}{links[0] ? <a href={links[0].href} target="_blank" rel="noreferrer">{item.title}</a> : item.title}</strong>
     <p>{[item.authors, item.journal, item.publicationYear].filter(Boolean).join(' · ')}</p>
+    {item.abstract && <details><summary>查看摘要</summary><p>{item.abstract}</p></details>}
     <p>{item.conclusion || '尚未整理结论'}</p>
     {!item.isTaxonomy && <small>证据等级 · {levels[item.evidenceLevel] || item.evidenceLevel || '未标注'}</small>}
     <div className="readingActions">

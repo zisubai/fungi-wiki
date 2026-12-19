@@ -1,3 +1,4 @@
+import { ImportPapers, type Paper } from './ImportPapers';
 import { useMetadata, type Metadata } from './useMetadata';
 import { FormEvent, useEffect, useState } from 'react';
 import { Completeness, extractDOI } from './Citation';
@@ -5,7 +6,7 @@ import { request } from '../../api';
 import { Messages, PageHeader, Pagination, usePagination } from '../../components/Common';
 import type { Evidence, ListResponse, Species } from '../../types';
 
-const emptyForm = { title: '', authors: '', journal: '', publicationYear: '', doi: '', pmid: '', sourceUrl: '', conclusion: '', evidenceLevel: 'medium', evidenceScore: 50 };
+const emptyForm = { abstract: '', title: '', authors: '', journal: '', publicationYear: '', doi: '', pmid: '', sourceUrl: '', conclusion: '', evidenceLevel: 'medium', evidenceScore: 50 };
 
 type Submission = { id: string; status: 'pending' | 'approved' | 'rejected'; comment: string; input: Evidence };
 const states = { pending: '待审核', approved: '已通过', rejected: '已驳回' };
@@ -22,9 +23,11 @@ export function EvidenceManagement() {
   const [items, setItems] = useState<Evidence[]>([]);
   const [error, setError] = useState('');
   const [notice, setNotice] = useState('');
+  const [imported, setImported] = useState<Paper>();
   const [draft, setForm] = useState(emptyForm);
   const [edited, setEdited] = useState<Partial<Record<keyof Metadata, boolean>>>({});
   function resetDraft() {
+    setImported(undefined);
     setForm(emptyForm);
     setEdited({});
   }
@@ -83,12 +86,15 @@ export function EvidenceManagement() {
   const detected = extractDOI(draft.sourceUrl);
   const doi = extractDOI(draft.doi) || (!draft.doi.trim() ? detected : '');
   const doiError = draft.doi.trim() && !doi ? '请核对 DOI 格式' : detected && doi !== detected ? 'DOI 与来源链接不一致' : '';
-  const { result, retry } = useMetadata(doiError || !selected ? '' : doi);
+  const changedPaper = !!imported?.doi && doi !== imported.doi;
+  const seed = imported?.doi === doi && imported.title ? imported : undefined;
+  const { result, retry } = useMetadata(doiError || !selected || seed ? '' : doi);
   const form = { ...draft };
+  if (changedPaper && draft.abstract === imported?.excerpt) form.abstract = '';
   const filled: string[] = [];
   const labels = { title: '标题', authors: '作者', journal: '期刊', publicationYear: '年份' };
   for (const key of Object.keys(labels) as (keyof Metadata)[]) {
-    const value = result?.data?.[key];
+    const value = seed ? String(seed[key] ?? '') : result?.data?.[key];
     if (value && !draft[key] && !edited[key]) {
       form[key] = value;
       filled.push(labels[key]);
@@ -120,6 +126,12 @@ export function EvidenceManagement() {
 
   return <section className="content">
     <PageHeader title="文献证据" description="维护文献来源、实验结论和证据等级。" />
+    <ImportPapers disabled={pending || !selected} onPick={paper => {
+      if (!resetSelection()) return;
+      setImported(paper);
+      const excerpt = paper.excerpt || '';
+      setForm({ ...emptyForm, doi: paper.doi, abstract: /[一-龥]{3}/.test(excerpt) ? excerpt : '' });
+    }} />
     <fieldset className="sourceQueue" disabled={pending}>
       <label>文献待办
         <select value={queue} onChange={e => { if (!resetSelection()) return; setPage(1); setQueue(e.target.value); }}>
@@ -148,7 +160,7 @@ export function EvidenceManagement() {
         {x.comment && <p>审核意见 · {x.comment}</p>}
       </article>)}
     </details>}
-    <section className="mainGrid"><div className="panel tablePanel"><div className="panelTitle"><h3>证据列表</h3><span>{items.length} 条</span></div><div className="evidenceList">{pages.pageItems.map((x) => <article key={x.id}><strong>{x.isTaxonomy && <small>分类资料 · </small>}{x.title}</strong><Completeness item={x} /><p>{x.conclusion}</p><small>{x.journal} {x.publicationYear ?? ''} · {x.evidenceLevel} · {x.evidenceScore} 分</small><button disabled={pending} className="danger" onClick={() => remove(x.id)}>删除</button></article>)}{!items.length && <div className="empty">暂无文献证据。</div>}</div><Pagination {...pages} /></div>
+    <section className="mainGrid"><div className="panel tablePanel"><div className="panelTitle"><h3>证据列表</h3><span>{items.length} 条</span></div><div className="evidenceList">{pages.pageItems.map((x) => <article key={x.id}><strong>{x.isTaxonomy && <small>分类资料 · </small>}{x.title}</strong><Completeness item={x} />{x.abstract && <details><summary>摘要</summary>{x.abstract}</details>}<p>{x.conclusion}</p><small>{x.journal} {x.publicationYear ?? ''} · {x.evidenceLevel} · {x.evidenceScore} 分</small><button disabled={pending} className="danger" onClick={() => remove(x.id)}>删除</button></article>)}{!items.length && <div className="empty">暂无文献证据。</div>}</div><Pagination {...pages} /></div>
       {selected && <form className="panel formPanel" onSubmit={submit}><div className="panelTitle"><h3>新增文献证据</h3><small>{species.find(x => x.slug === selected)?.latinName}</small></div>
         <div className="twoCols"><label><span>DOI</span><input value={form.doi} placeholder="编号或 DOI 链接" onBlur={() => { if (doi && draft.doi.trim()) setForm({ ...draft, doi }); }} onChange={(e) => setForm({ ...draft, doi: e.target.value })} /></label><label><span>PMID</span><input value={form.pmid} onChange={(e) => setForm({ ...draft, pmid: e.target.value })} /></label></div>
         <label><span>来源链接</span><input type="url" value={form.sourceUrl} onChange={(e) => setForm({ ...draft, sourceUrl: e.target.value })} /></label>
@@ -156,7 +168,7 @@ export function EvidenceManagement() {
         {existing && <small>已有文献《{existing.title}》，可补充不同结论。</small>}
         {doi && !doiError && <div className="lookupStatus" role="status">
           {result?.error ? <>{result.error} <button type="button" onClick={retry}>重试</button></>
-            : !result ? '正在查询 Crossref…'
+            : !result && !seed ? '正在查询 Crossref…'
             : filled.length ? 'Crossref 已补全' + filled.join('、') + '，请核对后提交。'
             : 'Crossref 未补充新字段，已保留手填内容。'}
         </div>}
@@ -164,6 +176,9 @@ export function EvidenceManagement() {
         <label><span>文献标题 *</span><input required value={form.title} onChange={(e) => editField('title', e.target.value)} /></label>
         <label><span>作者</span><input value={form.authors} onChange={(e) => editField('authors', e.target.value)} /></label>
         <div className="twoCols"><label><span>期刊</span><input value={form.journal} onChange={(e) => editField('journal', e.target.value)} /></label><label><span>年份</span><input type="number" value={form.publicationYear} onChange={(e) => editField('publicationYear', e.target.value)} /></label></div>
+        {!changedPaper && imported?.excerpt && <details><summary>PDF 摘要原文 · 仅供核对</summary><p>{imported.excerpt}</p></details>}
+        <label><span>中文摘要</span><textarea rows={5} maxLength={4000} value={form.abstract} placeholder="请核对摘录，或填写中文概述" onChange={e => setForm({ ...draft, abstract: e.target.value })} /></label>
+        <button type="button" disabled={!form.abstract} onClick={() => setForm({ ...draft, abstract: form.abstract.trim().replace(/\s+/g, ' ').replace(/([一-龥]) +(?=[一-龥])/g, '$1') })}>整理摘要空格和换行</button>
         <label><span>实验结论 *</span><textarea required rows={4} value={form.conclusion} onChange={(e) => setForm({ ...draft, conclusion: e.target.value })} /></label>
         <div className="twoCols"><label><span>证据等级</span><select value={form.evidenceLevel} onChange={(e) => setForm({ ...draft, evidenceLevel: e.target.value })}><option value="low">低</option><option value="medium">中</option><option value="high">高</option><option value="expert_verified">专家确认</option></select></label><label><span>证据分</span><input type="number" min="0" max="100" value={form.evidenceScore} onChange={(e) => setForm({ ...draft, evidenceScore: Number(e.target.value) })} /></label></div>
         <button className="primary full" disabled={!selected || pending || !!doiError}>提交审核</button></form>}</section>

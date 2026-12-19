@@ -422,3 +422,9 @@ GET  /api/admin/recommendations
 作者端在输入有效 DOI 或 doi.org 来源链接并停顿 650 毫秒后调用 `GET /api/admin/literature/lookup?doi=...`。后端仅向 Crossref 发送 DOI，限制 8 秒超时并校验返回编号。界面只自动填入未编辑的标题、作者、期刊和年份，年份依次取 published、issued、published-online、published-print。切换 DOI 会清除旧自动值，手动修改的内容会保留。查询不写库，未收录、限流及服务异常时可手填或重试。
 
 在 apps/api 运行 `TEST_CROSSREF=1 go test -count=1 ./internal/evidence` 可额外验证真实请求。
+
+### 作者端批量导入和摘要
+
+「文献证据」支持每批最多 30 个 DOI 或 PDF，单个文件上限 25 MB。作者端在浏览器内解析有文字层的 PDF 前两页，尝试提取首个 DOI 及摘要。原文件不上传，选择填入后按 DOI 查询书目。批量粘贴 DOI 时逐条查询，按编号去重。队列仅存于本页，切换菜单或刷新会清空。
+
+作者可编辑中文摘要，英文原文供核对。请检查自动摘录边界、论文编号和摘要内容。摘要最多 4000 字，随单条证据送审。审核通过后同一文献的所有关联条目共用摘要。已有不同摘要时保留原记录并提示冲突。

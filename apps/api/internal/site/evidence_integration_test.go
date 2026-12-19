@@ -26,7 +26,7 @@ func TestEvidenceReviewPostgres(t *testing.T) {
 	}
 	repo := evidence.NewPostgresRepository(db)
 	reviews := audit.NewPostgresRepository(db)
-	input := evidence.CreateInput{Title: "QA reference", DOI: "10.1234/qa", EvidenceLevel: "medium", Conclusion: "Note"}
+	input := evidence.CreateInput{Title: "QA reference", Abstract: "测试摘要", DOI: "10.1234/qa", EvidenceLevel: "medium", Conclusion: "Note"}
 	type result struct {
 		id  string
 		err error
@@ -91,6 +91,9 @@ func TestEvidenceReviewPostgres(t *testing.T) {
 	var records, links int
 	if err = db.QueryRow(ctx, `SELECT count(distinct literature_id),count(*) FROM evidences WHERE reviewed_by=$1::uuid`, reviewer).Scan(&records, &links); err != nil || records != 1 || links != 2 {
 		t.Fatal(records, links, err)
+	}
+	if rows, err := repo.List(ctx, "citation-a"); err != nil || len(rows) != 1 || rows[0].Abstract != input.Abstract {
+		t.Fatal(rows, err)
 	}
 	input.Title = "Different"
 	if _, err := repo.Submit(ctx, "citation-b", uid, input); !errors.Is(err, evidence.ErrConflict) {
