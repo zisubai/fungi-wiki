@@ -108,6 +108,7 @@ func NewRouter(cfg config.Config, pool *pgxpool.Pool) (*gin.Engine, error) {
 			culturecondition.RegisterAdminRoutes(admin.Group("/species"), cultureRepo)
 			evidence.RegisterAdminRoutes(admin.Group("/species"), evidenceRepo)
 			evidence.RegisterLookup(admin)
+			evidence.RegisterAbstract(admin, cfg.AbstractURL, cfg.AbstractKey, cfg.AbstractModel)
 			speciesalias.RegisterAdminRoutes(admin.Group("/species"), speciesAliasRepo)
 			applicationcase.RegisterAdminRoutes(admin.Group("/species"), applicationCaseRepo)
 			speciesversion.RegisterAdminRoutes(admin.Group("/species"), speciesVersionRepo)

@@ -492,3 +492,8 @@ code {
 .paperImport textarea { display: block; width: 100%; margin: 12px 0; }
 .paperImport p, .paperImport small { display: block; color: #546761; font-size: 13px; }
 .paperImport article { display: grid; grid-template-columns: 1fr auto auto; align-items: center; gap: 12px; padding: 10px 0; border-top: 1px solid #e1ebe6; }
+.abstractAssistant { border: 1px solid #d2e3dc; background: #f6faf8; border-radius: 8px; padding: 12px; min-width: 0; }
+.abstractAssistant summary { cursor: pointer; color: #145944; font-weight: 600; }
+.abstractAssistant p { margin: 10px 0; font-size: 13px; color: #46625b; }
+.abstractAssistant .actions { flex-wrap: wrap; margin-top: 10px; }
+.abstractAssistant textarea { width: 100%; resize: vertical; }

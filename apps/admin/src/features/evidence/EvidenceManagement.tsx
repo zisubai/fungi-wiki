@@ -1,3 +1,4 @@
+import { AbstractAssistant } from './AbstractAssistant';
 import { ImportPapers, type Paper } from './ImportPapers';
 import { useMetadata, type Metadata } from './useMetadata';
 import { FormEvent, useEffect, useState } from 'react';
@@ -26,7 +27,9 @@ export function EvidenceManagement() {
   const [imported, setImported] = useState<Paper>();
   const [draft, setForm] = useState(emptyForm);
   const [edited, setEdited] = useState<Partial<Record<keyof Metadata, boolean>>>({});
+  const [revisionID, resetAssistant] = useState(0);
   function resetDraft() {
+    resetAssistant(n => n + 1);
     setImported(undefined);
     setForm(emptyForm);
     setEdited({});
@@ -177,6 +180,9 @@ export function EvidenceManagement() {
         <label><span>作者</span><input value={form.authors} onChange={(e) => editField('authors', e.target.value)} /></label>
         <div className="twoCols"><label><span>期刊</span><input value={form.journal} onChange={(e) => editField('journal', e.target.value)} /></label><label><span>年份</span><input type="number" value={form.publicationYear} onChange={(e) => editField('publicationYear', e.target.value)} /></label></div>
         {!changedPaper && imported?.excerpt && <details><summary>PDF 摘要原文 · 仅供核对</summary><p>{imported.excerpt}</p></details>}
+        <AbstractAssistant key={JSON.stringify([selected, revisionID, doi])}
+          excerpt={changedPaper ? '' : imported?.excerpt || ''} current={form.abstract} disabled={pending}
+          onApply={abstract => setForm(prev => ({ ...prev, abstract }))} />
         <label><span>中文摘要</span><textarea rows={5} maxLength={4000} value={form.abstract} placeholder="请核对摘录，或填写中文概述" onChange={e => setForm({ ...draft, abstract: e.target.value })} /></label>
         <button type="button" disabled={!form.abstract} onClick={() => setForm({ ...draft, abstract: form.abstract.trim().replace(/\s+/g, ' ').replace(/([一-龥]) +(?=[一-龥])/g, '$1') })}>整理摘要空格和换行</button>
         <label><span>实验结论 *</span><textarea required rows={4} value={form.conclusion} onChange={(e) => setForm({ ...draft, conclusion: e.target.value })} /></label>

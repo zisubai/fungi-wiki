@@ -8,6 +8,9 @@ import (
 )
 
 type Config struct {
+	AbstractURL                string
+	AbstractKey                string
+	AbstractModel              string
 	Environment                string
 	AppName                    string
 	HTTPAddr                   string
@@ -29,6 +32,9 @@ type Config struct {
 
 func Load() Config {
 	return Config{
+		AbstractURL:                strings.TrimSpace(os.Getenv("ABSTRACT_API_URL")),
+		AbstractKey:                strings.TrimSpace(os.Getenv("ABSTRACT_API_KEY")),
+		AbstractModel:              strings.TrimSpace(os.Getenv("ABSTRACT_MODEL")),
 		Environment:                getEnv("APP_ENV", "development"),
 		AppName:                    getEnv("APP_NAME", "fungi-wiki-api"),
 		HTTPAddr:                   getEnv("HTTP_ADDR", ":8080"),

@@ -89,6 +89,8 @@ func matchRateLimitRule(method, path string, loginLimit, searchLimit, recommenda
 		return rateLimitRule{name: "auth", limit: loginLimit, window: minute}, true
 	case method == http.MethodGet && path == "/api/search":
 		return rateLimitRule{name: "search", limit: searchLimit, window: minute}, true
+	case method == http.MethodPost && path == "/api/admin/literature/abstract":
+		return rateLimitRule{name: "abstract", limit: recommendationLimit, window: minute}, true
 	case method == http.MethodPost && (path == "/api/recommendations" || path == "/api/recommendations/combinations"):
 		return rateLimitRule{name: "recommendation", limit: recommendationLimit, window: minute}, true
 	default:
